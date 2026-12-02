@@ -1,0 +1,2193 @@
+{
+  "Data": [
+    {
+      "QuestionId": "tc_2669",
+      "Question": "\"What is the more common name of the \"\"simple plurality\"\" system of voting?\"",
+      "TargetDocIds": [
+        "doc0001"
+      ],
+      "Answer": {
+        "Value": "First past the post",
+        "NormalizedValue": "first past post",
+        "Aliases": [
+          "First-past-the-post electoral system",
+          "FPTP",
+          "First-Past-The-Post",
+          "First past the post",
+          "First past the post electoral system",
+          "Multiple member first-past-the-post voting",
+          "First-past-the-post",
+          "First Past The Post",
+          "First-Past-The-Post Voting",
+          "First Past the Post (FPTP)",
+          "First Past the Post electoral system",
+          "First past the post system",
+          "First-Past-The-Post Method",
+          "First Past the Post",
+          "First-past-the-post election system",
+          "First-past-the-post voting",
+          "First pass the post",
+          "Simple-majority"
+        ],
+        "NormalizedAliases": [
+          "fptp",
+          "simple majority",
+          "multiple member first past post voting",
+          "first pass post",
+          "first past post election system",
+          "first past post electoral system",
+          "first past post method",
+          "first past post system",
+          "first past post voting",
+          "first past post fptp",
+          "first past post"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_586",
+      "Question": "Where in England was actor Nigel Hawthorne born?",
+      "TargetDocIds": [
+        "doc0002"
+      ],
+      "Answer": {
+        "Value": "Coventry",
+        "NormalizedValue": "coventry",
+        "Aliases": [
+          "Cofantre",
+          "Coventry (city)",
+          "Coventry, Warwickshire",
+          "Coventry",
+          "Coventry, UK",
+          "Coventry, England",
+          "City of Coventry",
+          "COVENTRY",
+          "County Borough of Coventry",
+          "Coventry (borough)",
+          "Coventry City council",
+          "Coventry, United Kingdom",
+          "Metropolitan Borough of Coventry"
+        ],
+        "NormalizedAliases": [
+          "coventry uk",
+          "cofantre",
+          "coventry united kingdom",
+          "coventry borough",
+          "coventry city",
+          "coventry england",
+          "metropolitan borough of coventry",
+          "coventry city council",
+          "coventry",
+          "county borough of coventry",
+          "coventry warwickshire",
+          "city of coventry"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_217",
+      "Question": "Which volcano in Tanzania is the highest mountain in Africa?",
+      "TargetDocIds": [
+        "doc0003"
+      ],
+      "Answer": {
+        "Value": "Kilimanjaro",
+        "NormalizedValue": "kilimanjaro",
+        "Aliases": [
+          "Mawensi",
+          "Mt. Kilimanjaro",
+          "Kibo (volcano)",
+          "Mount killimanjaro",
+          "Highest mountain in Africa",
+          "Kilimanjaro Massif",
+          "Stella Point",
+          "Kilimandjaro",
+          "Kilimonjaro",
+          "Kilimanjaro",
+          "Gilman's Point",
+          "Killimanjaro",
+          "Kilima-Njaro",
+          "Kiliminjaro",
+          "Mt Kilimanjaro",
+          "Kilimanjaro Mountain",
+          "Mount Kilimanjaro",
+          "Mawenzi",
+          "Uhuru Peak",
+          "Kilimanjiro",
+          "Kaiser-Wilhelm-Spitze",
+          "Mt Kilamanjaro",
+          "Mount Kiliminjaro",
+          "Mount Kilimandjaro",
+          "Mount Kilamanjaro",
+          "Tussock Grassland (Tanzania)",
+          "Kilamanjaro"
+        ],
+        "NormalizedAliases": [
+          "mawensi",
+          "kilimanjaro",
+          "mount killimanjaro",
+          "mount kilimanjaro",
+          "mount kilamanjaro",
+          "tussock grassland tanzania",
+          "mt kilamanjaro",
+          "mount kilimandjaro",
+          "kilamanjaro",
+          "kibo volcano",
+          "kilimanjaro massif",
+          "uhuru peak",
+          "kilimanjaro mountain",
+          "kaiser wilhelm spitze",
+          "gilman s point",
+          "mt kilimanjaro",
+          "kilima njaro",
+          "stella point",
+          "mawenzi",
+          "mount kiliminjaro",
+          "kilimandjaro",
+          "killimanjaro",
+          "kilimanjiro",
+          "kilimonjaro",
+          "highest mountain in africa",
+          "kiliminjaro"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_3033",
+      "Question": "Which radioactive substance sometimes occurs naturally in spring water?",
+      "TargetDocIds": [
+        "doc0004"
+      ],
+      "Answer": {
+        "Value": "Radon",
+        "NormalizedValue": "radon",
+        "Aliases": [
+          "Thoron",
+          "Niton (element)",
+          "Radon (Rn)",
+          "Radium emanation",
+          "Element 86",
+          "Radon",
+          "Radon gas",
+          "Household radon",
+          "Emanation (chemistry)",
+          "Radon poisoning",
+          "Radon (element)",
+          "Actinon"
+        ],
+        "NormalizedAliases": [
+          "household radon",
+          "thoron",
+          "radium emanation",
+          "radon element",
+          "radon rn",
+          "element 86",
+          "actinon",
+          "niton element",
+          "radon poisoning",
+          "radon",
+          "radon gas",
+          "emanation chemistry"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_1115",
+      "Question": "Which sitcom star appeared on the big screening The Object of My Affection?",
+      "TargetDocIds": [
+        "doc0005"
+      ],
+      "Answer": {
+        "Value": "Jennifer Aniston",
+        "NormalizedValue": "jennifer aniston",
+        "Aliases": [
+          "Jennifer Anniston",
+          "Jen Aniston",
+          "Jennifer Aniston",
+          "Jennifer aniston",
+          "Jennifer Pitt",
+          "Jennifer anniston",
+          "Jenifer Anniston",
+          "Jenifer Aniston",
+          "Pumas (film)",
+          "Jennifer Anistion",
+          "Jennifer Joanna Aniston",
+          "Jennifer Joanna Anastassakis",
+          "Aniston, Jennifer",
+          "Counter Clockwise (film)",
+          "Jennifer anastassakis"
+        ],
+        "NormalizedAliases": [
+          "jennifer joanna anastassakis",
+          "jenifer aniston",
+          "aniston jennifer",
+          "jennifer pitt",
+          "counter clockwise film",
+          "jenifer anniston",
+          "pumas film",
+          "jennifer anistion",
+          "jennifer aniston",
+          "jen aniston",
+          "jennifer anniston",
+          "jennifer joanna aniston",
+          "jennifer anastassakis"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_1020",
+      "Question": "Who set fire to his guitar at the Monterey Pop festival in 19676?",
+      "TargetDocIds": [
+        "doc0006"
+      ],
+      "Answer": {
+        "Value": "Jimi Hendrix",
+        "NormalizedValue": "jimi hendrix",
+        "Aliases": [
+          "Hendrix",
+          "Lithofayne Pridgeon",
+          "Jimi hendrix",
+          "Early life of jimi hendrix",
+          "Villanova Junction",
+          "James Marshall Hendrix",
+          "Jimmi Hendrix",
+          "Jimy Hendrix",
+          "Johnny Allen Hendrix",
+          "Jimmy hendrix",
+          "Jimmy Hendricks",
+          "Gypsy Sun and Rainbows",
+          "Jimmy Hendrix",
+          "Electric Church",
+          "Janie Hendrix",
+          "Early life of Jimi Hendrix",
+          "Heaven Research",
+          "Jim Hendrix",
+          "Al Hendrix",
+          "Gypsy Suns and Rainbows",
+          "James Hendrix",
+          "Jimi Hendrix"
+        ],
+        "NormalizedAliases": [
+          "johnny allen hendrix",
+          "jimmy hendrix",
+          "jim hendrix",
+          "jimi hendrix",
+          "jimy hendrix",
+          "hendrix",
+          "jimmy hendricks",
+          "early life of jimi hendrix",
+          "electric church",
+          "gypsy suns and rainbows",
+          "heaven research",
+          "villanova junction",
+          "james hendrix",
+          "al hendrix",
+          "james marshall hendrix",
+          "gypsy sun and rainbows",
+          "lithofayne pridgeon",
+          "janie hendrix",
+          "jimmi hendrix"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_955",
+      "Question": "Bandar Seri Begawan International airport is in which country?",
+      "TargetDocIds": [
+        "doc0007"
+      ],
+      "Answer": {
+        "Value": "Brunei",
+        "NormalizedValue": "brunei",
+        "Aliases": [
+          "Abode of Peace",
+          "BRUNEI",
+          "Health in Brunei",
+          "Burnei",
+          "State of Brunei Darussalam",
+          "Nation of Brunei, the Abode of Peace",
+          "برني دارالسلا",
+          "Brunei",
+          "Bruneian Sultanate",
+          "Brunei Darrussalam",
+          "State of Brunei",
+          "Brunai",
+          "Nation of Brunei",
+          "ISO 3166-1:BN",
+          "Asia/Brunei",
+          "Human rights in Brunei",
+          "Brunei Darsussalam",
+          "Nation of Brunei, Abode of Peace",
+          "Negara Brunei Darussalam",
+          "Subdivisions of Brunei",
+          "Brunei Darussalam",
+          "Administrative divisions of Brunei",
+          "Brunei Sultanate",
+          "بروني",
+          "Legal system of Brunei",
+          "State of Brunei, Abode of Peace",
+          "Etymology of Brunei"
+        ],
+        "NormalizedAliases": [
+          "legal system of brunei",
+          "state of brunei abode of peace",
+          "burnei",
+          "human rights in brunei",
+          "state of brunei darussalam",
+          "brunei darussalam",
+          "nation of brunei abode of peace",
+          "administrative divisions of brunei",
+          "state of brunei",
+          "asia brunei",
+          "brunei",
+          "brunei darrussalam",
+          "negara brunei darussalam",
+          "brunai",
+          "subdivisions of brunei",
+          "brunei darsussalam",
+          "iso 3166 1 bn",
+          "brunei sultanate",
+          "abode of peace",
+          "nation of brunei",
+          "بروني",
+          "برني دارالسلا",
+          "bruneian sultanate",
+          "health in brunei",
+          "etymology of brunei"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_665",
+      "Question": "How was the European Recovery Program in the 1940s more commonly known?",
+      "TargetDocIds": [
+        "doc0008"
+      ],
+      "Answer": {
+        "Value": "Marshall Plan",
+        "NormalizedValue": "marshall plan",
+        "Aliases": [
+          "European Recovery Programme",
+          "The marshal plan",
+          "Marshall Aid",
+          "European Recovery Program",
+          "Marshall Paln",
+          "The Marshall Plan",
+          "European recovery act",
+          "Marshall aid",
+          "Marshall Plan",
+          "Marshal plan",
+          "Organization for European Economic Recovery",
+          "Ministère de la Reconstruction",
+          "Marshall aid plan",
+          "Economic Cooperation Act of 1948",
+          "Marshall plan",
+          "Operation Rathole"
+        ],
+        "NormalizedAliases": [
+          "marshall aid plan",
+          "european recovery act",
+          "economic cooperation act of 1948",
+          "marshall aid",
+          "marshal plan",
+          "marshall paln",
+          "european recovery programme",
+          "european recovery program",
+          "organization for european economic recovery",
+          "ministère de la reconstruction",
+          "operation rathole",
+          "marshall plan"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_2973",
+      "Question": "What is the second most common gas in the atmosphere?",
+      "TargetDocIds": [
+        "doc0009"
+      ],
+      "Answer": {
+        "Value": "Oxygen",
+        "NormalizedValue": "oxygen",
+        "Aliases": [
+          "Oxyjunn",
+          "Oxygen rings",
+          "Active oxygen",
+          "Vital air",
+          "ATC code V03AN01",
+          "ATCvet code QV03AN01",
+          "History of oxygen",
+          "Atomic number 8",
+          "Oxygyn",
+          "Oxygen gas",
+          "O₂",
+          "Dioxygen molecule",
+          "Diatomic oxide",
+          "Diatomic Oxygen",
+          "Oxygen ion",
+          "Sauerstoff",
+          "Oxygen",
+          "Oxygen partial pressure",
+          "Pure oxygen",
+          "Oxygen atom",
+          "Molecular oxygen",
+          "Oxygen Atom",
+          "Element 8",
+          "O (element)",
+          "0xygen",
+          "Oxigen",
+          "E948"
+        ],
+        "NormalizedAliases": [
+          "dioxygen molecule",
+          "molecular oxygen",
+          "atcvet code qv03an01",
+          "element 8",
+          "e948",
+          "sauerstoff",
+          "oxyjunn",
+          "0xygen",
+          "diatomic oxide",
+          "pure oxygen",
+          "o element",
+          "atomic number 8",
+          "oxigen",
+          "history of oxygen",
+          "oxygen",
+          "oxygyn",
+          "oxygen atom",
+          "atc code v03an01",
+          "vital air",
+          "oxygen partial pressure",
+          "oxygen rings",
+          "oxygen ion",
+          "o₂",
+          "active oxygen",
+          "diatomic oxygen",
+          "oxygen gas"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_561",
+      "Question": "Where in Canada is the Lion's Gate bridge?",
+      "TargetDocIds": [
+        "doc0010"
+      ],
+      "Answer": {
+        "Value": "Vancouver",
+        "NormalizedValue": "vancouver",
+        "Aliases": [
+          "Vancouver, Canada",
+          "Vancouver (Canada)",
+          "Corpus Christi Elementary School (Canada)",
+          "UN/LOCODE:CAVAN",
+          "Vancouver, British Columbia, Canada",
+          "Vancouver, BC, Canada",
+          "Vancouver, British-Columbia",
+          "Vancouver, B.C., Canada",
+          "Vancouver",
+          "Vancouver, British Colombia",
+          "Vancover, British Columbia",
+          "Vansterdam",
+          "Vancouver (BC)",
+          "Hastings East (Vancouver)",
+          "Vancouver British Columbia",
+          "Vancouver Canada",
+          "City of Vancouver",
+          "Vancouver, BC",
+          "Vancouver (B.C.)",
+          "Vancouver City Centre, British Columbia",
+          "Vancouver, B.C.",
+          "South Vancouver, British Columbia",
+          "Vancouverite",
+          "Vancouver, British Columbia",
+          "Vancouver Christian School",
+          "Vancouvr",
+          "Hong kouver",
+          "Vancouverites",
+          "Hongcouver",
+          "Vancouver, bc",
+          "Corpus Christi Elementary",
+          "Hong couver",
+          "Greater Vancouver Bridges",
+          "Vancover",
+          "Vanocuver",
+          "Vancouver BC"
+        ],
+        "NormalizedAliases": [
+          "south vancouver british columbia",
+          "vansterdam",
+          "vancouvr",
+          "vancouver bc",
+          "vancover",
+          "vancouver british colombia",
+          "hong kouver",
+          "vancouver",
+          "vancouver bc canada",
+          "vancouverites",
+          "un locode cavan",
+          "vancouver christian school",
+          "vancouver b c canada",
+          "vancouver city centre british columbia",
+          "vanocuver",
+          "vancouver british columbia",
+          "corpus christi elementary",
+          "vancouverite",
+          "hongcouver",
+          "hong couver",
+          "hastings east vancouver",
+          "vancouver canada",
+          "vancover british columbia",
+          "corpus christi elementary school canada",
+          "city of vancouver",
+          "greater vancouver bridges",
+          "vancouver b c",
+          "vancouver british columbia canada"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_2816",
+      "Question": "Of which reptile are there only two species, one living in the Mississippi and the other in China?",
+      "TargetDocIds": [
+        "doc0011"
+      ],
+      "Answer": {
+        "Value": "Alligator",
+        "NormalizedValue": "alligator",
+        "Aliases": [
+          "Alligator",
+          "Alligators",
+          "Aligator"
+        ],
+        "NormalizedAliases": [
+          "alligators",
+          "alligator",
+          "aligator"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_2265",
+      "Question": "Who did Dr. Crippen murder?",
+      "TargetDocIds": [
+        "doc0012"
+      ],
+      "Answer": {
+        "Value": "His wife",
+        "NormalizedValue": "his wife",
+        "Aliases": [
+          "His wife"
+        ],
+        "NormalizedAliases": [
+          "his wife"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_517",
+      "Question": "Who was the last inmate of Spandau jail in Berlin?",
+      "TargetDocIds": [
+        "doc0013"
+      ],
+      "Answer": {
+        "Value": "Rudolf Hess",
+        "NormalizedValue": "rudolf hess",
+        "Aliases": [
+          "Hess, Rudolf",
+          "Rudolf hess",
+          "Rudolf W. Hess",
+          "Rudolph Hess",
+          "Walther Richard Rudolf Hess",
+          "Rudolf Walter Richard Hess",
+          "Rudolf Hess",
+          "Rudolf Walter Richard Heß",
+          "Rudolph Heß",
+          "Rudolf Heß",
+          "Rudolf Hesse"
+        ],
+        "NormalizedAliases": [
+          "rudolf hesse",
+          "hess rudolf",
+          "walther richard rudolf hess",
+          "rudolf hess",
+          "rudolf w hess",
+          "rudolf walter richard heß",
+          "rudolf walter richard hess",
+          "rudolph heß",
+          "rudolf heß",
+          "rudolph hess"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_2457",
+      "Question": "What is the name of the group of 1,196 islands in the North Indian Ocean, none bigger than five square miles?",
+      "TargetDocIds": [
+        "doc0014"
+      ],
+      "Answer": {
+        "Value": "Maldives",
+        "NormalizedValue": "maldives",
+        "Aliases": [
+          "Religion in the Maldives",
+          "Maldivian Republic",
+          "The Republic of the Maldives",
+          "Iru fushi",
+          "Republic of Maldives",
+          "Sultanate of Maldives",
+          "Largest cities in the Maldives",
+          "ISO 3166-1:MV",
+          "Maldive islands",
+          "Maldives island",
+          "ދިވެހިރާއްޖޭގެ ޖުމުހޫރިއްޔާ",
+          "Dehevi Jumhuriyya",
+          "Sultanate of the Maldives",
+          "The Maldives",
+          "The Maldivies",
+          "Maldives/History",
+          "Maldivas",
+          "Maldives",
+          "Environmental issues in the Maldives",
+          "Rep Of Maldives",
+          "Indian/Maldives",
+          "Irufushi",
+          "Employment & Labour in Maldives",
+          "Maledives",
+          "Islamic Republic of the Maldives",
+          "Government of Maldives",
+          "Rep of Maldives",
+          "Republic of the Maldive Islands",
+          "The Republic of Maldives",
+          "Maldive",
+          "Etymology of Maldives",
+          "ދިވެހިރާއްޖެ",
+          "Republic of the Maldives"
+        ],
+        "NormalizedAliases": [
+          "maldivies",
+          "maldive",
+          "maldives history",
+          "maldives",
+          "islamic republic of maldives",
+          "iru fushi",
+          "largest cities in maldives",
+          "iso 3166 1 mv",
+          "republic of maldives",
+          "ދިވެހިރާއްޖޭގެ ޖުމުހޫރިއްޔާ",
+          "indian maldives",
+          "employment labour in maldives",
+          "maldivas",
+          "government of maldives",
+          "religion in maldives",
+          "maldives island",
+          "maledives",
+          "rep of maldives",
+          "irufushi",
+          "maldivian republic",
+          "maldive islands",
+          "etymology of maldives",
+          "republic of maldive islands",
+          "ދިވެހިރާއްޖެ",
+          "environmental issues in maldives",
+          "sultanate of maldives",
+          "dehevi jumhuriyya"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_1735",
+      "Question": "How many of his 45 races did Mike Hawthorn, a former Formula One motor racing world champion, win?",
+      "TargetDocIds": [
+        "doc0015"
+      ],
+      "Answer": {
+        "Value": "Three",
+        "NormalizedValue": "three",
+        "Aliases": [
+          "3",
+          "Three",
+          "three"
+        ],
+        "NormalizedAliases": [
+          "three",
+          "3"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_241",
+      "Question": "Of which African country is Niamey the capital?",
+      "TargetDocIds": [
+        "doc0016"
+      ],
+      "Answer": {
+        "Value": "Niger",
+        "NormalizedValue": "niger",
+        "Aliases": [
+          "Niger Republic",
+          "Nigerois",
+          "Republic Of Niger",
+          "Republic of Niger",
+          "The Republic of Niger",
+          "Nigerien",
+          "Niger (country)",
+          "République du Niger",
+          "Republique du Niger",
+          "ISO 3166-1:NE",
+          "Niger",
+          "NG-NI"
+        ],
+        "NormalizedAliases": [
+          "niger",
+          "iso 3166 1 ne",
+          "nigerien",
+          "republic of niger",
+          "niger country",
+          "ng ni",
+          "republique du niger",
+          "niger republic",
+          "nigerois",
+          "république du niger"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_219",
+      "Question": "The flag of Libya is a plain rectangle of which color?",
+      "TargetDocIds": [
+        "doc0017"
+      ],
+      "Answer": {
+        "Value": "Green",
+        "NormalizedValue": "green",
+        "Aliases": [
+          "Greenishly",
+          "Avacado (color)",
+          "Green (color)",
+          "Rgb(0, 255, 0)",
+          "Greenishness",
+          "The colour green",
+          "Greenest",
+          "List of terms associated with the color green",
+          "The color green",
+          "Green",
+          "Pastel green",
+          "(0, 255, 0)",
+          "Green (colour)",
+          "Greenness"
+        ],
+        "NormalizedAliases": [
+          "greenishness",
+          "color green",
+          "0 255 0",
+          "green color",
+          "green",
+          "rgb 0 255 0",
+          "avacado color",
+          "greenest",
+          "list of terms associated with color green",
+          "greenness",
+          "greenishly",
+          "colour green",
+          "pastel green",
+          "green colour"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_538",
+      "Question": "In the 80s who wrote the novel Empire of The Sun?",
+      "TargetDocIds": [
+        "doc0018"
+      ],
+      "Answer": {
+        "Value": "J. G. Ballard",
+        "NormalizedValue": "j g ballard",
+        "Aliases": [
+          "JG Ballard",
+          "J.G. Ballard",
+          "James Graham Ballard",
+          "J. G. Ballard",
+          "J.G.Ballard",
+          "Jg ballard",
+          "A User's Guide to the Millenium",
+          "J G Ballard",
+          "Ballardian",
+          "James G. Ballard"
+        ],
+        "NormalizedAliases": [
+          "ballardian",
+          "user s guide to millenium",
+          "james g ballard",
+          "j g ballard",
+          "jg ballard",
+          "james graham ballard"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_945",
+      "Question": "Which 70s show was based on the British show Till Death Us Do Part?",
+      "TargetDocIds": [
+        "doc0019"
+      ],
+      "Answer": {
+        "Value": "All In The Family",
+        "NormalizedValue": "all in family",
+        "Aliases": [
+          "All In The Family",
+          "All in the family",
+          "Justice For All (TV pilot)",
+          "Stretch Cunningham",
+          "All in the Family (US series)",
+          "Those Were the Days (TV pilot)",
+          "All In the Family",
+          "Millard Fillmore High School",
+          "All in the Family",
+          "Justice for All (TV pilot)",
+          "Those Were The Days (TV pilot)"
+        ],
+        "NormalizedAliases": [
+          "stretch cunningham",
+          "justice for all tv pilot",
+          "all in family us series",
+          "all in family",
+          "those were days tv pilot",
+          "millard fillmore high school"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_1007",
+      "Question": "Who was born first, Kiefer Sutherland or Christian Slater?",
+      "TargetDocIds": [
+        "doc0020"
+      ],
+      "Answer": {
+        "Value": "Kiefer Sutherland",
+        "NormalizedValue": "kiefer sutherland",
+        "Aliases": [
+          "Kiefer sutherlund",
+          "Keefer Sutherland",
+          "Promised Land (1987)",
+          "Keifer Sutherland",
+          "Kiefer William Frederick Dempsey George Rufus Sutherland",
+          "Kiefer Sutherland",
+          "Keifer Southerland",
+          "Kiefer William Fredrick Dempsey George Rufus Sutherland",
+          "Kiefer Sutherland characters"
+        ],
+        "NormalizedAliases": [
+          "keifer sutherland",
+          "kiefer sutherland",
+          "kiefer william frederick dempsey george rufus sutherland",
+          "kiefer sutherlund",
+          "kiefer sutherland characters",
+          "promised land 1987",
+          "keefer sutherland",
+          "kiefer william fredrick dempsey george rufus sutherland",
+          "keifer southerland"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_2145",
+      "Question": "What was the name of Michael Jackson's second wife?",
+      "TargetDocIds": [
+        "doc0021"
+      ],
+      "Answer": {
+        "Value": "Debbie Rowe",
+        "NormalizedValue": "debbie rowe",
+        "Aliases": [
+          "Deborah Jeanne Rowe",
+          "Deborah Rowe Jackson",
+          "Debbie Jackson",
+          "Deborah Rowe",
+          "Debbie Rowe"
+        ],
+        "NormalizedAliases": [
+          "debbie jackson",
+          "deborah rowe jackson",
+          "debbie rowe",
+          "deborah jeanne rowe",
+          "deborah rowe"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_2505",
+      "Question": "What is the name of the cathedral in Red Square, Moscow?",
+      "TargetDocIds": [
+        "doc0022"
+      ],
+      "Answer": {
+        "Value": "St. Basil's",
+        "NormalizedValue": "st basil s",
+        "Aliases": [
+          "Cathedral of the Intercession",
+          "Pokhrovsky Cathedral",
+          "Pokhrovsky cathedral",
+          "St. Basil's Cathedral",
+          "St. Basil’s Cathedral",
+          "Saint Basil's",
+          "Cathedral of St Basil",
+          "Pokrovsky cathedral",
+          "Pokrovsky Cathedral",
+          "The Cathedral of Intercession of the Virgin on the Moat",
+          "St Basil Cathedral",
+          "Saint Basil Cathedral",
+          "Pokrovskiy Cathedral (also known as Saint Basil's Cathedral)",
+          "St Basil's Cathedral",
+          "St. Basil's",
+          "Saint Basil's Cathedral",
+          "Intercession Cathedral"
+        ],
+        "NormalizedAliases": [
+          "st basil s",
+          "st basil cathedral",
+          "cathedral of intercession",
+          "cathedral of intercession of virgin on moat",
+          "st basil s cathedral",
+          "pokrovskiy cathedral also known as saint basil s cathedral",
+          "saint basil cathedral",
+          "pokrovsky cathedral",
+          "saint basil s",
+          "saint basil s cathedral",
+          "pokhrovsky cathedral",
+          "intercession cathedral",
+          "cathedral of st basil"
+        ]
+      }
+    },
+    {
+      "QuestionId": "qz_78",
+      "Question": "What number in Bingo is sometimes referred to as Heinz varieties?",
+      "TargetDocIds": [
+        "doc0023"
+      ],
+      "Answer": {
+        "Value": "57",
+        "NormalizedValue": "57",
+        "Aliases": [
+          "57",
+          "fifty-seven"
+        ],
+        "NormalizedAliases": [
+          "fifty seven",
+          "57"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_2300",
+      "Question": "Which caped crusader operated in Gotham City?",
+      "TargetDocIds": [
+        "doc0024"
+      ],
+      "Answer": {
+        "Value": "Batman",
+        "NormalizedValue": "batman",
+        "Aliases": [
+          "BatMan",
+          "Batman: War on Crime",
+          "Bat-man",
+          "The Bat-Man",
+          "Fictional history of Batman",
+          "Bruce Wayne / Batman",
+          "Bat-Embargo",
+          "Batmarine",
+          "History of Batman",
+          "Brucewayne",
+          "The Caped Crusader",
+          "Batman/Bruce Wayne",
+          "Batman",
+          "Batsy",
+          "Bruce Wayne (Batman)",
+          "Bat man",
+          "Skills and abilities of Batman",
+          "Bat-Man",
+          "The Bat-man",
+          "New Look Batman",
+          "Batman (Bruce Wayne)",
+          "Matches Malone",
+          "Silver Age Batman",
+          "Batman (DC Comics)",
+          "Bruno Diaz",
+          "The bat-man",
+          "Batman (comics)",
+          "Bat Man",
+          "Bruce Wayne",
+          "Golden Age Batman",
+          "Batdude",
+          "Na na na na na na na na",
+          "Batman Emblem",
+          "THE BAT-MAN",
+          "Skills, abilities, resources and equipment of Batman",
+          "THE BATMAN",
+          "Caped Crusader",
+          "BAT-MAN",
+          "Batman / Bruce Wayne",
+          "The batman",
+          "Batman emblem",
+          "The Batman Handbook: The Ultimate Training Manual"
+        ],
+        "NormalizedAliases": [
+          "brucewayne",
+          "batman handbook ultimate training manual",
+          "batman bruce wayne",
+          "bat man",
+          "caped crusader",
+          "silver age batman",
+          "batman",
+          "batmarine",
+          "fictional history of batman",
+          "bat embargo",
+          "batdude",
+          "golden age batman",
+          "skills and abilities of batman",
+          "skills abilities resources and equipment of batman",
+          "batsy",
+          "history of batman",
+          "na na na na na na na na",
+          "batman war on crime",
+          "bruce wayne batman",
+          "bruno diaz",
+          "new look batman",
+          "batman comics",
+          "batman emblem",
+          "batman dc comics",
+          "bruce wayne",
+          "matches malone"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_881",
+      "Question": "What is the name of Terence and Shirley Conran's dress designer son?",
+      "TargetDocIds": [
+        "doc0025"
+      ],
+      "Answer": {
+        "Value": "Jasper",
+        "NormalizedValue": "jasper",
+        "Aliases": [
+          "Jaspis",
+          "Bruneau jasper",
+          "Egyptian jasper",
+          "Black Jasper",
+          "Lydian stone",
+          "Jasper (mineral)",
+          "Jasper",
+          "Youngite",
+          "Bruneau Jasper"
+        ],
+        "NormalizedAliases": [
+          "lydian stone",
+          "jaspis",
+          "egyptian jasper",
+          "youngite",
+          "bruneau jasper",
+          "jasper",
+          "jasper mineral",
+          "black jasper"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_2699",
+      "Question": "What was the nickname of the French singer Edith Piaf?",
+      "TargetDocIds": [
+        "doc0026"
+      ],
+      "Answer": {
+        "Value": "The Little Sparrow",
+        "NormalizedValue": "little sparrow",
+        "Aliases": [
+          "Little Sparrow",
+          "The Little Sparrow"
+        ],
+        "NormalizedAliases": [
+          "little sparrow"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_3120",
+      "Question": "Who was the first man to walk on the Moon?",
+      "TargetDocIds": [
+        "doc0027"
+      ],
+      "Answer": {
+        "Value": "Neil Armstrong",
+        "NormalizedValue": "neil armstrong",
+        "Aliases": [
+          "That's one small step for a man one giant leap for mankind",
+          "Neil Armstrong",
+          "First man on moon",
+          "One small step for man",
+          "That's one small step for a man, one giant leap for mankind",
+          "Niel Armstrong",
+          "That's one small step for man, one giant leap for mankind",
+          "Neal armstrong",
+          "First man on the moon",
+          "Astronaut Armstrong",
+          "Neil armstrong",
+          "Neil Alden Armstrong",
+          "Neal Armstrong",
+          "First man on the Moon",
+          "That's one small step for a man",
+          "Neil armstorng",
+          "Armstrong, Neil Alden",
+          "Neil A. Armstrong"
+        ],
+        "NormalizedAliases": [
+          "neil alden armstrong",
+          "neil armstrong",
+          "one small step for man",
+          "niel armstrong",
+          "first man on moon",
+          "armstrong neil alden",
+          "that s one small step for man",
+          "that s one small step for man one giant leap for mankind",
+          "neil armstorng",
+          "neal armstrong",
+          "astronaut armstrong"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_1704",
+      "Question": "Which grand slam did Pete Sampras not win in the 20th century?",
+      "TargetDocIds": [
+        "doc0028"
+      ],
+      "Answer": {
+        "Value": "French",
+        "NormalizedValue": "french",
+        "Aliases": [
+          "Français",
+          "Francaise",
+          "The French",
+          "Frenchness",
+          "French",
+          "Francais",
+          "French (disambiguation)",
+          "Frrench"
+        ],
+        "NormalizedAliases": [
+          "french disambiguation",
+          "french",
+          "frenchness",
+          "francaise",
+          "francais",
+          "frrench",
+          "français"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_954",
+      "Question": "On what date in 1969 did Neil Armstrong first set foot on the Moon?",
+      "TargetDocIds": [
+        "doc0029"
+      ],
+      "Answer": {
+        "Value": "July 20th",
+        "NormalizedValue": "july 20th",
+        "Aliases": [
+          "July 20",
+          "20 July",
+          "July 20th",
+          "Jul 20",
+          "20th July",
+          "Historical anniversaries/July 20"
+        ],
+        "NormalizedAliases": [
+          "20 july",
+          "jul 20",
+          "historical anniversaries july 20",
+          "july 20th",
+          "july 20",
+          "20th july"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_1867",
+      "Question": "The Suez Canal connects the Mediterranean Sea to which other Sea?",
+      "TargetDocIds": [
+        "doc0030"
+      ],
+      "Answer": {
+        "Value": "Red sea",
+        "NormalizedValue": "red sea",
+        "Aliases": [
+          "Arabicus Sinus",
+          "Sinus Arabicus",
+          "Red sea",
+          "The red sea",
+          "ቀይሕ ባሕሪ",
+          "Red Sea",
+          "Red Sea Basin",
+          "Al Baḩr al Aḩmar",
+          "Sea of Mecca"
+        ],
+        "NormalizedAliases": [
+          "red sea basin",
+          "arabicus sinus",
+          "ቀይሕ ባሕሪ",
+          "sea of mecca",
+          "sinus arabicus",
+          "red sea",
+          "al baḩr al aḩmar"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_2454",
+      "Question": "What is the name of the mountain pass which lies between Pakistan and Afghanistan?",
+      "TargetDocIds": [
+        "doc0031"
+      ],
+      "Answer": {
+        "Value": "Khyber pass",
+        "NormalizedValue": "khyber pass",
+        "Aliases": [
+          "Kyber pass",
+          "Khyber Pass",
+          "Khyber pass",
+          "Kaiber pass",
+          "Khyber Gate",
+          "Khaibar Pass",
+          "درہ خیبر",
+          "Khaiber Pass"
+        ],
+        "NormalizedAliases": [
+          "kyber pass",
+          "khyber pass",
+          "درہ خیبر",
+          "khyber gate",
+          "khaibar pass",
+          "khaiber pass",
+          "kaiber pass"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_1120",
+      "Question": "\"Which character did Julia \"\"Roberts play in Steven Spielberg's Hook?\"",
+      "TargetDocIds": [
+        "doc0032"
+      ],
+      "Answer": {
+        "Value": "Tinkerbell",
+        "NormalizedValue": "tinkerbell",
+        "Aliases": [
+          "Pixie dust",
+          "Tinkerbell",
+          "Tinker Bell",
+          "Tinker Bell (Disney)",
+          "Magic dust",
+          "Pixie dust (disambiguation)",
+          "Fairy dust",
+          "Tink (film)"
+        ],
+        "NormalizedAliases": [
+          "pixie dust",
+          "fairy dust",
+          "tink film",
+          "magic dust",
+          "tinkerbell",
+          "pixie dust disambiguation",
+          "tinker bell",
+          "tinker bell disney"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_40",
+      "Question": "Who was the next British Prime Minister after Arthur Balfour?",
+      "TargetDocIds": [
+        "doc0033"
+      ],
+      "Answer": {
+        "Value": "Campbell-Bannerman",
+        "NormalizedValue": "campbell bannerman",
+        "Aliases": [
+          "Sir Henry Campbell-Bannerman",
+          "Campbell-Bannerman",
+          "Campbell Bannerman",
+          "Sir Henry Campbell Bannerman",
+          "Henry Campbell Bannerman",
+          "Henry Campbell-Bannerman"
+        ],
+        "NormalizedAliases": [
+          "henry campbell bannerman",
+          "sir henry campbell bannerman",
+          "campbell bannerman"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_715",
+      "Question": "Which US No 1 single came from Diana Ross's platinum album Diana?",
+      "TargetDocIds": [
+        "doc0034"
+      ],
+      "Answer": {
+        "Value": "Upside Down",
+        "NormalizedValue": "upside down",
+        "Aliases": [
+          "Upside Down (Diana Ross song)",
+          "Up side down",
+          "Upside Down",
+          "Upside Down (single)"
+        ],
+        "NormalizedAliases": [
+          "upside down diana ross song",
+          "up side down",
+          "upside down",
+          "upside down single"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_2926",
+      "Question": "What is the name of the large buttock and thigh muscle?",
+      "TargetDocIds": [
+        "doc0035"
+      ],
+      "Answer": {
+        "Value": "Gluteus maximus",
+        "NormalizedValue": "gluteus maximus",
+        "Aliases": [
+          "Gluteus maximus muscles",
+          "Glutei maximi",
+          "Gluteus maximus",
+          "Gluteaus maximus",
+          "Glutaeus maximus muscle",
+          "Musculus glutaeus maximus",
+          "Glute",
+          "Glutius maximus",
+          "Gluteus Maximus",
+          "Musculus gluteus maximus",
+          "Glutes",
+          "Glutis maximus",
+          "Gluteus maximus muscle",
+          "Glutæus maximus",
+          "Glutaeus maximus",
+          "Glutæus maximus muscle"
+        ],
+        "NormalizedAliases": [
+          "gluteaus maximus",
+          "glutes",
+          "glutis maximus",
+          "glutius maximus",
+          "musculus gluteus maximus",
+          "gluteus maximus muscle",
+          "glutei maximi",
+          "musculus glutaeus maximus",
+          "glute",
+          "glutæus maximus muscle",
+          "glutaeus maximus muscle",
+          "glutaeus maximus",
+          "glutæus maximus",
+          "gluteus maximus muscles",
+          "gluteus maximus"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_1313",
+      "Question": "In which river is the Boulder Dam?",
+      "TargetDocIds": [
+        "doc0036"
+      ],
+      "Answer": {
+        "Value": "Colorado",
+        "NormalizedValue": "colorado",
+        "Aliases": [
+          "Colorado (State)",
+          "Colorful Colorado",
+          "Special districts of Colorado",
+          "Insignia of the State of Colorado",
+          "List of military facilities in Colorado",
+          "Coloradan",
+          "Cuisines of Colorado",
+          "Colorado (U.S. state)",
+          "List of professional sports teams in Colorado",
+          "Religion in Colorado",
+          "Professional sport teams of Colorado",
+          "Rocky Mountain Empire",
+          "Thirty-eighth State",
+          "38th State",
+          "Coloradans",
+          "Colorado, United States",
+          "The Centennial State",
+          "Colo.",
+          "List of professional sports teams of Colorado",
+          "Protected areas of Colorado",
+          "Education in Colorado",
+          "State of Colorado",
+          "Columbine State",
+          "Thirty-Eighth State",
+          "Colorado (state)",
+          "List of former professional sports teams of Colorado",
+          "US-CO",
+          "Colorado protected areas",
+          "Mother of Rivers",
+          "List of Colorado state insignia",
+          "Fine arts in Colorado",
+          "Climate of Colorado",
+          "Professional sports in Colorado",
+          "Colorado state nickname",
+          "Emblems of the State of Colorado",
+          "Colorado",
+          "Colorado military facilities",
+          "Demographics of Colorado",
+          "Colorada",
+          "Kolorado",
+          "Culture of Colorado",
+          "Colarado",
+          "Centennial State",
+          "CO (state)",
+          "Buffalo Plains State",
+          "Military facilities in Colorado"
+        ],
+        "NormalizedAliases": [
+          "climate of colorado",
+          "colarado",
+          "colorado state",
+          "state of colorado",
+          "colorado",
+          "colorada",
+          "us co",
+          "38th state",
+          "colorado protected areas",
+          "demographics of colorado",
+          "protected areas of colorado",
+          "list of professional sports teams in colorado",
+          "kolorado",
+          "coloradans",
+          "insignia of state of colorado",
+          "list of military facilities in colorado",
+          "mother of rivers",
+          "fine arts in colorado",
+          "colorful colorado",
+          "coloradan",
+          "colorado united states",
+          "colo",
+          "list of professional sports teams of colorado",
+          "professional sports in colorado",
+          "religion in colorado",
+          "co state",
+          "colorado military facilities",
+          "list of former professional sports teams of colorado",
+          "colorado u s state",
+          "education in colorado",
+          "buffalo plains state",
+          "thirty eighth state",
+          "special districts of colorado",
+          "culture of colorado",
+          "centennial state",
+          "military facilities in colorado",
+          "list of colorado state insignia",
+          "columbine state",
+          "colorado state nickname",
+          "cuisines of colorado",
+          "emblems of state of colorado",
+          "professional sport teams of colorado",
+          "rocky mountain empire"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_2736",
+      "Question": "What kind of an organism is a truffle?",
+      "TargetDocIds": [
+        "doc0037"
+      ],
+      "Answer": {
+        "Value": "Fungus",
+        "NormalizedValue": "fungus",
+        "Aliases": [
+          "Fungus kingdom",
+          "Fungal proteins",
+          "Mycetes",
+          "Antigens, fungal",
+          "Mycetae",
+          "Fungus Plants",
+          "Fungal growth",
+          "Eumycota",
+          "Fungus",
+          "Funghi",
+          "Kingdom fungi",
+          "Mycete",
+          "Antibodies, fungal",
+          "Fugus",
+          "Fungi",
+          "Mycota",
+          "Fungis",
+          "Fungii",
+          "Multicellular fungi",
+          "Fungal",
+          "Fungal development",
+          "Sexuality of fungi",
+          "Fungi kingdom",
+          "Eumycetes"
+        ],
+        "NormalizedAliases": [
+          "fungii",
+          "mycota",
+          "multicellular fungi",
+          "sexuality of fungi",
+          "fungis",
+          "eumycetes",
+          "fungal proteins",
+          "fungi",
+          "mycete",
+          "funghi",
+          "fungal growth",
+          "mycetes",
+          "eumycota",
+          "fungi kingdom",
+          "fungal development",
+          "antigens fungal",
+          "fungal",
+          "antibodies fungal",
+          "fungus kingdom",
+          "kingdom fungi",
+          "fungus",
+          "fugus",
+          "mycetae",
+          "fungus plants"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_704",
+      "Question": "Which country does the airline TAAG come from?",
+      "TargetDocIds": [
+        "doc0038"
+      ],
+      "Answer": {
+        "Value": "Angola",
+        "NormalizedValue": "angola",
+        "Aliases": [
+          "Angola",
+          "Angloa",
+          "Etymology of Angola",
+          "Republic of Angola",
+          "Sport in Angola",
+          "The Republic of Angola",
+          "ISO 3166-1:AO"
+        ],
+        "NormalizedAliases": [
+          "angola",
+          "etymology of angola",
+          "republic of angola",
+          "sport in angola",
+          "angloa",
+          "iso 3166 1 ao"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_2850",
+      "Question": "Which mammal constructs a lodge in which to store food, rear young, and pass the winter?",
+      "TargetDocIds": [
+        "doc0039"
+      ],
+      "Answer": {
+        "Value": "Beaver",
+        "NormalizedValue": "beaver",
+        "Aliases": [
+          "Beaverdams",
+          "Beaver house",
+          "Beavers",
+          "Beaver pelt",
+          "Beever",
+          "Salt water beavers",
+          "Beaverdam (habitat)",
+          "Beaver",
+          "Castor (zoology)",
+          "Castor (genus)",
+          "Beaver lodge",
+          "Beaver houses"
+        ],
+        "NormalizedAliases": [
+          "beaverdams",
+          "beaver pelt",
+          "beaverdam habitat",
+          "beaver",
+          "beavers",
+          "beaver lodge",
+          "beaver houses",
+          "castor zoology",
+          "salt water beavers",
+          "beaver house",
+          "castor genus",
+          "beever"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_1254",
+      "Question": "Marc Dutroux hit the headlines over a 'house of horrors' in which country?",
+      "TargetDocIds": [
+        "doc0040"
+      ],
+      "Answer": {
+        "Value": "Belgium",
+        "NormalizedValue": "belgium",
+        "Aliases": [
+          "Belguim",
+          "Koenigreich Belgien",
+          "Belgium/Belgie",
+          "Kingdom of Belgium",
+          "Belgian",
+          "Beljum",
+          "Königreich Belgien",
+          "Belgique",
+          "Belgium",
+          "Beligum",
+          "Kingdom of the Belgians",
+          "Beljam",
+          "Kingdom Of Belgium",
+          "Belgum",
+          "ISO 3166-1:BE",
+          "Belgie",
+          "Cockpit of Europe",
+          "Koninkrijk België",
+          "Beldjike",
+          "Blegium",
+          "Belgio",
+          "The Quebec of Europe",
+          "België",
+          "Begium",
+          "Royaume de Belgique",
+          "Konigreich Belgien",
+          "Koninkrijk Belgie",
+          "People of Belgium",
+          "Belgien",
+          "Belgium/facts",
+          "Administrative divisions of Belgium",
+          "Belgium facts"
+        ],
+        "NormalizedAliases": [
+          "cockpit of europe",
+          "koninkrijk belgie",
+          "königreich belgien",
+          "belgië",
+          "begium",
+          "konigreich belgien",
+          "belgie",
+          "quebec of europe",
+          "belgio",
+          "iso 3166 1 be",
+          "administrative divisions of belgium",
+          "belgium facts",
+          "koninkrijk belgië",
+          "belgique",
+          "belgium",
+          "beljam",
+          "kingdom of belgians",
+          "blegium",
+          "belguim",
+          "belgium belgie",
+          "belgian",
+          "belgum",
+          "beldjike",
+          "royaume de belgique",
+          "beligum",
+          "belgien",
+          "people of belgium",
+          "kingdom of belgium",
+          "koenigreich belgien",
+          "beljum"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_3070",
+      "Question": "Which common mineral is used to make casts, moulds, blackboard chalk and plaster of Paris?",
+      "TargetDocIds": [
+        "doc0041"
+      ],
+      "Answer": {
+        "Value": "Gypsum",
+        "NormalizedValue": "gypsum",
+        "Aliases": [
+          "CaSO4·2H2O",
+          "Gypsum",
+          "Calcium sulfate dihydrate",
+          "CaSO4*2H2O",
+          "Gipsum"
+        ],
+        "NormalizedAliases": [
+          "calcium sulfate dihydrate",
+          "caso4 2h2o",
+          "gipsum",
+          "caso4·2h2o",
+          "gypsum"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_2900",
+      "Question": "Which teeth are the third molars, and are always the last to0 erupt?",
+      "TargetDocIds": [
+        "doc0042"
+      ],
+      "Answer": {
+        "Value": "Wisdom teeth",
+        "NormalizedValue": "wisdom teeth",
+        "Aliases": [
+          "Wisdom-tooth",
+          "Wisdom teeth",
+          "Third maxillary molar",
+          "Wisdom Teeth",
+          "3rd molar",
+          "Molar, third",
+          "Impaction (dental)",
+          "Third mandibular molar",
+          "Wisdom Tooth",
+          "Maxillary third molar",
+          "Impacted molar",
+          "Third molar",
+          "Wisdom tooth",
+          "Third molar tooth",
+          "Mandibular third molar"
+        ],
+        "NormalizedAliases": [
+          "third maxillary molar",
+          "impaction dental",
+          "maxillary third molar",
+          "mandibular third molar",
+          "3rd molar",
+          "impacted molar",
+          "wisdom teeth",
+          "third molar",
+          "wisdom tooth",
+          "third mandibular molar",
+          "molar third",
+          "third molar tooth"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_1456",
+      "Question": "Who won baseball's first World Series of the 80s?",
+      "TargetDocIds": [
+        "doc0043"
+      ],
+      "Answer": {
+        "Value": "Philadelphia Phillies",
+        "NormalizedValue": "philadelphia phillies",
+        "Aliases": [
+          "The Phills",
+          "Philadelphia Blue Jays",
+          "Philadelphia Phyllis",
+          "Philadelphia Phil",
+          "Philadelphia Phillies (sports)",
+          "Philadelphia Phillie",
+          "Philadelphia phillies",
+          "Philadelphia Phillies roster",
+          "List of Philadelphia Phillies captains",
+          "Phillies",
+          "Phightin' Phils",
+          "Philadelphia Phillis",
+          "The Phils",
+          "Philadelphia Phillies",
+          "The Phillies",
+          "Phillies Roster",
+          "Phils",
+          "The Philadelphia Phillies",
+          "Phillies Nation",
+          "Filies",
+          "Philadelphia Phillies/Quakers",
+          "Phillies roster",
+          "The Pillies",
+          "Pillies"
+        ],
+        "NormalizedAliases": [
+          "phillies",
+          "philadelphia phyllis",
+          "phillies roster",
+          "philadelphia phillies sports",
+          "phightin phils",
+          "philadelphia phillie",
+          "philadelphia phil",
+          "philadelphia phillis",
+          "phillies nation",
+          "philadelphia phillies quakers",
+          "phills",
+          "list of philadelphia phillies captains",
+          "filies",
+          "philadelphia blue jays",
+          "philadelphia phillies roster",
+          "pillies",
+          "philadelphia phillies",
+          "phils"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_540",
+      "Question": "Kagoshima international airport is in which country?",
+      "TargetDocIds": [
+        "doc0044"
+      ],
+      "Answer": {
+        "Value": "Japan",
+        "NormalizedValue": "japan",
+        "Aliases": [
+          "日本國",
+          "State of Japan",
+          "Ja-pan",
+          "Nihon",
+          "Nippon",
+          "Japang",
+          "Modern–era Japan",
+          "Etymology of Japan",
+          "Japan (country)",
+          "Republic of Japan",
+          "Japanese financial sector",
+          "Nihon-koku",
+          "ISO 3166-1:JP",
+          "日本",
+          "Japian",
+          "Japan",
+          "JapaN",
+          "The State of Japan",
+          "Riben",
+          "Nippon-koku",
+          "JPN",
+          "Jpan",
+          "Rìběn",
+          "日本国",
+          "Japao",
+          "JAPAN",
+          "Japoa",
+          "🗾"
+        ],
+        "NormalizedAliases": [
+          "nihon koku",
+          "nihon",
+          "japoa",
+          "japang",
+          "japan",
+          "日本國",
+          "etymology of japan",
+          "iso 3166 1 jp",
+          "jpan",
+          "japan country",
+          "riben",
+          "rìběn",
+          "🗾",
+          "japanese financial sector",
+          "japian",
+          "nippon koku",
+          "state of japan",
+          "nippon",
+          "modern–era japan",
+          "republic of japan",
+          "日本国",
+          "jpn",
+          "japao",
+          "ja pan",
+          "日本"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_1333",
+      "Question": "The world was first aware of the Chernobyl disaster after detectors were triggered at a nuclear plant in which country?",
+      "TargetDocIds": [
+        "doc0045"
+      ],
+      "Answer": {
+        "Value": "Sweden",
+        "NormalizedValue": "sweden",
+        "Aliases": [
+          "Swedish sin",
+          "Swea Region",
+          "Sverige",
+          "Swedish origin",
+          "Schweden",
+          "Kingdom of Sweden",
+          "SWEDEN",
+          "Etymology of Sweden",
+          "Mainland Sweden",
+          "Konungariket Sverige",
+          "Ulf Bergman",
+          "Swedish climate",
+          "Sweden",
+          "Climate of Sweden",
+          "ISO 3166-1:SE",
+          "Sveden",
+          "Suecia",
+          "Swedish realm",
+          "Zweden"
+        ],
+        "NormalizedAliases": [
+          "ulf bergman",
+          "swea region",
+          "swedish origin",
+          "swedish climate",
+          "kingdom of sweden",
+          "sveden",
+          "suecia",
+          "swedish realm",
+          "zweden",
+          "iso 3166 1 se",
+          "mainland sweden",
+          "konungariket sverige",
+          "schweden",
+          "sweden",
+          "sverige",
+          "swedish sin",
+          "climate of sweden",
+          "etymology of sweden"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_1321",
+      "Question": "Which sports event was first held at Worcester, Massachusetts in 1927?",
+      "TargetDocIds": [
+        "doc0046"
+      ],
+      "Answer": {
+        "Value": "Ryder Cup",
+        "NormalizedValue": "ryder cup",
+        "Aliases": [
+          "Ryder Cup Matches",
+          "Rider cup",
+          "The Ryder Cup",
+          "Ryder cup",
+          "Ryder Cup"
+        ],
+        "NormalizedAliases": [
+          "rider cup",
+          "ryder cup matches",
+          "ryder cup"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_1070",
+      "Question": "Benina international airport is in which country?",
+      "TargetDocIds": [
+        "doc0047"
+      ],
+      "Answer": {
+        "Value": "Libya",
+        "NormalizedValue": "libya",
+        "Aliases": [
+          "Free Democratic Libya",
+          "LIBYA",
+          "Islamic Republic of Libya",
+          "Libya (National Transitional Council)",
+          "Republic of Libya",
+          "Libya",
+          "State of Libya",
+          "Libyan Republic (2011)",
+          "Libyan Republic",
+          "ⵍⵉⴱⵢⴰ",
+          "ليبيا",
+          "Libiyah",
+          "LBY",
+          "Etymology of Libya",
+          "Al-Jamahiriya al-%60Arabiyah al-Libiyah ash-Sha%60biyah al-Ishtirakiyah al-Uzma",
+          "Largest cities in Libya",
+          "Lībiyā",
+          "Lybya",
+          "Free Libya",
+          "Libiya",
+          "ISO 3166-1:LY"
+        ],
+        "NormalizedAliases": [
+          "iso 3166 1 ly",
+          "libyan republic 2011",
+          "lby",
+          "free libya",
+          "etymology of libya",
+          "lybya",
+          "state of libya",
+          "libiya",
+          "islamic republic of libya",
+          "libya national transitional council",
+          "ليبيا",
+          "free democratic libya",
+          "largest cities in libya",
+          "republic of libya",
+          "libyan republic",
+          "ⵍⵉⴱⵢⴰ",
+          "lībiyā",
+          "libiyah",
+          "al jamahiriya al 60arabiyah al libiyah ash sha 60biyah al ishtirakiyah al uzma",
+          "libya"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_276",
+      "Question": "Who had an 80s No 1 hit with Hold On To The Nights?",
+      "TargetDocIds": [
+        "doc0048"
+      ],
+      "Answer": {
+        "Value": "Richard Marx",
+        "NormalizedValue": "richard marx",
+        "Aliases": [
+          "Richard Noel Marx",
+          "Richard Marx"
+        ],
+        "NormalizedAliases": [
+          "richard marx",
+          "richard noel marx"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_1924",
+      "Question": "Which Palestinian co-founded al Fatah in 1957?",
+      "TargetDocIds": [
+        "doc0049"
+      ],
+      "Answer": {
+        "Value": "Yasser Arafat",
+        "NormalizedValue": "yasser arafat",
+        "Aliases": [
+          "Yasir Arafat",
+          "Yasir 'Arafat",
+          "Jassir Arafat",
+          "Abu Ammar",
+          "Yasser 'Arafat",
+          "محمد عبد الرحمن عبد الرؤوف عرفات القدوة الحسيني",
+          "Abū %60ammār",
+          "Mohammed Abdel Rahman Abdel Raouf Arafat Al Qudua Al Husseini",
+          "Yaser Arafat",
+          "Mohammed Abdel Rahman Abdel Raouf Arafat al-Qudwa al-Husseini",
+          "Ashraf al-Kurdi",
+          "Muhammad Abd ar-Rauf al-Qudwah al-Husayni",
+          "Abu Amar",
+          "Mohammed Abdel-Raouf Arafat As Qudwa al-Hussaeini",
+          "Death of yasser arafat",
+          "Yasser Arafet",
+          "Yasser Arafat",
+          "Death Of Yasser Arafat",
+          "Yassir Arafat",
+          "Death of Arafat",
+          "Muhammed al-Qudwa al-Husseini",
+          "Yasir Arafat (Disambiguation)",
+          "Illness of Yasser Arafat",
+          "Yassar Arafat"
+        ],
+        "NormalizedAliases": [
+          "death of yasser arafat",
+          "محمد عبد الرحمن عبد الرؤوف عرفات القدوة الحسيني",
+          "yasir arafat disambiguation",
+          "abū 60ammār",
+          "yassir arafat",
+          "illness of yasser arafat",
+          "yassar arafat",
+          "abu ammar",
+          "muhammed al qudwa al husseini",
+          "yasir arafat",
+          "ashraf al kurdi",
+          "muhammad abd ar rauf al qudwah al husayni",
+          "yasser arafet",
+          "yasser arafat",
+          "yaser arafat",
+          "mohammed abdel raouf arafat as qudwa al hussaeini",
+          "mohammed abdel rahman abdel raouf arafat al qudua al husseini",
+          "mohammed abdel rahman abdel raouf arafat al qudwa al husseini",
+          "death of arafat",
+          "jassir arafat",
+          "abu amar"
+        ]
+      }
+    },
+    {
+      "QuestionId": "tc_2256",
+      "Question": "Truax Field international airport is in which US state?",
+      "TargetDocIds": [
+        "doc0050"
+      ],
+      "Answer": {
+        "Value": "Wisconsin",
+        "NormalizedValue": "wisconsin",
+        "Aliases": [
+          "Badger State",
+          "State of Wisconsin",
+          "Wis.",
+          "Transportation in Wisconsin",
+          "Government of Wisconsin",
+          "Climate of Wisconsin",
+          "Wisconsin, USA",
+          "Wiscosin, USA",
+          "Wisconsin",
+          "30th State",
+          "Wisconson",
+          "Politics of Wisconsin",
+          "Demographics of Wisconsin",
+          "America's Dairyland",
+          "Winconsin",
+          "Religion in Wisconsin",
+          "Transport in Wisconsin",
+          "US-WI",
+          "Wisconsin state",
+          "Economy of Wisconsin",
+          "The Badger State",
+          "Wisconsin (state)",
+          "Education in Wisconsin",
+          "Geography of Wisconsin",
+          "Wiskonsin",
+          "Wisconsin (U.S. state)",
+          "Thirtieth State",
+          "Film industry in Wisconsin",
+          "Wisc.",
+          "Badger state",
+          "Wisconsin, United States"
+        ],
+        "NormalizedAliases": [
+          "politics of wisconsin",
+          "wisconsin",
+          "wisc",
+          "geography of wisconsin",
+          "demographics of wisconsin",
+          "winconsin",
+          "thirtieth state",
+          "religion in wisconsin",
+          "transport in wisconsin",
+          "wis",
+          "30th state",
+          "wisconson",
+          "education in wisconsin",
+          "state of wisconsin",
+          "wisconsin united states",
+          "wisconsin u s state",
+          "government of wisconsin",
+          "wisconsin usa",
+          "economy of wisconsin",
+          "wiscosin usa",
+          "america s dairyland",
+          "us wi",
+          "climate of wisconsin",
+          "transportation in wisconsin",
+          "film industry in wisconsin",
+          "wisconsin state",
+          "badger state",
+          "wiskonsin"
+        ]
+      }
+    }
+  ],
+  "Seed": 42,
+  "NumSamples": 50
+}
