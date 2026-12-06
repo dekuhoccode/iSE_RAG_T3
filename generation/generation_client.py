@@ -17,22 +17,24 @@ class GenerationClient:
         self.judge_model = judge_model or model
 
     def no_rag_generation(self, query: str) -> str:
-        """Sinh câu trả lời trực tiếp từ LLM, không dùng ngữ cảnh truy xuất."""
+        """Sinh câu trả lời trực tiếp từ LLM (đặt đáp án trong thẻ <ANSWER>)."""
         prompt = (
-            "Answer the following question concisely and accurately.\n\n"
+            "Answer the following question concisely and accurately.\n"
+            "Place only the concise final answer between <ANSWER> and </ANSWER> tags.\n\n"
             f"Question: {query}\n"
-            "Answer:"
+            "Response:"
         )
         return self.ai_client.generate(prompt=prompt, model=self.model)
 
     def naive_rag_generation(self, prompt: str, context: str) -> str:
-        """Naive RAG: ghép trực tiếp ngữ cảnh truy xuất với câu hỏi rồi gọi LLM."""
+        """Naive RAG: ghép trực tiếp ngữ cảnh truy xuất với câu hỏi (đặt đáp án trong thẻ <ANSWER>)."""
         full_prompt = (
             "Use the following context to answer the question concisely.\n"
-            "If the context does not contain the answer, say you do not know.\n\n"
+            "If the context does not contain the answer, say you do not know.\n"
+            "Place only the concise final answer between <ANSWER> and </ANSWER> tags.\n\n"
             f"Context:\n{context}\n\n"
             f"Question: {prompt}\n"
-            "Answer:"
+            "Response:"
         )
         return self.ai_client.generate(prompt=full_prompt, model=self.model)
 
@@ -160,44 +162,46 @@ Question:
 
 Response:
 """
-        response = self.ai_client.generate(
+        return self.ai_client.generate(
             prompt=final_prompt,
             model=self.model,
         )
-
-        # Extract final answer for benchmark evaluation
-        match = re.search(
-            r"<ANSWER>(.*?)</ANSWER>",
-            response,
-            flags=re.DOTALL | re.IGNORECASE,
-        )
-        if not match or not match.group(1).strip():
-            raise ValueError("No valid final answer in model output")
-
-        return match.group(1).strip()
 
     def llm_judge(
         self,
         prediction: str,
         ground_truth: str,
         retrieval_source: str = "",
-    ) -> float:
-        """Dùng LLM chấm điểm câu trả lời (thang 0.0 đến 1.0) so với đáp án chuẩn."""
-        judge_prompt = (
-            "You are an impartial evaluator. Score how well the Prediction matches "
-            "the Ground Truth on a scale from 0.0 (completely wrong) to 1.0 (fully correct).\n"
-            "Also consider whether the prediction is supported by the Retrieval Source if provided.\n"
-            "Return ONLY a single floating-point number between 0.0 and 1.0.\n\n"
-            f"Ground Truth: {ground_truth}\n"
-            f"Prediction: {prediction}\n"
-            f"Retrieval Source: {retrieval_source}\n\n"
-            "Score:"
-        )
+    ) -> dict[str, float | str]:
+        """Dùng LLM chấm điểm faithfulness (0.0-1.0), correctness (0.0-1.0) và reasons."""
+        judge_prompt = f"""
+You are an impartial evaluator. Evaluate the Prediction using the Ground Truth and Retrieval Source.
+
+- faithfulness: score from 0.0 to 1.0 measuring whether the Prediction is supported by the Retrieval Source without hallucination.
+- correctness: score from 0.0 to 1.0 measuring whether the Prediction matches the Ground Truth.
+- reasons: brief explanation for both scores.
+
+Respond strictly in this format:
+<FAITHFULNESS>number between 0.0 and 1.0</FAITHFULNESS>
+<CORRECTNESS>number between 0.0 and 1.0</CORRECTNESS>
+<REASONS>your brief explanation</REASONS>
+
+Ground Truth: {ground_truth}
+Prediction: {prediction}
+Retrieval Source: {retrieval_source}
+"""
         raw_output = self.ai_client.generate(
             prompt=judge_prompt, model=self.judge_model
         )
 
-        match = re.search(r"\d+(?:\.\d+)?", raw_output)
-        if not match:
-            return 0.0
-        return max(0.0, min(1.0, float(match.group())))
+        def _extract(tag: str) -> str:
+            m = re.search(rf"<{tag}>(.*?)</{tag}>", raw_output, flags=re.DOTALL | re.IGNORECASE)
+            return m.group(1).strip() if m else ""
+
+        faithfulness_str = _extract("FAITHFULNESS")
+        correctness_str = _extract("CORRECTNESS")
+        return {
+            "faithfulness": float(faithfulness_str) if faithfulness_str else 0.0,
+            "correctness": float(correctness_str) if correctness_str else 0.0,
+            "reasons": _extract("REASONS"),
+        }
