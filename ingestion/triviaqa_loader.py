@@ -14,12 +14,11 @@ def clean_text(text: str) -> str:
     Returns:
         str: Chuỗi văn bản đã được làm sạch.
     """
-    # TODO: Thay ký tự non-breaking space (\xa0) thành khoảng trắng thường.
-    # TODO: Chuẩn hóa xuống dòng (\r\n, \r -> \n).
+    #Chuẩn hóa xuống dòng (\r\n, \r -> \n).
     text = text.replace("\r\n", "\n").replace("\r","\n")
-    # TODO: Gộp nhiều khoảng trắng liên tiếp trên cùng dòng và thu gọn >2 dòng trống liên tiếp thành \n\n.
+    #Gộp nhiều khoảng trắng liên tiếp trên cùng dòng và thu gọn >2 dòng trống liên tiếp thành \n\n.
     text = re.sub(r"[ \t]+", " ", text)
-    # TODO: Xóa khoảng trắng thừa đầu/cuối (.strip()) và trả về chuỗi sạch.
+    #Xóa khoảng trắng thừa đầu/cuối (.strip()) và trả về chuỗi sạch.
     text = re.sub(r"\n{3,}", "\n\n", text)
     return text.strip()
 
@@ -38,7 +37,7 @@ def load_corpus_documents(
     base = Path(corpus_dir) 
     if not base.is_dir(): 
         raise FileNotFoundError("Không tìm thấy folder chứa dataset") 
-    # TODO: Duyệt tất cả file *.md trong corpus_dir theo thứ tự tên tăng dần (sorted).
+    #Duyệt tất cả file *.md trong corpus_dir theo thứ tự tên tăng dần (sorted).
     documents: list[Document] = []
 
     for path in sorted(base.glob("*.md")):
@@ -76,7 +75,4 @@ def load_corpus_documents(
                 )
             )
             section_idx += 1
-    # TODO: Lấy doc_id = path.stem (ví dụ "doc0001" .. "doc0050").
-    # TODO: Tách nội dung file theo dòng tiêu đề cấp 1 ("# ") để mỗi section thành 1 Document (section_idx, title).
-    # TODO: Gọi clean_text() cho nội dung từng section, bỏ qua section rỗng và trả về list[Document].
     return documents

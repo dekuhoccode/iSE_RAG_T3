@@ -14,7 +14,7 @@ class TextChunker:
             chunk_overlap: Số ký tự gối đầu giữa hai chunk liên tiếp
                 (yêu cầu ``0 <= chunk_overlap < chunk_size``).
         """
-        # TODO: Kiểm tra điều kiện 0 <= chunk_overlap < chunk_size (raise ValueError nếu không hợp lệ).
+        #Kiểm tra điều kiện 0 <= chunk_overlap < chunk_size (raise ValueError nếu không hợp lệ).
         if chunk_size <= 0:
             raise ValueError("Chunk_size phai lon hon 0")
         if not (0 <= chunk_overlap < chunk_size):
@@ -37,7 +37,7 @@ class TextChunker:
             list[Chunk]: Danh sách các ``Chunk`` được tạo từ ``doc``.
         """
         chunks: list[Chunk] = []
-        # TODO: Trượt cửa sổ kích thước self.chunk_size với độ gối self.chunk_overlap trên doc.text.
+        #Trượt cửa sổ kích thước self.chunk_size với độ gối self.chunk_overlap trên doc.text.
         text = doc.text
         if not text.strip():
             return []
@@ -84,10 +84,6 @@ class TextChunker:
 
 
 
-        # TODO: Ưu tiên cắt tại ranh giới tự nhiên gần cuối cửa sổ (\n\n, ". ", hoặc khoảng trắng) để không cắt đứt giữa từ.
-        # TODO: Tạo Chunk với chunk_id = f"{doc.doc_id}_c{idx:04d}", doc_id, title, text, start_char, end_char.
-        # TODO: Tăng chỉ số chunk và lặp đến hết văn bản, trả về list[Chunk].
-
     def chunk_documents(self, docs: list[Document]) -> list[Chunk]:
         """Chia toàn bộ danh sách ``Document`` thành một danh sách ``Chunk`` phẳng.
 
@@ -97,15 +93,13 @@ class TextChunker:
         Returns:
             list[Chunk]: Toàn bộ danh sách ``Chunk`` của tập dữ liệu.
         """
-        # TODO: Duy trì bộ đếm chunk riêng theo từng doc.doc_id (dict[str, int]) để tránh trùng chunk_id khi 1 file .md có nhiều section.
         counters: dict[str, int] = {}
         all_chunks: list[Chunk] = []
-        # TODO: Duyệt từng doc trong docs, gọi self.chunk_document(doc, start_chunk_idx=...) và cập nhật bộ đếm.
         for doc in docs:
             cur_idx = counters.get(doc.doc_id, 0)
             doc_chunks = self.chunk_document(doc,
                                              start_chunk_idx=cur_idx)
             counters[doc.doc_id] = cur_idx + len(doc_chunks)
             all_chunks.extend(doc_chunks)
-        # TODO: Gộp và trả về toàn bộ list[Chunk].
+  
         return all_chunks
