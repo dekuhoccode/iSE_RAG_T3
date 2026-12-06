@@ -119,3 +119,32 @@ class BM25IndexProtocol(Protocol):
     def build_from_chunks(self, chunks: list[Chunk]) -> None:
         """Rebuild toàn bộ cấu trúc chỉ mục BM25 trên RAM từ danh sách ``Chunk``."""
         ...
+
+import json
+
+@dataclass
+class EvalSample:
+    question_id: str
+    question: str
+    ground_truth: str            
+    aliases: list[str]           
+    relevant_doc_ids: list[str]  
+
+def load_eval_samples(filepath: str) -> list[EvalSample]:
+    with open(filepath, "r", encoding="utf-8") as f:
+        raw_data = json.load(f)["Data"]
+    
+    samples = []
+    for item in raw_data:
+        ans = item["Answer"]
+        # Gộp Value và Aliases, loại bỏ trùng lặp
+        all_aliases = list(set([ans["Value"]] + ans.get("Aliases", [])))
+        
+        samples.append(EvalSample(
+            question_id=item["QuestionId"],
+            question=item["Question"].strip('"'), # Làm sạch dấu ngoặc kép thừa nếu có
+            ground_truth=ans["Value"],
+            aliases=all_aliases,
+            relevant_doc_ids=item["TargetDocIds"]
+        ))
+    return samples
