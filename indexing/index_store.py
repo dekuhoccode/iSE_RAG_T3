@@ -32,7 +32,7 @@ class IndexStore:
         Returns:
             None
         """
-        
+        self.index_dir.mkdir(parents= True, exist_ok= True)
         with self.chunk_path.open("w", encoding="utf-8") as f:
             for chunk in chunks:
                 line = json.dumps(chunk.to_dict(), ensure_ascii=False)

@@ -1,7 +1,7 @@
 # Phân tích lỗi (Error Analysis)
 
 - Tổng số câu hỏi đánh giá: **50**
-- Tổng số lượt trả lời sai (`correctness == 0` hoặc `exact_match == 0`): **14**
+- Tổng số lượt trả lời sai (`correctness == 0` hoặc `exact_match == 0`): **11**
 - Chú thích highlight trong các chunk:
   - `✅ [CÓ ĐÁP ÁN]`: Chunk chứa trực tiếp thông tin trả lời câu hỏi.
   - `⚠️ [CHỈ NHẮC TỪ KHÓA]` / `⚠️ [THÔNG TIN LIÊN QUAN]`: Chunk có xuất hiện từ khóa đáp án hoặc thông tin phụ liên quan, nhưng không đủ ngữ cảnh để trả lời trực tiếp câu hỏi.
@@ -21,7 +21,7 @@
 #### Naive RAG
 - **Đáp án LLM:** Tôi không biết. ("I do not know.")
 - **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** Dự đoán "I do not know" (Tôi không biết) trung thành (faithful) với nguồn truy xuất vì nguồn chỉ nhắc ngắn gọn đến radon như một hạt nhân phóng xạ (radionuclide) và không cung cấp các tên gọi khác hoặc số hiệu nguyên tử (86) được liệt kê trong đáp án chuẩn. Tuy nhiên, dự đoán hoàn toàn sai vì không cung cấp được thông tin mà đáp án chuẩn yêu cầu.
+- **Lý do Judge chấm:** Dự đoán "I do not know" (Tôi không biết) trung thành (faithful) với nguồn truy xuất vì mặc dù nguồn có nhắc đến radon và radi như các hạt nhân phóng xạ xuất hiện tự nhiên, nhưng không đề cập cụ thể đến "nước suối" ("spring water"). Tuy nhiên, dự đoán bị chấm sai vì không cung cấp được đáp án "Radon" như trong đáp án chuẩn.
 
 ### Nguồn Retrieval đã trả về
 
@@ -72,9 +72,9 @@
 ### Chi tiết câu trả lời bị sai
 
 #### Naive RAG
-- **Đáp án LLM:** Tôi không biết. ("I do not know.")
+- **Đáp án LLM:** Tôi không biết ("I do not know")
 - **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** Dự đoán "I do not know" (Tôi không biết) là sai vì Nguồn truy xuất xác định rõ vị trí là "Vương quốc Hồi giáo Brunei" ("Sultanate of Brunei"), khớp với Đáp án chuẩn. Tuy nhiên, dự đoán được xem là trung thành (faithful) vì nó không bịa đặt (hallucinate) hoặc đưa ra bất kỳ thông tin sai lệch nào mâu thuẫn với nguồn.
+- **Lý do Judge chấm:** Dự đoán "I do not know" (Tôi không biết) được coi là trung thành (faithful) vì nguồn truy xuất mô tả thành phố Bandar Seri Begawan nhưng không đề cập rõ ràng đến "Sân bay quốc tế" ("International airport"). Do đó, mô hình xác định đúng rằng thực thể cụ thể được nhắc trong câu hỏi bị thiếu trong văn bản. Tuy nhiên, điểm correctness là 0.0 vì dự đoán không cung cấp được đáp án chuẩn là "Brunei", vốn có thể suy ra từ vị trí của thành phố này.
 
 ### Nguồn Retrieval đã trả về
 
@@ -168,9 +168,9 @@
 ### Chi tiết câu trả lời bị sai
 
 #### Naive RAG
-- **Đáp án LLM:** Tôi không biết ("I do not know")
-- **Điểm số:** Exact Match = `0` | Faithfulness = `0.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** Nguồn truy xuất có nhắc rõ đến "alligators" (cá sấu mõm ngắn) như một phân nhóm của bộ Cá sấu (Crocodilia). Dự đoán "I do not know" đã không trích xuất được thông tin này từ nguồn, khiến nó không trung thành (unfaithful) với văn bản được cung cấp. Ngoài ra, dự đoán không khớp với đáp án chuẩn "Alligator", dẫn đến điểm correctness là 0.0.
+- **Đáp án LLM:** Tôi không biết. ("I do not know.")
+- **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
+- **Lý do Judge chấm:** Dự đoán "I do not know" (Tôi không biết) trung thành (faithful) với nguồn truy xuất vì nguồn không chứa thông tin cụ thể cần thiết để trả lời câu hỏi (có nhắc đến cá sấu mõm ngắn nhưng không nêu số lượng loài hay khu vực phân bố của chúng). Tuy nhiên, dự đoán bị chấm sai vì không khớp với đáp án chuẩn.
 
 ### Nguồn Retrieval đã trả về
 
@@ -220,7 +220,7 @@
 #### Naive RAG
 - **Đáp án LLM:** Cora Henrietta Crippen
 - **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `1.00`
-- **Lý do Judge chấm:** Nguồn truy xuất xác định rõ Cora Henrietta Crippen là vợ của bác sĩ Crippen. Dự đoán này rất chính xác vì nó cung cấp tên riêng cụ thể của người được mô tả trong đáp án chuẩn "His wife" (Vợ của ông ấy).
+- **Lý do Judge chấm:** Dự đoán vừa trung thành (faithful) với nguồn truy xuất — nơi nêu rõ Cora Henrietta Crippen là người mà ông bị treo cổ vì tội sát hại — vừa khớp với đáp án chuẩn, vì bà chính là vợ của ông.
 
 ### Nguồn Retrieval đã trả về
 
@@ -275,7 +275,7 @@
 #### Naive RAG
 - **Đáp án LLM:** Tôi không biết ("I do not know")
 - **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** Dự đoán "I do not know" (Tôi không biết) trung thành (faithful) ở mức độ không đưa ra bất kỳ thông tin bịa đặt hay sai lệch nào từ nguồn truy xuất. Tuy nhiên, nó hoàn toàn sai vì không cung cấp được đáp án cụ thể (Maldives) vốn vừa có trong đáp án chuẩn vừa được nhắc rõ ràng trong nguồn truy xuất.
+- **Lý do Judge chấm:** Nguồn truy xuất có nhắc đến Maldives là một nhóm đảo ở Ấn Độ Dương, nhưng không cung cấp các chi tiết cụ thể được nêu trong câu hỏi (1.196 hòn đảo, không có đảo nào lớn hơn năm dặm vuông). Do đó, dự đoán "I do not know" (Tôi không biết) trung thành (faithful) với văn bản được cung cấp vì văn bản không đủ thông tin để trả lời câu hỏi cụ thể này. Tuy nhiên, dự đoán bị chấm sai vì không khớp với Đáp án chuẩn.
 
 ### Nguồn Retrieval đã trả về
 
@@ -385,9 +385,9 @@
 ### Chi tiết câu trả lời bị sai
 
 #### Naive RAG
-- **Đáp án LLM:** Tôi không biết ("I do not know")
+- **Đáp án LLM:** Tôi không biết. ("I do not know.")
 - **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** Dự đoán "I do not know" (Tôi không biết) trung thành (faithful) với nguồn truy xuất vì văn bản được cung cấp không nêu rõ con số "ba" ("three") trong ngữ cảnh có thể trả lời câu hỏi đặt ra (chẳng hạn như tổng số chiến thắng tại giải Grand Prix). Nguồn có nhắc ông đang "chạy ở vị trí thứ ba" ("running third") và đề cập đến chiếc "Vanwall thứ ba" ("third Vanwall"), nhưng không đưa ra số lượng tương ứng với đáp án chuẩn. Do đó, dự đoán trung thành vì không bịa đặt, nhưng lại sai vì không khớp với giá trị đáp án chuẩn là "Three" (Ba).
+- **Lý do Judge chấm:** Dự đoán "I do not know" (Tôi không biết) trung thành (faithful) với nguồn truy xuất vì văn bản được cung cấp không chứa thông tin cụ thể cần thiết để trả lời câu hỏi (tổng số chặng thắng Công thức 1 trong số 45 lần xuất phát). Tuy nhiên, dự đoán bị chấm sai vì không cung cấp được đáp án "Three" (Ba) như trong đáp án chuẩn.
 
 ### Nguồn Retrieval đã trả về
 
@@ -440,9 +440,11 @@
 #### Naive RAG
 - **Đáp án LLM:** Tôi không biết. ("I do not know.")
 - **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** Nguồn truy xuất không chứa giá trị '57' hoặc bất kỳ thông tin nào liên quan đến Đáp án chuẩn. Do đó, Dự đoán trung thành (faithful) với nguồn bằng cách không bịa đặt một câu trả lời không có trong đó. Tuy nhiên, nó bị chấm sai vì không cung cấp được giá trị của Đáp án chuẩn.
+- **Lý do Judge chấm:** Dự đoán trung thành (faithful) với nguồn truy xuất vì các tài liệu được cung cấp không chứa bất kỳ thông tin nào liên quan đến các con số trong trò chơi Bingo hay "các loại của Heinz" ("Heinz varieties"). Vì thông tin này bị thiếu trong nguồn, việc trả lời "I do not know" (Tôi không biết) phản ánh chính xác ngữ cảnh được cung cấp. Tuy nhiên, dự đoán bị chấm sai vì không đưa ra được đáp án chuẩn là 57.
 
 ### Nguồn Retrieval đã trả về
+
+> ❌ **Ghi chú:** Không có chunk nào chứa đáp án (lỗi Retrieval — không truy xuất được tài liệu đích `doc0023`).
 
 **Chunk 1** — `doc_id`: `doc0035` | `chunk_id`: `doc0035_c0010` | `score`: `0.5669`
 > ...(phát âm cổ điển nătes), vốn là danh từ số nhiều; dạng số ít, natis (mông), hiếm khi được sử dụng. Có nhiều từ thông tục dùng để chỉ bộ phận này, bao gồm:
@@ -499,22 +501,19 @@
 
 #### Naive RAG
 - **Đáp án LLM:** Tôi không biết ("I do not know")
-- **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** Dự đoán trung thành (faithful) với nguồn truy xuất vì văn bản được cung cấp có chứa thông tin về Jasper Conran (một nhà thiết kế thời trang và là con trai của Shirley Conran) nhưng không chứa bất kỳ thông tin nào liên quan đến khoáng vật Jasper (đá ngọc thạch anh) hoặc các tên gọi khác của nó như được liệt kê trong đáp án chuẩn. Do đó, việc trả lời "I do not know" (Tôi không biết) là một phản hồi hợp lệ dựa trên nguồn. Tuy nhiên, dự đoán bị chấm sai vì không khớp với thông tin trong đáp án chuẩn.
-
-#### Astute RAG
-- **Đáp án LLM:** Jasper Conran
-- **Điểm số:** Exact Match = `1` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** Dự đoán trung thành (faithful) với nguồn truy xuất vì "Jasper Conran" được nhắc đến rõ ràng trong doc0025 là con trai của Shirley Conran. Tuy nhiên, dự đoán bị chấm sai vì nó xác định một người cụ thể (một nhà thiết kế), trong khi đáp án chuẩn lại đề cập đến khoáng vật "Jasper" và các tên gọi địa chất khác nhau của nó.
+- **Điểm số:** Exact Match = `0` | Faithfulness = `0.00` | Correctness = `0.00`
+- **Lý do Judge chấm:** Nguồn truy xuất nêu rõ Shirley và Terence Conran là cha mẹ của Jasper Conran, một nhà thiết kế. Dự đoán "I do not know" (Tôi không biết) đã không sử dụng thông tin được cung cấp trong nguồn và không khớp với đáp án chuẩn.
 
 ### Nguồn Retrieval đã trả về
 
-**Chunk 1** — `doc_id`: `doc0025` | `chunk_id`: `doc0025_c0001` | `score`: `0.6690`
+> ✅ **Ghi chú:** Chunk 1 nêu trực tiếp đáp án (**Jasper Conran** là con trai và là nhà thiết kế của Terence và Shirley Conran).
+
+**Chunk 1** — `doc_id`: `doc0025` | `chunk_id`: `doc0025_c0001` | `score`: `0.6690` — ✅ [CÓ ĐÁP ÁN]
 > ...cho tờ The Observer.
 >
 > Cuốn Lace đã trụ 13 tuần trong danh sách Sách bán chạy nhất của New York Times, đạt vị trí cao nhất là số 6, và được chuyển thể thành một loạt phim truyền hình ngắn tập của Mỹ vào thập niên 1980.
 >
-> Conran theo học tại Đại học Portsmouth. Bà đã được điều trị thành công bệnh ung thư da và từng mắc hội chứng mệt mỏi mãn tính (ME). Bà là vợ cũ của nhà thiết kế, chủ nhà hàng, nhà bán lẻ và nhà văn người Anh Ngài Terence Conran và là mẹ của Sebastian Conran cùng Jasper Conran, cả hai đều là nhà thiết kế. Hai người chồng sau của bà bao gồm Kevin O'Sullivan, hiện là chồng của Victoria Glendinning. Conran có nhà ở Pháp và London, và từng sống ở Monaco trong nhiều năm. 
+> Conran theo học tại Đại học Portsmouth. Bà đã được điều trị thành công bệnh ung thư da và từng mắc hội chứng mệt mỏi mãn tính (ME). <mark>**Bà là vợ cũ của nhà thiết kế, chủ nhà hàng, nhà bán lẻ và nhà văn người Anh Ngài Terence Conran và là mẹ của Sebastian Conran cùng Jasper Conran, cả hai đều là nhà thiết kế.**</mark> Hai người chồng sau của bà bao gồm Kevin O'Sullivan, hiện là chồng của Victoria Glendinning. Conran có nhà ở Pháp và London, và từng sống ở Monaco trong nhiều năm. 
 >
 > Bà nổi tiếng với việc sáng tạo ra các câu nói "Cuộc đời quá ngắn để nhồi một cây nấm" ("Life is too short to stuff a mushroom") và "Việc đầu tiên làm trước, việc thứ hai không bao giờ làm" ("First things first, second things never").
 
@@ -592,12 +591,14 @@
 #### Naive RAG
 - **Đáp án LLM:** Ngày 21 tháng 7 năm 1969 ("July 21, 1969")
 - **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** Dự đoán trung thành (faithful) với nguồn truy xuất, trong đó nêu rằng Neil Armstrong đã bước lên bề mặt Mặt Trăng vào ngày 21 tháng 7 năm 1969. Tuy nhiên, nó bị chấm sai so với đáp án chuẩn vốn chỉ định ngày 20 tháng 7 (ngày mà Tàu đổ bộ Mặt Trăng thực sự hạ cánh xuống Mặt Trăng theo nguồn).
+- **Lý do Judge chấm:** Dự đoán trung thành (faithful) với nguồn truy xuất, nơi nêu rõ Armstrong đã bước lên bề mặt Mặt Trăng vào ngày 21 tháng 7 (theo giờ UTC). Tuy nhiên, dự đoán bị chấm sai so với đáp án chuẩn được cung cấp vốn ghi ngày 20 tháng 7 (ngày theo múi giờ Hoa Kỳ).
 
 ### Nguồn Retrieval đã trả về
 
-**Chunk 1** — `doc_id`: `doc0027` | `chunk_id`: `doc0027_c0000` | `score`: `0.7786`
-> Apollo 11 là chuyến bay vũ trụ đầu tiên đưa con người hạ cánh lên Mặt Trăng. Hai phi hành gia người Mỹ Neil Armstrong và Buzz Aldrin đã hạ cánh vào ngày 20 tháng 7 năm 1969, lúc 20:18 UTC. Armstrong trở thành người đầu tiên bước lên bề mặt Mặt Trăng sáu giờ sau đó vào ngày 21 tháng 7 lúc 02:56:15 UTC; Aldrin gia nhập cùng ông khoảng 20 phút sau đó. Họ đã dành khoảng hai giờ mười lăm phút cùng nhau bên ngoài tàu vũ trụ và thu thập mẫu vật chất Mặt Trăng để mang về Trái Đất. Thành viên phi hành đoàn thứ ba, Michael Collins, một mình điều khiển Mô-đun Chỉ huy Columbia trên quỹ đạo Mặt Trăng trong khi họ ở trên bề mặt Mặt Trăng. Armstrong và Aldrin đã ở lại chưa đầy một ngày trên bề mặt Mặt Trăng trước khi ghép nối lại với tàu Columbia trên quỹ đạo Mặt Trăng. 
+> ✅ **Ghi chú:** Chunk 1 nêu rõ cả hai mốc thời gian: hạ cánh ngày **20 tháng 7 năm 1969** (khớp đáp án chuẩn) và bước chân lên bề mặt Mặt Trăng ngày **21 tháng 7** theo giờ UTC (khớp đáp án LLM). Chunk 4 và Chunk 5 cũng nhắc mốc hạ cánh **20 tháng 7**.
+
+**Chunk 1** — `doc_id`: `doc0027` | `chunk_id`: `doc0027_c0000` | `score`: `0.7786` — ✅ [CÓ ĐÁP ÁN]
+> Apollo 11 là chuyến bay vũ trụ đầu tiên đưa con người hạ cánh lên Mặt Trăng. <mark>**Hai phi hành gia người Mỹ Neil Armstrong và Buzz Aldrin đã hạ cánh vào ngày 20 tháng 7 năm 1969, lúc 20:18 UTC. Armstrong trở thành người đầu tiên bước lên bề mặt Mặt Trăng sáu giờ sau đó vào ngày 21 tháng 7 lúc 02:56:15 UTC**</mark>; Aldrin gia nhập cùng ông khoảng 20 phút sau đó. Họ đã dành khoảng hai giờ mười lăm phút cùng nhau bên ngoài tàu vũ trụ và thu thập mẫu vật chất Mặt Trăng để mang về Trái Đất. Thành viên phi hành đoàn thứ ba, Michael Collins, một mình điều khiển Mô-đun Chỉ huy Columbia trên quỹ đạo Mặt Trăng trong khi họ ở trên bề mặt Mặt Trăng. Armstrong và Aldrin đã ở lại chưa đầy một ngày trên bề mặt Mặt Trăng trước khi ghép nối lại với tàu Columbia trên quỹ đạo Mặt Trăng. 
 
 **Chunk 2** — `doc_id`: `doc0027` | `chunk_id`: `doc0027_c0023` | `score`: `0.7360`
 > Neil Alden Armstrong (5 tháng 8 năm 1930 – 25 tháng 8 năm 2012) là một phi hành gia người Mỹ và là người đầu tiên đi bộ trên Mặt Trăng. Ông cũng là kỹ sư hàng không vũ trụ, phi công hải quân, phi công thử nghiệm và giáo sư đại học. Trước khi trở thành phi hành gia, Armstrong là sĩ quan trong Hải quân Hoa Kỳ và từng tham chiến trong Chiến tranh Triều Tiên. Sau chiến tranh, ông lấy bằng cử nhân tại Đại học Purdue và làm phi công thử nghiệm tại Trạm Bay Tốc độ cao thuộc Ủy ban Cố vấn Quốc gia về Hàng không (NACA), nơi ông đã thực hiện hơn 900 chuyến bay. Sau đó ông hoàn thành chương trình cao học tại Đại học Nam California.
@@ -607,63 +608,15 @@
 >
 > Chuyến bay vũ trụ thứ hai và cũng là cuối cùng của Armstrong là trên cương vị chỉ huy tàu Apollo 11, sứ mệnh đưa người hạ cánh lên Mặt Trăng đầu tiên vào tháng 7 năm 1969. Armstrong và phi công Mô-đun Mặt Trăng Buzz Aldrin đã hạ cánh xuống bề mặt Mặt Trăng và dành hai tiếng rưỡi bên ngoài tàu vũ trụ, trong khi Michael Collins ở lại trên quỹ đạo Mặt Trăng trong Mô-đun Chỉ huy/Dịch vụ. Cùng với Collins và Aldrin, Armstrong được Tổng thống Richard Nixon trao tặng Huân chương Tự do Tổng thống. Tổng thống Jimmy Carter trao tặng Armstrong Huân chương Danh dự Không gian của Quốc hội vào năm 1978. Armstrong và các đồng đội cũ đã nhận Huy chương Vàng của Quốc hội vào năm 2009.
 
-**Chunk 4** — `doc_id`: `doc0029` | `chunk_id`: `doc0029_c0013` | `score`: `0.7282`
-> ...phi hành đoàn. Tôi đã thực sự hy vọng rằng vào ngày 20 tháng 7 năm 2019, Neil, Mike và tôi sẽ cùng đứng bên nhau để kỷ niệm 50 năm ngày chúng tôi hạ cánh lên Mặt Trăng... Đáng tiếc thay, điều này không thể thành hiện thực." Phi công Mô-đun Chỉ huy Apollo 11 Michael Collins nói về Armstrong: "Anh ấy là người giỏi nhất, và tôi sẽ nhớ anh ấy vô cùng." Giám đốc NASA Charles Bolden phát biểu: "Chừng nào còn có sách lịch sử, Neil Armstrong sẽ luôn được ghi danh trong đó, được nhớ đến vì đã thực hiện bước đi nhỏ bé đầu tiên của nhân loại trên một thế giới bên ngoài thế giới của chúng ta". 
+**Chunk 4** — `doc_id`: `doc0029` | `chunk_id`: `doc0029_c0013` | `score`: `0.7282` — ⚠️ [THÔNG TIN LIÊN QUAN]
+> ...phi hành đoàn. Tôi đã thực sự hy vọng rằng vào <mark>**ngày 20 tháng 7 năm 2019, Neil, Mike và tôi sẽ cùng đứng bên nhau để kỷ niệm 50 năm ngày chúng tôi hạ cánh lên Mặt Trăng**</mark>... Đáng tiếc thay, điều này không thể thành hiện thực." Phi công Mô-đun Chỉ huy Apollo 11 Michael Collins nói về Armstrong: "Anh ấy là người giỏi nhất, và tôi sẽ nhớ anh ấy vô cùng." Giám đốc NASA Charles Bolden phát biểu: "Chừng nào còn có sách lịch sử, Neil Armstrong sẽ luôn được ghi danh trong đó, được nhớ đến vì đã thực hiện bước đi nhỏ bé đầu tiên của nhân loại trên một thế giới bên ngoài thế giới của chúng ta". 
 
-**Chunk 5** — `doc_id`: `doc0027` | `chunk_id`: `doc0027_c0015` | `score`: `0.7016`
+**Chunk 5** — `doc_id`: `doc0027` | `chunk_id`: `doc0027_c0015` | `score`: `0.7016` — ⚠️ [THÔNG TIN LIÊN QUAN]
 > ...quang cảnh khu vực hạ cánh của họ ở phía nam Biển Tĩnh Lặng (Mare Tranquillitatis), cách miệng hố Sabine D khoảng 12 dặm về phía tây nam (0.67408B, 23.47297Đ). Địa điểm hạ cánh được lựa chọn một phần vì nó đã được các tàu đổ bộ tự động Ranger 8 và Surveyor 5 cùng tàu vũ trụ lập bản đồ Lunar Orbiter xác định là tương đối bằng phẳng, nhẵn mịn và ít có khả năng gây ra các thách thức lớn khi hạ cánh hoặc hoạt động ngoài tàu vũ trụ (EVA). 
 >
 > Hạ cánh xuống Mặt Trăng
 >
-> Vào ngày 20 tháng 7 năm 1969, Mô-đun Mặt Trăng Eagle tách khỏi Mô-đun Chỉ huy Columbia. Collins, một mình trên tàu Columbia, đã quan sát Eagle khi nó xoay một vòng trước mặt ông để đảm bảo con tàu không bị hư hại.
-
----
-
-## tc_1313 — [LỖI GENERATION]
-
-- **Câu hỏi:** Đập Boulder (Boulder Dam) nằm trên con sông nào?
-- **Đáp án chuẩn (`ground_truth`):** Colorado
-- **Tài liệu đích (`target_doc_ids`):** doc0036
-- **Retrieval Hit Rate (dense):** 1
-
-### Chi tiết câu trả lời bị sai
-
-#### Naive RAG
-- **Đáp án LLM:** Sông Colorado ("Colorado River")
-- **Điểm số:** Exact Match = `1` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** Dự đoán trung thành (faithful) với nguồn truy xuất vì sông Colorado (Colorado River) được nhắc đến nhiều lần xuyên suốt văn bản. Tuy nhiên, dự đoán bị chấm sai vì đáp án chuẩn chỉ định bang Colorado (và các tên gọi khác của bang này), trong khi dự đoán lại đề cập đến sông Colorado (Colorado River), vốn là một thực thể địa lý khác.
-
-#### Astute RAG
-- **Đáp án LLM:** Sông Colorado ("The Colorado River.")
-- **Điểm số:** Exact Match = `1` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** Dự đoán trung thành (faithful) với nguồn truy xuất vì sông Colorado (Colorado River) được nhắc đến nhiều lần. Tuy nhiên, dự đoán bị chấm sai vì nó xác định một con sông, trong khi đáp án chuẩn đề cập đến tiểu bang Colorado của Hoa Kỳ.
-
-### Nguồn Retrieval đã trả về
-
-**Chunk 1** — `doc_id`: `doc0036` | `chunk_id`: `doc0036_c0000` | `score`: `0.7109`
-> Đập Hoover, trước đây được gọi là Đập Boulder (Boulder Dam), là một đập vòm trọng lực bằng bê tông ở Hẻm núi Đen (Black Canyon) của sông Colorado, nằm trên ranh giới giữa hai tiểu bang Nevada và Arizona của Hoa Kỳ. Đập được xây dựng từ năm 1931 đến năm 1936 trong thời kỳ Đại Suy thoái và được Tổng thống Franklin D. Roosevelt khánh thành vào ngày 30 tháng 9 năm 1935. Việc xây dựng đập là kết quả của một nỗ lực khổng lồ với sự tham gia của hàng nghìn công nhân và đã cướp đi sinh mạng của hơn một trăm người. Con đập được đặt tên theo Tổng thống Herbert Hoover và từng gây nhiều tranh cãi.
-
-**Chunk 2** — `doc_id`: `doc0036` | `chunk_id`: `doc0036_c0008` | `score`: `0.6990`
-> ...Báo cáo đã viện dẫn việc sử dụng sông Colorado như một vấn đề thuộc thẩm quyền liên bang, vì lưu vực sông trải dài qua nhiều tiểu bang và con sông cuối cùng chảy vào Mexico. Mặc dù báo cáo Fall-Davis kêu gọi xây dựng một con đập "tại hoặc gần Hẻm núi Boulder (Boulder Canyon)", Cơ quan Khai hoang (Reclamation Service - được đổi tên thành Cục Khai hoang vào năm sau) nhận thấy hẻm núi đó không phù hợp. Một địa điểm tiềm năng tại Hẻm núi Boulder bị cắt ngang bởi một đứt gãy địa chất; hai địa điểm khác lại quá hẹp đến mức không có chỗ cho lán trại thi công dưới đáy hẻm núi hay cho đập tràn. Cơ quan này đã khảo sát Hẻm núi Đen (Black Canyon) và thấy nơi đây rất lý tưởng; có thể lắp đặt đường sắt từ ga cuối ở Las Vegas lên tới đỉnh công trường đập. Dù đã thay đổi địa điểm, dự án đập vẫn được gọi là "Dự án Hẻm núi Boulder" ("Boulder Canyon Project").
-
-**Chunk 3** — `doc_id`: `doc0036` | `chunk_id`: `doc0036_c0001` | `score`: `0.6892`
-> ...là kết quả của một nỗ lực khổng lồ với sự tham gia của hàng nghìn công nhân và đã cướp đi sinh mạng của hơn một trăm người. Con đập được đặt tên theo Tổng thống Herbert Hoover và từng gây nhiều tranh cãi.
->
-> Từ khoảng năm 1900, Hẻm núi Đen và Hẻm núi Boulder gần đó đã được khảo sát về tiềm năng xây dựng một con đập giúp kiểm soát lũ lụt, cung cấp nước tưới tiêu và sản xuất thủy điện. Năm 1928, Quốc hội đã phê duyệt dự án. Gói thầu xây dựng con đập được trao cho một liên danh có tên Six Companies, Inc., đơn vị đã khởi công xây dựng đập vào đầu năm 1931. Một công trình bê tông lớn như vậy chưa từng được xây dựng trước đây, và một số kỹ thuật khi đó vẫn chưa được kiểm chứng. Thời tiết mùa hè nóng như thiêu đốt và sự thiếu thốn cơ sở vật chất gần công trường cũng gây ra nhiều khó khăn.
-
-**Chunk 4** — `doc_id`: `doc0036` | `chunk_id`: `doc0036_c0009` | `score`: `0.6861`
-> ...được lắp đặt từ ga cuối ở Las Vegas lên tới đỉnh công trường đập. Dù đã thay đổi địa điểm, dự án đập vẫn được gọi là "Dự án Hẻm núi Boulder" ("Boulder Canyon Project").
->
-> Với rất ít hướng dẫn về việc phân bổ nguồn nước từ Tòa án Tối cao, những người ủng hộ xây đập lo ngại sẽ xảy ra kiện tụng triền miên. Một luật sư ở Colorado đã đề xuất rằng bảy tiểu bang nằm trong lưu vực con sông (California, Nevada, Arizona, Utah, New Mexico, Colorado và Wyoming) nên thành lập một hiệp ước liên bang (interstate compact), với sự phê chuẩn của Quốc hội. Các hiệp ước như vậy được cho phép theo Điều I của Hiến pháp Hoa Kỳ nhưng chưa từng được ký kết giữa nhiều hơn hai tiểu bang. Năm 1922, đại diện của bảy tiểu bang đã gặp Bộ trưởng Thương mại khi đó là Herbert Hoover. Các cuộc đàm phán ban đầu không mang lại kết quả, nhưng khi Tòa án Tối cao ra phán quyết trong vụ Wyoming kiện...
-
-**Chunk 5** — `doc_id`: `doc0036` | `chunk_id`: `doc0036_c0003` | `score`: `0.6856`
-> ...Nevada, Arizona và California. Đập Hoover là một điểm thu hút khách du lịch lớn; gần một triệu người đến tham quan con đập mỗi năm. Tuyến đường bộ đông đúc U.S. 93 từng chạy dọc trên đỉnh đập cho đến tháng 10 năm 2010, khi Cầu vượt Đập Hoover (Hoover Dam Bypass) được thông xe.
->
-> Bối cảnh 
->
-> Tìm kiếm tài nguyên 
->
-> Khi Hoa Kỳ phát triển vùng Tây Nam, sông Colorado được xem là một nguồn cung cấp nước tưới tiêu tiềm năng. Nỗ lực ban đầu nhằm chuyển dòng con sông cho mục đích tưới tiêu diễn ra vào cuối thập niên 1890, khi nhà đầu cơ đất đai William Beatty xây dựng Kênh đào Alamo ngay phía bắc biên giới Mexico; con kênh chạy qua lãnh thổ Mexico trước khi chảy đến một khu vực hoang vu mà Beatty đặt tên là Thung lũng Imperial.
+> <mark>**Vào ngày 20 tháng 7 năm 1969, Mô-đun Mặt Trăng Eagle tách khỏi Mô-đun Chỉ huy Columbia.**</mark> Collins, một mình trên tàu Columbia, đã quan sát Eagle khi nó xoay một vòng trước mặt ông để đảm bảo con tàu không bị hư hại.
 
 ---
 
@@ -677,24 +630,26 @@
 ### Chi tiết câu trả lời bị sai
 
 #### Naive RAG
-- **Đáp án LLM:** Tôi không biết ("I do not know")
+- **Đáp án LLM:** Tôi không biết. ("I do not know.")
 - **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** Dự đoán "I do not know" (Tôi không biết) là sai vì thông tin cần thiết để trả lời (việc nhắc đến "beavers" - hải ly là loài gặm nhấm) được cung cấp rõ ràng trong Nguồn truy xuất ([doc0039]). Do đó, điểm correctness là 0.0. Về độ trung thành (faithfulness), dự đoán được chấm 1.0 vì nó không chứa bất kỳ sự bịa đặt hay thông tin sai lệch nào; nó chỉ phản ánh việc không trích xuất được thông tin sẵn có mà không đưa ra bất kỳ khẳng định sai trái nào.
+- **Lý do Judge chấm:** Dự đoán "I do not know" (Tôi không biết) trung thành (faithful) với Nguồn truy xuất vì các tài liệu được cung cấp chỉ nhắc đến hải ly như một ví dụ thuộc bộ Gặm nhấm (Rodentia) chứ không mô tả hành vi xây tổ (lodge) hay vòng đời của chúng. Tuy nhiên, dự đoán bị chấm sai vì không cung cấp được đáp án cụ thể ("Beaver" - Hải ly) mà Đáp án chuẩn yêu cầu.
 
 ### Nguồn Retrieval đã trả về
 
-**Chunk 1** — `doc_id`: `doc0039` | `chunk_id`: `doc0039_c0001` | `score`: `0.6276`
+> ⚠️ **Ghi chú:** Chunk 1 và Chunk 3 chỉ nhắc đến từ khóa `hải ly (beavers)` trong danh sách bộ Gặm nhấm, **không có thông tin** về việc xây tổ (lodge), dự trữ thức ăn hay trú đông.
+
+**Chunk 1** — `doc_id`: `doc0039` | `chunk_id`: `doc0039_c0001` | `score`: `0.6276` — ⚠️ [CHỈ NHẮC TỪ KHÓA]
 > ...trên cây, dưới lòng đất hoặc đi bằng hai chân. Nhóm động vật có vú lớn nhất, thú có nhau thai (placentals), có nhau thai giúp nuôi dưỡng bào thai trong suốt thai kỳ.
 >
-> Động vật có vú có kích thước đa dạng, từ loài dơi nghệ (bumblebee bat) dài 30 – mm cho đến cá voi xanh dài 33 m. Ngoại trừ năm loài thú đơn huyệt (monotreme - động vật có vú đẻ trứng), tất cả các loài động vật có vú hiện đại đều đẻ con. Hầu hết động vật có vú, bao gồm sáu bộ có nhiều loài nhất, thuộc nhóm có nhau thai. Ba bộ lớn nhất về số lượng loài là Bộ Gặm nhấm (Rodentia): chuột nhắt, chuột cống, nhím lông (porcupines), hải ly (beavers), chuột lang nước (capybaras) và các loài thú gặm nhấm khác; Bộ Dơi (Chiroptera): các loài dơi; và Bộ Chuột chù (Soricomorpha): chuột chù, chuột chũi và chuột chù răng khía (solenodons).
+> Động vật có vú có kích thước đa dạng, từ loài dơi nghệ (bumblebee bat) dài 30 – mm cho đến cá voi xanh dài 33 m. Ngoại trừ năm loài thú đơn huyệt (monotreme - động vật có vú đẻ trứng), tất cả các loài động vật có vú hiện đại đều đẻ con. Hầu hết động vật có vú, bao gồm sáu bộ có nhiều loài nhất, thuộc nhóm có nhau thai. Ba bộ lớn nhất về số lượng loài là Bộ Gặm nhấm (Rodentia): chuột nhắt, chuột cống, nhím lông (porcupines), <mark>**hải ly (beavers)**</mark>, chuột lang nước (capybaras) và các loài thú gặm nhấm khác; Bộ Dơi (Chiroptera): các loài dơi; và Bộ Chuột chù (Soricomorpha): chuột chù, chuột chũi và chuột chù răng khía (solenodons).
 
 **Chunk 2** — `doc_id`: `doc0039` | `chunk_id`: `doc0039_c0003` | `score`: `0.5998`
 > ...vượn người và khỉ; Bộ Cá voi - Guốc chẵn (Cetartiodactyla) bao gồm cá voi và các loài thú guốc chẵn; và Bộ Ăn thịt (Carnivora) bao gồm mèo, chó, chồn, gấu và hải cẩu.
 >
 > Từ "động vật có vú" ("mammal") là từ hiện đại, bắt nguồn từ tên khoa học Mammalia, do Carl Linnaeus đặt ra năm 1758, xuất phát từ tiếng Latin mamma ("núm vú, đầu vú"). Tất cả động vật có vú cái đều nuôi con bằng sữa, được tiết ra từ các tuyến đặc biệt gọi là tuyến vú. Theo sách Mammal Species of the World, có 5.416 loài được biết đến vào năm 2006. Chúng được phân vào 1.229 chi, 153 họ và 29 bộ. Năm 2008, Liên minh Bảo tồn Thiên nhiên Quốc tế (IUCN) đã hoàn thành Đánh giá Động vật có vú Toàn cầu kéo dài năm năm với sự tham gia của 1.700 nhà khoa học cho Sách Đỏ IUCN, thống kê được 5.488 loài.
 
-**Chunk 3** — `doc_id`: `doc0039` | `chunk_id`: `doc0039_c0002` | `score`: `0.5994`
-> ...là Bộ Gặm nhấm (Rodentia): chuột nhắt, chuột cống, nhím lông (porcupines), hải ly (beavers), chuột lang nước (capybaras) và các loài thú gặm nhấm khác; Bộ Dơi (Chiroptera): các loài dơi; và Bộ Chuột chù (Soricomorpha): chuột chù, chuột chũi và chuột chù răng khía (solenodons). Ba bộ lớn tiếp theo, tùy thuộc vào hệ thống phân loại sinh học được sử dụng, là Bộ Linh trưởng (Primates) bao gồm vượn người và khỉ; Bộ Cá voi - Guốc chẵn (Cetartiodactyla) bao gồm cá voi và các loài thú guốc chẵn; và Bộ Ăn thịt (Carnivora) bao gồm mèo, chó, chồn, gấu và hải cẩu.
+**Chunk 3** — `doc_id`: `doc0039` | `chunk_id`: `doc0039_c0002` | `score`: `0.5994` — ⚠️ [CHỈ NHẮC TỪ KHÓA]
+> ...là Bộ Gặm nhấm (Rodentia): chuột nhắt, chuột cống, nhím lông (porcupines), <mark>**hải ly (beavers)**</mark>, chuột lang nước (capybaras) và các loài thú gặm nhấm khác; Bộ Dơi (Chiroptera): các loài dơi; và Bộ Chuột chù (Soricomorpha): chuột chù, chuột chũi và chuột chù răng khía (solenodons). Ba bộ lớn tiếp theo, tùy thuộc vào hệ thống phân loại sinh học được sử dụng, là Bộ Linh trưởng (Primates) bao gồm vượn người và khỉ; Bộ Cá voi - Guốc chẵn (Cetartiodactyla) bao gồm cá voi và các loài thú guốc chẵn; và Bộ Ăn thịt (Carnivora) bao gồm mèo, chó, chồn, gấu và hải cẩu.
 
 **Chunk 4** — `doc_id`: `doc0042` | `chunk_id`: `doc0042_c0039` | `score`: `0.5912`
 > ...hoặc vuông góc với hàng răng. Răng hàm kiểu lophodont (có gờ men) phổ biến ở các loài ăn cỏ nghiền nát thức ăn kỹ lưỡng. Ví dụ bao gồm heo vòi (tapirs), lợn biển (manatees) và nhiều loài gặm nhấm.
@@ -730,25 +685,27 @@
 ### Chi tiết câu trả lời bị sai
 
 #### Naive RAG
-- **Đáp án LLM:** Tôi không biết. ("I do not know.")
+- **Đáp án LLM:** Tôi không biết ("I do not know")
 - **Điểm số:** Exact Match = `0` | Faithfulness = `0.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** Nguồn truy xuất nêu rõ Yasser Arafat là người sáng lập Fatah và Chủ tịch của PLO, cung cấp đầy đủ thông tin để trả lời câu hỏi. Do đó, Dự đoán "I do not know" (Tôi không biết) không trung thành (not faithful) với nguồn được cung cấp. Ngoài ra, Dự đoán không khớp với Đáp án chuẩn, dẫn đến điểm correctness là 0.0.
+- **Lý do Judge chấm:** Nguồn truy xuất nêu đích danh Yasser Arafat, Salah Khalaf, Khalil al-Wazir và Khaled Yashruti là những người sáng lập Fatah. Dự đoán "I do not know" (Tôi không biết) đã không tận dụng thông tin được cung cấp trong nguồn. Ngoài ra, dự đoán không khớp với đáp án chuẩn là Yasser Arafat.
 
 ### Nguồn Retrieval đã trả về
 
-**Chunk 1** — `doc_id`: `doc0049` | `chunk_id`: `doc0049_c0031` | `score`: `0.7256`
+> ✅ **Ghi chú:** Chunk 1, Chunk 2 và Chunk 4 đều nêu trực tiếp **Yasser Arafat** là người sáng lập Fatah (lưu ý: văn bản ghi thành lập năm 1959, còn câu hỏi ghi năm 1957).
+
+**Chunk 1** — `doc_id`: `doc0049` | `chunk_id`: `doc0049_c0031` | `score`: `0.7256` — ✅ [CÓ ĐÁP ÁN]
 > ...dưới sự lãnh đạo của Abd al-Qadir al-Husayni trong Chiến tranh Ả Rập–Israel năm 1948 – là yếu tố cốt lõi trong hệ tư tưởng giải phóng Palestine của Fatah.
 >
 > Thành lập
 >
-> Phong trào Fatah, theo đuổi hệ tư tưởng dân tộc chủ nghĩa Palestine trong đó người Ả Rập Palestine sẽ tự giải phóng bằng chính hành động của mình, được thành lập vào năm 1959 bởi các thành viên thuộc cộng đồng người Palestine hải ngoại – cụ thể hơn, chủ yếu là các trí thức chuyên môn làm việc tại các quốc gia Vùng Vịnh Ba Tư từng học tập ở Cairo hoặc Beirut và từng là người tị nạn ở Gaza. Những người sáng lập bao gồm Yasser Arafat, khi đó là người đứng đầu Tổng hội Sinh viên Palestine (GUPS) tại Đại học Cairo; Salah Khalaf; Khalil al-Wazir; và Khaled Yashruti, khi đó là người đứng đầu GUPS tại Beirut. 
+> Phong trào Fatah, theo đuổi hệ tư tưởng dân tộc chủ nghĩa Palestine trong đó người Ả Rập Palestine sẽ tự giải phóng bằng chính hành động của mình, được thành lập vào năm 1959 bởi các thành viên thuộc cộng đồng người Palestine hải ngoại – cụ thể hơn, chủ yếu là các trí thức chuyên môn làm việc tại các quốc gia Vùng Vịnh Ba Tư từng học tập ở Cairo hoặc Beirut và từng là người tị nạn ở Gaza. <mark>**Những người sáng lập bao gồm Yasser Arafat**</mark>, khi đó là người đứng đầu Tổng hội Sinh viên Palestine (GUPS) tại Đại học Cairo; Salah Khalaf; Khalil al-Wazir; và Khaled Yashruti, khi đó là người đứng đầu GUPS tại Beirut. 
 >
 > 1967-1993 
 
-**Chunk 2** — `doc_id`: `doc0049` | `chunk_id`: `doc0049_c0024` | `score`: `0.7067`
+**Chunk 2** — `doc_id`: `doc0049` | `chunk_id`: `doc0049_c0024` | `score`: `0.7067` — ✅ [CÓ ĐÁP ÁN]
 > Fataḥ ( '), trước đây là Phong trào Giải phóng Dân tộc Palestine (), là một chính đảng thế tục của Palestine và là phe phái lớn nhất trong Tổ chức Giải phóng Palestine (PLO) gồm nhiều đảng phái liên minh.
 >
-> Fatah nhìn chung được coi là từng tham gia mạnh mẽ vào cuộc đấu tranh cách mạng trong quá khứ và đã duy trì một số nhóm vũ trang. Fatah gắn liền mật thiết với vai trò lãnh đạo của người sáng lập Yasser Arafat, cho đến khi ông qua đời vào năm 2004. Kể từ sau sự ra đi của Arafat, tình trạng bè phái trong phong trào vốn đa dạng về hệ tư tưởng này đã trở nên rõ rệt hơn.
+> Fatah nhìn chung được coi là từng tham gia mạnh mẽ vào cuộc đấu tranh cách mạng trong quá khứ và đã duy trì một số nhóm vũ trang. <mark>**Fatah gắn liền mật thiết với vai trò lãnh đạo của người sáng lập Yasser Arafat**</mark>, cho đến khi ông qua đời vào năm 2004. Kể từ sau sự ra đi của Arafat, tình trạng bè phái trong phong trào vốn đa dạng về hệ tư tưởng này đã trở nên rõ rệt hơn.
 
 **Chunk 3** — `doc_id`: `doc0049` | `chunk_id`: `doc0049_c0047` | `score`: `0.6914`
 > ...vào năm 1958. Các nhà hoạt động của Fatah từ cộng đồng người Palestine hải ngoại cũng có đại diện tham gia, bao gồm Samir Rifai, bí thư của Fatah tại Syria, và Khaled Abu Usba.
@@ -759,21 +716,21 @@
 >
 > Một cuộc họp của Hội đồng Cách mạng đã được tổ chức tại Ramallah từ ngày 18–19 tháng 10 năm 2014. Nhiều vấn đề quan trọng đã được thảo luận, bao gồm việc hòa giải với Hamas. Ý kiến về vấn đề này bị chia rẽ. [http://www.al-monitor.com/pulse/originals/2014/10/fatah-revolutionary-council-meeting-hamas-dahlan.html Hội đồng Cách mạng của Fatah vật lộn với những vấn đề ngày càng gia tăng].
 
-**Chunk 4** — `doc_id`: `doc0049` | `chunk_id`: `doc0049_c0032` | `score`: `0.6890`
+**Chunk 4** — `doc_id`: `doc0049` | `chunk_id`: `doc0049_c0032` | `score`: `0.6890` — ✅ [CÓ ĐÁP ÁN]
 > ...Tổng hội Sinh viên Palestine (GUPS) tại Đại học Cairo; Salah Khalaf; Khalil al-Wazir; và Khaled Yashruti, khi đó là người đứng đầu GUPS tại Beirut. 
 >
 > 1967-1993 
 >
 > Fatah trở thành lực lượng thống trị trên chính trường Palestine sau Chiến tranh Sáu ngày năm 1967. 
 >
-> Fatah gia nhập Tổ chức Giải phóng Palestine (PLO) vào năm 1967. Phong trào này ngay lập tức được phân bổ 33 trong số 105 ghế tại Ủy ban Điều hành PLO. Người sáng lập Yasser Arafat trở thành Chủ tịch PLO vào năm 1969, sau khi vị trí này được Yahya Hammuda nhường lại cho ông. Theo đài BBC, "Ông Arafat tiếp quản chức chủ tịch ủy ban điều hành của PLO vào năm 1969, một năm mà Fatah được ghi nhận đã thực hiện 2.432 cuộc tấn công du kích nhằm vào Israel." 
+> Fatah gia nhập Tổ chức Giải phóng Palestine (PLO) vào năm 1967. Phong trào này ngay lập tức được phân bổ 33 trong số 105 ghế tại Ủy ban Điều hành PLO. <mark>**Người sáng lập Yasser Arafat trở thành Chủ tịch PLO vào năm 1969**</mark>, sau khi vị trí này được Yahya Hammuda nhường lại cho ông. Theo đài BBC, "Ông Arafat tiếp quản chức chủ tịch ủy ban điều hành của PLO vào năm 1969, một năm mà Fatah được ghi nhận đã thực hiện 2.432 cuộc tấn công du kích nhằm vào Israel." 
 >
 > Sau năm 1993 
 >
 > Các cuộc bầu cử tổng thống và lập pháp
 
-**Chunk 5** — `doc_id`: `doc0049` | `chunk_id`: `doc0049_c0034` | `score`: `0.6691`
-> ...Chủ tịch Fatah, được bầu vào vị trí này ngay sau khi Arafat qua đời vào năm 2004.
+**Chunk 5** — `doc_id`: `doc0049` | `chunk_id`: `doc0049_c0034` | `score`: `0.6691` — ⚠️ [THÔNG TIN LIÊN QUAN]
+> ...Chủ tịch Fatah, được bầu vào vị trí này ngay sau khi <mark>**Arafat**</mark> qua đời vào năm 2004.
 >
 > Fatah đã đề cử Mahmoud Abbas trong cuộc bầu cử tổng thống Palestine năm 2005.
 >
