@@ -169,13 +169,14 @@ Response:
 
     def llm_judge(
         self,
+        question: str,
         prediction: str,
         ground_truth: str,
         retrieval_source: str = "",
     ) -> dict[str, float | str]:
         """Dùng LLM chấm điểm faithfulness (0.0-1.0), correctness (0.0-1.0) và reasons."""
         judge_prompt = f"""
-You are an impartial evaluator. Evaluate the Prediction using the Ground Truth and Retrieval Source.
+You are an impartial evaluator. Evaluate the Prediction for the given Question using the Ground Truth and Retrieval Source.
 
 - faithfulness: score from 0.0 to 1.0 measuring whether the Prediction is supported by the Retrieval Source without hallucination.
 - correctness: score from 0.0 to 1.0 measuring whether the Prediction matches the Ground Truth.
@@ -186,6 +187,7 @@ Respond strictly in this format:
 <CORRECTNESS>number between 0.0 and 1.0</CORRECTNESS>
 <REASONS>your brief explanation</REASONS>
 
+Question: {question}
 Ground Truth: {ground_truth}
 Prediction: {prediction}
 Retrieval Source: {retrieval_source}
