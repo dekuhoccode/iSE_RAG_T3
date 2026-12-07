@@ -77,7 +77,7 @@ def save_summary_excel(
 
     wb = Workbook()
     ws = wb.active
-    ws.title = "Summary"
+    ws.title = "Summary"#type:ignore
 
     title_font = Font(bold=True, size=13)
     section_font = Font(bold=True, size=11)
@@ -87,21 +87,21 @@ def save_summary_excel(
     cell_border = Border(left=thin_side, right=thin_side, top=thin_side, bottom=thin_side)
 
     # Thông tin chung
-    ws["A1"] = "BÁO CÁO ĐÁNH GIÁ HỆ THỐNG RAG"
-    ws["A1"].font = title_font
-    ws["A2"] = "Tổng số câu hỏi đánh giá"
-    ws["B2"] = total_questions
-    ws["A3"] = "Top-K truy xuất"
-    ws["B3"] = top_k
-    ws["A4"] = "Phương thức Retrieval dùng cho RAG"
-    ws["B4"] = method_labels.get(rag_retrieval_method, rag_retrieval_method)
+    ws["A1"] = "BÁO CÁO ĐÁNH GIÁ HỆ THỐNG RAG"#type:ignore
+    ws["A1"].font = title_font#type:ignore
+    ws["A2"] = "Tổng số câu hỏi đánh giá"#type:ignore
+    ws["B2"] = total_questions#type:ignore
+    ws["A3"] = "Top-K truy xuất"#type:ignore
+    ws["B3"] = top_k#type:ignore
+    ws["A4"] = "Phương thức Retrieval dùng cho RAG"#type:ignore
+    ws["B4"] = method_labels.get(rag_retrieval_method, rag_retrieval_method)#type:ignore
 
     # Bảng 1: Đánh giá Retrieval
-    ws["A6"] = f"Bảng 1: Đánh giá Retrieval (Top-{top_k})"
-    ws["A6"].font = section_font
+    ws["A6"] = f"Bảng 1: Đánh giá Retrieval (Top-{top_k})"#type:ignore
+    ws["A6"].font = section_font#type:ignore
     b1_headers = ["Phương thức", "Hit Rate", "Precision", "Recall"]
     for col_idx, text in enumerate(b1_headers, start=1):
-        cell = ws.cell(row=7, column=col_idx, value=text)
+        cell = ws.cell(row=7, column=col_idx, value=text)#type:ignore
         cell.font = header_font
         cell.fill = header_fill
         cell.alignment = Alignment(horizontal="center")
@@ -116,18 +116,18 @@ def save_summary_excel(
             float(scores.get("recall", 0.0)),
         ]
         for col_idx, val in enumerate(row_values, start=1):
-            cell = ws.cell(row=row_offset, column=col_idx, value=val)
+            cell = ws.cell(row=row_offset, column=col_idx, value=val)#type:ignore
             cell.border = cell_border
             if col_idx > 1:
                 cell.number_format = "0.0000"
                 cell.alignment = Alignment(horizontal="center")
 
     # Bảng 2: Đánh giá RAG (So sánh Prompt)
-    ws["A12"] = "Bảng 2: Đánh giá RAG (So sánh Prompt)"
-    ws["A12"].font = section_font
+    ws["A12"] = "Bảng 2: Đánh giá RAG (So sánh Prompt)"#type:ignore
+    ws["A12"].font = section_font#type:ignore
     b2_headers = ["Phương thức Prompt", "Exact Match (%)", "Faithfulness (%)", "Correctness (%)"]
     for col_idx, text in enumerate(b2_headers, start=1):
-        cell = ws.cell(row=13, column=col_idx, value=text)
+        cell = ws.cell(row=13, column=col_idx, value=text)#type:ignore
         cell.font = header_font
         cell.fill = header_fill
         cell.alignment = Alignment(horizontal="center")
@@ -142,7 +142,7 @@ def save_summary_excel(
             float(scores.get("correctness", 0.0)),
         ]
         for col_idx, val in enumerate(row_values, start=1):
-            cell = ws.cell(row=row_offset, column=col_idx, value=val)
+            cell = ws.cell(row=row_offset, column=col_idx, value=val)#type:ignore
             cell.border = cell_border
             if col_idx > 1:
                 cell.number_format = "0.00%"
@@ -151,11 +151,11 @@ def save_summary_excel(
     # Tự động căn độ rộng các cột để không bị che chữ
     for col_idx in range(1, 5):
         max_len = 0
-        for row in ws.iter_rows(min_row=2, max_row=15, min_col=col_idx, max_col=col_idx):
+        for row in ws.iter_rows(min_row=2, max_row=15, min_col=col_idx, max_col=col_idx):#type:ignore
             val = row[0].value
             if val is not None:
                 max_len = max(max_len, len(str(val)))
-        ws.column_dimensions[get_column_letter(col_idx)].width = max(max_len + 5, 16)
+        ws.column_dimensions[get_column_letter(col_idx)].width = max(max_len + 5, 16)#type:ignore
 
     file_path = out_path / "summary_tables.xlsx"
     wb.save(file_path)

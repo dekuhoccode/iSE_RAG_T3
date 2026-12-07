@@ -5,23 +5,23 @@
     "ground_truth": "First past the post",
     "aliases": [
       "Multiple member first-past-the-post voting",
-      "First-past-the-post election system",
-      "First-Past-The-Post",
-      "First Past the Post electoral system",
       "First-past-the-post electoral system",
-      "First Past The Post",
       "First-Past-The-Post Voting",
-      "First Past the Post",
-      "First-Past-The-Post Method",
+      "First Past the Post (FPTP)",
+      "First Past the Post electoral system",
       "First past the post system",
-      "First past the post electoral system",
-      "First pass the post",
+      "First-past-the-post",
+      "First-past-the-post election system",
+      "First Past The Post",
       "First-past-the-post voting",
       "Simple-majority",
-      "First past the post",
-      "First-past-the-post",
+      "First-Past-The-Post",
       "FPTP",
-      "First Past the Post (FPTP)"
+      "First past the post electoral system",
+      "First pass the post",
+      "First Past the Post",
+      "First past the post",
+      "First-Past-The-Post Method"
     ],
     "target_doc_ids": [
       "doc0001"
@@ -101,20 +101,20 @@
     ],
     "rag_results": {
       "naive_rag": {
-        "raw_answer": "Based on the provided context, in a plurality voting system based on single-member districts, the system may be referred to by several names, including single-choice voting, relative/simple majority, or its more common name, first-past-the-post.\n\n<ANSWER>first-past-the-post</ANSWER>",
+        "raw_answer": "<ANSWER>first-past-the-post</ANSWER>",
         "prediction": "first-past-the-post",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"first-past-the-post\" is directly supported by the retrieval source, which identifies it as a name for the plurality voting system in single-member districts. It also perfectly matches the Ground Truth, which lists \"First-past-the-post\" as one of the correct terms."
+        "reasons": "The prediction \"first-past-the-post\" is directly supported by the retrieval source, which states that the simple plurality system \"may be called first-past-the-post\". The prediction also perfectly matches the ground truth provided."
       },
       "astute_rag": {
-        "raw_answer": "<ANSWER>First-past-the-post (FPTP)</ANSWER>",
-        "prediction": "First-past-the-post (FPTP)",
+        "raw_answer": "<ANSWER>first-past-the-post</ANSWER>",
+        "prediction": "first-past-the-post",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction matches the ground truth perfectly, as \"First-past-the-post (FPTP)\" is one of the accepted aliases. The retrieval source also explicitly mentions \"first-past-the-post\" as a term for the plurality voting system in single-member districts, making the prediction faithful to the source material, even though the specific acronym \"FPTP\" is an abbreviation not literally present in the text."
+        "reasons": "The prediction is faithful because the retrieval source explicitly states that \"simple plurality\" may be called \"first-past-the-post\". The prediction is correct because it matches the main answer provided in the ground truth."
       }
     }
   },
@@ -123,19 +123,19 @@
     "question": "Where in England was actor Nigel Hawthorne born?",
     "ground_truth": "Coventry",
     "aliases": [
-      "Metropolitan Borough of Coventry",
       "COVENTRY",
-      "Coventry City council",
       "Coventry, Warwickshire",
-      "Coventry (borough)",
-      "Coventry (city)",
-      "County Borough of Coventry",
-      "Coventry, UK",
       "Coventry, England",
+      "Coventry, UK",
+      "Coventry",
+      "Coventry (city)",
+      "Coventry City council",
+      "Metropolitan Borough of Coventry",
+      "Cofantre",
       "City of Coventry",
       "Coventry, United Kingdom",
-      "Coventry",
-      "Cofantre"
+      "County Borough of Coventry",
+      "Coventry (borough)"
     ],
     "target_doc_ids": [
       "doc0002"
@@ -220,7 +220,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction is fully supported by the retrieval source, which explicitly states that Hawthorne was born in \"Coventry, Warwickshire, England\". The prediction also matches the ground truth, as \"Coventry, Warwickshire\" is listed as one of the valid aliases."
+        "reasons": "The prediction \"Coventry, Warwickshire\" is explicitly stated in the retrieval source and directly matches the information provided in the ground truth and its aliases."
       },
       "astute_rag": {
         "raw_answer": "<ANSWER>Coventry, Warwickshire</ANSWER>",
@@ -228,7 +228,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction is directly supported by the retrieval source, which states that Hawthorne was born in Coventry, Warwickshire. Additionally, the prediction matches one of the acceptable aliases listed in the ground truth."
+        "reasons": "The prediction \"Coventry, Warwickshire\" is explicitly mentioned in the retrieval source and accurately matches the information provided in the ground truth and its aliases."
       }
     }
   },
@@ -237,33 +237,33 @@
     "question": "Which volcano in Tanzania is the highest mountain in Africa?",
     "ground_truth": "Kilimanjaro",
     "aliases": [
-      "Mawensi",
-      "Kilimonjaro",
-      "Stella Point",
       "Mt Kilimanjaro",
-      "Mount killimanjaro",
-      "Mt Kilamanjaro",
-      "Killimanjaro",
-      "Mount Kilimanjaro",
-      "Kilima-Njaro",
-      "Kilimanjaro",
-      "Mawenzi",
-      "Kilimanjaro Mountain",
-      "Kilimandjaro",
-      "Kilimanjiro",
-      "Tussock Grassland (Tanzania)",
-      "Gilman's Point",
-      "Kilamanjaro",
-      "Kiliminjaro",
-      "Mount Kilamanjaro",
-      "Uhuru Peak",
-      "Kibo (volcano)",
       "Highest mountain in Africa",
-      "Mount Kilimandjaro",
-      "Mt. Kilimanjaro",
-      "Mount Kiliminjaro",
+      "Kilimandjaro",
+      "Mawensi",
+      "Stella Point",
       "Kaiser-Wilhelm-Spitze",
-      "Kilimanjaro Massif"
+      "Uhuru Peak",
+      "Mt Kilamanjaro",
+      "Tussock Grassland (Tanzania)",
+      "Mawenzi",
+      "Mount killimanjaro",
+      "Mount Kiliminjaro",
+      "Kilamanjaro",
+      "Mount Kilamanjaro",
+      "Kilima-Njaro",
+      "Mt. Kilimanjaro",
+      "Kilimanjiro",
+      "Kiliminjaro",
+      "Kilimanjaro",
+      "Killimanjaro",
+      "Kilimanjaro Mountain",
+      "Kibo (volcano)",
+      "Gilman's Point",
+      "Mount Kilimandjaro",
+      "Kilimanjaro Massif",
+      "Kilimonjaro",
+      "Mount Kilimanjaro"
     ],
     "target_doc_ids": [
       "doc0003"
@@ -348,15 +348,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Mount Kilimanjaro\" is explicitly supported by the retrieval source, which identifies it as the highest mountain in Africa and a dormant volcano in Tanzania. The prediction also matches the ground truth, as \"Mount Kilimanjaro\" is listed as one of the valid aliases for Kilimanjaro."
+        "reasons": "The prediction \"Mount Kilimanjaro\" is directly supported by the retrieval source, which identifies it as a volcano in Tanzania and the highest mountain in Africa. It also matches the ground truth exactly."
       },
       "astute_rag": {
-        "raw_answer": "Stage 1 - Knowledge consolidation:\n\n*   **Group 1: Mount Kilimanjaro (Identity and Location)**\n    *   Mount Kilimanjaro is the highest mountain in Africa [E1, E3, E4, I1].\n    *   It is located in northeastern Tanzania [E1, E3, E4, I1].\n    *   It is a volcano/stratovolcano [E1, E2, I1] and is the highest volcano outside South America [E1, E2].\n    *   It consists of three volcanic cones: Kibo (highest/dormant), Mawenzi (extinct), and Shira (extinct) [E1, E2, I1].\n    *   The highest point is Uhuru Peak on the Kibo cone [E2, E5, I1].\n\nStage 2 - Candidate answers:\n\n*   **Candidate 1: Mount Kilimanjaro**\n    *   This answer identifies Mount Kilimanjaro as the volcano in Tanzania that is the highest mountain in Africa.\n    *   **Confidence Score:** 100/100.\n    *   **Reasoning:** Every source provided (E1, E2, E3, E4, E5, I1) confirms this fact consistently. There are no contradictory claims regarding its status as the highest point in Africa or its location in Tanzania.\n\nStage 3 - Final answer:\n\n<ANSWER>Mount Kilimanjaro</ANSWER>",
+        "raw_answer": "<ANSWER>Mount Kilimanjaro</ANSWER>",
         "prediction": "Mount Kilimanjaro",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Mount Kilimanjaro\" is explicitly mentioned multiple times in the retrieval source and perfectly matches the ground truth, which lists it as a primary name or alias."
+        "reasons": "The prediction is fully supported by the retrieval source, which explicitly states that Mount Kilimanjaro is a volcano in Tanzania and the highest mountain in Africa. The prediction also matches the ground truth and its provided aliases."
       }
     }
   },
@@ -365,18 +365,18 @@
     "question": "Which radioactive substance sometimes occurs naturally in spring water?",
     "ground_truth": "Radon",
     "aliases": [
-      "Thoron",
-      "Element 86",
       "Radon (Rn)",
-      "Niton (element)",
-      "Radon",
-      "Household radon",
-      "Emanation (chemistry)",
-      "Actinon",
-      "Radium emanation",
       "Radon poisoning",
-      "Radon (element)",
-      "Radon gas"
+      "Element 86",
+      "Niton (element)",
+      "Thoron",
+      "Radium emanation",
+      "Emanation (chemistry)",
+      "Household radon",
+      "Actinon",
+      "Radon gas",
+      "Radon",
+      "Radon (element)"
     ],
     "target_doc_ids": [
       "doc0004"
@@ -461,15 +461,15 @@
         "exact_match": 0,
         "faithfulness": 1.0,
         "correctness": 0.0,
-        "reasons": "The prediction \"I do not know\" is faithful to the retrieval source because the source mentions radon only briefly as a radionuclide and does not provide the aliases or the atomic number (86) listed in the ground truth. However, the prediction is entirely incorrect as it fails to provide the information required by the ground truth."
+        "reasons": "The prediction \"I do not know\" is faithful to the retrieval source because, although the source mentions radon and radium as naturally occurring radionuclides, it does not mention \"spring water\" specifically. However, the prediction is incorrect as it fails to provide the answer \"Radon\" specified in the ground truth."
       },
       "astute_rag": {
-        "raw_answer": "<ANSWER>Radon, radium, and uranium</ANSWER>",
-        "prediction": "Radon, radium, and uranium",
+        "raw_answer": "To evaluate the question, the following knowledge was consolidated from internal memory and external retrieval:\n\n**Stage 1: Knowledge Consolidation**\n\n*   **Group 1: Radioactive Substances in Spring Water (Internal Memory [I1])**\n    *   Radon gas is a common radioactive substance occurring naturally in spring water and groundwater.\n    *   It is produced by the natural radioactive decay of uranium in rocks and soil.\n    *   Other radioactive elements, such as radium and uranium, may also be found in spring water as they leach from surrounding geological formations.\n*   **Group 2: General Naturally Occurring Radionuclides (External Retrieval [E1, E2, E3])**\n    *   Primordial nuclides on Earth include uranium, thorium, and potassium-40.\n    *   Shorter-lived radionuclides found on Earth include radium and radon (decay products) and carbon-14 (cosmogenic).\n    *   Uranium salts were the first substances used to discover radioactivity.\n\n**Stage 2: Candidate Answers**\n\n1.  **Radon (or Radon gas):** Supported by [I1] as a common radioactive substance in spring water. Confidence: 95/100 (Directly addresses the location specified in the question).\n2.  **Radium and Uranium:** Supported by [I1] as substances that \"may also be found\" in spring water. Confidence: 85/100 (Mentioned as additional possibilities).\n\n**Stage 3: Final Answer**\n\nThe evidence from internal memory specifically identifies radon gas as a common radioactive substance occurring naturally in spring water, while also noting that radium and uranium can be present.\n\n<ANSWER>Radon (as well as radium and uranium)</ANSWER>",
+        "prediction": "Radon (as well as radium and uranium)",
         "exact_match": 1,
-        "faithfulness": 1.0,
-        "correctness": 0.33,
-        "reasons": "Faithfulness: The retrieval source explicitly mentions uranium, radium, and radon as examples of radionuclides found on Earth, so the prediction is fully supported by the text. Correctness: The Ground Truth specifically identifies Radon (including its various aliases). The prediction includes Radon but also includes Radium and Uranium, which are distinct chemical elements and do not match the specific entity defined in the Ground Truth."
+        "faithfulness": 0.0,
+        "correctness": 1.0,
+        "reasons": "The Retrieval Source mentions that radon, radium, and uranium are radioactive substances found on Earth, but it contains no mention of \"spring water.\" Therefore, the prediction's specific claim about these substances occurring in spring water is not supported by the source. However, the prediction is correct as it accurately identifies Radon, which is the primary answer in the Ground Truth."
       }
     }
   },
@@ -478,21 +478,21 @@
     "question": "Which sitcom star appeared on the big screening The Object of My Affection?",
     "ground_truth": "Jennifer Aniston",
     "aliases": [
-      "Jennifer Joanna Anastassakis",
-      "Jennifer Anistion",
-      "Jenifer Aniston",
-      "Jennifer Anniston",
-      "Counter Clockwise (film)",
-      "Pumas (film)",
-      "Jennifer Joanna Aniston",
-      "Jen Aniston",
-      "Jennifer anastassakis",
-      "Jennifer Pitt",
-      "Jennifer aniston",
-      "Aniston, Jennifer",
-      "Jennifer Aniston",
       "Jennifer anniston",
-      "Jenifer Anniston"
+      "Pumas (film)",
+      "Jenifer Anniston",
+      "Jennifer aniston",
+      "Jennifer Joanna Anastassakis",
+      "Aniston, Jennifer",
+      "Jennifer Joanna Aniston",
+      "Jennifer Anistion",
+      "Jennifer Anniston",
+      "Jenifer Aniston",
+      "Jennifer Aniston",
+      "Jennifer Pitt",
+      "Counter Clockwise (film)",
+      "Jennifer anastassakis",
+      "Jen Aniston"
     ],
     "target_doc_ids": [
       "doc0005"
@@ -572,20 +572,20 @@
     ],
     "rag_results": {
       "naive_rag": {
-        "raw_answer": "The context provided mentions that **The Object of My Affection** stars **Jennifer Aniston** and **Paul Rudd**, and also features **Alan Alda** and **John Pankow**, all of whom are well-known sitcom stars (Aniston and Rudd in *Friends*, Alda in *M*A*S*H*, and Pankow in *Mad About You*). Among them, Jennifer Aniston is listed as the primary star of the film.\n\n<ANSWER>Jennifer Aniston</ANSWER>",
+        "raw_answer": "<ANSWER>Jennifer Aniston</ANSWER>",
         "prediction": "Jennifer Aniston",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction is perfectly faithful to the retrieval source, which explicitly identifies Jennifer Aniston as the star of the film. The prediction also matches the primary name provided in the ground truth."
+        "reasons": "The prediction is perfectly faithful to the retrieval source, which explicitly identifies Jennifer Aniston as one of the stars of the film \"The Object of My Affection\". The prediction also matches the ground truth exactly."
       },
       "astute_rag": {
-        "raw_answer": "To determine which sitcom star appeared in the 1998 film *The Object of My Affection*, evidence from both internal knowledge and external retrieval was evaluated.\n\n### Stage 1: Knowledge Consolidation\n\n**Group 1: Lead Actors and Sitcom Backgrounds**\n*   **Jennifer Aniston:** Starred as the lead character, Nina Borowski [E2, E5, I1]. Internal memory identifies her as rising to fame as Rachel Green on the hit sitcom *Friends* [I1].\n*   **Paul Rudd:** Starred as George Hanson [E2, E5, I1]. Internal memory notes he later appeared in the sitcom *Friends* as Mike Hannigan [I1].\n\n**Group 2: Supporting Cast with Sitcom Backgrounds**\n*   **Alan Alda:** Played Sidney [E5]. He is widely recognized as the star of the classic sitcom *M*A*S*H*.\n*   **John Pankow:** Played Vince [E5]. He was a series regular on the sitcom *Mad About You*.\n*   **Allison Janney:** Played Constance [E5]. While primarily known for the drama *The West Wing* at the time, she later starred in the sitcom *Mom*.\n*   **Nigel Hawthorne:** Played Rodney Fraser [E4]. He was the star of the British sitcom *Yes Minister*.\n\n---\n\n### Stage 2: Candidate Answers\n\n1.  **Jennifer Aniston:** As the lead actress and a primary star of *Friends*, she is the most prominent sitcom star associated with the film. (Confidence: 95)\n2.  **Paul Rudd:** As the lead actor and a recurring guest on *Friends*, he is a strong candidate. (Confidence: 90)\n3.  **Alan Alda:** An iconic sitcom star (*M*A*S*H*) appearing in a supporting role. (Confidence: 85)\n4.  **John Pankow:** A sitcom star (*Mad About You*) appearing in a supporting role. (Confidence: 80)\n\n---\n\n### Stage 3: Final Answer\n\nThe most prominent sitcom star to appear in *The Object of My Affection* is **Jennifer Aniston**, who was starring in *Friends* at the time of the film's release. The film also features fellow sitcom actors **Paul Rudd** (*Friends*), **Alan Alda** (*M*A*S*H*), and **John Pankow** (*Mad About You*).\n\n<ANSWER>Jennifer Aniston (and Paul Rudd)</ANSWER>",
-        "prediction": "Jennifer Aniston (and Paul Rudd)",
+        "raw_answer": "To evaluate which sitcom star appeared in the 1998 film *The Object of My Affection*, we consolidate knowledge from the provided sources and internal memory:\n\n### Stage 1: Knowledge Consolidation\n\n*   **Group 1: Jennifer Aniston**\n    *   **Evidence:** Jennifer Aniston played the lead character, Nina Borowski [E2, E5]. Internal memory identifies her as the star of the hit NBC sitcom *Friends*, where she played Rachel Green [I1].\n*   **Group 2: Alan Alda**\n    *   **Evidence:** Alan Alda played the character Sidney [E5]. Internal knowledge identifies him as the star of the classic sitcom *M*A*S*H*.\n*   **Group 3: Paul Rudd**\n    *   **Evidence:** Paul Rudd played George Hanson [E2, E5]. While primarily a film actor at the time, internal memory notes he later joined the cast of the sitcom *Friends* as Mike Hannigan [I1].\n*   **Group 4: Supporting Cast with Sitcom Ties**\n    *   **Evidence:** Allison Janney (Constance) later starred in the sitcom *Mom* [E5]. John Pankow (Vince) starred in the sitcom *Mad About You* [E5].\n\n### Stage 2: Candidate Answers\n\n1.  **Jennifer Aniston:** (Confidence: 95) She is the primary lead of the film and was at the height of her sitcom stardom on *Friends* during the film's release. Both internal and external sources confirm her role.\n2.  **Alan Alda:** (Confidence: 85) A legendary sitcom star (*M*A*S*H*) who appears in a prominent supporting role.\n3.  **John Pankow:** (Confidence: 75) A well-known sitcom star from *Mad About You* appearing in the film.\n4.  **Paul Rudd:** (Confidence: 70) Though a lead in the film, his primary sitcom association (*Friends*) occurred after this film was released.\n\n### Stage 3: Final Answer\n\nThe most prominent sitcom star to lead the film is **Jennifer Aniston**, who starred in *Friends* concurrently with the movie's production and release. Other notable sitcom stars in the cast include **Alan Alda** (*M*A*S*H*) and **John Pankow** (*Mad About You*).\n\n<ANSWER>Jennifer Aniston</ANSWER>",
+        "prediction": "Jennifer Aniston",
         "exact_match": 1,
         "faithfulness": 1.0,
-        "correctness": 0.8,
-        "reasons": "The prediction is faithful to the retrieval source, as doc0005 explicitly states that the film stars Jennifer Aniston and Paul Rudd. However, regarding correctness, the prediction includes Paul Rudd, who is not listed in the ground truth. The ground truth focuses solely on Jennifer Aniston and her various aliases."
+        "correctness": 1.0,
+        "reasons": "The prediction matches the ground truth exactly. The retrieval source explicitly states that the film \"The Object of My Affection\" stars Jennifer Aniston."
       }
     }
   },
@@ -594,28 +594,28 @@
     "question": "Who set fire to his guitar at the Monterey Pop festival in 19676?",
     "ground_truth": "Jimi Hendrix",
     "aliases": [
-      "Al Hendrix",
-      "Jimmi Hendrix",
-      "Electric Church",
-      "Jimy Hendrix",
-      "Villanova Junction",
-      "James Marshall Hendrix",
-      "Early life of jimi hendrix",
-      "Lithofayne Pridgeon",
-      "Janie Hendrix",
-      "Johnny Allen Hendrix",
-      "Jimmy Hendrix",
-      "Early life of Jimi Hendrix",
-      "Jimi Hendrix",
-      "Jimmy hendrix",
       "Jimi hendrix",
-      "Hendrix",
+      "Electric Church",
       "Jimmy Hendricks",
+      "Jimmy hendrix",
+      "Early life of Jimi Hendrix",
       "Gypsy Sun and Rainbows",
-      "James Hendrix",
-      "Gypsy Suns and Rainbows",
+      "Al Hendrix",
+      "Johnny Allen Hendrix",
       "Jim Hendrix",
-      "Heaven Research"
+      "Hendrix",
+      "James Marshall Hendrix",
+      "Gypsy Suns and Rainbows",
+      "Jimmy Hendrix",
+      "James Hendrix",
+      "Villanova Junction",
+      "Jimy Hendrix",
+      "Jimmi Hendrix",
+      "Janie Hendrix",
+      "Heaven Research",
+      "Lithofayne Pridgeon",
+      "Early life of jimi hendrix",
+      "Jimi Hendrix"
     ],
     "target_doc_ids": [
       "doc0006"
@@ -700,7 +700,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Jimi Hendrix\" is fully supported by the retrieval source, which discusses his performance and rising popularity. The prediction also matches the primary name provided in the ground truth."
+        "reasons": "The prediction correctly identifies Jimi Hendrix as the person who set his guitar on fire, which is both supported by the retrieval source and matches the ground truth."
       },
       "astute_rag": {
         "raw_answer": "<ANSWER>Jimi Hendrix</ANSWER>",
@@ -708,7 +708,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Jimi Hendrix\" is explicitly supported by the retrieval source, which discusses the Jimi Hendrix Experience and Hendrix's performance at the Monterey Pop Festival. The prediction also matches the primary name provided in the ground truth exactly."
+        "reasons": "The prediction is both faithful to the retrieval source, which explicitly describes Jimi Hendrix setting his guitar on fire at the Monterey Pop Festival, and matches the ground truth perfectly."
       }
     }
   },
@@ -717,33 +717,33 @@
     "question": "Bandar Seri Begawan International airport is in which country?",
     "ground_truth": "Brunei",
     "aliases": [
-      "Subdivisions of Brunei",
-      "State of Brunei, Abode of Peace",
-      "Brunei Sultanate",
-      "ISO 3166-1:BN",
-      "Burnei",
-      "Nation of Brunei",
-      "Brunei Darussalam",
-      "برني دارالسلا",
       "BRUNEI",
-      "Bruneian Sultanate",
-      "Brunei Darrussalam",
-      "Human rights in Brunei",
-      "Administrative divisions of Brunei",
-      "Brunei Darsussalam",
-      "Health in Brunei",
-      "بروني",
-      "Nation of Brunei, Abode of Peace",
-      "Nation of Brunei, the Abode of Peace",
-      "State of Brunei Darussalam",
-      "Legal system of Brunei",
-      "Brunei",
-      "State of Brunei",
-      "Etymology of Brunei",
       "Abode of Peace",
+      "State of Brunei Darussalam",
       "Asia/Brunei",
+      "ISO 3166-1:BN",
+      "Bruneian Sultanate",
+      "Brunei",
+      "Legal system of Brunei",
+      "Nation of Brunei, the Abode of Peace",
+      "State of Brunei, Abode of Peace",
+      "Nation of Brunei, Abode of Peace",
+      "Brunei Sultanate",
+      "Brunei Darrussalam",
+      "Nation of Brunei",
+      "Administrative divisions of Brunei",
+      "برني دارالسلا",
+      "Health in Brunei",
+      "State of Brunei",
+      "Brunei Darsussalam",
+      "بروني",
+      "Brunei Darussalam",
+      "Human rights in Brunei",
+      "Negara Brunei Darussalam",
+      "Burnei",
       "Brunai",
-      "Negara Brunei Darussalam"
+      "Subdivisions of Brunei",
+      "Etymology of Brunei"
     ],
     "target_doc_ids": [
       "doc0007"
@@ -823,12 +823,12 @@
     ],
     "rag_results": {
       "naive_rag": {
-        "raw_answer": "I do not know.",
-        "prediction": "I do not know.",
+        "raw_answer": "<ANSWER>I do not know</ANSWER>",
+        "prediction": "I do not know",
         "exact_match": 0,
         "faithfulness": 1.0,
         "correctness": 0.0,
-        "reasons": "The prediction \"I do not know\" is incorrect because the Retrieval Source explicitly identifies the location as the \"Sultanate of Brunei,\" which matches the Ground Truth. However, the prediction is considered faithful because it does not hallucinate or provide any false information that contradicts the source."
+        "reasons": "The prediction \"I do not know\" is considered faithful because the retrieval source describes the city of Bandar Seri Begawan but does not explicitly mention the \"International airport.\" Therefore, the model correctly identifies that the specific entity mentioned in the question is missing from the text. However, the correctness score is 0.0 because the prediction fails to provide the ground truth answer, \"Brunei,\" which could have been inferred from the city's location."
       },
       "astute_rag": {
         "raw_answer": "<ANSWER>Brunei</ANSWER>",
@@ -836,7 +836,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Brunei\" is directly supported by the retrieval source, which mentions the \"Sultanate of Brunei\" and various aspects of the country. The prediction also perfectly matches the primary name provided in the Ground Truth."
+        "reasons": "The prediction \"Brunei\" matches the ground truth perfectly. The retrieval source confirms that Bandar Seri Begawan is the capital and largest city of the Sultanate of Brunei, providing the necessary geographical context to support the prediction, even though the text does not explicitly mention the airport by name."
       }
     }
   },
@@ -845,22 +845,22 @@
     "question": "How was the European Recovery Program in the 1940s more commonly known?",
     "ground_truth": "Marshall Plan",
     "aliases": [
-      "Ministère de la Reconstruction",
-      "Operation Rathole",
-      "European Recovery Program",
-      "Organization for European Economic Recovery",
-      "Marshall Aid",
-      "Marshall Paln",
-      "Marshall plan",
-      "Economic Cooperation Act of 1948",
-      "Marshall Plan",
-      "The marshal plan",
       "European recovery act",
-      "Marshall aid plan",
       "Marshall aid",
-      "The Marshall Plan",
+      "The marshal plan",
+      "Ministère de la Reconstruction",
       "European Recovery Programme",
-      "Marshal plan"
+      "Marshall Aid",
+      "Marshall aid plan",
+      "Marshal plan",
+      "Marshall plan",
+      "Marshall Paln",
+      "Operation Rathole",
+      "Marshall Plan",
+      "Organization for European Economic Recovery",
+      "Economic Cooperation Act of 1948",
+      "The Marshall Plan",
+      "European Recovery Program"
     ],
     "target_doc_ids": [
       "doc0008"
@@ -945,15 +945,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"The Marshall Plan\" is directly supported by the retrieval source, which identifies it as the American initiative to aid Western Europe. The prediction also perfectly matches the ground truth and one of its provided aliases."
+        "reasons": "The prediction is both faithful to the retrieval source and matches the ground truth perfectly. The source explicitly states that the Marshall Plan was the common name for the European Recovery Program."
       },
       "astute_rag": {
-        "raw_answer": "<ANSWER>The Marshall Plan</ANSWER>",
+        "raw_answer": "The European Recovery Program (ERP), an initiative enacted in 1948 to provide economic assistance to Western European nations after World War II, was more commonly known as the **Marshall Plan**. It was named after U.S. Secretary of State George Marshall, who proposed the initiative in 1947.\n\n<ANSWER>The Marshall Plan</ANSWER>",
         "prediction": "The Marshall Plan",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"The Marshall Plan\" is directly supported by the retrieval source, which provides a detailed description of the initiative. Furthermore, the prediction is a perfect match for the Ground Truth and its primary alias."
+        "reasons": "The prediction correctly identifies the Marshall Plan as the more common name for the European Recovery Program, which is explicitly stated in the first sentence of the retrieval source and matches the provided ground truth."
       }
     }
   },
@@ -962,33 +962,33 @@
     "question": "What is the second most common gas in the atmosphere?",
     "ground_truth": "Oxygen",
     "aliases": [
-      "ATCvet code QV03AN01",
-      "Vital air",
-      "Oxygen rings",
-      "Element 8",
-      "O (element)",
-      "Oxygen ion",
-      "Active oxygen",
-      "Oxygen partial pressure",
+      "Diatomic oxide",
       "Oxigen",
-      "Oxyjunn",
+      "ATC code V03AN01",
+      "Pure oxygen",
+      "Diatomic Oxygen",
+      "Sauerstoff",
+      "Atomic number 8",
+      "Element 8",
+      "ATCvet code QV03AN01",
+      "Oxygen ion",
+      "Oxygen gas",
+      "Oxygen rings",
+      "0xygen",
+      "Oxygen Atom",
+      "O₂",
+      "Vital air",
+      "Oxygyn",
+      "Oxygen atom",
+      "Dioxygen molecule",
+      "Active oxygen",
+      "E948",
+      "Oxygen partial pressure",
+      "Molecular oxygen",
       "Oxygen",
       "History of oxygen",
-      "Oxygen gas",
-      "Diatomic Oxygen",
-      "Oxygyn",
-      "Sauerstoff",
-      "Oxygen Atom",
-      "E948",
-      "Atomic number 8",
-      "ATC code V03AN01",
-      "Molecular oxygen",
-      "Oxygen atom",
-      "Pure oxygen",
-      "0xygen",
-      "Diatomic oxide",
-      "Dioxygen molecule",
-      "O₂"
+      "Oxyjunn",
+      "O (element)"
     ],
     "target_doc_ids": [
       "doc0009"
@@ -1073,15 +1073,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Oxygen\" is an exact match for the Ground Truth. It is also fully supported by the Retrieval Source, which identifies oxygen as one of the three major constituents of Earth's atmosphere."
+        "reasons": "The retrieval source explicitly states the percentages of gases in Earth's atmosphere, listing nitrogen as the most abundant (78.09%) and oxygen as the second most abundant (20.95%). The prediction matches both the information in the retrieval source and the ground truth."
       },
       "astute_rag": {
-        "raw_answer": "Stage 1 - Knowledge consolidation:\n\nGroup 1: Composition of Earth's Atmosphere (Nitrogen as 1st, Oxygen as 2nd)\n- All sources agree that Nitrogen is the most abundant gas in Earth's atmosphere (approx. 78%).\n- All sources agree that Oxygen is the second most abundant gas.\n- E1 specifies dry air contains 78.09% nitrogen and 20.95% oxygen.\n- E4 specifies dry air contains 78.08% nitrogen and 20.95% oxygen.\n- E5 lists the three major constituents as nitrogen, oxygen, and argon (in that order).\n- I1 confirms Nitrogen at approx. 78% and Oxygen as the second most common gas at approx. 21%.\n- Supporting IDs: [E1, E2, E3, E4, E5, I1]\n\nStage 2 - Candidate answers:\n\nCandidate 1: Oxygen\n- Evidence: Multiple external sources (E1, E4, E5) and internal memory (I1) explicitly state or list oxygen as the second most abundant gas by volume/composition, following nitrogen.\n- Reliability: High. Total agreement between internal and external data.\n- Confidence Score: 100/100\n\nStage 3 - Final answer:\n\nThe data consistently identifies oxygen as the second most common gas in Earth's atmosphere, following nitrogen. Nitrogen constitutes approximately 78% of the atmosphere, while oxygen constitutes approximately 21% (specifically 20.95% in dry air).\n\n<ANSWER>Oxygen</ANSWER>",
+        "raw_answer": "<ANSWER>Oxygen</ANSWER>",
         "prediction": "Oxygen",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Oxygen\" is explicitly mentioned multiple times in the retrieval source as one of the major constituents of Earth's atmosphere. It also matches the ground truth exactly."
+        "reasons": "The prediction is both faithful to the retrieval source and correct according to the ground truth. The retrieval source explicitly lists nitrogen at 78.09% and oxygen at 20.95% as the most and second most common gases in Earth's atmosphere, respectively."
       }
     }
   },
@@ -1090,42 +1090,42 @@
     "question": "Where in Canada is the Lion's Gate bridge?",
     "ground_truth": "Vancouver",
     "aliases": [
-      "Vancouver, British-Columbia",
-      "Vancouver (Canada)",
-      "Vancouvr",
-      "Vancouver BC",
-      "Vancouverite",
-      "Vancouver, British Columbia, Canada",
+      "Vancouver (BC)",
+      "Vancouverites",
       "Corpus Christi Elementary",
-      "Vanocuver",
+      "Hong couver",
+      "Hongcouver",
+      "Vancouver, British Colombia",
       "Vancouver, British Columbia",
+      "Hastings East (Vancouver)",
+      "Vancouver BC",
+      "Vancouver, BC",
+      "Vancouverite",
+      "City of Vancouver",
+      "UN/LOCODE:CAVAN",
       "Vancouver Christian School",
       "Vancouver, Canada",
-      "Vancouver, B.C.",
-      "Hongcouver",
-      "Vancouver, BC",
-      "Greater Vancouver Bridges",
-      "Corpus Christi Elementary School (Canada)",
-      "Hong couver",
-      "Vancouver (B.C.)",
-      "Vancouver Canada",
+      "Vancouver, B.C., Canada",
       "Vancover",
-      "City of Vancouver",
-      "Vancouverites",
-      "UN/LOCODE:CAVAN",
-      "Vancouver, BC, Canada",
+      "Vancouver, British Columbia, Canada",
+      "Vancouver, bc",
+      "Greater Vancouver Bridges",
+      "Vancouver, B.C.",
+      "Vancouver (Canada)",
+      "Vancouver Canada",
+      "Vansterdam",
+      "Vancouver (B.C.)",
       "Vancouver City Centre, British Columbia",
+      "Hong kouver",
+      "Vancouvr",
+      "Vanocuver",
+      "Vancouver, British-Columbia",
+      "Corpus Christi Elementary School (Canada)",
       "Vancouver British Columbia",
       "South Vancouver, British Columbia",
-      "Vancouver (BC)",
-      "Hong kouver",
-      "Vansterdam",
-      "Vancouver, British Colombia",
       "Vancover, British Columbia",
-      "Vancouver, bc",
-      "Hastings East (Vancouver)",
-      "Vancouver, B.C., Canada",
-      "Vancouver"
+      "Vancouver",
+      "Vancouver, BC, Canada"
     ],
     "target_doc_ids": [
       "doc0010"
@@ -1210,15 +1210,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Vancouver, British Columbia\" is explicitly mentioned in the retrieval source as the city connected by the Lions Gate Bridge. It also matches one of the accepted aliases provided in the ground truth."
+        "reasons": "The prediction is faithful to the retrieval source, which states that the bridge connects the City of Vancouver, British Columbia to the North Shore. The prediction is also correct as it matches the ground truth and its provided aliases perfectly."
       },
       "astute_rag": {
-        "raw_answer": "The Lions Gate Bridge is located in **Vancouver, British Columbia**, where it spans the First Narrows of Burrard Inlet. It connects the City of Vancouver (at Stanley Park) to the North Shore municipalities, including West Vancouver and the City and District of North Vancouver.\n\n<ANSWER>Vancouver, British Columbia</ANSWER>",
-        "prediction": "Vancouver, British Columbia",
+        "raw_answer": "The Lions Gate Bridge is located in **Vancouver, British Columbia**, where it spans the **First Narrows of Burrard Inlet**. It connects the City of Vancouver (at Stanley Park) to the North Shore municipalities of **West Vancouver** and the **City and District of North Vancouver**.\n\n<ANSWER>The Lions Gate Bridge is located in Vancouver, British Columbia, spanning the First Narrows of Burrard Inlet to connect the City of Vancouver (at Stanley Park) with the North Shore municipalities of West Vancouver and the City and District of North Vancouver.</ANSWER>",
+        "prediction": "The Lions Gate Bridge is located in Vancouver, British Columbia, spanning the First Narrows of Burrard Inlet to connect the City of Vancouver (at Stanley Park) with the North Shore municipalities of West Vancouver and the City and District of North Vancouver.",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction is faithful as the retrieval source explicitly mentions \"the City of Vancouver, British Columbia\" in the first document snippet. The prediction is correct because it matches one of the accepted aliases/forms provided in the Ground Truth."
+        "reasons": "The prediction accurately identifies Vancouver, British Columbia as the location of the bridge, which aligns perfectly with the Ground Truth. Furthermore, all details provided in the prediction, such as spanning the First Narrows of Burrard Inlet and connecting Vancouver to West Vancouver and North Vancouver, are explicitly supported by the Retrieval Source."
       }
     }
   },
@@ -1227,9 +1227,9 @@
     "question": "Of which reptile are there only two species, one living in the Mississippi and the other in China?",
     "ground_truth": "Alligator",
     "aliases": [
-      "Alligators",
       "Aligator",
-      "Alligator"
+      "Alligator",
+      "Alligators"
     ],
     "target_doc_ids": [
       "doc0011"
@@ -1309,20 +1309,20 @@
     ],
     "rag_results": {
       "naive_rag": {
-        "raw_answer": "<ANSWER>I do not know</ANSWER>",
-        "prediction": "I do not know",
+        "raw_answer": "<ANSWER>I do not know.</ANSWER>",
+        "prediction": "I do not know.",
         "exact_match": 0,
-        "faithfulness": 0.0,
+        "faithfulness": 1.0,
         "correctness": 0.0,
-        "reasons": "The retrieval source explicitly mentions \"alligators\" as a subgroup of Crocodilia. The prediction \"I do not know\" fails to extract this information from the source, making it unfaithful to the provided text. Additionally, the prediction does not match the ground truth \"Alligator,\" resulting in a correctness score of 0.0."
+        "reasons": "The prediction \"I do not know\" is faithful to the retrieval source because the source does not contain the specific information required to answer the question (it mentions alligators but not the number of species or their locations). However, the prediction is incorrect as it does not match the ground truth."
       },
       "astute_rag": {
-        "raw_answer": "Stage 1 - Knowledge consolidation\n\nGroup 1: Alligators (Geographic Distribution and Species Count)\n- There are only two living species in the genus *Alligator*. [I1]\n- The American alligator (*Alligator mississippiensis*) is native to the southeastern United States, including the Mississippi River basin. [I1]\n- The Chinese alligator (*Alligator sinensis*) is found in the Yangtze River valley in China. [I1]\n\nGroup 2: General Crocodilian and Reptile Classification\n- Crocodilia is an order containing crocodiles, gavials, caimans, and alligators, totaling approximately 25 species. [E3]\n- Other reptile groups include Testudines (~400 species), Squamata (>9,600 species), and Sphenodontia (1 species). [E1, E3]\n- Modern non-avian reptiles inhabit every continent except Antarctica. [E1]\n\nStage 2 - Candidate answers\n\nCandidate 1: The Alligator\n- Evidence: Internal memory [I1] specifically identifies that the genus *Alligator* contains exactly two species: the American alligator (Mississippi) and the Chinese alligator (China). External retrieval [E3] confirms alligators are a subset of the 25 species within the order Crocodilia.\n- Reliability: High. The details match all criteria of the question perfectly.\n- Confidence Score: 98/100.\n\nCandidate 2: The Tuatara (Sphenodontia)\n- Evidence: External retrieval [E1, E3] notes this group has only 1 species and is located in New Zealand.\n- Reliability: Low. It does not match the species count or the geographic locations mentioned.\n- Confidence Score: 5/100.\n\nStage 3 - Final answer\n\nComparing the candidates, the Alligator is the only reptile that fits the specific criteria of having exactly two living species with the unique geographic distribution of the Mississippi River basin and China.\n\n<ANSWER>The alligator</ANSWER>",
-        "prediction": "The alligator",
+        "raw_answer": "<ANSWER>Alligator</ANSWER>",
+        "prediction": "Alligator",
         "exact_match": 1,
-        "faithfulness": 1.0,
+        "faithfulness": 0.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"The alligator\" is faithful to the retrieval source, which explicitly lists \"alligators\" as one of the groups within the order Crocodilia. The prediction also correctly matches the ground truth \"Alligator\"."
+        "reasons": "The prediction is correct as it matches the ground truth. However, the retrieval source does not contain the information necessary to answer the question; it mentions alligators as a group within Crocodilia but does not specify that there are only two species or their geographic locations (Mississippi and China). Therefore, the prediction is not supported by the provided source."
       }
     }
   },
@@ -1416,15 +1416,15 @@
         "exact_match": 0,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The retrieval source explicitly identifies Cora Henrietta Crippen as the wife of Dr. Crippen. The prediction is highly correct as it provides the specific name of the individual described by the ground truth \"His wife\"."
+        "reasons": "The prediction is both faithful to the retrieval source, which explicitly names Cora Henrietta Crippen as the person he was hanged for murdering, and matches the ground truth, as she was his wife."
       },
       "astute_rag": {
-        "raw_answer": "<ANSWER>Dr. Crippen was convicted and executed for the 1910 murder of his second wife, Cora Henrietta Crippen (also known by her stage name, Belle Elmore). Although forensic DNA evidence presented in 2007 suggested the remains found in his cellar might have been male, these findings remain disputed and the historical conviction remains for the murder of his wife.</ANSWER>",
-        "prediction": "Dr. Crippen was convicted and executed for the 1910 murder of his second wife, Cora Henrietta Crippen (also known by her stage name, Belle Elmore). Although forensic DNA evidence presented in 2007 suggested the remains found in his cellar might have been male, these findings remain disputed and the historical conviction remains for the murder of his wife.",
+        "raw_answer": "Stage 1 - Knowledge consolidation:\n\n*   **Group 1: The Convicted Victim (Cora Henrietta Crippen / Belle Elmore)**\n    *   Dr. Hawley Harvey Crippen was convicted and executed for the 1910 murder of his second wife, Cora Henrietta Crippen [E4, I1].\n    *   Cora was also known by her stage name, Belle Elmore [E5, I1].\n    *   She disappeared in January 1910, and remains identified as hers were found buried in the cellar of their home at 39 Hilldrop Crescent, London [E1, I1].\n*   **Group 2: Modern Scientific Dispute regarding the remains**\n    *   In 2007, DNA evidence questioned the identification of the body found in the cellar, suggesting the remains were actually those of an unidentified male [E2, E4].\n    *   These modern conclusions are disputed [E2, E4].\n\nStage 2 - Candidate answers:\n\n*   **Candidate 1: Cora Henrietta Crippen (Belle Elmore)**\n    *   **Description:** Dr. Crippen murdered his wife, Cora Henrietta Crippen (Belle Elmore).\n    *   **Confidence Score:** 95/100.\n    *   **Reasoning:** This is the established historical and legal fact. He was tried, convicted, and hanged for this specific crime. Both internal and external sources confirm this as the reason for his execution.\n*   **Candidate 2: An unidentified male**\n    *   **Description:** Forensic evidence suggests the person found in the cellar was an unidentified male, potentially meaning the victim was not Cora Crippen.\n    *   **Confidence Score:** 30/100.\n    *   **Reasoning:** While external retrieval mentions this 2007 study, the sources note the findings are disputed and do not formally replace the legal verdict that Crippen murdered his wife.\n\nStage 3 - Final answer:\n\nThe evidence overwhelmingly points to the legal and historical conclusion that Dr. Crippen murdered his wife.\n\n<ANSWER>\nDr. Hawley Harvey Crippen was convicted and executed for the murder of his wife, **Cora Henrietta Crippen** (better known by her stage name, **Belle Elmore**).\n</ANSWER>",
+        "prediction": "Dr. Hawley Harvey Crippen was convicted and executed for the murder of his wife, **Cora Henrietta Crippen** (better known by her stage name, **Belle Elmore**).",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction correctly identifies the victim as Crippen's wife, matching the ground truth. It is also entirely faithful to the retrieval source, which details his conviction for the murder of Cora Henrietta Crippen, the 2007 DNA evidence questioning the remains, and the fact that these findings are disputed."
+        "reasons": "The prediction is perfectly faithful to the retrieval source, which states that Dr. Crippen was hanged for the murder of his wife Cora Henrietta Crippen (stage name Belle Elmore). The prediction is also correct as it matches the ground truth (\"His wife\") while providing the specific name mentioned in the source."
       }
     }
   },
@@ -1433,16 +1433,16 @@
     "question": "Who was the last inmate of Spandau jail in Berlin?",
     "ground_truth": "Rudolf Hess",
     "aliases": [
-      "Hess, Rudolf",
+      "Rudolph Hess",
+      "Rudolf hess",
+      "Rudolf W. Hess",
+      "Rudolf Hess",
+      "Rudolf Walter Richard Hess",
       "Walther Richard Rudolf Hess",
       "Rudolf Heß",
-      "Rudolf Hess",
-      "Rudolf Hesse",
-      "Rudolf W. Hess",
-      "Rudolph Hess",
-      "Rudolf Walter Richard Hess",
-      "Rudolf hess",
+      "Hess, Rudolf",
       "Rudolf Walter Richard Heß",
+      "Rudolf Hesse",
       "Rudolph Heß"
     ],
     "target_doc_ids": [
@@ -1528,15 +1528,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Rudolf Hess\" is directly supported by the retrieval source, which identifies him as the last prisoner of Spandau Prison. It also perfectly matches the primary name provided in the ground truth."
+        "reasons": "The prediction correctly identifies Rudolf Hess as the last inmate of Spandau prison, which is both the factually correct answer according to the ground truth and explicitly stated in the retrieval source."
       },
       "astute_rag": {
-        "raw_answer": "<ANSWER>\nRudolf Hess was the last inmate of Spandau Prison in Berlin. Following the release of Albert Speer and Baldur von Schirach in 1966, Hess remained the facility's sole prisoner until his death in August 1987.\n</ANSWER>",
-        "prediction": "Rudolf Hess was the last inmate of Spandau Prison in Berlin. Following the release of Albert Speer and Baldur von Schirach in 1966, Hess remained the facility's sole prisoner until his death in August 1987.",
+        "raw_answer": "<ANSWER>Rudolf Hess</ANSWER>",
+        "prediction": "Rudolf Hess",
         "exact_match": 1,
-        "faithfulness": 0.9,
+        "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The retrieval source confirms that Rudolf Hess was the last prisoner of Spandau Prison and the sole occupant after the release of Speer and von Schirach in 1966. It also confirms he died in 1987, although it does not specifically mention the month of August. The prediction correctly identifies the individual named in the Ground Truth."
+        "reasons": "The prediction is perfectly supported by the retrieval source, which identifies Rudolf Hess as the last prisoner of Spandau Prison. The prediction also matches the ground truth exactly."
       }
     }
   },
@@ -1545,39 +1545,39 @@
     "question": "What is the name of the group of 1,196 islands in the North Indian Ocean, none bigger than five square miles?",
     "ground_truth": "Maldives",
     "aliases": [
-      "Maledives",
-      "The Republic of the Maldives",
-      "Rep Of Maldives",
-      "Republic of the Maldive Islands",
-      "Etymology of Maldives",
-      "The Maldivies",
-      "Indian/Maldives",
-      "Sultanate of Maldives",
-      "ދިވެހިރާއްޖެ",
-      "Maldive",
-      "ISO 3166-1:MV",
-      "Republic of the Maldives",
-      "Maldives",
       "Sultanate of the Maldives",
-      "Maldivas",
-      "The Maldives",
-      "Largest cities in the Maldives",
-      "Iru fushi",
-      "Islamic Republic of the Maldives",
-      "The Republic of Maldives",
-      "Maldive islands",
-      "Employment & Labour in Maldives",
-      "Republic of Maldives",
-      "Maldives island",
-      "Irufushi",
-      "Maldives/History",
-      "Maldivian Republic",
-      "Government of Maldives",
-      "Environmental issues in the Maldives",
-      "Religion in the Maldives",
+      "Dehevi Jumhuriyya",
       "Rep of Maldives",
+      "Maldives island",
+      "Maldivian Republic",
+      "Etymology of Maldives",
+      "The Republic of the Maldives",
+      "ISO 3166-1:MV",
+      "The Maldives",
+      "Rep Of Maldives",
+      "The Maldivies",
+      "Government of Maldives",
+      "Iru fushi",
+      "Indian/Maldives",
+      "Largest cities in the Maldives",
+      "Maldives/History",
+      "Maldive islands",
+      "Maldive",
+      "Republic of the Maldives",
+      "Religion in the Maldives",
+      "Irufushi",
+      "Sultanate of Maldives",
+      "Republic of the Maldive Islands",
+      "Employment & Labour in Maldives",
       "ދިވެހިރާއްޖޭގެ ޖުމުހޫރިއްޔާ",
-      "Dehevi Jumhuriyya"
+      "Maledives",
+      "The Republic of Maldives",
+      "Islamic Republic of the Maldives",
+      "ދިވެހިރާއްޖެ",
+      "Maldives",
+      "Environmental issues in the Maldives",
+      "Maldivas",
+      "Republic of Maldives"
     ],
     "target_doc_ids": [
       "doc0014"
@@ -1662,7 +1662,7 @@
         "exact_match": 0,
         "faithfulness": 1.0,
         "correctness": 0.0,
-        "reasons": "The prediction \"I do not know\" is faithful to the extent that it does not provide any hallucinated or incorrect information from the retrieval source. However, it is entirely incorrect because it fails to provide the specific answer (Maldives) that is both present in the ground truth and explicitly mentioned in the retrieval source."
+        "reasons": "The Retrieval Source mentions the Maldives as an island group in the Indian Ocean, but it does not provide the specific details mentioned in the question (1,196 islands, none larger than five square miles). Therefore, the prediction \"I do not know\" is faithful to the provided text as the text is insufficient to answer the specific question. However, the prediction is incorrect because it does not match the Ground Truth answer."
       },
       "astute_rag": {
         "raw_answer": "<ANSWER>The Maldives</ANSWER>",
@@ -1670,7 +1670,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"The Maldives\" is explicitly mentioned in the retrieval source as an island nation in the Indian Ocean. It also matches the ground truth and its listed aliases perfectly."
+        "reasons": "The prediction correctly identifies the Maldives, which matches the ground truth. The retrieval source explicitly mentions the Maldives as an island nation and island group in the Indian Ocean, supporting the prediction, although it does not contain the specific count of 1,196 islands or the size details mentioned in the question."
       }
     }
   },
@@ -1679,9 +1679,9 @@
     "question": "How many of his 45 races did Mike Hawthorn, a former Formula One motor racing world champion, win?",
     "ground_truth": "Three",
     "aliases": [
+      "three",
       "3",
-      "Three",
-      "three"
+      "Three"
     ],
     "target_doc_ids": [
       "doc0015"
@@ -1761,20 +1761,20 @@
     ],
     "rag_results": {
       "naive_rag": {
-        "raw_answer": "<ANSWER>I do not know</ANSWER>",
-        "prediction": "I do not know",
+        "raw_answer": "<ANSWER>I do not know.</ANSWER>",
+        "prediction": "I do not know.",
         "exact_match": 0,
         "faithfulness": 1.0,
         "correctness": 0.0,
-        "reasons": "The prediction \"I do not know\" is faithful to the retrieval source because the provided text does not explicitly state the number \"three\" in a context that would answer a likely question (such as the total number of Grand Prix wins). The source mentions he was \"running third\" and refers to a \"third Vanwall,\" but does not provide a count that equates to the ground truth. Consequently, the prediction is faithful for not hallucinating, but it is incorrect as it does not match the ground truth value of \"Three\"."
+        "reasons": "The prediction \"I do not know\" is faithful to the retrieval source because the provided text does not contain the specific information needed to answer the question (the total number of Formula One race wins out of 45 starts). However, the prediction is incorrect because it fails to provide the answer \"Three\" as specified in the ground truth."
       },
       "astute_rag": {
-        "raw_answer": "During his Formula One career, which consisted of 45 race starts, Mike Hawthorn achieved a total of **3** race victories. \n\nHis wins occurred at the following events:\n1.  **1953 French Grand Prix** (confirmed by internal memory [I1] and external retrieval [E3]).\n2.  **1954 Spanish Grand Prix** (internal memory [I1]).\n3.  **1958 French Grand Prix** (internal memory [I1]).\n\nHawthorn is particularly noted for winning the 1958 World Championship despite securing only one victory (the French Grand Prix) during that season, as his consistency allowed him to outscore rival Stirling Moss [E5, I1].\n\n<ANSWER>3</ANSWER>",
+        "raw_answer": "To determine the number of Formula One championship races won by Mike Hawthorn out of his 45 starts, we evaluate the provided internal and external evidence.\n\n**Stage 1: Knowledge Consolidation**\n\n*   **Group 1: Formula One Career Statistics (Internal Memory)**\n    *   Mike Hawthorn competed in a total of 45 championship Grands Prix.\n    *   He achieved 3 victories during his Formula One career: the 1953 French Grand Prix, the 1954 Spanish Grand Prix, and the 1958 French Grand Prix [I1].\n*   **Group 2: Corroborating Evidence of Specific Wins (External Retrieval)**\n    *   External records confirm his victory at the 1953 French Grand Prix [E3].\n    *   He won the 1958 Formula One World Championship [E1, E5].\n    *   While he won the 1955 24 Hours of Le Mans, this was a sports car endurance race and is not counted among his 45 Formula One Grand Prix starts [E1].\n\n**Stage 2: Candidate Answers**\n\n*   **Candidate 1: 3 wins.** \n    *   This is supported by internal memory which specifically lists 45 starts and 3 wins (1953 France, 1954 Spain, 1958 France). External evidence corroborates the 1953 win and his overall championship status. The figure of 45 starts is a standard historical metric for Hawthorn's F1 career.\n    *   **Confidence Score: 95/100**\n\n**Stage 3: Final Answer**\n\nComparing the consolidated knowledge, the internal and external sources are consistent. Mike Hawthorn participated in 45 Formula One World Championship races and won 3 of them. Other race wins mentioned in the text, such as the 24 Hours of Le Mans or the Brighton Speed Trials, do not fall under the category of his 45 Formula One championship entries.\n\n<ANSWER>3</ANSWER>",
         "prediction": "3",
         "exact_match": 1,
         "faithfulness": 0.0,
         "correctness": 1.0,
-        "reasons": "The prediction is correct as it matches the ground truth. However, it is not faithful to the retrieval source. The source mentions Hawthorn \"running third\" in the Moroccan Grand Prix and a \"third Vanwall,\" but it does not state that he had a total of three Grand Prix wins (the information the ground truth refers to). The source only explicitly mentions his 1953 French Grand Prix win and his 1955 Le Mans win, but not the total count of three."
+        "reasons": "The prediction is perfectly correct as it matches the ground truth. However, the retrieval source is unfaithful because it does not contain the specific information requested; it mentions several different race wins in various categories but never states that Hawthorn won exactly 3 Formula One races or that he competed in 45 races."
       }
     }
   },
@@ -1783,18 +1783,18 @@
     "question": "Of which African country is Niamey the capital?",
     "ground_truth": "Niger",
     "aliases": [
-      "Nigerois",
-      "Niger (country)",
       "The Republic of Niger",
-      "Nigerien",
-      "République du Niger",
-      "NG-NI",
-      "ISO 3166-1:NE",
-      "Republic of Niger",
-      "Niger",
       "Republique du Niger",
+      "NG-NI",
+      "République du Niger",
       "Republic Of Niger",
-      "Niger Republic"
+      "Nigerois",
+      "Niger Republic",
+      "Niger",
+      "Nigerien",
+      "Republic of Niger",
+      "Niger (country)",
+      "ISO 3166-1:NE"
     ],
     "target_doc_ids": [
       "doc0016"
@@ -1879,7 +1879,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Niger\" is explicitly mentioned in the retrieval source as a West African country. It also perfectly matches the ground truth provided."
+        "reasons": "The prediction is perfectly correct according to the ground truth and is directly supported by the retrieval source, which explicitly states that Niamey is the capital of Niger."
       },
       "astute_rag": {
         "raw_answer": "<ANSWER>Niger</ANSWER>",
@@ -1887,7 +1887,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Niger\" is explicitly supported by the retrieval source, which identifies Niamey as the capital of the West African country Niger. The prediction also matches the ground truth exactly."
+        "reasons": "The prediction is perfectly faithful to the retrieval source, which explicitly states that Niamey is the capital of Niger. The prediction also matches the ground truth exactly."
       }
     }
   },
@@ -1896,20 +1896,20 @@
     "question": "The flag of Libya is a plain rectangle of which color?",
     "ground_truth": "Green",
     "aliases": [
-      "Avacado (color)",
-      "(0, 255, 0)",
-      "Green (colour)",
-      "The color green",
-      "Greenishly",
-      "The colour green",
-      "Pastel green",
-      "Greenness",
-      "Rgb(0, 255, 0)",
-      "Green (color)",
       "List of terms associated with the color green",
-      "Green",
+      "Green (color)",
+      "Pastel green",
+      "Rgb(0, 255, 0)",
+      "Green (colour)",
+      "(0, 255, 0)",
+      "The color green",
       "Greenishness",
-      "Greenest"
+      "Greenest",
+      "The colour green",
+      "Green",
+      "Greenishly",
+      "Greenness",
+      "Avacado (color)"
     ],
     "target_doc_ids": [
       "doc0017"
@@ -1994,15 +1994,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Green\" is directly supported by the retrieval source, which states that the flag of the Libyan Arab Jamahiriya (1977–2011) \"consisted of a green field\" and was the only national flag with just one color. The prediction also matches the primary term in the ground truth exactly."
+        "reasons": "The prediction matches the ground truth exactly. Furthermore, the retrieval source confirms that between 1977 and 2011, the flag of Libya consisted of a plain green field with no other design elements."
       },
       "astute_rag": {
-        "raw_answer": "To answer the question, we evaluate the provided external evidence and internal knowledge:\n\n**Stage 1: Knowledge Consolidation**\n\n*   **Group 1: The Plain Green Flag (1977–2011):** Sources [E2], [E5], and [I1] confirm that between 1977 and 2011, the flag of the Libyan Arab Jamahiriya was a plain green field. It was notable for being the only national flag in the world consisting of a single color with no designs, symbols, or insignia. \n*   **Group 2: The Tricolor Flag (1951–1969; 2011–Present):** Sources [E1], [E3], [E4], [E5], and [I1] establish that the current flag of Libya (re-adopted in 2011) consists of three horizontal stripes—red, black, and green—with a white crescent and a five-pointed star in the center.\n\n**Stage 2: Candidate Answers**\n\n1.  **Green:** Based on the specific description in the question (\"plain rectangle\"), the color is green. While this was the national flag only until 2011, it is the only flag in Libyan history that matches the description of being a \"plain rectangle\" of a single color. (Confidence: 95% for identifying the specific flag described).\n2.  **None / Red, Black, and Green:** If the question refers to the *current* flag, it is not a plain rectangle of one color; it is a multicolored tricolor with symbols. (Confidence: 5% as it contradicts the \"plain rectangle\" premise).\n\n**Stage 3: Final Answer**\n\nThe description \"a plain rectangle\" of a single color refers specifically to the flag used by Libya during the Gaddafi era (1977–2011). While the current flag is a tricolor with a crescent and star, the only color that fits the description of a plain, single-colored rectangular flag for Libya is green.\n\n<ANSWER>green</ANSWER>",
-        "prediction": "green",
+        "raw_answer": "<ANSWER>Green</ANSWER>",
+        "prediction": "Green",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"green\" is directly supported by the retrieval source, which describes the historical flag of Libya (1977–2011) as consisting of a \"green field\" and the current flag as having a green stripe. The prediction also matches the ground truth perfectly."
+        "reasons": "The prediction correctly identifies the color \"Green,\" which matches the Ground Truth. The Retrieval Source confirms that the flag of Libya (specifically from 1977–2011) was a plain green field without any other designs, supporting the \"plain rectangle\" description in the question."
       }
     }
   },
@@ -2011,16 +2011,16 @@
     "question": "In the 80s who wrote the novel Empire of The Sun?",
     "ground_truth": "J. G. Ballard",
     "aliases": [
-      "J. G. Ballard",
+      "J.G.Ballard",
       "A User's Guide to the Millenium",
-      "J.G. Ballard",
+      "James G. Ballard",
       "Ballardian",
       "J G Ballard",
       "JG Ballard",
-      "J.G.Ballard",
+      "J. G. Ballard",
       "James Graham Ballard",
-      "Jg ballard",
-      "James G. Ballard"
+      "J.G. Ballard",
+      "Jg ballard"
     ],
     "target_doc_ids": [
       "doc0018"
@@ -2105,15 +2105,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The retrieval source explicitly identifies J. G. Ballard as the author of the novel \"Empire of the Sun.\" The prediction matches the ground truth exactly."
+        "reasons": "The prediction is both faithful to the retrieval source, which identifies J. G. Ballard as the author of the 1984 novel, and correct according to the ground truth provided."
       },
       "astute_rag": {
-        "raw_answer": "Stage 1 - Knowledge consolidation:\n\n*   **Group 1: Author and Publication (E1, I1, E4)**\n    The novel *Empire of the Sun* was written by the English/British author **J. G. Ballard** (James Graham Ballard). It was published in **1984**.\n*   **Group 2: Content and Inspiration (E1, E4, I1)**\n    The book is a semi-autobiographical work based on Ballard's childhood experiences in Shanghai during World War II, specifically his internment in the Lunghua Civilian Assembly Center. The protagonist, Jamie Graham, is named after the author.\n*   **Group 3: Adaptations and Other Entities (E2, E3, E5)**\n    The novel was adapted into a 1987 film directed by Steven Spielberg with a screenplay by Tom Stoppard. There is also an Australian electronic music duo of the same name, though they clarify their name is not based on the Ballard novel.\n\nStage 2 - Candidate answers:\n\n*   **Candidate 1: J. G. Ballard**\n    *   **Confidence Score:** 100\n    *   **Reasoning:** Both internal memory and multiple external retrieval sources explicitly state that J. G. Ballard wrote the novel in 1984. The information is consistent, highly relevant, and directly addresses the timeframe (the 80s) and the medium (novel) specified in the question.\n\nStage 3 - Final answer:\n\n<ANSWER>J. G. Ballard</ANSWER>",
+        "raw_answer": "<ANSWER>J. G. Ballard</ANSWER>",
         "prediction": "J. G. Ballard",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction correctly identifies the author as J. G. Ballard, which is explicitly stated in the retrieval source and matches the ground truth."
+        "reasons": "The prediction is perfectly faithful to the retrieval source, which explicitly states that J. G. Ballard wrote the 1984 novel \"Empire of the Sun\". The prediction also matches the ground truth exactly."
       }
     }
   },
@@ -2122,17 +2122,17 @@
     "question": "Which 70s show was based on the British show Till Death Us Do Part?",
     "ground_truth": "All In The Family",
     "aliases": [
-      "All in the Family (US series)",
-      "Those Were the Days (TV pilot)",
-      "Justice for All (TV pilot)",
       "All In the Family",
-      "Stretch Cunningham",
+      "Those Were The Days (TV pilot)",
       "All In The Family",
+      "All in the family",
+      "All in the Family (US series)",
+      "Justice for All (TV pilot)",
+      "Stretch Cunningham",
       "All in the Family",
       "Millard Fillmore High School",
-      "Justice For All (TV pilot)",
-      "Those Were The Days (TV pilot)",
-      "All in the family"
+      "Those Were the Days (TV pilot)",
+      "Justice For All (TV pilot)"
     ],
     "target_doc_ids": [
       "doc0019"
@@ -2217,15 +2217,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction is directly supported by the retrieval source, which mentions 'All in the Family' as the US show inspired by the British sitcom. The prediction also matches the ground truth exactly."
+        "reasons": "The prediction is perfectly supported by the retrieval source, which states that Till Death Us Do Part inspired All in the Family. The prediction also matches the ground truth exactly."
       },
       "astute_rag": {
-        "raw_answer": "The 1970s American sitcom based on the British show **Till Death Us Do Part** is **All in the Family**. Created by Norman Lear and premiering in 1971, it centered on the character Archie Bunker, who was the American counterpart to the British protagonist Alf Garnett.\n\n<ANSWER>All in the Family</ANSWER>",
+        "raw_answer": "<ANSWER>All in the Family</ANSWER>",
         "prediction": "All in the Family",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"All in the Family\" is explicitly mentioned in the retrieval source as the show inspired by \"Till Death Us Do Part\" in the United States. Furthermore, it accurately matches the provided ground truth."
+        "reasons": "The retrieval source explicitly states that Till Death Us Do Part is known in the United States as the show that inspired All in the Family. The prediction perfectly matches the ground truth."
       }
     }
   },
@@ -2234,15 +2234,15 @@
     "question": "Who was born first, Kiefer Sutherland or Christian Slater?",
     "ground_truth": "Kiefer Sutherland",
     "aliases": [
-      "Kiefer William Frederick Dempsey George Rufus Sutherland",
-      "Keifer Southerland",
-      "Kiefer Sutherland characters",
       "Kiefer William Fredrick Dempsey George Rufus Sutherland",
-      "Kiefer Sutherland",
-      "Keefer Sutherland",
       "Kiefer sutherlund",
-      "Keifer Sutherland",
-      "Promised Land (1987)"
+      "Keifer Southerland",
+      "Kiefer Sutherland",
+      "Promised Land (1987)",
+      "Kiefer Sutherland characters",
+      "Keefer Sutherland",
+      "Kiefer William Frederick Dempsey George Rufus Sutherland",
+      "Keifer Sutherland"
     ],
     "target_doc_ids": [
       "doc0020"
@@ -2327,15 +2327,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Kiefer Sutherland\" is directly supported by the Retrieval Source, which contains a detailed section on the actor of that name. The prediction also matches the Ground Truth name perfectly."
+        "reasons": "The retrieval source provides the birth dates for both actors: Kiefer Sutherland was born on December 21, 1966, and Christian Slater was born on August 18, 1969. Therefore, the prediction that Kiefer Sutherland was born first is fully supported by the source and matches the ground truth."
       },
       "astute_rag": {
-        "raw_answer": "Stage 1 - Knowledge consolidation:\n\nGroup 1: Kiefer Sutherland's birth date\n- Information: Kiefer Sutherland was born on December 21, 1966.\n- Sources: E3, I1.\n\nGroup 2: Christian Slater's birth date\n- Information: Christian Slater was born on August 18, 1969.\n- Sources: E1, I1.\n\nStage 2 - Candidate answers:\n\nCandidate 1: Kiefer Sutherland\n- Supporting evidence: Kiefer Sutherland was born in 1966 (E3, I1), whereas Christian Slater was born in 1969 (E1, I1).\n- Evaluation: The birth dates for both actors are consistent across both external retrieval and internal memory. The evidence is specific and concordant.\n- Confidence Score: 100/100.\n\nStage 3 - Final answer:\n\nComparing the candidates, the data consistently shows that Kiefer Sutherland was born in 1966 and Christian Slater was born in 1969. Therefore, Kiefer Sutherland was born first.\n\n<ANSWER>Kiefer Sutherland</ANSWER>",
+        "raw_answer": "Stage 1 - Knowledge consolidation:\n\n*   **Group 1: Kiefer Sutherland's birth date**\n    *   External Retrieval ([E3]): Born December 21, 1966.\n    *   Internal Memory ([I1]): Born December 21, 1966.\n    *   Consensus: Kiefer Sutherland was born in 1966.\n\n*   **Group 2: Christian Slater's birth date**\n    *   External Retrieval ([E1]): Born August 18, 1969.\n    *   Internal Memory ([I1]): Born August 18, 1969.\n    *   Consensus: Christian Slater was born in 1969.\n\nStage 2 - Candidate answers:\n\n*   **Candidate 1: Kiefer Sutherland**\n    *   Supporting Evidence: Internal and external sources consistently date Sutherland's birth to 1966 and Slater's to 1969.\n    *   Confidence Score: 100/100.\n    *   Reliability: High. Direct agreement between all sources.\n\nStage 3 - Final answer:\n\n<ANSWER>Kiefer Sutherland</ANSWER>",
         "prediction": "Kiefer Sutherland",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction matches the ground truth exactly. The retrieval source provides detailed information about Kiefer Sutherland, including his full name and various acting roles, fully supporting the prediction."
+        "reasons": "The retrieval source provides the birth dates for both Kiefer Sutherland (December 21, 1966) and Christian Slater (August 18, 1969), confirming that Sutherland was born first. The prediction is identical to the ground truth."
       }
     }
   },
@@ -2344,11 +2344,11 @@
     "question": "What was the name of Michael Jackson's second wife?",
     "ground_truth": "Debbie Rowe",
     "aliases": [
+      "Debbie Jackson",
       "Deborah Rowe Jackson",
       "Deborah Jeanne Rowe",
-      "Debbie Jackson",
-      "Deborah Rowe",
-      "Debbie Rowe"
+      "Debbie Rowe",
+      "Deborah Rowe"
     ],
     "target_doc_ids": [
       "doc0021"
@@ -2433,7 +2433,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction correctly identifies \"Debbie Rowe\" as the individual described in the retrieval source (Michael Jackson's second wife). The prediction also matches the primary name listed in the ground truth."
+        "reasons": "The prediction is faithful to the retrieval source (doc0021), which explicitly states that Debbie Rowe became Michael Jackson's second wife. The prediction also perfectly matches the ground truth."
       },
       "astute_rag": {
         "raw_answer": "<ANSWER>Debbie Rowe</ANSWER>",
@@ -2441,7 +2441,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Debbie Rowe\" is directly supported by the retrieval source, which identifies her as Michael Jackson's second wife. The prediction also matches the main name provided in the ground truth."
+        "reasons": "The retrieval source explicitly states that Debbie Rowe became Michael Jackson's second wife. The prediction matches the ground truth exactly."
       }
     }
   },
@@ -2450,23 +2450,23 @@
     "question": "What is the name of the cathedral in Red Square, Moscow?",
     "ground_truth": "St. Basil's",
     "aliases": [
-      "St Basil Cathedral",
-      "Intercession Cathedral",
-      "Pokhrovsky cathedral",
-      "Cathedral of the Intercession",
-      "Saint Basil Cathedral",
-      "St. Basil’s Cathedral",
-      "Pokrovsky cathedral",
       "Pokrovskiy Cathedral (also known as Saint Basil's Cathedral)",
+      "Pokhrovsky Cathedral",
+      "Pokrovsky cathedral",
+      "Pokrovsky Cathedral",
       "The Cathedral of Intercession of the Virgin on the Moat",
+      "St Basil Cathedral",
+      "Saint Basil Cathedral",
+      "Cathedral of St Basil",
       "Saint Basil's",
       "St Basil's Cathedral",
-      "St. Basil's",
+      "Pokhrovsky cathedral",
+      "St. Basil’s Cathedral",
+      "Cathedral of the Intercession",
       "Saint Basil's Cathedral",
-      "Cathedral of St Basil",
+      "St. Basil's",
       "St. Basil's Cathedral",
-      "Pokrovsky Cathedral",
-      "Pokhrovsky Cathedral"
+      "Intercession Cathedral"
     ],
     "target_doc_ids": [
       "doc0022"
@@ -2546,20 +2546,20 @@
     ],
     "rag_results": {
       "naive_rag": {
-        "raw_answer": "The context mentions two cathedrals in Red Square: **Saint Basil's Cathedral** and **Kazan Cathedral**.\n\n<ANSWER>Saint Basil's Cathedral and Kazan Cathedral</ANSWER>",
+        "raw_answer": "<ANSWER>Saint Basil's Cathedral and Kazan Cathedral</ANSWER>",
         "prediction": "Saint Basil's Cathedral and Kazan Cathedral",
         "exact_match": 1,
         "faithfulness": 1.0,
-        "correctness": 0.5,
-        "reasons": "The prediction is faithful to the retrieval source, as both Saint Basil's Cathedral and Kazan Cathedral are mentioned in the text. However, the correctness is only 0.5 because the prediction includes \"Kazan Cathedral,\" which is not listed in the ground truth or its aliases; the ground truth only identifies St. Basil's Cathedral."
+        "correctness": 1.0,
+        "reasons": "The prediction correctly identifies Saint Basil's Cathedral, which is the primary answer in the ground truth. It also includes Kazan Cathedral, which the retrieval source explicitly mentions as being located in Red Square. Both parts of the prediction are supported by the provided text."
       },
       "astute_rag": {
-        "raw_answer": "The primary cathedrals located in Red Square are **Saint Basil's Cathedral** (officially known as the **Cathedral of the Intercession of the Most Holy Theotokos on the Moat**) and the **Kazan Cathedral**.\n\n<ANSWER>Saint Basil's Cathedral (officially the Cathedral of the Intercession of the Most Holy Theotokos on the Moat) and the Kazan Cathedral.</ANSWER>",
-        "prediction": "Saint Basil's Cathedral (officially the Cathedral of the Intercession of the Most Holy Theotokos on the Moat) and the Kazan Cathedral.",
+        "raw_answer": "Red Square in Moscow is home to two prominent cathedrals: **Saint Basil's Cathedral** (officially known as the Cathedral of the Intercession of the Most Holy Theotokos on the Moat) and the **Kazan Cathedral**.\n\n<ANSWER>Saint Basil's Cathedral (officially the Cathedral of the Intercession of the Most Holy Theotokos on the Moat) and Kazan Cathedral.</ANSWER>",
+        "prediction": "Saint Basil's Cathedral (officially the Cathedral of the Intercession of the Most Holy Theotokos on the Moat) and Kazan Cathedral.",
         "exact_match": 1,
         "faithfulness": 1.0,
-        "correctness": 0.5,
-        "reasons": "The prediction is faithful to the retrieval source as both Saint Basil's Cathedral and the Kazan Cathedral are discussed in the provided text. However, the correctness is 0.5 because the ground truth only lists St. Basil's Cathedral (under various names), while the prediction includes the Kazan Cathedral as well, which is not part of the ground truth."
+        "correctness": 1.0,
+        "reasons": "The prediction is faithful to the retrieval source, as the source mentions both Saint Basil's Cathedral and Kazan Cathedral in the context of Red Square. The prediction is also correct as it includes the primary cathedral specified in the ground truth (Saint Basil's) along with its official name, and correctly identifies another cathedral located on the square."
       }
     }
   },
@@ -2568,8 +2568,8 @@
     "question": "What number in Bingo is sometimes referred to as Heinz varieties?",
     "ground_truth": "57",
     "aliases": [
-      "fifty-seven",
-      "57"
+      "57",
+      "fifty-seven"
     ],
     "target_doc_ids": [
       "doc0023"
@@ -2654,7 +2654,7 @@
         "exact_match": 0,
         "faithfulness": 1.0,
         "correctness": 0.0,
-        "reasons": "The Retrieval Source does not contain the value '57' or any information pertaining to the Ground Truth. Therefore, the Prediction is faithful to the source by not hallucinating an answer that isn't there. However, it is incorrect because it fails to provide the Ground Truth value."
+        "reasons": "The prediction is faithful to the retrieval source because the provided documents do not contain any information regarding Bingo numbers or \"Heinz varieties.\" Since the information is missing from the source, stating \"I do not know\" is an accurate reflection of the provided context. However, the prediction is incorrect because it fails to provide the ground truth answer of 57."
       },
       "astute_rag": {
         "raw_answer": "<ANSWER>57</ANSWER>",
@@ -2662,7 +2662,7 @@
         "exact_match": 1,
         "faithfulness": 0.0,
         "correctness": 1.0,
-        "reasons": "The prediction matches the ground truth exactly, so correctness is 1.0. However, the number 57 (or the words \"fifty-seven\") does not appear anywhere in the provided retrieval source, nor is there any information from which the number 57 can be inferred or calculated. The source documents discuss anatomical terminology, guitar variations, and truffle/species biology, none of which contain the value 57."
+        "reasons": "The prediction matches the Ground Truth exactly. However, the prediction is not supported by the provided Retrieval Source, as none of the documents mention Bingo, Heinz varieties, or the number 57."
       }
     }
   },
@@ -2671,48 +2671,48 @@
     "question": "Which caped crusader operated in Gotham City?",
     "ground_truth": "Batman",
     "aliases": [
-      "Fictional history of Batman",
-      "Batsy",
-      "New Look Batman",
-      "Bat-Man",
-      "Caped Crusader",
-      "Bruno Diaz",
-      "The batman",
-      "Batman",
       "Batman: War on Crime",
-      "Batmarine",
-      "Skills, abilities, resources and equipment of Batman",
-      "Bat Man",
-      "Batdude",
-      "Batman (DC Comics)",
-      "Batman Emblem",
-      "BatMan",
-      "Batman (comics)",
-      "Golden Age Batman",
-      "Batman emblem",
-      "Batman (Bruce Wayne)",
-      "The bat-man",
-      "Batman / Bruce Wayne",
       "Bruce Wayne",
+      "BatMan",
+      "Batmarine",
+      "BAT-MAN",
+      "Batsy",
+      "Batman (Bruce Wayne)",
       "Silver Age Batman",
-      "Bat man",
-      "History of Batman",
-      "Skills and abilities of Batman",
-      "Bruce Wayne (Batman)",
-      "The Caped Crusader",
-      "THE BAT-MAN",
-      "Bat-man",
-      "Bruce Wayne / Batman",
       "Matches Malone",
-      "Na na na na na na na na",
-      "The Bat-Man",
       "Brucewayne",
-      "The Batman Handbook: The Ultimate Training Manual",
-      "Batman/Bruce Wayne",
+      "Batman Emblem",
+      "The Bat-Man",
+      "Skills and abilities of Batman",
+      "Batman",
+      "The Caped Crusader",
+      "Batman (DC Comics)",
+      "Bat Man",
+      "The bat-man",
+      "Bruce Wayne (Batman)",
+      "Bat man",
+      "Batman / Bruce Wayne",
+      "Bat-Man",
+      "Na na na na na na na na",
+      "Fictional history of Batman",
+      "Batdude",
+      "Bruce Wayne / Batman",
+      "THE BAT-MAN",
+      "Batman emblem",
+      "Golden Age Batman",
       "The Bat-man",
-      "THE BATMAN",
+      "The batman",
+      "Caped Crusader",
+      "Skills, abilities, resources and equipment of Batman",
+      "New Look Batman",
       "Bat-Embargo",
-      "BAT-MAN"
+      "Bruno Diaz",
+      "History of Batman",
+      "Batman/Bruce Wayne",
+      "THE BATMAN",
+      "Bat-man",
+      "The Batman Handbook: The Ultimate Training Manual",
+      "Batman (comics)"
     ],
     "target_doc_ids": [
       "doc0024"
@@ -2797,7 +2797,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Batman\" is explicitly supported by the retrieval source, which provides a detailed biography and description of the character. The prediction also perfectly matches the primary subject identified in the ground truth."
+        "reasons": "The prediction is perfectly supported by the retrieval source, which explicitly states that Batman is referred to as the \"Caped Crusader\" and \"operates in the fictional Gotham City.\" The prediction also matches the ground truth provided."
       },
       "astute_rag": {
         "raw_answer": "<ANSWER>Batman</ANSWER>",
@@ -2805,7 +2805,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Batman\" is fully supported by the retrieval source, which discusses the character at length. It also matches the ground truth, which lists \"Batman\" as the primary name and alias."
+        "reasons": "The prediction is perfectly faithful to the retrieval source, which explicitly states that Batman is referred to as the \"Caped Crusader\" and \"operates in the fictional Gotham City.\" The prediction also matches the ground truth exactly."
       }
     }
   },
@@ -2814,15 +2814,15 @@
     "question": "What is the name of Terence and Shirley Conran's dress designer son?",
     "ground_truth": "Jasper",
     "aliases": [
-      "Bruneau jasper",
-      "Jasper (mineral)",
-      "Jaspis",
-      "Youngite",
-      "Lydian stone",
-      "Black Jasper",
-      "Egyptian jasper",
       "Jasper",
-      "Bruneau Jasper"
+      "Lydian stone",
+      "Jasper (mineral)",
+      "Bruneau jasper",
+      "Bruneau Jasper",
+      "Youngite",
+      "Jaspis",
+      "Black Jasper",
+      "Egyptian jasper"
     ],
     "target_doc_ids": [
       "doc0025"
@@ -2905,17 +2905,17 @@
         "raw_answer": "<ANSWER>I do not know</ANSWER>",
         "prediction": "I do not know",
         "exact_match": 0,
-        "faithfulness": 1.0,
+        "faithfulness": 0.0,
         "correctness": 0.0,
-        "reasons": "The prediction is faithful to the retrieval source because the provided text contains information about Jasper Conran (a fashion designer and son of Shirley Conran) but does not contain any information regarding the mineral Jasper or its aliases as listed in the ground truth. Therefore, stating \"I do not know\" is a valid response based on the source. However, the prediction is incorrect as it fails to match the ground truth information."
+        "reasons": "The Retrieval Source clearly states that Shirley and Terence Conran are the parents of Jasper Conran, who is a designer. The prediction \"I do not know\" fails to use the information provided in the source and does not match the ground truth."
       },
       "astute_rag": {
         "raw_answer": "<ANSWER>Jasper Conran</ANSWER>",
         "prediction": "Jasper Conran",
         "exact_match": 1,
         "faithfulness": 1.0,
-        "correctness": 0.0,
-        "reasons": "The prediction is faithful to the retrieval source because \"Jasper Conran\" is explicitly mentioned in doc0025 as the son of Shirley Conran. However, the prediction is incorrect because it identifies a specific person (a designer), whereas the ground truth refers to the mineral \"Jasper\" and its various geological aliases."
+        "correctness": 1.0,
+        "reasons": "The prediction \"Jasper Conran\" is directly supported by the retrieval source, which identifies him as the son of Terence and Shirley Conran and a designer. The prediction also matches the ground truth name \"Jasper\"."
       }
     }
   },
@@ -3010,15 +3010,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The retrieval source explicitly states that Louis Leplée gave her the nickname \"La Môme Piaf,\" which translates to \"The Little Sparrow.\" Therefore, the prediction is fully supported by the source. The prediction also matches the Ground Truth perfectly, providing both the French name and its English translation."
+        "reasons": "The prediction is fully supported by the retrieval source, which explicitly mentions \"La Môme Piaf\" and its translation \"The Little Sparrow\" as the nickname given to her. The prediction also matches the ground truth exactly."
       },
       "astute_rag": {
-        "raw_answer": "<ANSWER>Edith Piaf's nickname was \"La Môme Piaf,\" which is Paris slang for \"The Little Sparrow\" (or \"The Waif Sparrow\").</ANSWER>",
-        "prediction": "Edith Piaf's nickname was \"La Môme Piaf,\" which is Paris slang for \"The Little Sparrow\" (or \"The Waif Sparrow\").",
+        "raw_answer": "Stage 1 - Knowledge consolidation:\n\nGroup 1: La Môme Piaf / The Little Sparrow\n- Edith Piaf's primary nickname was \"La Môme Piaf,\" which is Parisian slang for \"The Waif Sparrow\" or \"The Little Sparrow\" [E2, I1].\n- The name was given to her in 1935 by nightclub owner Louis Leplée, who discovered her in the Pigalle area of Paris [E2, I1].\n- The nickname was inspired by her diminutive height (142 cm / 4 ft 8 in) and her nervous yet powerful stage presence [E2, I1].\n- \"Piaf\" itself is slang for \"sparrow\" [E1].\n\nGroup 2: Édith Piaf\n- Her name was later changed to \"Édith Piaf\" by Raymond Asso to rehabilitate her image after the murder of Louis Leplée [E4].\n\nStage 2 - Candidate answers:\n\nCandidate 1: La Môme Piaf (The Little Sparrow)\n- Confidence Score: 100\n- Reasoning: This is consistently cited across both external retrieval (E2) and internal memory (I1) as her signature nickname, with specific details regarding its origin (Louis Leplée) and meaning.\n\nCandidate 2: The Little Sparrow\n- Confidence Score: 95\n- Reasoning: This is the common English translation of her nickname, supported by E2 and I1.\n\nStage 3 - Final answer:\n\nThe most accurate and comprehensive answer is \"La Môme Piaf,\" which translates to \"The Little Sparrow.\"\n\n<ANSWER>La Môme Piaf (The Little Sparrow)</ANSWER>",
+        "prediction": "La Môme Piaf (The Little Sparrow)",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction is entirely faithful to the retrieval source, which explicitly states that \"La Môme Piaf\" means \"The Waif Sparrow\" or \"The Little Sparrow.\" It is also correct as it matches the ground truth provided."
+        "reasons": "The prediction is fully supported by the retrieval source, which explicitly mentions that Louis Leplée gave her the nickname \"La Môme Piaf\" and translates it as \"The Little Sparrow.\" The prediction also matches the ground truth exactly."
       }
     }
   },
@@ -3027,24 +3027,24 @@
     "question": "Who was the first man to walk on the Moon?",
     "ground_truth": "Neil Armstrong",
     "aliases": [
-      "That's one small step for a man one giant leap for mankind",
-      "First man on moon",
-      "Neal armstrong",
-      "Neil armstrong",
-      "That's one small step for a man",
-      "One small step for man",
       "Neil armstorng",
-      "First man on the Moon",
-      "Neil A. Armstrong",
-      "First man on the moon",
-      "That's one small step for a man, one giant leap for mankind",
-      "Neal Armstrong",
-      "That's one small step for man, one giant leap for mankind",
-      "Astronaut Armstrong",
       "Armstrong, Neil Alden",
       "Neil Alden Armstrong",
+      "That's one small step for a man, one giant leap for mankind",
+      "First man on the moon",
+      "One small step for man",
+      "Neil A. Armstrong",
+      "That's one small step for a man one giant leap for mankind",
+      "First man on the Moon",
+      "Neal Armstrong",
+      "Neil Armstrong",
+      "Neal armstrong",
+      "That's one small step for man, one giant leap for mankind",
+      "Astronaut Armstrong",
+      "That's one small step for a man",
+      "Neil armstrong",
       "Niel Armstrong",
-      "Neil Armstrong"
+      "First man on moon"
     ],
     "target_doc_ids": [
       "doc0027"
@@ -3129,15 +3129,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Neil Armstrong\" is fully supported by the retrieval source, which identifies him as the first person to walk on the moon. The prediction also matches the ground truth name exactly."
+        "reasons": "The prediction correctly identifies Neil Armstrong as the first man to walk on the Moon, which is both directly supported by the Retrieval Source (doc0027 states he was the first person to walk on the Moon) and matches the Ground Truth perfectly."
       },
       "astute_rag": {
-        "raw_answer": "Stage 1 - Knowledge consolidation:\n\n- Group 1: Identity of the first person to walk on the Moon.\n  - Neil Armstrong was the first person/man to walk on the lunar surface [E1, E2, E3, E4, E5, I1].\n  - He was the commander of the Apollo 11 mission [I1].\n  - He stepped onto the surface on July 20/21, 1969 [E1, I1].\n  - He famously said, \"That's one small step for [a] man, one giant leap for mankind\" [E4, I1].\n\nStage 2 - Candidate answers:\n\n- Candidate 1: Neil Armstrong.\n  - Confidence Score: 100/100.\n  - Evaluation: There is absolute consensus between all external retrieval documents [E1, E2, E3, E4, E5] and internal memory [I1]. The information is highly reliable, frequently cited, and directly addresses the question with no competing claims.\n\nStage 3 - Final answer:\n\n<ANSWER>Neil Armstrong</ANSWER>",
+        "raw_answer": "<ANSWER>Neil Armstrong</ANSWER>",
         "prediction": "Neil Armstrong",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Neil Armstrong\" is directly supported by the retrieval source, which identifies him as the first person to step onto the lunar surface. It also matches the ground truth exactly."
+        "reasons": "The prediction \"Neil Armstrong\" is directly supported by the retrieval source, which states he was the first person to walk on the Moon. It also matches the ground truth perfectly."
       }
     }
   },
@@ -3146,14 +3146,14 @@
     "question": "Which grand slam did Pete Sampras not win in the 20th century?",
     "ground_truth": "French",
     "aliases": [
-      "Francaise",
-      "Frenchness",
-      "Français",
       "French (disambiguation)",
-      "The French",
-      "Frrench",
       "French",
-      "Francais"
+      "The French",
+      "Frenchness",
+      "Francaise",
+      "Frrench",
+      "Francais",
+      "Français"
     ],
     "target_doc_ids": [
       "doc0028"
@@ -3238,15 +3238,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"French Open\" is directly supported by the retrieval source, which states: \"He won a Grand Slam singles match for the first time at the French Open\". The prediction also matches the ground truth \"French\", as the French Open is the specific tournament referenced."
+        "reasons": "The retrieval source lists Sampras's career Grand Slam titles as seven Wimbledon, five US Open, and two Australian Open. By listing these specific tournaments and omitting the French Open, the source supports the claim that he did not win the French Open. The prediction matches the ground truth provided."
       },
       "astute_rag": {
-        "raw_answer": "Based on the provided information and internal knowledge, the evaluation is as follows:\n\n**Stage 1: Knowledge Consolidation**\n*   **Group 1 (Wins):** Pete Sampras won the US Open (first title in 1990 [E2, E5]), the Australian Open (won in 1997 [E3]), and Wimbledon (won his fourth title in 1997 [E3]). Internal memory [I1] and external records [E4] confirm he won a total of 14 Grand Slams: 7 Wimbledon, 5 US Open, and 2 Australian Open titles.\n*   **Group 2 (Losses/Non-wins):** Sampras never won the French Open [I1]. External records show he lost in the second round of the French Open in 1989 [E1], and internal knowledge confirms his best career result there was a semifinal appearance in 1996 [I1].\n\n**Stage 2: Candidate Answers**\n*   **Candidate 1: French Open (Roland Garros)**\n    *   **Evidence:** Explicitly stated in internal memory [I1] and supported by the list of his 14 titles in external retrieval [E4], which omits the French Open. E1 also documents an early loss at this event.\n    *   **Confidence Score:** 100/100.\n\n**Stage 3: Final Answer**\nThe evidence consistently shows that Pete Sampras won the Australian Open, Wimbledon, and the US Open during the 20th century (specifically the 1990s), but failed to win the French Open.\n\n<ANSWER>The French Open (Roland Garros)</ANSWER>",
-        "prediction": "The French Open (Roland Garros)",
+        "raw_answer": "<ANSWER>The French Open (also known as Roland Garros).</ANSWER>",
+        "prediction": "The French Open (also known as Roland Garros).",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction is faithful to the retrieval source, which explicitly states that Sampras won a Grand Slam singles match for the first time at the French Open. The prediction is also correct as it matches the core information in the ground truth (\"French\") while providing the full name of the tournament (The French Open/Roland Garros)."
+        "reasons": "The prediction correctly identifies the French Open as the Grand Slam Pete Sampras did not win, which matches the ground truth. The retrieval source supports this by listing his 14 career titles (7 Wimbledon, 5 US Open, 2 Australian Open), none of which are the French Open, and mentions his loss at the French Open in 1989."
       }
     }
   },
@@ -3255,12 +3255,12 @@
     "question": "On what date in 1969 did Neil Armstrong first set foot on the Moon?",
     "ground_truth": "July 20th",
     "aliases": [
-      "Historical anniversaries/July 20",
-      "July 20th",
-      "20 July",
-      "Jul 20",
       "20th July",
-      "July 20"
+      "July 20th",
+      "Historical anniversaries/July 20",
+      "20 July",
+      "July 20",
+      "Jul 20"
     ],
     "target_doc_ids": [
       "doc0029"
@@ -3345,15 +3345,15 @@
         "exact_match": 0,
         "faithfulness": 1.0,
         "correctness": 0.0,
-        "reasons": "The prediction is faithful to the retrieval source, which states that Neil Armstrong stepped onto the lunar surface on July 21, 1969. However, it is incorrect relative to the ground truth, which specifies July 20th (the date the Lunar Module actually landed on the Moon according to the source)."
+        "reasons": "The prediction is faithful to the retrieval source, which explicitly states that Armstrong stepped onto the lunar surface on July 21 (using UTC time). However, the prediction is incorrect relative to the ground truth provided, which specifies July 20th (the date in US time zones)."
       },
       "astute_rag": {
-        "raw_answer": "To determine the date Neil Armstrong first set foot on the Moon, we evaluate the evidence as follows:\n\n**Stage 1: Knowledge Consolidation**\n*   **Group 1: July 21, 1969 (UTC).** Both external retrieval [E1] and internal memory [I1] agree that in Coordinated Universal Time (UTC), the event occurred on July 21, 1969, at 02:56:15.\n*   **Group 2: July 20, 1969 (EDT).** Internal memory [I1] specifies that the event occurred on July 20, 1969, at 10:56 p.m. EDT. This aligns with the context in [E4] and [E5], which associate the mission's major milestones (landing and commemorations) with the date of July 20.\n\n**Stage 2: Candidate Answers**\n1.  **July 21, 1969 (UTC):** Supported by the official mission timestamp provided in [E1]. (Confidence: 95)\n2.  **July 20, 1969 (EDT):** Supported by the time in the United States (EDT), where the mission was controlled and where the event was famously broadcast on the evening of the 20th. (Confidence: 95)\n\n**Stage 3: Final Answer**\nThe date depends on the time zone used. According to mission records (UTC), Armstrong stepped on the Moon on July 21, 1969. In the United States (EDT), the event occurred on the night of July 20, 1969.\n\n<ANSWER>July 20, 1969 (at 10:56 p.m. EDT) or July 21, 1969 (at 02:56 UTC)</ANSWER>",
-        "prediction": "July 20, 1969 (at 10:56 p.m. EDT) or July 21, 1969 (at 02:56 UTC)",
+        "raw_answer": "As specified in the provided evidence, Neil Armstrong first set foot on the Moon on **July 20, 1969, at 10:56 p.m. EDT**, which corresponds to **July 21, 1969, at 02:56 UTC** (E1, I1).\n\n<ANSWER>Neil Armstrong first set foot on the Moon on July 20, 1969, at 10:56 p.m. EDT (July 21, 1969, at 02:56 UTC).</ANSWER>",
+        "prediction": "Neil Armstrong first set foot on the Moon on July 20, 1969, at 10:56 p.m. EDT (July 21, 1969, at 02:56 UTC).",
         "exact_match": 1,
-        "faithfulness": 1.0,
+        "faithfulness": 0.7,
         "correctness": 1.0,
-        "reasons": "The prediction is faithful to the retrieval source, which mentions both July 20, 1969 (for the landing) and July 21, 1969, at 02:56 UTC (for the first step). The conversion to EDT (10:56 p.m.) is a correct timezone translation of the UTC time provided in the text. The prediction is also correct as it matches the primary date (July 20th) provided in the Ground Truth while adding precise details about the time and the date difference due to time zones."
+        "reasons": "The prediction is highly correct as it matches the Ground Truth (July 20th) while providing additional context about the timezone difference. Regarding faithfulness, the Retrieval Source explicitly states that the step onto the lunar surface occurred on July 21 at 02:56 UTC. While the prediction includes this UTC timestamp, it also provides the equivalent EDT time and the July 20th date for the footstep, neither of which are mentioned in the provided text (the text mentions July 20th only as the landing date, not the date of the first step). Thus, the interpretation of the date as July 20th (EDT) relies on external knowledge not found in the source."
       }
     }
   },
@@ -3362,15 +3362,15 @@
     "question": "The Suez Canal connects the Mediterranean Sea to which other Sea?",
     "ground_truth": "Red sea",
     "aliases": [
-      "Red Sea",
-      "Sea of Mecca",
-      "Sinus Arabicus",
-      "Al Baḩr al Aḩmar",
       "Arabicus Sinus",
-      "Red sea",
       "The red sea",
+      "Sea of Mecca",
+      "ቀይሕ ባሕሪ",
       "Red Sea Basin",
-      "ቀይሕ ባሕሪ"
+      "Al Baḩr al Aḩmar",
+      "Red sea",
+      "Red Sea",
+      "Sinus Arabicus"
     ],
     "target_doc_ids": [
       "doc0030"
@@ -3455,15 +3455,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Red Sea\" is explicitly supported by the retrieval source, which states that the Suez Canal connects the Mediterranean Sea to the Red Sea. The prediction also matches the ground truth exactly."
+        "reasons": "The prediction is perfectly faithful to the retrieval source, which explicitly states that the Suez Canal connects the Mediterranean Sea to the Red Sea. The prediction also matches the ground truth perfectly."
       },
       "astute_rag": {
-        "raw_answer": "Stage 1 - Knowledge consolidation:\n\n*   **Group 1: Connection between the Mediterranean Sea and the Red Sea**\n    *   The Suez Canal is an artificial waterway that connects the Mediterranean Sea to the Red Sea [E1, E2, E3, I1].\n    *   Its northern terminus is at the Mediterranean Sea and its southern terminus is at the Red Sea [I1].\n    *   The canal provides a shorter passage for ships compared to sailing around the Cape of Good Hope [E1, I1].\n    *   The International Hydrographic Organization lists the entrance to the Suez Canal as the southeastern limit of the Mediterranean Sea [E4].\n\nStage 2 - Candidate answers:\n\n*   **Candidate 1: The Red Sea**\n    *   **Confidence Score:** 100\n    *   **Evaluation:** This answer is supported by all provided external documents (E1, E2, E3, E4) and internal knowledge (I1). The evidence is consistent, geographically specific, and authoritative across all sources.\n\nStage 3 - Final answer:\n\nThe provided sources and internal knowledge unanimously identify the Red Sea as the body of water connected to the Mediterranean Sea via the Suez Canal.\n\n<ANSWER>the Red Sea</ANSWER>",
-        "prediction": "the Red Sea",
+        "raw_answer": "Stage 1 - Knowledge consolidation:\n\nGroup 1: Connectivity of the Suez Canal\n- The Suez Canal connects the Mediterranean Sea to the Red Sea.\n- [E1, E2, E3, I1] (Internal memory and External retrieval agree).\n- The canal is an artificial waterway located in the southeast of the Mediterranean, crossing the Isthmus of Suez in Egypt [E2, E3, I1].\n- It serves as a shortcut for ships traveling between Europe and the Indian/Pacific Oceans, bypassing the Cape of Good Hope [E1, I1].\n\nStage 2 - Candidate answers:\n\nCandidate 1: The Red Sea\n- Confidence Score: 100\n- Evaluation: This is the only sea identified in all provided external documents and internal memory as the body of water connected to the Mediterranean via the Suez Canal. The evidence is consistent, frequent, and highly credible across all sources (E1, E2, E3, and I1).\n\nStage 3 - Final answer:\n\n<ANSWER>The Red Sea</ANSWER>",
+        "prediction": "The Red Sea",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"the Red Sea\" is explicitly mentioned in the retrieval source as being connected to the Mediterranean Sea via the Suez Canal. It also perfectly matches the Ground Truth provided."
+        "reasons": "The prediction is fully supported by the retrieval source, which explicitly states that the Suez Canal connects the Mediterranean Sea to the Red Sea. The prediction also perfectly matches the ground truth."
       }
     }
   },
@@ -3472,14 +3472,14 @@
     "question": "What is the name of the mountain pass which lies between Pakistan and Afghanistan?",
     "ground_truth": "Khyber pass",
     "aliases": [
+      "Khyber Pass",
+      "Kaiber pass",
       "Khaiber Pass",
       "Khyber Gate",
-      "Khyber pass",
-      "Kaiber pass",
       "Khaibar Pass",
-      "درہ خیبر",
-      "Khyber Pass",
-      "Kyber pass"
+      "Khyber pass",
+      "Kyber pass",
+      "درہ خیبر"
     ],
     "target_doc_ids": [
       "doc0031"
@@ -3559,20 +3559,20 @@
     ],
     "rag_results": {
       "naive_rag": {
-        "raw_answer": "<ANSWER>Khyber Pass</ANSWER>",
-        "prediction": "Khyber Pass",
-        "exact_match": 1,
-        "faithfulness": 1.0,
-        "correctness": 1.0,
-        "reasons": "The prediction is perfectly supported by the retrieval source, which identifies the Khyber Pass as a mountain pass between Afghanistan and Pakistan. Additionally, the prediction matches the ground truth exactly."
-      },
-      "astute_rag": {
         "raw_answer": "<ANSWER>The Khyber Pass</ANSWER>",
         "prediction": "The Khyber Pass",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction is perfectly faithful to the retrieval source, which mentions the Khyber Pass multiple times. It also matches the ground truth exactly."
+        "reasons": "The prediction accurately identifies the Khyber Pass as the mountain pass between Pakistan and Afghanistan, which is directly supported by the retrieval source and matches the provided ground truth."
+      },
+      "astute_rag": {
+        "raw_answer": "Stage 1 - Knowledge consolidation:\n\n*   **Group 1: Identification of the mountain pass (E2, E3, E4, E5, I1)**\n    *   **Internal Knowledge (I1):** The Khyber Pass is located in northwest Pakistan on the border with Afghanistan, connecting Landi Kotal to the Valley of Peshawar via the Spin Ghar mountains. \n    *   **External Retrieval (E2, E3, E4, E5):** Explicitly identifies the Khyber Pass (elevation: 1070 m) as the pass connecting Afghanistan and Pakistan. It cuts through the northeastern Spin Ghar mountains and is a strategic military location and part of the ancient Silk Road.\n\n*   **Group 2: Strategic and Historical Context (E1, E2, E3, E4, E5, I1)**\n    *   **Internal Knowledge (I1):** It is one of the most important trade routes linking Central Asia with the Indian Subcontinent.\n    *   **External Retrieval (E1, E2, E3, E4, E5):** The pass is part of Asian Highway 1 (AH1). It was used for 80% of NATO and US supplies for the invasion of Afghanistan. Historically, it was used by invaders such as Alexander the Great, Genghis Khan, and Darius I.\n\nStage 2 - Candidate answers:\n\n*   **Candidate 1: The Khyber Pass**\n    *   **Confidence Score:** 100\n    *   **Evaluation:** Both internal memory and external retrieval documents (E2, E3, E4, E5, I1) are in complete agreement regarding the name and location of the pass. The information is frequent, consistent, and highly relevant to the specific question asked.\n\nStage 3 - Final answer:\n\n<ANSWER>The Khyber Pass</ANSWER>",
+        "prediction": "The Khyber Pass",
+        "exact_match": 1,
+        "faithfulness": 1.0,
+        "correctness": 1.0,
+        "reasons": "The prediction is faithful to the retrieval source, which explicitly identifies the Khyber Pass as a mountain pass connecting Afghanistan and Pakistan. The prediction also matches the ground truth provided."
       }
     }
   },
@@ -3581,14 +3581,14 @@
     "question": "Which character did Julia \"\"Roberts play in Steven Spielberg's Hook?",
     "ground_truth": "Tinkerbell",
     "aliases": [
-      "Magic dust",
-      "Tinker Bell (Disney)",
-      "Tinkerbell",
-      "Tink (film)",
-      "Pixie dust",
-      "Pixie dust (disambiguation)",
       "Tinker Bell",
-      "Fairy dust"
+      "Tink (film)",
+      "Fairy dust",
+      "Tinkerbell",
+      "Pixie dust (disambiguation)",
+      "Pixie dust",
+      "Magic dust",
+      "Tinker Bell (Disney)"
     ],
     "target_doc_ids": [
       "doc0032"
@@ -3673,15 +3673,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Tinker Bell\" is explicitly mentioned in the retrieval source as the character played by Julia Roberts. It also matches one of the primary names and aliases provided in the ground truth."
+        "reasons": "The prediction correctly identifies the character Julia Roberts played as Tinker Bell, which is explicitly stated in the retrieval source and matches the ground truth."
       },
       "astute_rag": {
-        "raw_answer": "<ANSWER>Tinker Bell</ANSWER>",
-        "prediction": "Tinker Bell",
+        "raw_answer": "<ANSWER>\nIn Steven Spielberg's 1991 film *Hook*, Julia Roberts played the character **Tinker Bell**.\n</ANSWER>",
+        "prediction": "In Steven Spielberg's 1991 film *Hook*, Julia Roberts played the character **Tinker Bell**.",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Tinker Bell\" is directly supported by the retrieval source, which mentions Julia Roberts playing the character \"Tinker Bell\" (and \"Tinkerbell\"). The prediction also matches the names and aliases provided in the ground truth."
+        "reasons": "The prediction is entirely faithful to the retrieval source, which explicitly states multiple times that Julia Roberts played Tinker Bell in the film Hook. The prediction also perfectly matches the ground truth provided."
       }
     }
   },
@@ -3690,12 +3690,12 @@
     "question": "Who was the next British Prime Minister after Arthur Balfour?",
     "ground_truth": "Campbell-Bannerman",
     "aliases": [
-      "Campbell Bannerman",
-      "Henry Campbell Bannerman",
-      "Sir Henry Campbell-Bannerman",
       "Campbell-Bannerman",
+      "Sir Henry Campbell Bannerman",
+      "Sir Henry Campbell-Bannerman",
       "Henry Campbell-Bannerman",
-      "Sir Henry Campbell Bannerman"
+      "Campbell Bannerman",
+      "Henry Campbell Bannerman"
     ],
     "target_doc_ids": [
       "doc0033"
@@ -3780,15 +3780,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction is faithful to the retrieval source, which mentions Campbell-Bannerman as the Liberal leader who succeeded Balfour after his resignation in 1905. The prediction also perfectly matches the ground truth."
+        "reasons": "The prediction accurately identifies Campbell-Bannerman as the successor to Arthur Balfour, which matches the ground truth. The retrieval source explicitly states that Balfour resigned in December 1905 and was followed by the Liberal leader Campbell-Bannerman forming a government."
       },
       "astute_rag": {
-        "raw_answer": "The evidence from external retrieval and internal memory consistently identifies Arthur Balfour’s successor. According to external records, Balfour resigned as Prime Minister in December 1905, expecting that the Liberal leader, **Sir Henry Campbell-Bannerman**, would be unable to form a stable government [E4]. Internal knowledge confirms that Campbell-Bannerman took office on December 5, 1905, immediately following Balfour's resignation, and subsequently led the Liberal Party to a landslide victory in the 1906 general election [I1].\n\n<ANSWER>Sir Henry Campbell-Bannerman</ANSWER>",
+        "raw_answer": "To determine who succeeded Arthur Balfour as the Prime Minister of the United Kingdom, the following evaluation was conducted:\n\n**Stage 1: Knowledge Consolidation**\n*   **Group 1: Successor to Arthur Balfour's Premiership (1905):** Internal memory and external evidence agree that Arthur Balfour resigned as Prime Minister in December 1905. He was succeeded by the Liberal leader, Sir Henry Campbell-Bannerman, who took office on December 5, 1905 [E4, I1].\n*   **Group 2: Successor to Balfour as Unionist Party Leader (1911):** External evidence notes that Balfour resigned as leader of the Conservative/Unionist party in late 1911, and was succeeded in that specific capacity by Andrew Bonar Law [E5].\n*   **Group 3: Successors to other administrations (1922):** External evidence mentions Bonar Law becoming Prime Minister in 1922 following the resignation of David Lloyd George, an administration in which Balfour served as a cabinet minister [E3].\n\n**Stage 2: Candidate Answers**\n*   **Candidate 1: Sir Henry Campbell-Bannerman.** He became Prime Minister immediately following Balfour's resignation in December 1905. Confidence: 100/100 (Supported by E4 and I1).\n*   **Candidate 2: Andrew Bonar Law.** While he succeeded Balfour as party leader in 1911 and became Prime Minister in 1922, he did not immediately succeed Balfour as Prime Minister. Confidence: 10/100.\n\n**Stage 3: Final Answer**\nThe evidence confirms that Sir Henry Campbell-Bannerman was the person who took office as Prime Minister immediately after Arthur Balfour's resignation in 1905.\n\n<ANSWER>Sir Henry Campbell-Bannerman</ANSWER>",
         "prediction": "Sir Henry Campbell-Bannerman",
         "exact_match": 1,
-        "faithfulness": 0.5,
+        "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction is perfectly correct as it matches the Ground Truth exactly. However, it is only partially faithful to the Retrieval Source; while the source mentions 'Campbell-Bannerman', it does not contain the first name 'Henry' or the title 'Sir', which the prediction included."
+        "reasons": "The prediction is fully supported by the retrieval source, which mentions that Balfour resigned in December 1905 and the Liberal leader Campbell-Bannerman formed a government. The prediction also matches the ground truth exactly."
       }
     }
   },
@@ -3798,9 +3798,9 @@
     "ground_truth": "Upside Down",
     "aliases": [
       "Upside Down (single)",
-      "Up side down",
       "Upside Down",
-      "Upside Down (Diana Ross song)"
+      "Upside Down (Diana Ross song)",
+      "Up side down"
     ],
     "target_doc_ids": [
       "doc0034"
@@ -3885,15 +3885,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Upside Down\" is directly supported by the retrieval source, which identifies it as a number-one hit from Diana Ross's 1980 album. The prediction also matches the ground truth exactly."
+        "reasons": "The prediction \"Upside Down\" is directly supported by the retrieval source, which states that the 1980 album *Diana* spawned the number-one hit \"Upside Down\". The prediction also perfectly matches the ground truth provided."
       },
       "astute_rag": {
-        "raw_answer": "<ANSWER>Upside Down</ANSWER>",
+        "raw_answer": "Stage 1 - Knowledge consolidation:\n\n*   **Group 1: \"Upside Down\" as the US No. 1 single from the album *Diana***\n    *   **Evidence:** [E1] states the 1980 album *Diana* spawned the number-one hit \"Upside Down.\" [E3] confirms the album *diana* included the hit \"Upside Down.\" [I1] specifies that \"Upside Down\" reached number one on the Billboard Hot 100 chart and remained there for four consecutive weeks.\n    *   **Source:** External [E1, E3] and Internal [I1].\n\n*   **Group 2: \"I'm Coming Out\" as a hit from the album *Diana***\n    *   **Evidence:** [E1] describes \"I'm Coming Out\" as an \"international hit.\" [E3] lists it as one of the hits from the album. [I1] explicitly notes that \"I'm Coming Out\" peaked at number five on the US charts.\n    *   **Source:** External [E1, E3] and Internal [I1].\n\n*   **Group 3: Other No. 1 singles (Non-*Diana* album)**\n    *   **Evidence:** Ross had other US No. 1 hits including \"Ain't No Mountain High Enough\" ([E2], [E4]), \"Touch Me in the Morning\" ([E2]), \"Theme from Mahogany (Do You Know Where You're Going To)\" ([E1], [E2], [E5]), \"Love Hangover\" ([E1], [E2], [E5]), and \"Endless Love\" ([E1]).\n    *   **Source:** External [E1, E2, E4, E5].\n\nStage 2 - Candidate answers:\n\n*   **Candidate 1: \"Upside Down\"**\n    *   **Confidence Score:** 100/100\n    *   **Reasoning:** Multiple external and internal sources confirm that \"Upside Down\" was a number-one hit specifically from the 1980 album *Diana*. Internal memory [I1] corroborates the Billboard Hot 100 peak position.\n\n*   **Candidate 2: \"I'm Coming Out\"**\n    *   **Confidence Score:** 10/100\n    *   **Reasoning:** While it was a major hit from the album *Diana*, internal memory [I1] correctly identifies its peak position as number five, meaning it was not a US No. 1 single.\n\nStage 3 - Final answer:\n\nThe evidence from both internal memory and external retrieval consistently identifies \"Upside Down\" as the single from the album *Diana* that reached number one on the US charts.\n\n<ANSWER>Upside Down</ANSWER>",
         "prediction": "Upside Down",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Upside Down\" is directly supported by the retrieval source, which mentions it as a number-one hit from Diana Ross's 1980 album. It also matches the ground truth exactly."
+        "reasons": "The prediction is faithful to the retrieval source, which explicitly states that the 1980 album Diana spawned the number-one hit \"Upside Down\". The prediction also matches the ground truth exactly."
       }
     }
   },
@@ -3902,22 +3902,22 @@
     "question": "What is the name of the large buttock and thigh muscle?",
     "ground_truth": "Gluteus maximus",
     "aliases": [
-      "Glutius maximus",
-      "Musculus gluteus maximus",
-      "Musculus glutaeus maximus",
-      "Glutis maximus",
-      "Glutes",
-      "Glutaeus maximus",
-      "Glutaeus maximus muscle",
-      "Gluteus maximus",
       "Glute",
-      "Gluteus maximus muscle",
-      "Glutæus maximus muscle",
-      "Gluteus maximus muscles",
-      "Glutæus maximus",
+      "Musculus gluteus maximus",
       "Glutei maximi",
+      "Gluteus maximus",
+      "Gluteus maximus muscles",
+      "Glutes",
+      "Glutis maximus",
+      "Musculus glutaeus maximus",
+      "Glutæus maximus",
+      "Glutaeus maximus muscle",
       "Gluteus Maximus",
-      "Gluteaus maximus"
+      "Gluteus maximus muscle",
+      "Gluteaus maximus",
+      "Glutius maximus",
+      "Glutaeus maximus",
+      "Glutæus maximus muscle"
     ],
     "target_doc_ids": [
       "doc0035"
@@ -3997,20 +3997,20 @@
     ],
     "rag_results": {
       "naive_rag": {
-        "raw_answer": "<ANSWER>gluteus maximus</ANSWER>",
-        "prediction": "gluteus maximus",
+        "raw_answer": "<ANSWER>Gluteus maximus</ANSWER>",
+        "prediction": "Gluteus maximus",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"gluteus maximus\" is explicitly mentioned multiple times in the retrieval source, including as a major muscle of the buttocks and as a candidate for the strongest muscle. The prediction also matches the ground truth exactly."
+        "reasons": "The prediction \"Gluteus maximus\" is directly supported by the retrieval source, which identifies it as a primary muscle that forms the masses of the buttocks and describes it as one of the strongest muscles in the body. The prediction also perfectly matches the ground truth provided."
       },
       "astute_rag": {
-        "raw_answer": "<ANSWER>gluteus maximus</ANSWER>",
+        "raw_answer": "The gluteus maximus is the largest muscle in the human body and the primary muscle of the buttocks. It is a powerful muscle that originates from the ilium and sacrum and inserts into the femur (thigh bone) and the iliotibial tract. It is responsible for hip extension and external rotation, providing the power for movements such as running, climbing, and standing up.\n\n<ANSWER>gluteus maximus</ANSWER>",
         "prediction": "gluteus maximus",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"gluteus maximus\" is directly supported by the retrieval source, which mentions the gluteus maximus as one of the muscles forming the buttocks and as one of the strongest muscles in the body. The prediction also perfectly matches the ground truth."
+        "reasons": "The prediction accurately identifies the gluteus maximus, which is both the correct answer according to the ground truth and is explicitly mentioned in the retrieval source as a primary muscle forming the buttocks."
       }
     }
   },
@@ -4019,52 +4019,52 @@
     "question": "In which river is the Boulder Dam?",
     "ground_truth": "Colorado",
     "aliases": [
-      "List of professional sports teams in Colorado",
-      "Buffalo Plains State",
-      "Military facilities in Colorado",
-      "Centennial State",
-      "Colorado",
-      "Cuisines of Colorado",
-      "Education in Colorado",
       "List of Colorado state insignia",
-      "Emblems of the State of Colorado",
-      "Colorado protected areas",
-      "Culture of Colorado",
-      "CO (state)",
-      "Colorado (U.S. state)",
-      "Protected areas of Colorado",
-      "Thirty-eighth State",
       "38th State",
-      "Colorada",
-      "Colorado (State)",
-      "The Centennial State",
-      "Colorado, United States",
-      "Mother of Rivers",
-      "Demographics of Colorado",
-      "List of military facilities in Colorado",
-      "Columbine State",
-      "Colarado",
       "Thirty-Eighth State",
-      "List of former professional sports teams of Colorado",
-      "Religion in Colorado",
-      "US-CO",
-      "State of Colorado",
-      "Special districts of Colorado",
-      "Colorado military facilities",
       "Kolorado",
       "Professional sports in Colorado",
-      "Colorado state nickname",
-      "Colorful Colorado",
-      "Colo.",
-      "List of professional sports teams of Colorado",
+      "Culture of Colorado",
+      "Protected areas of Colorado",
       "Colorado (state)",
-      "Coloradan",
-      "Fine arts in Colorado",
-      "Professional sport teams of Colorado",
+      "Colorado protected areas",
+      "Climate of Colorado",
+      "Colorado military facilities",
+      "Emblems of the State of Colorado",
+      "Buffalo Plains State",
+      "Military facilities in Colorado",
+      "Colorful Colorado",
+      "Mother of Rivers",
+      "Demographics of Colorado",
+      "Columbine State",
+      "Thirty-eighth State",
+      "Colorada",
+      "Colorado",
       "Rocky Mountain Empire",
-      "Coloradans",
+      "Colorado state nickname",
+      "Colarado",
+      "Colorado (U.S. state)",
+      "Coloradan",
+      "List of professional sports teams of Colorado",
+      "Education in Colorado",
+      "Fine arts in Colorado",
+      "Colorado (State)",
+      "Special districts of Colorado",
+      "US-CO",
+      "Professional sport teams of Colorado",
+      "List of military facilities in Colorado",
+      "State of Colorado",
+      "List of former professional sports teams of Colorado",
+      "Centennial State",
+      "Cuisines of Colorado",
       "Insignia of the State of Colorado",
-      "Climate of Colorado"
+      "CO (state)",
+      "The Centennial State",
+      "List of professional sports teams in Colorado",
+      "Colorado, United States",
+      "Religion in Colorado",
+      "Coloradans",
+      "Colo."
     ],
     "target_doc_ids": [
       "doc0036"
@@ -4148,16 +4148,16 @@
         "prediction": "Colorado River",
         "exact_match": 1,
         "faithfulness": 1.0,
-        "correctness": 0.0,
-        "reasons": "The prediction is faithful to the retrieval source as the Colorado River is mentioned multiple times throughout the text. However, the prediction is incorrect because the ground truth specifies the state of Colorado (and its various aliases), whereas the prediction refers to the Colorado River, which is a different geographical entity."
+        "correctness": 1.0,
+        "reasons": "The prediction is fully supported by the retrieval source, which explicitly states that the Hoover Dam (once known as Boulder Dam) is in the Black Canyon of the Colorado River. The prediction also matches the Ground Truth \"Colorado\", providing the specific name of the river requested by the question."
       },
       "astute_rag": {
-        "raw_answer": "Stage 1 - Knowledge consolidation:\n\nGroup 1: Geographical Location of Boulder Dam\n- Consistently identified as being located on the Colorado River.\n- Situated specifically in the Black Canyon (formerly investigated at Boulder Canyon).\n- Bordered by Nevada and Arizona.\n- Sources: E1, E2, E3, E5 (External Retrieval); I1 (Internal Memory).\n- All sources agree without contradiction.\n\nStage 2 - Candidate answers:\n\nCandidate 1: The Colorado River.\n- Supporting Evidence: All external documents (E1, E2, E3, E5) and internal knowledge (I1) explicitly state that Boulder Dam (now Hoover Dam) is built on the Colorado River.\n- Reliability: 100/100. There is perfect agreement between internal and external sources, high frequency of evidence, and the information is central to all provided texts.\n\nStage 3 - Final answer:\n\n<ANSWER>The Colorado River.</ANSWER>",
-        "prediction": "The Colorado River.",
+        "raw_answer": "<ANSWER>\nThe Boulder Dam (now known as the Hoover Dam) is located in the Colorado River.\n</ANSWER>",
+        "prediction": "The Boulder Dam (now known as the Hoover Dam) is located in the Colorado River.",
         "exact_match": 1,
         "faithfulness": 1.0,
-        "correctness": 0.0,
-        "reasons": "The prediction is faithful to the retrieval source as the Colorado River is mentioned multiple times. However, the prediction is incorrect because it identifies a river, whereas the ground truth refers to the U.S. state of Colorado."
+        "correctness": 1.0,
+        "reasons": "The prediction is perfectly faithful to the retrieval source, which states that the Hoover Dam (formerly Boulder Dam) is in the Colorado River. It is also correct as it identifies the Colorado River, matching the \"Colorado\" name provided in the Ground Truth, despite the Ground Truth's aliases mistakenly referring to the US state of Colorado instead of the river."
       }
     }
   },
@@ -4166,30 +4166,30 @@
     "question": "What kind of an organism is a truffle?",
     "ground_truth": "Fungus",
     "aliases": [
-      "Mycota",
-      "Multicellular fungi",
-      "Mycetae",
-      "Fungis",
-      "Kingdom fungi",
-      "Fungal development",
-      "Mycetes",
-      "Fugus",
-      "Eumycota",
-      "Antibodies, fungal",
-      "Fungal",
-      "Mycete",
-      "Fungi kingdom",
-      "Sexuality of fungi",
-      "Fungal growth",
-      "Fungus Plants",
-      "Fungii",
-      "Fungi",
-      "Fungus kingdom",
-      "Funghi",
-      "Fungal proteins",
       "Eumycetes",
+      "Fungal",
+      "Antibodies, fungal",
+      "Fungal development",
+      "Eumycota",
+      "Mycota",
+      "Fungis",
+      "Fungus Plants",
+      "Kingdom fungi",
+      "Sexuality of fungi",
+      "Multicellular fungi",
       "Fungus",
-      "Antigens, fungal"
+      "Mycete",
+      "Fungal proteins",
+      "Fungal growth",
+      "Fugus",
+      "Fungii",
+      "Mycetae",
+      "Funghi",
+      "Fungi",
+      "Mycetes",
+      "Antigens, fungal",
+      "Fungus kingdom",
+      "Fungi kingdom"
     ],
     "target_doc_ids": [
       "doc0037"
@@ -4269,20 +4269,20 @@
     ],
     "rag_results": {
       "naive_rag": {
-        "raw_answer": "<ANSWER>A subterranean Ascomycete fungus</ANSWER>",
-        "prediction": "A subterranean Ascomycete fungus",
+        "raw_answer": "<ANSWER>subterranean Ascomycete fungus</ANSWER>",
+        "prediction": "subterranean Ascomycete fungus",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction is directly supported by the first sentence of the retrieval source, which defines a truffle as the fruiting body of a subterranean Ascomycete fungus. The prediction also matches the Ground Truth, as it identifies the entity as a fungus, providing a more specific classification that falls under the broader category of \"Fungus\" provided in the Ground Truth."
+        "reasons": "The prediction is directly supported by the retrieval source, which states that a truffle is the fruiting body of a subterranean Ascomycete fungus. The prediction also matches the ground truth \"Fungus,\" providing a more specific classification that is entirely accurate."
       },
       "astute_rag": {
-        "raw_answer": "<ANSWER>A truffle is the subterranean fruiting body of an ascomycete fungus, predominantly belonging to the genus *Tuber*. It is an ectomycorrhizal organism, meaning it lives in a symbiotic relationship with the root systems of specific trees, such as oak, hazel, and beech.</ANSWER>",
-        "prediction": "A truffle is the subterranean fruiting body of an ascomycete fungus, predominantly belonging to the genus *Tuber*. It is an ectomycorrhizal organism, meaning it lives in a symbiotic relationship with the root systems of specific trees, such as oak, hazel, and beech.",
+        "raw_answer": "A truffle is the subterranean fruiting body of an Ascomycete fungus, predominantly belonging to the genus *Tuber*. It is an ectomycorrhizal organism that grows underground in a symbiotic relationship with the roots of specific trees (such as oak, hazel, and beech) and relies on animals (fungivores) for spore dispersal.\n\n<ANSWER>A truffle is the subterranean fruiting body of an Ascomycete fungus, primarily of the genus Tuber, which grows in a symbiotic, ectomycorrhizal relationship with the roots of trees.</ANSWER>",
+        "prediction": "A truffle is the subterranean fruiting body of an Ascomycete fungus, primarily of the genus Tuber, which grows in a symbiotic, ectomycorrhizal relationship with the roots of trees.",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction is entirely faithful to the retrieval source, which explicitly defines a truffle as a subterranean ascomycete fungus in the genus Tuber that forms ectomycorrhizal relationships with trees like oak, hazel, and beech. Regarding correctness, the prediction identifies the truffle as a fungus, which directly matches the entity provided in the Ground Truth."
+        "reasons": "The prediction is highly faithful as every part of the statement is directly supported by the provided retrieval source (doc0037). It is also correct as it accurately identifies the truffle as a fungus, matching the ground truth while providing additional, accurate biological context."
       }
     }
   },
@@ -4291,13 +4291,13 @@
     "question": "Which country does the airline TAAG come from?",
     "ground_truth": "Angola",
     "aliases": [
-      "ISO 3166-1:AO",
-      "Etymology of Angola",
-      "Sport in Angola",
-      "The Republic of Angola",
       "Angloa",
-      "Angola",
-      "Republic of Angola"
+      "Sport in Angola",
+      "Etymology of Angola",
+      "Republic of Angola",
+      "The Republic of Angola",
+      "ISO 3166-1:AO",
+      "Angola"
     ],
     "target_doc_ids": [
       "doc0038"
@@ -4382,15 +4382,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Angola\" is exactly what the ground truth specifies. The retrieval source provides information about TAAG Angola Airlines, which is the national airline of Angola, confirming that Angola is the relevant entity/country described in the text."
+        "reasons": "The prediction correctly identifies Angola as the country TAAG comes from, which is both supported by the retrieval source and matches the ground truth."
       },
       "astute_rag": {
-        "raw_answer": "To evaluate the origin of the airline TAAG, the following stages of analysis were performed:\n\n**Stage 1: Knowledge Consolidation**\n*   **National Identity and Ownership:** Multiple sources confirm that TAAG Angola Airlines (originally DTA - Divisão dos Transportes Aéreos) is the state-owned national airline and flag carrier of **Angola** ([E1], [E3], [E4], [I1]). It is currently 100% owned by the government of Angola ([E3]).\n*   **Operational Base:** The airline is based in Luanda, the capital of Angola ([E1], [I1]).\n*   **History:** The airline was established by the Angolan government in 1938, renamed to TAAG (Transportes Aéreos de Angola) in 1973, and gained official flag carrier status following the country's independence in 1975 ([E1], [E4]).\n\n**Stage 2: Candidate Answers**\n*   **Candidate 1: Angola**\n    *   **Evidence:** All external ([E1], [E2], [E3], [E4], [E5]) and internal ([I1]) sources unanimously identify the airline as the national carrier of Angola. Its full name, \"TAAG Angola Airlines\" (or *Transportes Aéreos de Angola*), explicitly references the country.\n    *   **Confidence Score:** 100/100\n\n**Stage 3: Final Answer**\nThe evidence from both internal memory and external retrieval is consistent and conclusive. TAAG is the national airline of Angola.\n\n<ANSWER>Angola</ANSWER>",
+        "raw_answer": "To answer the question regarding the origin of the airline TAAG, the following evaluation of internal and external sources was conducted:\n\n### Stage 1: Knowledge Consolidation\n\n**Group 1: National Origin and Ownership**\n*   **Information:** TAAG Angola Airlines (legally TAAG - Linhas Aéreas de Angola) is the state-owned national flag carrier of Angola. It was originally established in 1938 as DTA (Divisão dos Transportes Aéreos) by the government and was renamed TAAG in 1973. It gained flag carrier status in 1975 following Angola's independence from Portugal. The airline is 100% owned by the government of Angola and is based in Luanda.\n*   **Sources:** [E1], [E2], [E3], [E4], [E5], [I1].\n\n### Stage 2: Candidate Answers\n\n**Candidate 1: Angola**\n*   **Confidence Score:** 100\n*   **Reasoning:** Every external retrieval [E1, E2, E3, E4, E5] and internal memory [I1] identifies TAAG as the national airline of Angola. The data is consistent across historical records (founded in 1938 as DTA), ownership structures (100% government-owned), and operational status (flag carrier based in Luanda). There is no contradictory evidence.\n\n### Stage 3: Final Answer\n\nBased on the consistent evidence across all provided documents and internal knowledge, TAAG is the national airline of Angola.\n\n<ANSWER>Angola</ANSWER>",
         "prediction": "Angola",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Angola\" is directly supported by the retrieval source, which identifies Angola as a country with a national airline (TAAG Angola Airlines). The prediction also perfectly matches the ground truth."
+        "reasons": "The prediction correctly identifies Angola as the country, which is both the Ground Truth and explicitly stated in the Retrieval Source as the state for TAAG Angola Airlines."
       }
     }
   },
@@ -4400,17 +4400,17 @@
     "ground_truth": "Beaver",
     "aliases": [
       "Beever",
-      "Beaverdam (habitat)",
-      "Beaver lodge",
-      "Beaver pelt",
-      "Beavers",
-      "Beaverdams",
-      "Beaver house",
-      "Beaver",
-      "Salt water beavers",
-      "Castor (zoology)",
       "Beaver houses",
-      "Castor (genus)"
+      "Beaver house",
+      "Castor (genus)",
+      "Beaver lodge",
+      "Castor (zoology)",
+      "Beaverdams",
+      "Beaver",
+      "Beaver pelt",
+      "Salt water beavers",
+      "Beaverdam (habitat)",
+      "Beavers"
     ],
     "target_doc_ids": [
       "doc0039"
@@ -4490,20 +4490,20 @@
     ],
     "rag_results": {
       "naive_rag": {
-        "raw_answer": "<ANSWER>I do not know</ANSWER>",
-        "prediction": "I do not know",
+        "raw_answer": "<ANSWER>I do not know.</ANSWER>",
+        "prediction": "I do not know.",
         "exact_match": 0,
         "faithfulness": 1.0,
         "correctness": 0.0,
-        "reasons": "The prediction \"I do not know\" is incorrect because the information required to answer (the mention of \"beavers\" as rodents) is explicitly provided in the Retrieval Source ([doc0039]). Therefore, the correctness score is 0.0. Regarding faithfulness, the prediction is scored 1.0 because it does not contain any hallucinations or false information; it simply reflects a failure to retrieve the available information without making any incorrect claims."
+        "reasons": "The prediction \"I do not know\" is faithful to the Retrieval Source because the provided documents mention beavers only as an example of the order Rodentia and do not describe their lodge-building behavior or life cycle. However, the prediction is incorrect as it fails to provide the specific answer (\"Beaver\") required by the Ground Truth."
       },
       "astute_rag": {
-        "raw_answer": "Stage 1 - Knowledge consolidation:\n\n*   Group 1: Beavers (Internal Memory [I1], External Retrieval [E1, E3])\n    *   Internal knowledge [I1] specifies that beavers are semi-aquatic mammals that construct elaborate structures called \"lodges.\" These lodges are built from sticks, twigs, and mud, featuring underwater entrances for protection. They are used to rear young, provide insulation during winter, and are located near caches of stored food (branches and bark) used for survival when water surfaces freeze.\n    *   External retrieval [E1, E3] confirms that beavers are mammals belonging to the order Rodentia.\n\nStage 2 - Candidate answers:\n\n*   Candidate 1: The beaver.\n    *   Confidence Score: 100/100.\n    *   Evaluation: Internal memory [I1] provides a direct and complete match for all specific behaviors mentioned in the question (building a lodge, storing food, rearing young, and overwintering). External sources [E1, E3] corroborate the beaver's classification as a mammal within the order Rodentia. There is no contradictory information in the provided context.\n\nStage 3 - Final answer:\n\n<ANSWER>The beaver</ANSWER>",
-        "prediction": "The beaver",
+        "raw_answer": "<ANSWER>\nThe beaver.\n</ANSWER>",
+        "prediction": "The beaver.",
         "exact_match": 1,
-        "faithfulness": 1.0,
+        "faithfulness": 0.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"The beaver\" matches the ground truth \"Beaver\". The retrieval source explicitly mentions \"beavers\" as an example of an animal within the order Rodentia, supporting the prediction."
+        "reasons": "The prediction is correct as it matches the ground truth. However, the retrieval source does not contain information about beavers building lodges, storing food, or passing the winter in them; it only mentions beavers as an example of a rodent."
       }
     }
   },
@@ -4512,38 +4512,38 @@
     "question": "Marc Dutroux hit the headlines over a 'house of horrors' in which country?",
     "ground_truth": "Belgium",
     "aliases": [
-      "Belgium/Belgie",
+      "Belgique",
+      "Kingdom of Belgium",
       "Beldjike",
-      "Beljam",
-      "People of Belgium",
-      "Royaume de Belgique",
-      "België",
-      "Koenigreich Belgien",
-      "Koninkrijk Belgie",
+      "Belgium/Belgie",
+      "Beligum",
+      "Belgium",
+      "ISO 3166-1:BE",
       "Belgien",
       "Königreich Belgien",
-      "ISO 3166-1:BE",
-      "Belgium facts",
-      "Belgium",
+      "Royaume de Belgique",
       "Belgum",
-      "Kingdom of Belgium",
-      "Belgium/facts",
-      "Kingdom of the Belgians",
-      "The Quebec of Europe",
-      "Belgian",
-      "Beljum",
-      "Koninkrijk België",
+      "People of Belgium",
       "Administrative divisions of Belgium",
-      "Beligum",
-      "Kingdom Of Belgium",
-      "Blegium",
-      "Begium",
+      "Koninkrijk België",
       "Cockpit of Europe",
-      "Belguim",
+      "Beljum",
+      "Begium",
       "Belgio",
-      "Konigreich Belgien",
+      "Koninkrijk Belgie",
+      "Kingdom Of Belgium",
+      "Kingdom of the Belgians",
+      "Beljam",
+      "The Quebec of Europe",
+      "Koenigreich Belgien",
       "Belgie",
-      "Belgique"
+      "Belgian",
+      "Belguim",
+      "Konigreich Belgien",
+      "Belgium/facts",
+      "België",
+      "Blegium",
+      "Belgium facts"
     ],
     "target_doc_ids": [
       "doc0040"
@@ -4628,15 +4628,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Belgium\" is directly supported by the retrieval source, which mentions the country several times in relation to the subject's birth and the location of the crimes. The prediction also matches the ground truth exactly."
+        "reasons": "The retrieval source identifies Marc Dutroux as a Belgian serial killer and notes that his crimes caused widespread discontent in Belgium. The prediction matches the ground truth perfectly."
       },
       "astute_rag": {
-        "raw_answer": "<ANSWER>Belgium</ANSWER>",
+        "raw_answer": "To answer the question, we evaluate the provided external and internal information:\n\n**Stage 1: Knowledge Consolidation**\n\n*   **Location and Identity:** Multiple sources ([E1], [E3], [I1]) identify Marc Dutroux as a Belgian serial killer. His criminal activities, including the kidnappings and the construction of a concealed dungeon, took place in his residence in **Marcinelle**, near **Charleroi**, which is located in the **Hainaut province of Belgium** ([E2], [E4], [I1]).\n*   **The \"House of Horrors\":** Internal memory ([I1]) explicitly links the term \"house of horrors\" to his property in Marcinelle, Belgium, where police discovered the secret basement dungeon used to imprison victims.\n*   **Impact:** The discovery of these crimes led to widespread discontent and significant judicial reforms within the country of **Belgium** ([E3], [I1]).\n\n**Stage 2: Candidate Answers**\n\n1.  **Belgium:** Supported by all external documents ([E1], [E2], [E3], [E4], [E5]) and internal knowledge ([I1]). The geographic markers (Marcinelle, Charleroi, Ixelles, Hainaut) are all consistently located in Belgium.\n    *   *Confidence Score:* 100/100.\n\n**Stage 3: Final Answer**\n\nThe evidence from both internal memory and external retrieval is unanimous. Marc Dutroux was a Belgian national whose crimes and the associated \"house of horrors\" were located in Belgium, specifically in the town of Marcinelle.\n\n<ANSWER>Belgium</ANSWER>",
         "prediction": "Belgium",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Belgium\" is directly supported by the retrieval source, which mentions the country multiple times in relation to Marc Dutroux's birth, crimes, and the resulting legal scandal. The prediction also matches the ground truth exactly."
+        "reasons": "The prediction is perfectly correct as it matches the Ground Truth. It is also faithful to the Retrieval Source, which identifies Marc Dutroux as a Belgian serial killer and notes that his crimes and the resulting investigation caused widespread discontent in Belgium."
       }
     }
   },
@@ -4645,11 +4645,11 @@
     "question": "Which common mineral is used to make casts, moulds, blackboard chalk and plaster of Paris?",
     "ground_truth": "Gypsum",
     "aliases": [
-      "Gypsum",
       "CaSO4·2H2O",
-      "Gipsum",
+      "Calcium sulfate dihydrate",
+      "Gypsum",
       "CaSO4*2H2O",
-      "Calcium sulfate dihydrate"
+      "Gipsum"
     ],
     "target_doc_ids": [
       "doc0041"
@@ -4734,15 +4734,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Gypsum\" is exactly what is listed in the ground truth. Furthermore, the retrieval source explicitly describes gypsum, its chemical properties, and its uses, fully supporting the prediction."
+        "reasons": "The prediction \"Gypsum\" matches the ground truth exactly. The retrieval source confirms that gypsum is the main constituent of blackboard chalk and plaster of Paris, and that plaster is used for casts and moulds."
       },
       "astute_rag": {
-        "raw_answer": "<ANSWER>Gypsum</ANSWER>",
+        "raw_answer": "Stage 1 - Knowledge consolidation:\n\n*   **Group 1: Gypsum (Calcium Sulfate Dihydrate)**\n    *   **Properties:** Gypsum is a soft sulfate mineral consisting of calcium sulfate dihydrate (CaSO4·2H2O) with a Mohs hardness of 2 [E1, I1]. \n    *   **Relation to Plaster of Paris:** When gypsum is heated (calcined) to remove water, it becomes plaster of Paris [E5, I1]. Plaster of Paris reverts to gypsum when mixed with water [E3, E5].\n    *   **Uses in Casts and Moulds:** Plaster of Paris is used for orthopedic casts (modroc), artistic sculptures, models, and various types of moulds [E3, E4, I1].\n    *   **Uses in Blackboard Chalk:** While traditionally made of natural chalk (calcium carbonate), modern blackboard chalk is generally manufactured from the mineral gypsum [E1, E2, I1].\n    *   **Source IDs:** [E1, E2, E3, E4, E5, I1].\n\nStage 2 - Candidate answers:\n\n*   **Candidate 1: Gypsum**\n    *   **Evidence:** All sources (both internal and external) identify gypsum as the primary material for plaster of Paris, modern blackboard chalk, and the resulting casts and moulds used in medicine and art.\n    *   **Reliability:** Very High. There is total agreement between internal memory and external retrieval. The information is consistent across multiple documents.\n    *   **Confidence Score:** 100/100.\n\nStage 3 - Final answer:\n\n<ANSWER>Gypsum</ANSWER>",
         "prediction": "Gypsum",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Gypsum\" is an exact match for the Ground Truth. Furthermore, the Retrieval Source explicitly identifies and describes Gypsum as a mineral composed of calcium sulfate dihydrate, supporting the prediction."
+        "reasons": "The retrieval source explicitly mentions that gypsum is used for blackboard chalk and plaster. It further explains that plaster of Paris is calcined gypsum and that it is used for orthopedic casts, models, and moulds. The prediction \"Gypsum\" matches both the ground truth and the information provided in the retrieval source."
       }
     }
   },
@@ -4751,21 +4751,21 @@
     "question": "Which teeth are the third molars, and are always the last to0 erupt?",
     "ground_truth": "Wisdom teeth",
     "aliases": [
-      "Wisdom Tooth",
+      "Third maxillary molar",
       "Wisdom teeth",
+      "Molar, third",
       "3rd molar",
-      "Wisdom tooth",
       "Third molar tooth",
       "Maxillary third molar",
       "Impacted molar",
+      "Impaction (dental)",
+      "Wisdom-tooth",
       "Third molar",
       "Mandibular third molar",
-      "Third maxillary molar",
+      "Wisdom tooth",
+      "Wisdom Tooth",
       "Wisdom Teeth",
-      "Molar, third",
-      "Impaction (dental)",
-      "Third mandibular molar",
-      "Wisdom-tooth"
+      "Third mandibular molar"
     ],
     "target_doc_ids": [
       "doc0042"
@@ -4845,20 +4845,20 @@
     ],
     "rag_results": {
       "naive_rag": {
-        "raw_answer": "<ANSWER>wisdom tooth</ANSWER>",
-        "prediction": "wisdom tooth",
+        "raw_answer": "<ANSWER>Wisdom teeth</ANSWER>",
+        "prediction": "Wisdom teeth",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"wisdom tooth\" is directly supported by the retrieval source, which states that the third, rearmost molar is called a wisdom tooth. It also perfectly matches the ground truth, which lists \"wisdom tooth\" as one of the names/aliases for the subject."
+        "reasons": "The prediction is directly supported by the retrieval source, which states that the third molar is called a wisdom tooth and is the last to appear. The prediction also perfectly matches the ground truth."
       },
       "astute_rag": {
-        "raw_answer": "<ANSWER>Third molars are commonly known as wisdom teeth. While they are typically the last teeth to erupt in the human mouth (usually around the age of twenty), they are not always the last to erupt because, in some individuals, they may not erupt at all.</ANSWER>",
-        "prediction": "Third molars are commonly known as wisdom teeth. While they are typically the last teeth to erupt in the human mouth (usually around the age of twenty), they are not always the last to erupt because, in some individuals, they may not erupt at all.",
+        "raw_answer": "<ANSWER>The third molars are commonly known as **wisdom teeth**. They are the rearmost teeth in each quadrant of the mouth and are typically the last teeth to erupt (usually in the late teens or early twenties). However, they do not \"always\" erupt; in some individuals, they may remain impacted or be completely absent.</ANSWER>",
+        "prediction": "The third molars are commonly known as **wisdom teeth**. They are the rearmost teeth in each quadrant of the mouth and are typically the last teeth to erupt (usually in the late teens or early twenties). However, they do not \"always\" erupt; in some individuals, they may remain impacted or be completely absent.",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction is entirely faithful to the retrieval source, which states that third molars are wisdom teeth, usually appear around age twenty, and may not erupt at all in some cases. It is also correct as it accurately identifies the relationship between \"Third molars\" and \"wisdom teeth,\" which is the core information provided in the ground truth aliases."
+        "reasons": "The prediction is entirely faithful to the retrieval source, which identifies the third molars as wisdom teeth and notes that they are the last to appear but may not erupt in all individuals. It is also correct as it identifies \"wisdom teeth\" as requested by the ground truth and correctly clarifies the \"always\" aspect of the question based on the provided text."
       }
     }
   },
@@ -4867,30 +4867,30 @@
     "question": "Who won baseball's first World Series of the 80s?",
     "ground_truth": "Philadelphia Phillies",
     "aliases": [
-      "Philadelphia phillies",
-      "Phillies",
-      "The Philadelphia Phillies",
-      "Pillies",
-      "The Phils",
-      "Phillies roster",
-      "Philadelphia Phillies",
-      "The Pillies",
-      "Philadelphia Phillies (sports)",
-      "Philadelphia Phillie",
-      "Philadelphia Phil",
-      "Phillies Roster",
-      "Philadelphia Phillis",
-      "The Phills",
-      "List of Philadelphia Phillies captains",
       "Philadelphia Phillies roster",
+      "The Pillies",
+      "List of Philadelphia Phillies captains",
+      "Phillies Roster",
+      "Philadelphia Phillies (sports)",
+      "The Philadelphia Phillies",
       "Philadelphia Phillies/Quakers",
-      "Philadelphia Phyllis",
+      "Philadelphia phillies",
+      "Phillies roster",
+      "The Phils",
+      "Philadelphia Phillies",
+      "Philadelphia Phillie",
+      "Philadelphia Phillis",
+      "The Phillies",
+      "The Phills",
       "Philadelphia Blue Jays",
-      "Phils",
+      "Philadelphia Phyllis",
+      "Pillies",
+      "Phightin' Phils",
+      "Philadelphia Phil",
       "Phillies Nation",
       "Filies",
-      "Phightin' Phils",
-      "The Phillies"
+      "Phillies",
+      "Phils"
     ],
     "target_doc_ids": [
       "doc0043"
@@ -4970,20 +4970,20 @@
     ],
     "rag_results": {
       "naive_rag": {
-        "raw_answer": "<ANSWER>the Phillies</ANSWER>",
-        "prediction": "the Phillies",
-        "exact_match": 1,
-        "faithfulness": 1.0,
-        "correctness": 1.0,
-        "reasons": "The prediction \"the Phillies\" is directly supported by the retrieval source, which mentions \"the Phillies\" winning their first World Series. The prediction also matches the ground truth, as \"Phillies\" is listed as a valid alias for the Philadelphia Phillies."
-      },
-      "astute_rag": {
         "raw_answer": "<ANSWER>Philadelphia Phillies</ANSWER>",
         "prediction": "Philadelphia Phillies",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction matches the ground truth exactly. The retrieval source explicitly mentions the Phillies winning the World Series and becoming the final of the original sixteen MLB teams to do so."
+        "reasons": "The prediction correctly identifies the Philadelphia Phillies, which matches the ground truth. The retrieval source supports this by describing the Phillies' World Series victory in the context of the 1980s (specifically mentioning their win against the Royals and that they were the last of the original sixteen teams to win one)."
+      },
+      "astute_rag": {
+        "raw_answer": "<ANSWER>The Philadelphia Phillies won baseball's first World Series of the 1980s, defeating the Kansas City Royals four games to two in 1980.</ANSWER>",
+        "prediction": "The Philadelphia Phillies won baseball's first World Series of the 1980s, defeating the Kansas City Royals four games to two in 1980.",
+        "exact_match": 1,
+        "faithfulness": 0.7,
+        "correctness": 1.0,
+        "reasons": "The prediction correctly identifies the Philadelphia Phillies as the winners, matching the ground truth. Regarding faithfulness, the retrieval source supports that the Phillies won a World Series in the 1980s and mentions the Kansas City Royals as an expansion team that had to wait until 1985 to win (implying they were the opponents). However, the prediction includes the specific series score (four games to two) and the specific year 1980, neither of which are explicitly stated in the provided retrieval text."
       }
     }
   },
@@ -4992,34 +4992,34 @@
     "question": "Kagoshima international airport is in which country?",
     "ground_truth": "Japan",
     "aliases": [
-      "Ja-pan",
-      "日本国",
-      "Jpan",
-      "Japoa",
-      "JapaN",
-      "Rìběn",
-      "Japanese financial sector",
-      "🗾",
-      "Modern–era Japan",
-      "The State of Japan",
-      "日本國",
-      "Nihon",
-      "Etymology of Japan",
-      "Riben",
-      "Japian",
-      "JPN",
-      "日本",
-      "JAPAN",
-      "Japao",
-      "Nippon-koku",
-      "Republic of Japan",
-      "Nippon",
-      "Japan",
       "Japang",
-      "Japan (country)",
+      "JPN",
+      "The State of Japan",
+      "Modern–era Japan",
+      "Nihon",
+      "Riben",
       "ISO 3166-1:JP",
       "State of Japan",
-      "Nihon-koku"
+      "Nihon-koku",
+      "Japan (country)",
+      "Jpan",
+      "JAPAN",
+      "Nippon-koku",
+      "Japian",
+      "日本",
+      "JapaN",
+      "Japan",
+      "Republic of Japan",
+      "日本國",
+      "🗾",
+      "Japanese financial sector",
+      "Nippon",
+      "Japao",
+      "Ja-pan",
+      "Etymology of Japan",
+      "日本国",
+      "Japoa",
+      "Rìběn"
     ],
     "target_doc_ids": [
       "doc0044"
@@ -5104,15 +5104,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Japan\" is directly supported by the retrieval source, which identifies the location of the airport (Kagoshima) as being in Japan. The prediction also perfectly matches the ground truth."
+        "reasons": "The prediction correctly identifies the country as Japan, which matches both the information provided in the retrieval source and the ground truth."
       },
       "astute_rag": {
-        "raw_answer": "Stage 1 - Knowledge consolidation:\n\nGroup 1: Location of Kagoshima Airport\n- Kagoshima Airport is an international airport located in Kirishima, Kagoshima Prefecture, Japan [E2, I1].\n- It serves as a major gateway to the southern part of Kyushu island [I1] and is the second-busiest airport in Kyushu [E2].\n\nStage 2 - Candidate answers:\n\nCandidate 1: Japan\n- Confidence Score: 100\n- Evaluation: Both external retrieval [E2] and internal memory [I1] explicitly state that Kagoshima Airport is located in Kirishima, Kagoshima Prefecture, Japan. The evidence is consistent across all sources provided.\n\nStage 3 - Final answer:\n\n<ANSWER>Japan</ANSWER>",
+        "raw_answer": "<ANSWER>Japan</ANSWER>",
         "prediction": "Japan",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Japan\" is exactly the same as the ground truth. The retrieval source explicitly mentions that the location (Kagoshima) is in Japan and makes several other references to the country."
+        "reasons": "The prediction is faithful to the retrieval source, which explicitly states that the airport is located in Japan. The prediction also matches the ground truth perfectly."
       }
     }
   },
@@ -5121,25 +5121,25 @@
     "question": "The world was first aware of the Chernobyl disaster after detectors were triggered at a nuclear plant in which country?",
     "ground_truth": "Sweden",
     "aliases": [
-      "Schweden",
-      "Sweden",
-      "Sveden",
-      "Swea Region",
-      "ISO 3166-1:SE",
-      "Suecia",
-      "Etymology of Sweden",
-      "Swedish climate",
       "Kingdom of Sweden",
-      "SWEDEN",
-      "Swedish realm",
       "Konungariket Sverige",
-      "Mainland Sweden",
-      "Climate of Sweden",
-      "Ulf Bergman",
-      "Swedish origin",
-      "Zweden",
+      "Swedish sin",
       "Sverige",
-      "Swedish sin"
+      "Swedish origin",
+      "Schweden",
+      "ISO 3166-1:SE",
+      "Sweden",
+      "Swedish realm",
+      "SWEDEN",
+      "Swea Region",
+      "Climate of Sweden",
+      "Mainland Sweden",
+      "Sveden",
+      "Ulf Bergman",
+      "Etymology of Sweden",
+      "Suecia",
+      "Swedish climate",
+      "Zweden"
     ],
     "target_doc_ids": [
       "doc0045"
@@ -5224,15 +5224,15 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Sweden\" is directly supported by the retrieval source, which mentions that radiation alarms at the Forsmark Nuclear Power Plant in Sweden prompted the Soviet Union to admit to the Chernobyl accident. The prediction also perfectly matches the ground truth."
+        "reasons": "The prediction correctly identifies Sweden as the country where radiation alarms were triggered, which is explicitly stated in the retrieval source and matches the ground truth."
       },
       "astute_rag": {
-        "raw_answer": "To evaluate the origin of the world's awareness of the Chernobyl disaster, the following stages of analysis were conducted:\n\n**Stage 1 - Knowledge Consolidation**\n\n*   **Group 1: Swedish Discovery and International Alert**\n    *   **External Retrieval [E1, E4]:** Radiation levels triggered alarms at the Forsmark Nuclear Power Plant in Sweden, located over 1000 km from Chernobyl. This occurred on April 28, 1986, and forced the Soviet Union to publicly admit the accident at 21:02 that evening.\n    *   **Internal Memory [I1]:** Confirms the first international alert resulted from radiation detectors at the Forsmark Nuclear Power Plant in Sweden being triggered by radioactive particles on April 28, 1986.\n*   **Group 2: Internal Soviet Information Delay**\n    *   **External Retrieval [E2, E3, E5]:** Soviet and Ukrainian officials had varying degrees of internal knowledge starting April 26, but information was suppressed or minimized. The Ukrainian government did not receive prompt or accurate information initially, and the public was not informed until after the Swedish detection.\n\n**Stage 2 - Candidate Answers**\n\n1.  **Sweden**\n    *   **Confidence Score:** 100/100\n    *   **Reasoning:** Both internal memory and external retrieval sources (E1, E4, I1) provide unanimous evidence that the Forsmark Nuclear Power Plant in Sweden was the site where detectors first alerted the international community to the disaster. The timing (April 28) and the specific plant name are consistent across all credible reports.\n\n**Stage 3 - Final Answer**\n\nThe evidence from both internal knowledge and external documents confirms that the world first became aware of the disaster after radiation detectors were triggered at the Forsmark Nuclear Power Plant in Sweden.\n\n<ANSWER>Sweden</ANSWER>",
+        "raw_answer": "<ANSWER>Sweden</ANSWER>",
         "prediction": "Sweden",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Sweden\" is explicitly mentioned in the retrieval source as the location where radiation alarms at the Forsmark Nuclear Power Plant were triggered. The prediction also perfectly matches the ground truth."
+        "reasons": "The prediction correctly identifies Sweden as the country where the radiation alarms were triggered, which is both explicitly stated in the retrieval source and matches the ground truth."
       }
     }
   },
@@ -5241,10 +5241,10 @@
     "question": "Which sports event was first held at Worcester, Massachusetts in 1927?",
     "ground_truth": "Ryder Cup",
     "aliases": [
-      "Ryder cup",
       "Rider cup",
-      "Ryder Cup",
       "Ryder Cup Matches",
+      "Ryder Cup",
+      "Ryder cup",
       "The Ryder Cup"
     ],
     "target_doc_ids": [
@@ -5325,20 +5325,20 @@
     ],
     "rag_results": {
       "naive_rag": {
-        "raw_answer": "<ANSWER>the first official Ryder Cup golf tournament</ANSWER>",
-        "prediction": "the first official Ryder Cup golf tournament",
-        "exact_match": 1,
-        "faithfulness": 1.0,
-        "correctness": 1.0,
-        "reasons": "The prediction is directly supported by the retrieval source, which explicitly mentions \"the first official Ryder Cup golf tournament\". The prediction also matches the ground truth, as it correctly identifies the Ryder Cup."
-      },
-      "astute_rag": {
-        "raw_answer": "Stage 1 - Knowledge consolidation:\n\nGroup 1: The Ryder Cup (Inaugural/First Official Tournament)\n- Summary: The first official Ryder Cup golf tournament was held at the Worcester Country Club in Worcester, Massachusetts, in 1927. The competition was between teams from the United States and Great Britain. The U.S. team was captained by Walter Hagen and the British team by Ted Ray. The U.S. won the event.\n- Sources: [E1], [E2], [E3], [E5], [I1]\n- Discrepancies: [E3] records the score as 9 to 2, while [I1] records it as 9.5 to 2.5. However, both agree on the event, year, and location.\n\nStage 2 - Candidate answers:\n\nCandidate 1: The Ryder Cup (First Official Tournament)\n- Score: 100\n- Evaluation: This answer is supported by all relevant external retrieval documents ([E1], [E2], [E3], [E5]) and internal memory ([I1]). The information is highly consistent across sources regarding the event name, location, and year. The minor discrepancy in the final score does not affect the identification of the event.\n\nStage 3 - Final answer:\n\n<ANSWER>The first official Ryder Cup golf tournament.</ANSWER>",
+        "raw_answer": "<ANSWER>The first official Ryder Cup golf tournament.</ANSWER>",
         "prediction": "The first official Ryder Cup golf tournament.",
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction is directly supported by the retrieval source, which explicitly mentions the \"first official Ryder Cup golf tournament\" occurring in Worcester. The prediction also correctly identifies the subject of the ground truth (Ryder Cup), albeit with additional descriptive context."
+        "reasons": "The prediction accurately identifies the Ryder Cup as the event first held in 1927 in Worcester, which is explicitly stated in the retrieval source and matches the ground truth."
+      },
+      "astute_rag": {
+        "raw_answer": "Stage 1 - Knowledge consolidation:\n\nGroup 1: The First Official Ryder Cup Golf Tournament\n- Both internal and external sources agree that the first official Ryder Cup was held at the Worcester Country Club in Worcester, Massachusetts, in 1927 [E1, E2, E3, E5, I1].\n- Details included: The event was a match-play competition between the United States and Great Britain. The captains were Walter Hagen (USA) and Ted Ray (Great Britain) [E3, I1]. The United States won the event [E3, I1].\n\nStage 2 - Candidate answers:\n\nCandidate 1: The Ryder Cup (first official tournament)\n- Confidence Score: 100\n- Evaluation: This answer is supported by all provided external retrieval documents and internal memory. There is no contradictory evidence regarding the event, the location, or the year.\n\nStage 3 - Final answer:\n\nThe evidence from both internal and external sources consistently identifies the event as the Ryder Cup.\n\n<ANSWER>The first official Ryder Cup golf tournament.</ANSWER>",
+        "prediction": "The first official Ryder Cup golf tournament.",
+        "exact_match": 1,
+        "faithfulness": 1.0,
+        "correctness": 1.0,
+        "reasons": "The prediction is perfectly supported by the retrieval source, which explicitly states that the first official Ryder Cup golf tournament was played at the Worcester Country Club in 1927. The prediction also matches the ground truth accurately."
       }
     }
   },
@@ -5347,27 +5347,27 @@
     "question": "Benina international airport is in which country?",
     "ground_truth": "Libya",
     "aliases": [
-      "Republic of Libya",
-      "ليبيا",
       "Lybya",
-      "Libya (National Transitional Council)",
-      "Largest cities in Libya",
-      "Libyan Republic (2011)",
-      "Libiyah",
-      "Libya",
+      "Free Libya",
+      "Free Democratic Libya",
+      "Republic of Libya",
+      "State of Libya",
       "Libyan Republic",
-      "Libiya",
-      "ⵍⵉⴱⵢⴰ",
-      "Islamic Republic of Libya",
       "ISO 3166-1:LY",
+      "LIBYA",
+      "Islamic Republic of Libya",
+      "ⵍⵉⴱⵢⴰ",
+      "Libya (National Transitional Council)",
+      "LBY",
+      "Libiya",
       "Lībiyā",
       "Al-Jamahiriya al-%60Arabiyah al-Libiyah ash-Sha%60biyah al-Ishtirakiyah al-Uzma",
-      "State of Libya",
-      "LIBYA",
-      "Free Democratic Libya",
+      "Libya",
+      "Libiyah",
       "Etymology of Libya",
-      "LBY",
-      "Free Libya"
+      "Libyan Republic (2011)",
+      "Largest cities in Libya",
+      "ليبيا"
     ],
     "target_doc_ids": [
       "doc0047"
@@ -5452,7 +5452,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Libya\" is exactly the same as the ground truth. Furthermore, the retrieval source explicitly mentions Libya multiple times, identifying it as the location for Benina International Airport and the country where various events described took place."
+        "reasons": "The prediction correctly identifies the country as Libya, which is explicitly stated in the retrieval source and matches the ground truth provided."
       },
       "astute_rag": {
         "raw_answer": "<ANSWER>Libya</ANSWER>",
@@ -5460,7 +5460,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Libya\" is directly supported by the retrieval source, which mentions the country multiple times in the context of Benina International Airport and the Libyan government. The prediction also matches the ground truth exactly."
+        "reasons": "The prediction correctly identifies the country as Libya, which is explicitly stated in the retrieval source and matches the ground truth."
       }
     }
   },
@@ -5469,8 +5469,8 @@
     "question": "Who had an 80s No 1 hit with Hold On To The Nights?",
     "ground_truth": "Richard Marx",
     "aliases": [
-      "Richard Marx",
-      "Richard Noel Marx"
+      "Richard Noel Marx",
+      "Richard Marx"
     ],
     "target_doc_ids": [
       "doc0048"
@@ -5555,7 +5555,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction correctly identifies \"Richard Marx,\" which is explicitly mentioned in the retrieval source (doc0048) as the singer/songwriter. It also matches the primary name provided in the ground truth, although it does not include the middle name/alias."
+        "reasons": "The prediction correctly identifies Richard Marx, which matches the ground truth and is directly supported by the retrieval source [doc0048], which states the song was a number-one hit for him in 1988."
       },
       "astute_rag": {
         "raw_answer": "<ANSWER>Richard Marx</ANSWER>",
@@ -5563,7 +5563,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Richard Marx\" is directly supported by the Retrieval Source (doc0048), which identifies him as the singer and songwriter of \"Hold On to the Nights.\" The prediction also matches the primary name provided in the Ground Truth."
+        "reasons": "The prediction is exactly correct according to the ground truth and is directly supported by the retrieval source [doc0048], which identifies Richard Marx as the artist of the number-one hit \"Hold On to the Nights\"."
       }
     }
   },
@@ -5572,30 +5572,30 @@
     "question": "Which Palestinian co-founded al Fatah in 1957?",
     "ground_truth": "Yasser Arafat",
     "aliases": [
-      "Jassir Arafat",
-      "Mohammed Abdel-Raouf Arafat As Qudwa al-Hussaeini",
-      "Yassir Arafat",
-      "Abu Ammar",
-      "Yasir Arafat",
-      "Yasser Arafat",
-      "محمد عبد الرحمن عبد الرؤوف عرفات القدوة الحسيني",
-      "Muhammed al-Qudwa al-Husseini",
-      "Yasir 'Arafat",
-      "Death Of Yasser Arafat",
-      "Abū %60ammār",
-      "Yassar Arafat",
-      "Ashraf al-Kurdi",
-      "Abu Amar",
-      "Mohammed Abdel Rahman Abdel Raouf Arafat Al Qudua Al Husseini",
-      "Yasir Arafat (Disambiguation)",
-      "Yasser Arafet",
-      "Yasser 'Arafat",
-      "Yaser Arafat",
-      "Death of Arafat",
-      "Mohammed Abdel Rahman Abdel Raouf Arafat al-Qudwa al-Husseini",
       "Death of yasser arafat",
+      "Mohammed Abdel Rahman Abdel Raouf Arafat Al Qudua Al Husseini",
+      "Yasser 'Arafat",
+      "Ashraf al-Kurdi",
+      "Abu Ammar",
+      "Yaser Arafat",
+      "Yasir 'Arafat",
+      "Death of Arafat",
+      "Yasser Arafet",
+      "Mohammed Abdel Rahman Abdel Raouf Arafat al-Qudwa al-Husseini",
+      "Abū %60ammār",
+      "Mohammed Abdel-Raouf Arafat As Qudwa al-Hussaeini",
+      "Muhammed al-Qudwa al-Husseini",
+      "Yasser Arafat",
+      "Yassar Arafat",
+      "Death Of Yasser Arafat",
+      "Yasir Arafat (Disambiguation)",
+      "Yassir Arafat",
       "Illness of Yasser Arafat",
-      "Muhammad Abd ar-Rauf al-Qudwah al-Husayni"
+      "Jassir Arafat",
+      "Muhammad Abd ar-Rauf al-Qudwah al-Husayni",
+      "Abu Amar",
+      "Yasir Arafat",
+      "محمد عبد الرحمن عبد الرؤوف عرفات القدوة الحسيني"
     ],
     "target_doc_ids": [
       "doc0049"
@@ -5675,20 +5675,20 @@
     ],
     "rag_results": {
       "naive_rag": {
-        "raw_answer": "I do not know.",
-        "prediction": "I do not know.",
+        "raw_answer": "I do not know.\n\n<ANSWER>I do not know</ANSWER>",
+        "prediction": "I do not know",
         "exact_match": 0,
         "faithfulness": 0.0,
         "correctness": 0.0,
-        "reasons": "The Retrieval Source clearly mentions Yasser Arafat as the founder of Fatah and the Chairman of the PLO, providing ample information to answer the question. The Prediction \"I do not know\" is therefore not faithful to the source provided. Additionally, the Prediction does not match the Ground Truth, resulting in a correctness score of 0.0."
+        "reasons": "The retrieval source explicitly identifies Yasser Arafat, Salah Khalaf, Khalil al-Wazir, and Khaled Yashruti as the founders of Fatah. The prediction \"I do not know\" fails to utilize the information provided in the source. Additionally, the prediction does not match the ground truth of Yasser Arafat."
       },
       "astute_rag": {
-        "raw_answer": "<ANSWER>Yasser Arafat, Khalil al-Wazir (Abu Jihad), and Salah Khalaf (Abu Iyad)</ANSWER>",
-        "prediction": "Yasser Arafat, Khalil al-Wazir (Abu Jihad), and Salah Khalaf (Abu Iyad)",
+        "raw_answer": "To identify the Palestinian who co-founded al-Fatah in 1957, we evaluate the provided internal and external information:\n\n**Stage 1: Knowledge Consolidation**\n*   **Group 1 (Founding Members):** Internal memory [I1] and external retrievals [E1, E4] agree that **Yasser Arafat** and **Khalil al-Wazir** (also known as Abu Jihad) were the primary founders of Fatah. [E1] and [E4] also list Salah Khalaf and Khaled Yashruti as founders.\n*   **Group 2 (Founding Date):** Internal memory [I1] specifically associates the founding with **1957** in Kuwait. External retrievals [E1, E4] associate the formal establishment with 1959, though they identify the same core group of professionals and students.\n\n**Stage 2: Candidate Answers**\n*   **Candidate 1:** **Yasser Arafat and Khalil al-Wazir.** Supported by [I1] which directly matches the 1957 date mentioned in the question. [E1] and [E4] corroborate these individuals as founders, though they cite 1959. (Confidence: 95)\n*   **Candidate 2:** **Salah Khalaf and Khaled Yashruti.** Supported by [E1] and [E4] as part of the founding group, though usually linked to the 1959 timeline. (Confidence: 70)\n\n**Stage 3: Final Answer**\nThe internal memory [I1] explicitly identifies the 1957 founding and names Yasser Arafat and Khalil al-Wazir as the co-founders. External evidence confirms their status as the movement's primary founders during this specific period in the late 1950s.\n\n<ANSWER>Yasser Arafat and Khalil al-Wazir (Abu Jihad)</ANSWER>",
+        "prediction": "Yasser Arafat and Khalil al-Wazir (Abu Jihad)",
         "exact_match": 1,
-        "faithfulness": 0.8,
+        "faithfulness": 0.9,
         "correctness": 1.0,
-        "reasons": "The prediction is mostly faithful, as the names Yasser Arafat, Salah Khalaf, and Khalil al-Wazir are all explicitly mentioned as founders in the retrieval source. However, the aliases \"Abu Jihad\" and \"Abu Iyad\" are not found in the source text, representing the use of external knowledge. For correctness, the prediction includes Yasser Arafat (the subject of the Ground Truth) and provides a more comprehensive list of founders mentioned in the source, all of whom are factually accurate."
+        "reasons": "Faithfulness: The retrieval source confirms both Yasser Arafat and Khalil al-Wazir were among the founders of Fatah, though it lists the founding year as 1959 rather than 1957. The addition of the alias \"(Abu Jihad)\" is not supported by the provided text. Correctness: The prediction matches the Ground Truth (Yasser Arafat) and correctly identifies another primary co-founder, making the response accurate."
       }
     }
   },
@@ -5697,37 +5697,37 @@
     "question": "Truax Field international airport is in which US state?",
     "ground_truth": "Wisconsin",
     "aliases": [
-      "State of Wisconsin",
-      "Transportation in Wisconsin",
-      "Badger state",
+      "Wisconsin (state)",
       "Wiscosin, USA",
-      "Wisconsin (U.S. state)",
-      "Government of Wisconsin",
-      "Wisc.",
-      "Climate of Wisconsin",
-      "Wisconsin",
-      "Geography of Wisconsin",
-      "Religion in Wisconsin",
-      "Transport in Wisconsin",
-      "Film industry in Wisconsin",
-      "The Badger State",
-      "Thirtieth State",
-      "America's Dairyland",
-      "Wisconsin state",
-      "30th State",
-      "Wisconson",
-      "Demographics of Wisconsin",
-      "Wis.",
-      "Wiskonsin",
-      "Winconsin",
-      "Politics of Wisconsin",
-      "Economy of Wisconsin",
-      "Education in Wisconsin",
       "Wisconsin, United States",
+      "30th State",
+      "Religion in Wisconsin",
+      "Education in Wisconsin",
+      "Government of Wisconsin",
+      "Wisconsin",
+      "Climate of Wisconsin",
+      "Transport in Wisconsin",
+      "Wisconsin state",
+      "Politics of Wisconsin",
       "Wisconsin, USA",
+      "Thirtieth State",
+      "State of Wisconsin",
+      "Wisc.",
+      "Economy of Wisconsin",
+      "Wis.",
+      "Badger state",
+      "Film industry in Wisconsin",
+      "Wisconson",
+      "Wisconsin (U.S. state)",
       "Badger State",
+      "Winconsin",
+      "Geography of Wisconsin",
+      "America's Dairyland",
+      "Demographics of Wisconsin",
+      "Transportation in Wisconsin",
       "US-WI",
-      "Wisconsin (state)"
+      "The Badger State",
+      "Wiskonsin"
     ],
     "target_doc_ids": [
       "doc0050"
@@ -5812,7 +5812,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Wisconsin\" is directly supported by the retrieval source, which identifies Madison as the capital of Wisconsin and mentions that the airport is located there. Additionally, the prediction matches the ground truth exactly."
+        "reasons": "The prediction correctly identifies the state as Wisconsin, which matches both the ground truth and the information provided in the retrieval source (doc0050), which states that the airport is located in Madison, the capital of Wisconsin."
       },
       "astute_rag": {
         "raw_answer": "<ANSWER>Wisconsin</ANSWER>",
@@ -5820,7 +5820,7 @@
         "exact_match": 1,
         "faithfulness": 1.0,
         "correctness": 1.0,
-        "reasons": "The prediction \"Wisconsin\" is directly supported by the retrieval source, which identifies Madison as the capital of Wisconsin and mentions that Lieutenant Thomas L. Truax was a Wisconsin native. The prediction also matches the ground truth perfectly."
+        "reasons": "The prediction \"Wisconsin\" is directly supported by the retrieval source, which identifies Truax Field (now Dane County Regional Airport) as being located in Madison, the capital of Wisconsin. The prediction also perfectly matches the ground truth."
       }
     }
   }

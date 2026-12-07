@@ -1,96 +1,54 @@
 import json
+import time
 from pathlib import Path
 
 import numpy as np
 
-from chunking import TextChunker
+from eval.loader import load_chunks_and_vectors, load_test_samples
 from eval.metrics import calc_exact_match, calc_retrieval_metrics, extract_answer
 from eval.reporter import export_all_reports
 from generation import GenerationClient
-from ingestion import load_corpus_documents
 from retrieval import RetrievalClient
-from schema import Chunk, RetrievedChunk, load_eval_samples
+from schema import Chunk, RetrievedChunk
 
-#CẤU HÌNH ĐƯỜNG DẪN & THAM SỐ
+# ==================== CẤU HÌNH ĐƯỜNG DẪN & THAM SỐ ====================
 EVAL_DATA_PATH = "dataset_triviaqa/triviaqa_50_fixed.json"
 CORPUS_DIR = "dataset_triviaqa/corpus_50_md"
-CHUNKS_PATH = "storage/chunk.jsonl"
-EMBEDDINGS_PATH = "storage/embed.npz"
+INDEX_DIR = "storage"
 OUTPUT_DIR = "outputs"
 
 TOP_K = 5
-RAG_RETRIEVAL_METHOD = "auto"
-ASTUTE_ITERATIONS = 1      
-EMBED_BATCH_SIZE = 25    
-MAX_SAMPLES = None
+RAG_RETRIEVAL_METHOD = "auto"  # "auto" (chọn tốt nhất từ Bảng 1), hoặc "bm25" / "dense" / "hybrid"
+ASTUTE_ITERATIONS = 1          # Số vòng lặp t của Astute RAG (t >= 1)
+EMBED_BATCH_SIZE = 20          # Số chunk mỗi lần gọi API embed (khi chưa có file embed.npz)
+REQUEST_DELAY = 0.0            # Thời gian nghỉ giữa các lần gọi API (giây); đặt >= 5.0 nếu giới hạn < 12 RPM
+MAX_SAMPLES = None             # Đặt số nguyên (vd: 5) để chạy thử nhanh; None để chạy toàn bộ
+RESUME_FROM_CHECKPOINT = True  # True: tự chạy tiếp từ câu dừng trước đó; False: chạy lại từ đầu
+# ========================================================================
 
 
-def load_chunks_with_fallback(
-    chunks_path: str,
-    corpus_dir: str,
-    chunk_size: int = 800,
-    chunk_overlap: int = 150,
-) -> list[Chunk]:
-    """Đọc chunks từ storage/chunk.jsonl; nếu chưa có thì tự đọc từ corpus_50_md."""
-    path = Path(chunks_path)
-    if path.is_file():
-        print(f"[1/4] Đang đọc chunks từ '{chunks_path}'...")
-        lines = path.read_text(encoding="utf-8").splitlines()
-        return [Chunk.from_dict(json.loads(line)) for line in lines if line.strip()]
-
-    # Thử dùng module ingestion & chunking của nhóm nếu đã được cài đặt
-    try:
-        docs = load_corpus_documents(corpus_dir)
-        chunks = TextChunker(chunk_size=chunk_size, chunk_overlap=chunk_overlap).chunk_documents(docs)
-        if chunks:
-            print(f"[1/4] Đã tạo {len(chunks)} chunks từ ingestion/chunking.")
-            return chunks
-    except NotImplementedError:
-        pass
-    return []
+def load_jsonl_checkpoint(path: Path) -> list[dict]:
+    """Đọc các dòng JSON hợp lệ từ file checkpoint (bỏ qua dòng lỗi nếu bị ngắt giữa chừng)."""
+    if not path.is_file():
+        return []
+    records: list[dict] = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            records.append(json.loads(line))
+        except json.JSONDecodeError:
+            continue
+    return records
 
 
-def load_vectors_with_fallback(
-    embeddings_path: str,
-    chunks: list[Chunk],
-    retrieval_client: RetrievalClient,
-    batch_size: int = 20,
-) -> np.ndarray:
-    """Đọc ma trận vector từ storage/embed.npz; nếu chưa có thì gọi embed theo batch nhỏ."""
-    path = Path(embeddings_path)
-    if path.is_file():
-        print(f"[1/4] Đang đọc embeddings từ '{embeddings_path}'...")
-        data = np.load(path)
-        vectors = None
-        for key in ("vectors", "embeddings"):
-            if key in data:
-                vectors = np.asarray(data[key], dtype=np.float32)
-                break
-        if vectors is None:
-            for key in data.files:
-                arr = np.asarray(data[key])
-                if arr.ndim == 2:
-                    vectors = arr.astype(np.float32)
-                    break
-        if vectors is not None and len(vectors) == len(chunks):
-            return vectors
-
-    print(
-        f"[1/4] Chưa có '{embeddings_path}'. Đang tạo embedding cho {len(chunks)} chunks "
-        f"(batch_size={batch_size})..."
-    )
-    all_vectors: list[list[float]] = []
-    texts = [c.text for c in chunks]
-    for start in range(0, len(texts), batch_size):
-        batch = texts[start : start + batch_size]
-        batch_embs = retrieval_client.ai_client.embed(
-            batch, model=retrieval_client.embedding_model
-        )
-        all_vectors.extend(batch_embs)
-        if (start + len(batch)) % 200 == 0 or start + len(batch) == len(texts):
-            print(f"      Đã embed {start + len(batch)}/{len(texts)} chunks")
-
-    return np.asarray(all_vectors, dtype=np.float32)
+def append_jsonl_checkpoint(path: Path, record: dict) -> None:
+    """Ghi nối 1 bản ghi JSON vào file checkpoint và đẩy xuống đĩa ngay lập tức."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("a", encoding="utf-8") as f:
+        f.write(json.dumps(record, ensure_ascii=False) + "\n")
+        f.flush()
 
 
 def retrieve_by_method(
@@ -103,11 +61,11 @@ def retrieve_by_method(
 ) -> list[RetrievedChunk]:
     """Adapter gọi đúng hàm Retrieval tương ứng với tên phương thức."""
     if method == "bm25":
-        return client.bm25_retrieve(query=query, documents=chunks, top_k=top_k)#type:ignore
+        return client.bm25_retrieve(query=query, documents=chunks, top_k=top_k)
     if method == "dense":
-        return client.dense_retrieve(query=query, documents=chunks, vectors=vectors, top_k=top_k)#type:ignore
+        return client.dense_retrieve(query=query, documents=chunks, vectors=vectors, top_k=top_k)
     if method == "hybrid":
-        return client.hybrid_retrieve(query=query, documents=chunks, vectors=vectors, top_k=top_k)#type:ignore
+        return client.hybrid_retrieve(query=query, documents=chunks, vectors=vectors, top_k=top_k)
     raise ValueError(f"Phương thức retrieval không hợp lệ: {method}")
 
 
@@ -125,15 +83,25 @@ def pick_best_retrieval_method(retrieval_summary: dict[str, dict[str, float]]) -
     )
 
 
+def format_ground_truth_with_aliases(ground_truth: str, aliases: list[str]) -> str:
+    """Gộp ground_truth và toàn bộ aliases thành 1 chuỗi để LLM Judge tự đối chiếu."""
+    extra_aliases = [a.strip() for a in aliases if a and a.strip() != ground_truth.strip()]
+    if not extra_aliases:
+        return ground_truth
+    return f"{ground_truth} (Aliases: {', '.join(extra_aliases)})"
+
+
 def judge_answer_safely(
+    question,
     gen_client: GenerationClient,
     prediction: str,
     ground_truth: str,
     retrieval_source: str,
-) -> dict[str, float | str]:
-    """Adapter gọi llm_judge kèm bắt lỗi và chuẩn hóa kiểu trả về."""
+) -> tuple[dict[str, float | str], bool]:
+    """Gọi llm_judge kèm bắt lỗi; trả về (kết quả, is_api_error)."""
     try:
         res = gen_client.llm_judge(
+            question=question,
             prediction=prediction,
             ground_truth=ground_truth,
             retrieval_source=retrieval_source,
@@ -145,33 +113,51 @@ def judge_answer_safely(
             "faithfulness": faithfulness,
             "correctness": correctness,
             "reasons": reasons,
-        }
+        }, False
     except Exception as exc:
         return {
             "faithfulness": 0.0,
             "correctness": 0.0,
             "reasons": f"Lỗi khi gọi LLM Judge: {exc}",
-        }
+        }, True
 
 
 def main() -> None:
-    # 1. Đọc bộ dữ liệu test (chuyển đổi QuestionId, TargetDocIds, Answer.Value, Aliases -> EvalSample)
-    samples = load_eval_samples(EVAL_DATA_PATH)
-    if MAX_SAMPLES is not None:
-        samples = samples[:MAX_SAMPLES]
+    out_dir = Path(OUTPUT_DIR)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    ckpt_ret_path = out_dir / "checkpoint_retrieval.jsonl"
+    ckpt_rag_path = out_dir / "checkpoint_rag.jsonl"
+
+    if not RESUME_FROM_CHECKPOINT:
+        ckpt_ret_path.unlink(missing_ok=True)
+        ckpt_rag_path.unlink(missing_ok=True)
+
+    # 1. Đọc bộ dữ liệu test và nạp chunks + embeddings từ eval/loader.py
+    samples = load_test_samples(EVAL_DATA_PATH, max_samples=MAX_SAMPLES)
     print(f"[1/4] Đã nạp {len(samples)} câu hỏi từ '{EVAL_DATA_PATH}'.")
 
     retrieval_client = RetrievalClient()
     gen_client = GenerationClient()
 
-    chunks = load_chunks_with_fallback(CHUNKS_PATH, CORPUS_DIR)
-    vectors = load_vectors_with_fallback(
-        EMBEDDINGS_PATH, chunks, retrieval_client, batch_size=EMBED_BATCH_SIZE
+    chunks, vectors = load_chunks_and_vectors(
+        retrieval_client=retrieval_client,
+        index_dir=INDEX_DIR,
+        corpus_dir=CORPUS_DIR,
+        output_dir=OUTPUT_DIR,
+        batch_size=EMBED_BATCH_SIZE,
+        request_delay=REQUEST_DELAY,
+        resume=RESUME_FROM_CHECKPOINT,
     )
     print(f"[1/4] Sẵn sàng với {len(chunks)} chunks.\n")
 
-    # 2. Chạy đánh giá 3 phương thức Retrieval (BM25, Dense, Hybrid)
+    # 2. Chạy đánh giá 3 phương thức Retrieval (BM25, Dense, Hybrid) có checkpoint từng câu
     methods = ("bm25", "dense", "hybrid")
+    retrieval_ckpt: dict[tuple[str, str], dict] = {}
+    if RESUME_FROM_CHECKPOINT:
+        for row in load_jsonl_checkpoint(ckpt_ret_path):
+            if row.get("top_k") == TOP_K:
+                retrieval_ckpt[(row["method"], row["question_id"])] = row
+
     retrieved_cache: dict[str, dict[str, list[RetrievedChunk]]] = {m: {} for m in methods}
     retrieval_per_question: dict[str, dict[str, dict]] = {s.question_id: {} for s in samples}
     retrieval_summary: dict[str, dict[str, float]] = {}
@@ -181,25 +167,52 @@ def main() -> None:
         hit_rates: list[float] = []
         precisions: list[float] = []
         recalls: list[float] = []
+        resumed_count = 0
 
         for idx, sample in enumerate(samples, start=1):
-            try:
-                retrieved = retrieve_by_method(
-                    client=retrieval_client,
-                    method=method,
-                    query=sample.question,
-                    chunks=chunks,
-                    vectors=vectors,
-                    top_k=TOP_K,
-                )
-            except Exception as exc:
-                print(f"  [Cảnh báo] Lỗi retrieval ({method}) ở {sample.question_id}: {exc}")
-                retrieved = []
+            ckpt_key = (method, sample.question_id)
+            if ckpt_key in retrieval_ckpt:
+                saved = retrieval_ckpt[ckpt_key]
+                retrieved = saved["retrieved_chunks"]
+                metrics = saved["metrics"]
+                retrieved_doc_ids = saved["retrieved_doc_ids"]
+                resumed_count += 1
+            else:
+                api_failed = False
+                try:
+                    retrieved = retrieve_by_method(
+                        client=retrieval_client,
+                        method=method,
+                        query=sample.question,
+                        chunks=chunks,
+                        vectors=vectors,
+                        top_k=TOP_K,
+                    )
+                except Exception as exc:
+                    print(f"  [Cảnh báo] Lỗi retrieval ({method}) ở {sample.question_id}: {exc}")
+                    retrieved = []
+                    api_failed = True
+
+                retrieved_doc_ids = [c["doc_id"] for c in retrieved]
+                metrics = calc_retrieval_metrics(retrieved_doc_ids, sample.relevant_doc_ids)
+
+                # Chỉ lưu checkpoint khi không gặp lỗi API để lần sau tự chạy lại câu lỗi
+                if not api_failed:
+                    append_jsonl_checkpoint(
+                        ckpt_ret_path,
+                        {
+                            "method": method,
+                            "question_id": sample.question_id,
+                            "top_k": TOP_K,
+                            "retrieved_chunks": retrieved,
+                            "retrieved_doc_ids": retrieved_doc_ids,
+                            "metrics": metrics,
+                        },
+                    )
+                if REQUEST_DELAY > 0 and method in ("dense", "hybrid"):
+                    time.sleep(REQUEST_DELAY)
 
             retrieved_cache[method][sample.question_id] = retrieved
-            retrieved_doc_ids = [c["doc_id"] for c in retrieved]
-            metrics = calc_retrieval_metrics(retrieved_doc_ids, sample.relevant_doc_ids)
-
             hit_rates.append(float(metrics["hit_rate"]))
             precisions.append(float(metrics["precision"]))
             recalls.append(float(metrics["recall"]))
@@ -212,7 +225,7 @@ def main() -> None:
             }
 
             if idx % 10 == 0 or idx == len(samples):
-                print(f"  - {method.upper()}: {idx}/{len(samples)} câu")
+                print(f"  - {method.upper()}: {idx}/{len(samples)} câu (từ checkpoint: {resumed_count})")
 
         n = len(samples) or 1
         retrieval_summary[method] = {
@@ -221,14 +234,25 @@ def main() -> None:
             "recall": sum(recalls) / n,
         }
 
-    # Chọn phương thức retrieval tốt nhất
-    if RAG_RETRIEVAL_METHOD == "auto":
-        rag_method = pick_best_retrieval_method(retrieval_summary)
-    else:
-        rag_method = RAG_RETRIEVAL_METHOD
+    # Chọn phương thức retrieval tốt nhất (hoặc theo cấu hình RAG_RETRIEVAL_METHOD)
+    rag_method = (
+        pick_best_retrieval_method(retrieval_summary)
+        if RAG_RETRIEVAL_METHOD == "auto"
+        else RAG_RETRIEVAL_METHOD
+    )
     print(f"\n[3/4] Chạy Generation & LLM Judge dùng nguồn Retrieval '{rag_method.upper()}'...")
 
-    # 3. Chạy sinh câu trả lời cho cả 2 chế độ Prompt RAG + chấm Exact Match & LLM Judge
+    # 3. Sinh câu trả lời cho cả 2 chế độ Prompt RAG + chấm Exact Match & LLM Judge (có checkpoint)
+    rag_ckpt: dict[str, dict] = {}
+    if RESUME_FROM_CHECKPOINT:
+        for row in load_jsonl_checkpoint(ckpt_rag_path):
+            if (
+                row.get("retrieval_method_for_rag") == rag_method
+                and row.get("top_k") == TOP_K
+                and row.get("astute_iterations") == ASTUTE_ITERATIONS
+            ):
+                rag_ckpt[row["question_id"]] = row
+
     full_results: list[dict] = []
     rag_totals: dict[str, dict[str, list[float]]] = {
         "naive_rag": {"exact_match": [], "faithfulness": [], "correctness": []},
@@ -236,16 +260,39 @@ def main() -> None:
     }
 
     for idx, sample in enumerate(samples, start=1):
+        if sample.question_id in rag_ckpt:
+            record = rag_ckpt[sample.question_id]
+            # Cập nhật lại retrieval_metrics_by_method mới nhất nếu có thêm phương thức mới
+            record["retrieval_metrics_by_method"] = retrieval_per_question[sample.question_id]
+            rag_results = record["rag_results"]
+            for mode_key in ("naive_rag", "astute_rag"):
+                mode_res = rag_results[mode_key]
+                rag_totals[mode_key]["exact_match"].append(float(mode_res["exact_match"]))
+                rag_totals[mode_key]["faithfulness"].append(float(mode_res["faithfulness"]))
+                rag_totals[mode_key]["correctness"].append(float(mode_res["correctness"]))
+            full_results.append(record)
+            print(f"  - [{idx}/{len(samples)}] {sample.question_id} (đã lấy từ checkpoint)")
+            continue
+
         retrieved_chunks = retrieved_cache[rag_method][sample.question_id]
         naive_context = "\n\n".join(c["text"] for c in retrieved_chunks)
         astute_context = [c["text"] for c in retrieved_chunks]
         retrieval_source = "\n\n".join(
             f"[{c['doc_id']}] {c['text']}" for c in retrieved_chunks
         )
+        judge_ground_truth = format_ground_truth_with_aliases(
+            sample.ground_truth, sample.aliases
+        )
 
         rag_results: dict[str, dict] = {}
+        had_api_error = False
         prompt_configs = (
-            ("naive_rag", lambda: gen_client.naive_rag_generation(prompt=sample.question, context=naive_context)),
+            (
+                "naive_rag",
+                lambda: gen_client.naive_rag_generation(
+                    prompt=sample.question, context=naive_context
+                ),
+            ),
             (
                 "astute_rag",
                 lambda: gen_client.astute_generation(
@@ -257,15 +304,23 @@ def main() -> None:
         for mode_key, generate_fn in prompt_configs:
             try:
                 raw_answer = generate_fn() or ""
+                if REQUEST_DELAY > 0:
+                    time.sleep(REQUEST_DELAY)
                 prediction = extract_answer(raw_answer)
                 em_score = calc_exact_match(prediction, sample.ground_truth, sample.aliases)
-                judge_res = judge_answer_safely(
+                judge_res, judge_failed = judge_answer_safely(
+                    question=sample.question,
                     gen_client=gen_client,
                     prediction=prediction,
-                    ground_truth=sample.ground_truth,
+                    ground_truth=judge_ground_truth,
                     retrieval_source=retrieval_source,
                 )
+                if judge_failed:
+                    had_api_error = True
+                if REQUEST_DELAY > 0:
+                    time.sleep(REQUEST_DELAY)
             except Exception as exc:
+                had_api_error = True
                 raw_answer = ""
                 prediction = ""
                 em_score = 0
@@ -287,13 +342,15 @@ def main() -> None:
             rag_totals[mode_key]["faithfulness"].append(float(judge_res["faithfulness"]))
             rag_totals[mode_key]["correctness"].append(float(judge_res["correctness"]))
 
-        full_results.append({
+        record = {
             "question_id": sample.question_id,
             "question": sample.question,
             "ground_truth": sample.ground_truth,
             "aliases": sample.aliases,
             "target_doc_ids": sample.relevant_doc_ids,
             "retrieval_method_for_rag": rag_method,
+            "top_k": TOP_K,
+            "astute_iterations": ASTUTE_ITERATIONS,
             "retrieval_metrics_by_method": retrieval_per_question[sample.question_id],
             "retrieved_chunks": [
                 {
@@ -305,7 +362,13 @@ def main() -> None:
                 for c in retrieved_chunks
             ],
             "rag_results": rag_results,
-        })
+        }
+        full_results.append(record)
+
+        # Chỉ lưu checkpoint khi cả 2 prompt & judge không bị lỗi API
+        if not had_api_error:
+            append_jsonl_checkpoint(ckpt_rag_path, record)
+
         print(f"  - Đã đánh giá {idx}/{len(samples)} câu ({sample.question_id})")
 
     n = len(samples) or 1
@@ -318,9 +381,9 @@ def main() -> None:
         for mode_key, vals in rag_totals.items()
     }
 
-    # 4. Xuất 3 file báo cáo vào outputs/ và in 2 bảng tổng hợp ra console
+    # 4. Xuất 3 file báo cáo (summary_tables.xlsx, full_results.json, error_analysis.md) và in bảng ra console
     print(f"\n[4/4] Đang xuất báo cáo ra thư mục '{OUTPUT_DIR}'...")
-    paths, summary_md = export_all_reports(
+    paths, summary_console = export_all_reports(
         output_dir=OUTPUT_DIR,
         retrieval_summary=retrieval_summary,
         rag_summary=rag_summary,
@@ -329,7 +392,7 @@ def main() -> None:
         rag_retrieval_method=rag_method,
     )
 
-    print("\n" + summary_md)
+    print("\n" + summary_console)
     print("Đã lưu các file kết quả:")
     for name, file_path in paths.items():
         print(f"  - {name}: {file_path}")

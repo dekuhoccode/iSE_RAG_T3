@@ -1,7 +1,7 @@
 # Phân tích lỗi (Error Analysis)
 
 - Tổng số câu hỏi đánh giá: **50**
-- Tổng số lượt trả lời sai (`correctness == 0` hoặc `exact_match == 0`): **14**
+- Tổng số lượt trả lời sai (`correctness == 0` hoặc `exact_match == 0`): **11**
 
 ---
 
@@ -17,7 +17,7 @@
 #### Naive RAG
 - **Đáp án LLM:** I do not know.
 - **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** The prediction "I do not know" is faithful to the retrieval source because the source mentions radon only briefly as a radionuclide and does not provide the aliases or the atomic number (86) listed in the ground truth. However, the prediction is entirely incorrect as it fails to provide the information required by the ground truth.
+- **Lý do Judge chấm:** The prediction "I do not know" is faithful to the retrieval source because, although the source mentions radon and radium as naturally occurring radionuclides, it does not mention "spring water" specifically. However, the prediction is incorrect as it fails to provide the answer "Radon" specified in the ground truth.
 
 ### Nguồn Retrieval đã trả về
 
@@ -76,9 +76,9 @@ X-rays
 ### Chi tiết câu trả lời bị sai
 
 #### Naive RAG
-- **Đáp án LLM:** I do not know.
+- **Đáp án LLM:** I do not know
 - **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** The prediction "I do not know" is incorrect because the Retrieval Source explicitly identifies the location as the "Sultanate of Brunei," which matches the Ground Truth. However, the prediction is considered faithful because it does not hallucinate or provide any false information that contradicts the source.
+- **Lý do Judge chấm:** The prediction "I do not know" is considered faithful because the retrieval source describes the city of Bandar Seri Begawan but does not explicitly mention the "International airport." Therefore, the model correctly identifies that the specific entity mentioned in the question is missing from the text. However, the correctness score is 0.0 because the prediction fails to provide the ground truth answer, "Brunei," which could have been inferred from the city's location.
 
 ### Nguồn Retrieval đã trả về
 
@@ -180,9 +180,9 @@ History
 ### Chi tiết câu trả lời bị sai
 
 #### Naive RAG
-- **Đáp án LLM:** I do not know
-- **Điểm số:** Exact Match = `0` | Faithfulness = `0.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** The retrieval source explicitly mentions "alligators" as a subgroup of Crocodilia. The prediction "I do not know" fails to extract this information from the source, making it unfaithful to the provided text. Additionally, the prediction does not match the ground truth "Alligator," resulting in a correctness score of 0.0.
+- **Đáp án LLM:** I do not know.
+- **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
+- **Lý do Judge chấm:** The prediction "I do not know" is faithful to the retrieval source because the source does not contain the specific information required to answer the question (it mentions alligators but not the number of species or their locations). However, the prediction is incorrect as it does not match the ground truth.
 
 ### Nguồn Retrieval đã trả về
 
@@ -240,7 +240,7 @@ hind the eyes. This classification was initiated by Henry Fairfield Osborn and e
 #### Naive RAG
 - **Đáp án LLM:** Cora Henrietta Crippen
 - **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `1.00`
-- **Lý do Judge chấm:** The retrieval source explicitly identifies Cora Henrietta Crippen as the wife of Dr. Crippen. The prediction is highly correct as it provides the specific name of the individual described by the ground truth "His wife".
+- **Lý do Judge chấm:** The prediction is both faithful to the retrieval source, which explicitly names Cora Henrietta Crippen as the person he was hanged for murdering, and matches the ground truth, as she was his wife.
 
 ### Nguồn Retrieval đã trả về
 
@@ -303,7 +303,7 @@ Having qualified as a homeopath, Crippen started to practise in New York, where 
 #### Naive RAG
 - **Đáp án LLM:** I do not know
 - **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** The prediction "I do not know" is faithful to the extent that it does not provide any hallucinated or incorrect information from the retrieval source. However, it is entirely incorrect because it fails to provide the specific answer (Maldives) that is both present in the ground truth and explicitly mentioned in the retrieval source.
+- **Lý do Judge chấm:** The Retrieval Source mentions the Maldives as an island group in the Indian Ocean, but it does not provide the specific details mentioned in the question (1,196 islands, none larger than five square miles). Therefore, the prediction "I do not know" is faithful to the provided text as the text is insufficient to answer the specific question. However, the prediction is incorrect because it does not match the Ground Truth answer.
 
 ### Nguồn Retrieval đã trả về
 
@@ -421,9 +421,9 @@ Among the tropical oceans, the western Indian Ocean hosts one of the largest con
 ### Chi tiết câu trả lời bị sai
 
 #### Naive RAG
-- **Đáp án LLM:** I do not know
+- **Đáp án LLM:** I do not know.
 - **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** The prediction "I do not know" is faithful to the retrieval source because the provided text does not explicitly state the number "three" in a context that would answer a likely question (such as the total number of Grand Prix wins). The source mentions he was "running third" and refers to a "third Vanwall," but does not provide a count that equates to the ground truth. Consequently, the prediction is faithful for not hallucinating, but it is incorrect as it does not match the ground truth value of "Three".
+- **Lý do Judge chấm:** The prediction "I do not know" is faithful to the retrieval source because the provided text does not contain the specific information needed to answer the question (the total number of Formula One race wins out of 45 starts). However, the prediction is incorrect because it fails to provide the answer "Three" as specified in the ground truth.
 
 ### Nguồn Retrieval đã trả về
 
@@ -484,7 +484,7 @@ After winning the title, Hawthorn immediately announced his retirement from Form
 #### Naive RAG
 - **Đáp án LLM:** I do not know.
 - **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** The Retrieval Source does not contain the value '57' or any information pertaining to the Ground Truth. Therefore, the Prediction is faithful to the source by not hallucinating an answer that isn't there. However, it is incorrect because it fails to provide the Ground Truth value.
+- **Lý do Judge chấm:** The prediction is faithful to the retrieval source because the provided documents do not contain any information regarding Bingo numbers or "Heinz varieties." Since the information is missing from the source, stating "I do not know" is an accurate reflection of the provided context. However, the prediction is incorrect because it fails to provide the ground truth answer of 57.
 
 ### Nguồn Retrieval đã trả về
 
@@ -553,13 +553,8 @@ Etymology
 
 #### Naive RAG
 - **Đáp án LLM:** I do not know
-- **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** The prediction is faithful to the retrieval source because the provided text contains information about Jasper Conran (a fashion designer and son of Shirley Conran) but does not contain any information regarding the mineral Jasper or its aliases as listed in the ground truth. Therefore, stating "I do not know" is a valid response based on the source. However, the prediction is incorrect as it fails to match the ground truth information.
-
-#### Astute RAG
-- **Đáp án LLM:** Jasper Conran
-- **Điểm số:** Exact Match = `1` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** The prediction is faithful to the retrieval source because "Jasper Conran" is explicitly mentioned in doc0025 as the son of Shirley Conran. However, the prediction is incorrect because it identifies a specific person (a designer), whereas the ground truth refers to the mineral "Jasper" and its various geological aliases.
+- **Điểm số:** Exact Match = `0` | Faithfulness = `0.00` | Correctness = `0.00`
+- **Lý do Judge chấm:** The Retrieval Source clearly states that Shirley and Terence Conran are the parents of Jasper Conran, who is a designer. The prediction "I do not know" fails to use the information provided in the source and does not match the ground truth.
 
 ### Nguồn Retrieval đã trả về
 
@@ -656,7 +651,7 @@ Most of the show's 26 episodes from series 1-3 that were videotaped in black and
 #### Naive RAG
 - **Đáp án LLM:** July 21, 1969
 - **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** The prediction is faithful to the retrieval source, which states that Neil Armstrong stepped onto the lunar surface on July 21, 1969. However, it is incorrect relative to the ground truth, which specifies July 20th (the date the Lunar Module actually landed on the Moon according to the source).
+- **Lý do Judge chấm:** The prediction is faithful to the retrieval source, which explicitly states that Armstrong stepped onto the lunar surface on July 21 (using UTC time). However, the prediction is incorrect relative to the ground truth provided, which specifies July 20th (the date in US time zones).
 
 ### Nguồn Retrieval đã trả về
 
@@ -693,64 +688,6 @@ On July 20, 1969, the Lunar Module Eagle separated from the Command Module Colum
 
 ---
 
-## tc_1313 — [LỖI GENERATION]
-
-- **Câu hỏi:** In which river is the Boulder Dam?
-- **Đáp án chuẩn (`ground_truth`):** Colorado
-- **Tài liệu đích (`target_doc_ids`):** doc0036
-- **Retrieval Hit Rate (dense):** 1
-
-### Chi tiết câu trả lời bị sai
-
-#### Naive RAG
-- **Đáp án LLM:** Colorado River
-- **Điểm số:** Exact Match = `1` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** The prediction is faithful to the retrieval source as the Colorado River is mentioned multiple times throughout the text. However, the prediction is incorrect because the ground truth specifies the state of Colorado (and its various aliases), whereas the prediction refers to the Colorado River, which is a different geographical entity.
-
-#### Astute RAG
-- **Đáp án LLM:** The Colorado River.
-- **Điểm số:** Exact Match = `1` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** The prediction is faithful to the retrieval source as the Colorado River is mentioned multiple times. However, the prediction is incorrect because it identifies a river, whereas the ground truth refers to the U.S. state of Colorado.
-
-### Nguồn Retrieval đã trả về
-
-**Chunk 1** — `doc_id`: `doc0036` | `chunk_id`: `doc0036_c0000` | `score`: `0.7109`
-~~~text
-Hoover Dam, once known as Boulder Dam, is a concrete arch-gravity dam in the Black Canyon of the Colorado River, on the border between the U.S. states of Nevada and Arizona. It was constructed between 1931 and 1936 during the Great Depression and was dedicated on September 30, 1935, by President Franklin D. Roosevelt. Its construction was the result of a massive effort involving thousands of workers, and cost over one hundred lives. The dam was controversially named after President Herbert Hoover.
-~~~
-
-**Chunk 2** — `doc_id`: `doc0036` | `chunk_id`: `doc0036_c0008` | `score`: `0.6990`
-~~~text
-eport cited use of the Colorado River as a federal concern, because the river's basin covered several states, and the river eventually entered Mexico. Though the Fall-Davis report called for a dam "at or near Boulder Canyon", the Reclamation Service (which was renamed the Bureau of Reclamation the following year) found that canyon unsuitable. One potential site at Boulder Canyon was bisected by a geologic fault; two others were so narrow there was no space for a construction camp at the bottom of the canyon or for a spillway. The Service investigated Black Canyon and found it ideal; a railway could be laid from the railhead in Las Vegas to the top of the dam site. Despite the site change, the dam project was referred to as the "Boulder Canyon Project".
-~~~
-
-**Chunk 3** — `doc_id`: `doc0036` | `chunk_id`: `doc0036_c0001` | `score`: `0.6892`
-~~~text
-of a massive effort involving thousands of workers, and cost over one hundred lives. The dam was controversially named after President Herbert Hoover.
-
-Since about 1900, the Black Canyon and nearby Boulder Canyon had been investigated for their potential to support a dam that would control floods, provide irrigation water and produce hydroelectric power. In 1928, Congress authorized the project. The winning bid to build the dam was submitted by a consortium called Six Companies, Inc., which began construction on the dam in early 1931. Such a large concrete structure had never been built before, and some of the techniques were unproven. The torrid summer weather and lack of facilities near the site also presented difficulties.
-~~~
-
-**Chunk 4** — `doc_id`: `doc0036` | `chunk_id`: `doc0036_c0009` | `score`: `0.6861`
-~~~text
-d from the railhead in Las Vegas to the top of the dam site. Despite the site change, the dam project was referred to as the "Boulder Canyon Project".
-
-With little guidance on water allocation from the Supreme Court, proponents of the dam feared endless litigation. A Colorado attorney proposed that the seven states which fell within the river's basin (California, Nevada, Arizona, Utah, New Mexico, Colorado and Wyoming) form an interstate compact, with the approval of Congress. Such compacts were authorized by Article I of the United States Constitution but had never been concluded among more than two states. In 1922, representatives of seven states met with then-Secretary of Commerce Herbert Hoover. Initial talks produced no result, but when the Supreme Court handed down the Wyoming v.
-~~~
-
-**Chunk 5** — `doc_id`: `doc0036` | `chunk_id`: `doc0036_c0003` | `score`: `0.6856`
-~~~text
- Nevada, Arizona, and California. Hoover Dam is a major tourist attraction; nearly a million people tour the dam each year. The heavily travelled U.S. 93 ran along the dam's crest until October 2010, when the Hoover Dam Bypass opened.
-
-Background 
-
-Search for resources 
-
-As the United States developed the Southwest, the Colorado River was seen as a potential source of irrigation water. An initial attempt at diverting the river for irrigation purposes occurred in the late 1890s, when land speculator William Beatty built the Alamo Canal just north of the Mexican border; the canal dipped into Mexico before running to a desolate area Beatty named the Imperial Valley.
-~~~
-
----
-
 ## tc_2850 — [LỖI GENERATION]
 
 - **Câu hỏi:** Which mammal constructs a lodge in which to store food, rear young, and pass the winter?
@@ -761,9 +698,9 @@ As the United States developed the Southwest, the Colorado River was seen as a p
 ### Chi tiết câu trả lời bị sai
 
 #### Naive RAG
-- **Đáp án LLM:** I do not know
+- **Đáp án LLM:** I do not know.
 - **Điểm số:** Exact Match = `0` | Faithfulness = `1.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** The prediction "I do not know" is incorrect because the information required to answer (the mention of "beavers" as rodents) is explicitly provided in the Retrieval Source ([doc0039]). Therefore, the correctness score is 0.0. Regarding faithfulness, the prediction is scored 1.0 because it does not contain any hallucinations or false information; it simply reflects a failure to retrieve the available information without making any incorrect claims.
+- **Lý do Judge chấm:** The prediction "I do not know" is faithful to the Retrieval Source because the provided documents mention beavers only as an example of the order Rodentia and do not describe their lodge-building behavior or life cycle. However, the prediction is incorrect as it fails to provide the specific answer ("Beaver") required by the Ground Truth.
 
 ### Nguồn Retrieval đã trả về
 
@@ -824,9 +761,9 @@ Lophodont molars have hard and elongated enamel ridges called lophs oriented eit
 ### Chi tiết câu trả lời bị sai
 
 #### Naive RAG
-- **Đáp án LLM:** I do not know.
+- **Đáp án LLM:** I do not know
 - **Điểm số:** Exact Match = `0` | Faithfulness = `0.00` | Correctness = `0.00`
-- **Lý do Judge chấm:** The Retrieval Source clearly mentions Yasser Arafat as the founder of Fatah and the Chairman of the PLO, providing ample information to answer the question. The Prediction "I do not know" is therefore not faithful to the source provided. Additionally, the Prediction does not match the Ground Truth, resulting in a correctness score of 0.0.
+- **Lý do Judge chấm:** The retrieval source explicitly identifies Yasser Arafat, Salah Khalaf, Khalil al-Wazir, and Khaled Yashruti as the founders of Fatah. The prediction "I do not know" fails to utilize the information provided in the source. Additionally, the prediction does not match the ground truth of Yasser Arafat.
 
 ### Nguồn Retrieval đã trả về
 
