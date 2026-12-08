@@ -45,7 +45,7 @@ def load_corpus_documents(
         source = path.as_posix() # Chuẩn hóa path thành "\" thay vì "/"
         raw = path.read_text(encoding="utf-8")
 
-        sections = re.split(r"(?m)^(?=# )", raw)
+        sections = re.split(r"(?m)^(?=# )", raw) # Tách từng đoạn có title và body riêng (?m): xét đầu dòng của mỗi dòng thay vì đầu dòng của cả 1 file như ^
         section_idx = 0
 
         for sec in sections:
@@ -55,7 +55,7 @@ def load_corpus_documents(
 
             lines = sec.splitlines()
             if lines[0].startswith("# "):
-                title = lines[0][2:].strip()
+                title = lines[0][2:].strip() # Cắt từ kí tự thứ 2 đến hết chuỗi
                 body = "\n".join(lines[1:]).strip()
             else:
                 title = ""
