@@ -1,0 +1,4384 @@
+{
+  "Data": [
+    {
+      "QuestionId": "asqa_-1471715328138600909",
+      "Question": "When did england last make the quarter final of the world cup?",
+      "TargetDocIds": [
+        "doc0001"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "1 July 2006",
+        "NormalizedValue": "1 july 2006",
+        "Aliases": [
+          "1 July 2006",
+          "21 June 2002",
+          "1 July 1990",
+          "2019"
+        ],
+        "NormalizedAliases": [
+          "1 july 2006",
+          "21 june 2002",
+          "1 july 1990",
+          "2019"
+        ]
+      },
+      "LongAnswers": [
+        "England has competed in the FIFA World Cup since 1950. The men's team has made the quarter finals on 21 June 2002 for the 2002 FIFA World Cup in South Korea/Japan and 1 July 2006 for the 2006 FIFA World Cup in Germany. In 1998, the men's team made it back to the quarter finals since 1 July 1990. The women's team made their fourth quarter finals appearance in 2019.",
+        "The England national football team has competed at the men's FIFA World Cup since 1950. They made the quarter finals on 1 July 1990, 21 June 2002 and 1 July 2006. England have qualified for the FIFA Women's World Cup five times, reaching the quarter-finals on three occasions; in 1995, 2007, and 2011, finishing third in 2015 and fourth in 2019."
+      ],
+      "RetrievedDocIds": [
+        "doc0111",
+        "doc0183",
+        "doc0106",
+        "doc0105",
+        "doc0203",
+        "doc0175",
+        "doc0198",
+        "doc0192",
+        "doc0001",
+        "doc0112"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-4891954000928831702",
+      "Question": "The repetition of phrases or sentences with similar structures or meanings is called?",
+      "TargetDocIds": [
+        "doc0002",
+        "doc0003"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "parallel construction",
+        "NormalizedValue": "parallel construction",
+        "Aliases": [
+          "parallel construction",
+          "parallelism",
+          "Parallel syntax",
+          "Schesis onomaton"
+        ],
+        "NormalizedAliases": [
+          "parallel construction",
+          "parallelism",
+          "parallel syntax",
+          "schesis onomaton"
+        ]
+      },
+      "LongAnswers": [
+        "The difference between Parallel Syntax (also known as parallel construction and parallelism) and Schesis onomaton is that Parallel Syntax is a rhetorical device that consists of repetition among adjacent sentences or clauses while Schesis onomaton is a rhetorical technique used to emphasize an idea by repeating it rapidly using slightly different words that have the same or a very similar meaning.",
+        "In rhetoric, Parallel Syntax (also known as parallel construction and parallelism) is a rhetorical device that consists of repetition among adjacent sentences or clauses. The repeated sentences or clauses provides emphasis to a center theme or idea the author is trying to convey. Schesis onomaton is a rhetorical technique used to emphasize an idea by repeating it rapidly using slightly different words that have the same or a very similar meaning."
+      ],
+      "RetrievedDocIds": [
+        "doc0060",
+        "doc0282",
+        "doc0003",
+        "doc0116",
+        "doc0206",
+        "doc0088",
+        "doc0002",
+        "doc0022",
+        "doc0066",
+        "doc0215"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-4633355453516911545",
+      "Question": "Who plays charlie on it's always sunny?",
+      "TargetDocIds": [
+        "doc0004"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Charlie Kelly",
+        "NormalizedValue": "charlie kelly",
+        "Aliases": [
+          "Charlie Kelly",
+          "Charlie Day"
+        ],
+        "NormalizedAliases": [
+          "charlie kelly",
+          "charlie day"
+        ]
+      },
+      "LongAnswers": [
+        "The fictional character Charles Kelly from the FX series \"It's Always Sunny in Philadelphia\" is portrayed by Charlie Day.",
+        "Charlie Day plays the fictional character Charlie Kelly in the FX series It's Always Sunny in Philadelphia. Day is an American actor, screenwriter, producer, and comedian who is best known for playing Charlie Kelly on the sitcom, for which he was nominated for a Critics' Choice Television Award and a Satellite Award in 2011."
+      ],
+      "RetrievedDocIds": [
+        "doc0129",
+        "doc0216",
+        "doc0020",
+        "doc0176",
+        "doc0028",
+        "doc0152",
+        "doc0277",
+        "doc0050",
+        "doc0004",
+        "doc0052"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_4965896127144803833",
+      "Question": "What led to the downfall of the incan empire?",
+      "TargetDocIds": [
+        "doc0005"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "disease",
+        "NormalizedValue": "disease",
+        "Aliases": [
+          "disease",
+          "smallpox",
+          "diseases",
+          "epidemic",
+          "conquistadors",
+          "Spanish conquest"
+        ],
+        "NormalizedAliases": [
+          "disease",
+          "smallpox",
+          "diseases",
+          "epidemic",
+          "conquistadors",
+          "spanish conquest"
+        ]
+      },
+      "LongAnswers": [
+        "During the time of the largest empire in pre-Columbian America (Inca), diseases (primarily the smallpox epidemic) and the invasion of the Spanish conquistadors all contributed to the downfall of the empire.",
+        "The downfall of the Incan Empire can be linked to both disease and Spanish conquistadors. The first epidemic was smallpox, followed by other diseases including a probable Typhus outbreak, influenza, diphtheria and measles all of which ravaged the Inca people. Likewise, the long-term effects of the arrival of the Spanish conquistadors on the population of South America were catastrophic. The Incan population suffered an exceptionally dramatic and rapid decline following contact with the Spanish."
+      ],
+      "RetrievedDocIds": [
+        "doc0107",
+        "doc0087",
+        "doc0191",
+        "doc0279",
+        "doc0187",
+        "doc0031",
+        "doc0043",
+        "doc0005",
+        "doc0253",
+        "doc0150"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_1252127446892250411",
+      "Question": "When does the fifty shades of grey come out?",
+      "TargetDocIds": [
+        "doc0006"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "June 20, 2011",
+        "NormalizedValue": "june 20 2011",
+        "Aliases": [
+          "June 20, 2011",
+          "February 9, 2015",
+          "February 13, 2015"
+        ],
+        "NormalizedAliases": [
+          "june 20 2011",
+          "february 9 2015",
+          "february 13 2015"
+        ]
+      },
+      "LongAnswers": [
+        "The erotic romance novel by British author E. L. James, Fifty Shades of Grey, came out on June 20, 2011, and the movie based on the book was released in Los Angeles on February 9, 2015, but not until February 13, 2015, in the rest of the United States.",
+        "Fifty Shades of Grey is a 2011 erotic romance novel by British author E. L. James. The novel came out on June 20, 2011. The film is based on E. L. James’ 2011 novel of the same name, and came out in Los Angeles on February 9, 2015. The film premiered at the 65th Berlin International Film Festival on February 11, 2015, and was released on February 13, 2015, by Universal Pictures and Focus Features."
+      ],
+      "RetrievedDocIds": [
+        "doc0037",
+        "doc0006",
+        "doc0044",
+        "doc0262",
+        "doc0080",
+        "doc0284",
+        "doc0175",
+        "doc0206",
+        "doc0170",
+        "doc0137"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-4873786835306543030",
+      "Question": "Who is the chief minister of m. p?",
+      "TargetDocIds": [
+        "doc0007"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Shivraj Singh Chauhan",
+        "NormalizedValue": "shivraj singh chauhan",
+        "Aliases": [
+          "Shivraj Singh Chauhan",
+          "Babulal Gaur",
+          "Uma Bharti",
+          "Babulal Gaur Yadav"
+        ],
+        "NormalizedAliases": [
+          "shivraj singh chauhan",
+          "babulal gaur",
+          "uma bharti",
+          "babulal gaur yadav"
+        ]
+      },
+      "LongAnswers": [
+        "Uma Bharti was appointed Chief Minister of Madhya Pradesh in 2003, making her the 15th  Chief Minister of MP. She was succeeded by Babulal Gaur Yadav who served as the 16th Chief Minister of Madhya Pradesh from 23 August 2004 to 29 November 2005.  The 17th Chief Minister of Madhya Pradesh was Shivraj Singh Chauhan, who took office in November 2005.",
+        "The Chief Minister of Madhya Pradesh is the chief executive of the Indian state of Madhya Pradesh(MP). Uma Bharti (born 3 May 1959) is an Indian politician and former Chief Minister of Madhya Pradesh. She was the 15th Chief Minister of MP. Babulal Gaur Yadav (2 June 1929 – 21 August 2019) was an Indian politician from Bharatiya Janata Party (BJP) who served as the 16th Chief Minister of Madhya Pradesh. Shivraj Singh Chouhan (born 5 March 1959), often referred to as Mamaji[1] (meaning: Maternal Uncle in English) is an Indian politician and member of the Bharatiya Janata Party. He is the 17th and current Chief Minister of Madhya Pradesh."
+      ],
+      "RetrievedDocIds": [
+        "doc0007",
+        "doc0155",
+        "doc0177",
+        "doc0122",
+        "doc0017",
+        "doc0033",
+        "doc0199",
+        "doc0191",
+        "doc0072",
+        "doc0210"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-3221850497920722165",
+      "Question": "Who is the girl in zz top legs video?",
+      "TargetDocIds": [
+        "doc0008",
+        "doc0009"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Wendy Frazier",
+        "NormalizedValue": "wendy frazier",
+        "Aliases": [
+          "Wendy Frazier",
+          "Danièle Arnaud",
+          "Jeana Tomasino",
+          "Kymberly Herrin"
+        ],
+        "NormalizedAliases": [
+          "wendy frazier",
+          "danièle arnaud",
+          "jeana tomasino",
+          "kymberly herrin"
+        ]
+      },
+      "LongAnswers": [
+        "In the 1984 zz top legs music video, a pretty salesgirl (Wendy Frazier) suffers harassment after entering a burger joint. When she returns to her place of work (the shoe store), she endures more harassment and misfortune from her coworkers but is eventually saved and protected by a group of girls (the Eliminator girls - Jeana Tomasino, Kymberly Herrin, and Danièle Arnaud) who then present the salesgirl to the American rock band ZZ Top.",
+        "\"Legs\" is a song performed by the band ZZ Top from their 1983 album Eliminator. The \"Legs\" video was the third and last of the Eliminator series of videos that introduced the now-iconic 1933 Ford, \"Eliminator girls\", Jeana Tomasino, Kymberly Herrin, and Danièle Arnaud, and ZZ Top-as-benevolent-spirits tropes, all of which have become firmly established aspects of the band's iconography. The salesgirl in the video was Wendy Frazier."
+      ],
+      "RetrievedDocIds": [
+        "doc0009",
+        "doc0154",
+        "doc0025",
+        "doc0179",
+        "doc0204",
+        "doc0255",
+        "doc0016",
+        "doc0170",
+        "doc0186",
+        "doc0008"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_6818525918465491519",
+      "Question": "When was the first fast and furious film made?",
+      "TargetDocIds": [
+        "doc0010",
+        "doc0011"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "2000",
+        "NormalizedValue": "2000",
+        "Aliases": [
+          "2000",
+          "2001"
+        ],
+        "NormalizedAliases": [
+          "2000",
+          "2001"
+        ]
+      },
+      "LongAnswers": [
+        "The idea for the Fast and Furious movie came to movie director Rob Cohen in 1998, but it wasn't until the year 2000 when the film studio Universal Studios approved the making of this movie. The first of the Fast and Furious Fast Saga series was released on June 22nd of the following year(2001).",
+        "The first film of the Fast & Furious franchise, 2001's The Fast and the Furious, was filmed in 2000 and released in 2001. Universal Studios greenlit the film in 2000. The film was shot in various locations within Los Angeles and parts of southern California from July to October 2000 and released in North America on June 22, 2001. The main films of the franchise are collectively known as The Fast Saga."
+      ],
+      "RetrievedDocIds": [
+        "doc0070",
+        "doc0010",
+        "doc0273",
+        "doc0125",
+        "doc0145",
+        "doc0006",
+        "doc0248",
+        "doc0126",
+        "doc0011",
+        "doc0258"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_6277742555528957704",
+      "Question": "When was the immorality act repealed in south africa?",
+      "TargetDocIds": [
+        "doc0012"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "12 April 1957",
+        "NormalizedValue": "12 april 1957",
+        "Aliases": [
+          "12 April 1957",
+          "1985",
+          "1988",
+          "16 December 2007"
+        ],
+        "NormalizedAliases": [
+          "12 april 1957",
+          "1985",
+          "1988",
+          "16 december 2007"
+        ]
+      },
+      "LongAnswers": [
+        "The Immorality Act was the title of two acts of the Parliament of South Africa which prohibited, among other things, sexual relations between white people and people of other races. The Immorality Act of 1927 and the Immorality Act of 1950 was repealed in South Africa on 12 April 1957. The Immorality Act of 1957 was first partially repealed in 1985 and then a second time in 1988. The third and last time the act was repealed was on 16 December 2007.",
+        "Immorality Act was the title of two acts of the Parliament of South Africa which prohibited, amongst other things, sexual relations between white people and people of other races. The first Immorality Act, of 1927, prohibited sex between whites and blacks, until amended in 1950 to prohibit sex between whites and all non-whites. The act was repealed on 12 April 1957 by the Immorality Act, 1957, section 16 of which contained a similar prohibition of sex between whites and non-whites. The prohibition was finally lifted by the Immorality and Prohibition of Mixed Marriages Amendment Act, 1985. The Immorality Amendment Act, 1988 renamed the act from \"Immorality Act, 1957\" to \"Sexual Offences Act, 1957\". The Criminal Law (Sexual Offences and Related Matters) Amendment Act, 2007, enacted on 16 December 2007, repealed and replaced many provisions, leaving only those related to prostitution and brothel-keeping."
+      ],
+      "RetrievedDocIds": [
+        "doc0255",
+        "doc0094",
+        "doc0012",
+        "doc0036",
+        "doc0148",
+        "doc0072",
+        "doc0105",
+        "doc0064",
+        "doc0140",
+        "doc0190"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-2352037698769402666",
+      "Question": "Who played warden hodges in dad's army?",
+      "TargetDocIds": [
+        "doc0013"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Bill Pertwee",
+        "NormalizedValue": "bill pertwee",
+        "Aliases": [
+          "Bill Pertwee",
+          "Martin Savage",
+          "William Desmond Anthony Pertwee",
+          "William Desmond Anthony Pertwee, MBE"
+        ],
+        "NormalizedAliases": [
+          "bill pertwee",
+          "martin savage",
+          "william desmond anthony pertwee",
+          "william desmond anthony pertwee mbe"
+        ]
+      },
+      "LongAnswers": [
+        "The BBC sitcom Dad's Army ran from 1968 to 1977. In the 1971 film version of the show, English comedy actor Bill Pertwee played warden hodges. Several years later, in 1995, he portrayed warden hodges on a radio recording of \"Dad's Army\". Another remake of the film was released in 2016 in which warden hodges was then played by English film and television actor Martin Savage.",
+        "Several actors played Warden Hodges in Dad's Army. English comedy actor Bill Pertwee did in the original Dad's Army TV show, a BBC sitcom. He also did in the original Dad's Army radio show and film, a 1971 British war comedy film that was the first film adaptation of the sitcom. English film, stage, and television actor Martin Savage did in the 2016 film Dad's Army, which was also based on the BBC sitcom."
+      ],
+      "RetrievedDocIds": [
+        "doc0107",
+        "doc0027",
+        "doc0162",
+        "doc0013",
+        "doc0180",
+        "doc0132",
+        "doc0082",
+        "doc0237",
+        "doc0004",
+        "doc0098"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-5394508513489703407",
+      "Question": "The guy who tries to kill bugs bunny?",
+      "TargetDocIds": [
+        "doc0014",
+        "doc0015"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Elmer Fudd",
+        "NormalizedValue": "elmer fudd",
+        "Aliases": [
+          "Elmer Fudd",
+          "Renegade Sam",
+          "Yosemite Sam",
+          "Egghead",
+          "Elmer J. Fudd"
+        ],
+        "NormalizedAliases": [
+          "elmer fudd",
+          "renegade sam",
+          "yosemite sam",
+          "egghead",
+          "elmer j fudd"
+        ]
+      },
+      "LongAnswers": [
+        "Elmer J. Fudd who's also known as Elmer Fudd or Egghead an earlier version of the fictional cartoon character in the Warner Bros. Looney Tunes/Merrie Melodies series and the archenemy of Bugs Bunny. His aim is to hunt Bugs, but he usually ends up seriously injuring himself and other antagonizing characters such as Yosemite Sam, an adversary of Bugs Bunny.",
+        "Several guys try to kill Bugs Bunny. The hunting guy with unusual speech who does is Elmer Fudd, who is the archenemy of Bugs Bunny. The gun-slinging prospector guy who does is Yosemite Sam. Both are cartoon characters in the Warner Bros. Looney Tunes and Merrie Melodies series."
+      ],
+      "RetrievedDocIds": [
+        "doc0015",
+        "doc0216",
+        "doc0262",
+        "doc0224",
+        "doc0237",
+        "doc0014",
+        "doc0080",
+        "doc0074",
+        "doc0195",
+        "doc0142"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-3611913378590168865",
+      "Question": "Beatles do you want to know a secret singer?",
+      "TargetDocIds": [
+        "doc0016"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "George Harrison",
+        "NormalizedValue": "george harrison",
+        "Aliases": [
+          "George Harrison",
+          "Harrison",
+          "John Lennon",
+          "John Lennon and Paul McCartney",
+          "Paul McCartney"
+        ],
+        "NormalizedAliases": [
+          "george harrison",
+          "harrison",
+          "john lennon",
+          "john lennon and paul mccartney",
+          "paul mccartney"
+        ]
+      },
+      "LongAnswers": [
+        "\"Do You Want to Know a Secret\" is a song by English rock band the Beatles from their 1963 album Please Please Me, sung by George Harrison. The song was primarily composed by John Lennon but credited to John Lennon and Paul McCartney.",
+        "\"Do You Want to Know a Secret\" is a song by English rock group the Beatles from their 1963 album \"Please Please Me\". It is sung by George Harrison. John Lennon and Paul McCartney sung the backing vocals."
+      ],
+      "RetrievedDocIds": [
+        "doc0193",
+        "doc0278",
+        "doc0122",
+        "doc0171",
+        "doc0207",
+        "doc0036",
+        "doc0016",
+        "doc0095",
+        "doc0026",
+        "doc0163"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-4403363030425051444",
+      "Question": "Who is the chief judge of allahabad high court?",
+      "TargetDocIds": [
+        "doc0017"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Govind Mathur",
+        "NormalizedValue": "govind mathur",
+        "Aliases": [
+          "Govind Mathur",
+          "Dilip Babasaheb Bhosale",
+          "Dhananjaya Y. Chandrachud",
+          "Shiva Kirti Singh"
+        ],
+        "NormalizedAliases": [
+          "govind mathur",
+          "dilip babasaheb bhosale",
+          "dhananjaya y chandrachud",
+          "shiva kirti singh"
+        ]
+      },
+      "LongAnswers": [
+        "The Allahabad High Court is the high court that has jurisdiction over the Indian state of Uttar Pradesh. Since November 14, 2018, the chief judge of the court has been Justice Govind Mathur. The Justices before him have been Dilip Babasaheb Bhosale from 30 July 2016 to 23 October 2018 and Dhananjaya Y. Chandrachud from 31 October 2013 to 12 May 2016. Shiva Kirti Singh was the chief justice in 2013.",
+        "The Allahabad High Court, also known as High Court of Judicature at Allahabad is the high court based in Allahabad (Prayagraj) that has jurisdiction over the Indian state of Uttar Pradesh. The Chief Judge of the High Court in 2013 was Shiva Kirti Singh. From October 31, 2013 to May 12, 2016, the Chief Judge was Dhananjaya Y. Chandrachud. From July 30, 2016 to October 23, 2018, the Chief Judge was Dilip Babasaheb Bhosale. The Chief Judge since November 14, 2018 is Govind Mathur."
+      ],
+      "RetrievedDocIds": [
+        "doc0099",
+        "doc0177",
+        "doc0007",
+        "doc0017",
+        "doc0062",
+        "doc0264",
+        "doc0171",
+        "doc0015",
+        "doc0210",
+        "doc0105"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_1040777011551693796",
+      "Question": "Who presides over the joint session of the indian parliament?",
+      "TargetDocIds": [
+        "doc0018"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Speaker",
+        "NormalizedValue": "speaker",
+        "Aliases": [
+          "Speaker",
+          "the Speaker",
+          "Deputy Speaker of the Lok Sabha",
+          "Deputy-Chairman of the Rajya Sabha"
+        ],
+        "NormalizedAliases": [
+          "speaker",
+          "deputy speaker of lok sabha",
+          "deputy chairman of rajya sabha"
+        ]
+      },
+      "LongAnswers": [
+        "The Parliament of India has a joint sitting of the Parliament that is called by the President of India (Article 108) and is presided over by the Speaker of the Lok Sabha or, in his absence, by the Deputy Speaker of the Lok Sabha or in his absence, the Deputy-Chairman of the Rajya Sabha.",
+        "In India the Speaker typically presides over the joint session of the Indian Parliament. Should the speaker be absent, Deputy Speaker of the Lok Sabha will preside, should this person be absent, the next speaker would be Deputy-Chairman of the Rajya Sabha."
+      ],
+      "RetrievedDocIds": [
+        "doc0093",
+        "doc0012",
+        "doc0037",
+        "doc0008",
+        "doc0091",
+        "doc0007",
+        "doc0138",
+        "doc0018",
+        "doc0212",
+        "doc0053"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-6098775182466144557",
+      "Question": "Who was considered the father of the blues?",
+      "TargetDocIds": [
+        "doc0019",
+        "doc0020",
+        "doc0021"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "W. C. Handy",
+        "NormalizedValue": "w c handy",
+        "Aliases": [
+          "W. C. Handy",
+          "William Christopher Handy",
+          "Charley Patton",
+          "Charlie Patton",
+          "Muddy Waters",
+          "McKinley Morganfield"
+        ],
+        "NormalizedAliases": [
+          "w c handy",
+          "william christopher handy",
+          "charley patton",
+          "charlie patton",
+          "muddy waters",
+          "mckinley morganfield"
+        ]
+      },
+      "LongAnswers": [
+        "There are a few musicians called the father of blues in one way or another, like W.C. Handy (William Christopher Handy) who called himself the Father of Blues. Charley Patton, also known as Charlie Patton, is considered to be the Father of the Delta Blues. Muddy Waters’ birth name is McKinley Morganfield and is often called the Father of modern Chicago Blues.",
+        "Several musicians are known by variations of the title,\"Father of the Blues\". William Christopher Handy, a composer and musician, called himself the \"Father of the Blues.\" Charley Patton, an American Delta Blues musician, was considered by many to be the \"Father of the Delta Blues.\" McKinley Morganfield, known professionally as Muddy Waters, was an American Blues singer-songwriter and musician is often cited as the \"Father of modern Chicago Blues.\""
+      ],
+      "RetrievedDocIds": [
+        "doc0020",
+        "doc0019",
+        "doc0021",
+        "doc0039",
+        "doc0064",
+        "doc0237",
+        "doc0136",
+        "doc0083",
+        "doc0118",
+        "doc0038"
+      ],
+      "RetrievalPrecision": 0.3
+    },
+    {
+      "QuestionId": "asqa_3421083040429613594",
+      "Question": "Who sang the song i'm coming out?",
+      "TargetDocIds": [
+        "doc0022"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Diana Ross",
+        "NormalizedValue": "diana ross",
+        "Aliases": [
+          "Diana Ross",
+          "Amerie"
+        ],
+        "NormalizedAliases": [
+          "diana ross",
+          "amerie"
+        ]
+      },
+      "LongAnswers": [
+        "\"I'm Coming Out\" is a 1980 song recorded by American singer Diana Ross. In 2003, American singer Amerie sang an official cover of \"I'm Coming Out\" for the soundtrack to the film \"Maid in Manhattan\".",
+        "\"I'm Coming Out\" is a song recorded by American singer Diana Ross. It was written and produced by Chic members Bernard Edwards and Nile Rodgers, and released on August 22, 1980, as the second single from Ross' self-titled tenth album Diana (1980). In 2003, American singer Amerie covered \"I'm Coming Out\" for the soundtrack to the film \"Maid in Manhattan\". Her version was released as a single in select European countries and Australia."
+      ],
+      "RetrievedDocIds": [
+        "doc0167",
+        "doc0094",
+        "doc0136",
+        "doc0024",
+        "doc0232",
+        "doc0023",
+        "doc0205",
+        "doc0009",
+        "doc0186",
+        "doc0008"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_-3587852235107899284",
+      "Question": "Who sings the song you got to keep your head up?",
+      "TargetDocIds": [
+        "doc0023",
+        "doc0024",
+        "doc0025",
+        "doc0026"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Andy Grammer",
+        "NormalizedValue": "andy grammer",
+        "Aliases": [
+          "Andy Grammer",
+          "Andrew Charles Grammer",
+          "Ben Howard",
+          "Benjamin John \"Ben\" Howard",
+          "Benjamin John Howard",
+          "Girls Can't Catch",
+          "2pac",
+          "Tupac",
+          "Tupac Amaru Shakur",
+          "Lesane Parish Crooks",
+          "Makaveli"
+        ],
+        "NormalizedAliases": [
+          "andy grammer",
+          "andrew charles grammer",
+          "ben howard",
+          "benjamin john ben howard",
+          "benjamin john howard",
+          "girls can t catch",
+          "2pac",
+          "tupac",
+          "tupac amaru shakur",
+          "lesane parish crooks",
+          "makaveli"
+        ]
+      },
+      "LongAnswers": [
+        "The song title \"Keep Your Head Up\" has been used by various musicians. In 1993, American rapper 2Pac released a song called Keep Ya Head Up. The British girl group Girls Can't Catch released a song with the same title on July 30, 2009. The British singer-songwriter Ben Howard released a song called Keep Your Head Up on August 26, 2011 and American recording artist Andy Grammer first released a song with this same title on February 24, 2011.",
+        "Keep Ya Head Up is a 1993 hit single by 2Pac. The song features R&B singer Dave Hollister and is dedicated to black women and Latasha Harlins. Keep Your Head Up is the debut single by British girl group Girls Can't Catch. It was released on 30 July 2009, and entered the UK Singles Chart at number 26. Keep Your Head Up is the debut single by American recording artist Andy Grammer from his eponymous debut studio album Andy Grammer (2011). The song was first released February 24, 2011 as the album's lead single. Keep Your Head Up is a song by British singer-songwriter Ben Howard from his debut studio album Every Kingdom. It was released as a single in the United Kingdom on 26 August 2011 as a digital download."
+      ],
+      "RetrievedDocIds": [
+        "doc0025",
+        "doc0278",
+        "doc0026",
+        "doc0024",
+        "doc0016",
+        "doc0023",
+        "doc0096",
+        "doc0094",
+        "doc0095",
+        "doc0193"
+      ],
+      "RetrievalPrecision": 0.4
+    },
+    {
+      "QuestionId": "asqa_5601519979032697915",
+      "Question": "When did ben rectors new album come out?",
+      "TargetDocIds": [
+        "doc0027",
+        "doc0028"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "August 28, 2015",
+        "NormalizedValue": "august 28 2015",
+        "Aliases": [
+          "August 28, 2015",
+          "August 20, 2013",
+          "September 13, 2011"
+        ],
+        "NormalizedAliases": [
+          "august 28 2015",
+          "august 20 2013",
+          "september 13 2011"
+        ]
+      },
+      "LongAnswers": [
+        "Ben Rector has released seven studio albums. He released Something Like This on September 13, 2011, The Walking in Between on August 20, 2013, and Brand New on August 28, 2015.",
+        "Benjamin Evans Rector is an American singer, songwriter and record producer based in Nashville, Tennessee. He has released seven studio albums, including Magic which released on June 22, 2018, which peaked at No. 1 on the Billboard Americana/Folk Albums chart and No. 44 on the Billboard 200. Brand New which released on August 28, 2015, and peaked at number 9 on the Billboard 200. Older albums such as Something Like This, released on September 13, 2011 and The Walking in Between, came out August 20, 2013."
+      ],
+      "RetrievedDocIds": [
+        "doc0022",
+        "doc0175",
+        "doc0037",
+        "doc0181",
+        "doc0271",
+        "doc0019",
+        "doc0028",
+        "doc0024",
+        "doc0027",
+        "doc0193"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-7612789396027174533",
+      "Question": "Who's won the most world series in baseball?",
+      "TargetDocIds": [
+        "doc0029",
+        "doc0030"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "New York Yankees",
+        "NormalizedValue": "new york yankees",
+        "Aliases": [
+          "New York Yankees",
+          "Yogi Berra",
+          "Joe McCarthy and Casey Stengel",
+          "Frankie Crosetti"
+        ],
+        "NormalizedAliases": [
+          "new york yankees",
+          "yogi berra",
+          "joe mccarthy and casey stengel",
+          "frankie crosetti"
+        ]
+      },
+      "LongAnswers": [
+        "The New York Yankees have won the most World Series Championships in Baseball, as well as the most consecutive World Series wins. Yogi Berra has won 10 World Series championships as a player- more than any other player. Joe McCarthy and Casey Stengel are the managers that have won the most World Series Championships. As a player and third base coach for the Yankees, Frankie Crosetti was part of seventeen World Championship teams and 23 World Series participants overall, the most of any individual.",
+        "A total of 115 Series have been contested, with the AL champion winning 66 and the NL champion winning 49. The New York Yankees of the AL have played in 40 World Series through 2019, winning 27, the most championship appearances and most victories by any team in the four major North American professional sports leagues. The player with the most world series wins in baseball is Yogi Berra. Joe McCarthy and Casey Stengel have the most world series wins as managers. As a player and coach combined,  Frankie Crosetti won the most the world series wins."
+      ],
+      "RetrievedDocIds": [
+        "doc0067",
+        "doc0035",
+        "doc0101",
+        "doc0183",
+        "doc0170",
+        "doc0280",
+        "doc0230",
+        "doc0050",
+        "doc0160",
+        "doc0041"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_7139732942062154674",
+      "Question": "Which political party is currently in power in ireland?",
+      "TargetDocIds": [
+        "doc0031",
+        "doc0032",
+        "doc0033",
+        "doc0034"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Fine Gael–Labour Party coalition",
+        "NormalizedValue": "fine gael–labour party coalition",
+        "Aliases": [
+          "Fine Gael–Labour Party coalition",
+          "Fine Gael",
+          "Labour Party",
+          "Independent",
+          "Fianna Fáil",
+          "the Green Party",
+          "the Progressive Democrats"
+        ],
+        "NormalizedAliases": [
+          "fine gael–labour party coalition",
+          "fine gael",
+          "labour party",
+          "independent",
+          "fianna fáil",
+          "green party",
+          "progressive democrats"
+        ]
+      },
+      "LongAnswers": [
+        "From 1997 to 2011, the Independent political party was in power in Ireland.  In June 2007, the Green Party entered coalition government with Fianna Fáil and the Progressive Democrats. In January 2011 they left the coalition, and at the 2011 general election, lost all of their Dáil seats. From 2011-2016, The outgoing government was a Fine Gael–Labour Party coalition led by Taoiseach Enda Kenny and Tánaiste Joan Burton. Fine Gael stayed in power from 2016 to 2020.",
+        "A number of political parties have been in power in Ireland's Dáil Éireann, which is the lower house of the Irish legislature, and Ireland's presidency. As of the 2020 general election, Fianna Fáil and Sinn Féin are joint first parties in party representation in Dáil Éireann. The parties in power in Dáil Éireann were the Green Party, Fianna Fáil, and the Progressive Democrats from 2007 to 2011, the Fine Gael–Labour Party coalition from 2011 to 2016, and Fine Gael from 2016 to 2020. The parties in power in Ireland's presidency were the Independent party from 1997 to 2011 and the Labour Party from 2011 to 2018."
+      ],
+      "RetrievedDocIds": [
+        "doc0128",
+        "doc0176",
+        "doc0007",
+        "doc0238",
+        "doc0239",
+        "doc0091",
+        "doc0099",
+        "doc0191",
+        "doc0285",
+        "doc0092"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_-6801575683837826047",
+      "Question": "When was the last perfect game thrown in baseball?",
+      "TargetDocIds": [
+        "doc0035"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "August 15, 2012",
+        "NormalizedValue": "august 15 2012",
+        "Aliases": [
+          "August 15, 2012",
+          "May 9, 2010"
+        ],
+        "NormalizedAliases": [
+          "august 15 2012",
+          "may 9 2010"
+        ]
+      },
+      "LongAnswers": [
+        "The last perfect game thrown in baseball by a right handed pitcher (RHP) was on August 15, 2012 by Félix Hernández of the Seattle Mariners. The last perfect game thrown by a left handed pitcher (LHP) was done by the Oakland Athletics pitcher Dallas Lee Braden on May 9, 2010.",
+        "Over the 150 years of Major League Baseball history, and over 218,400 games played, there have been 23 official perfect games by the current definition, no pitcher has ever thrown more than one. The most recent perfect game by an RHP, was thrown on August 15, 2012, by Félix Hernández, the Seattle Mariners. For an LHP, the last perfect game was by Dallas Braden on Mothers Day May 9, 2010."
+      ],
+      "RetrievedDocIds": [
+        "doc0042",
+        "doc0048",
+        "doc0249",
+        "doc0041",
+        "doc0058",
+        "doc0200",
+        "doc0195",
+        "doc0077",
+        "doc0124",
+        "doc0143"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_434290836324078234",
+      "Question": "Who is opening for shania twain in ottawa?",
+      "TargetDocIds": [
+        "doc0036",
+        "doc0037"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Wes Mack",
+        "NormalizedValue": "wes mack",
+        "Aliases": [
+          "Wes Mack",
+          "Wesley MacInnes",
+          "Dan + Shay",
+          "Dan Smyers",
+          "Shay Mooney",
+          "The Doobie Brothers",
+          "Emerson Drive",
+          "Bastian Baker",
+          "Bastien Kaltenbacher",
+          "Leahy",
+          "The Leahy Family",
+          "Shane Minor",
+          "Shane Allen Minor"
+        ],
+        "NormalizedAliases": [
+          "wes mack",
+          "wesley macinnes",
+          "dan shay",
+          "dan smyers",
+          "shay mooney",
+          "doobie brothers",
+          "emerson drive",
+          "bastian baker",
+          "bastien kaltenbacher",
+          "leahy",
+          "leahy family",
+          "shane minor",
+          "shane allen minor"
+        ]
+      },
+      "LongAnswers": [
+        "Over her 30 plus year music career, Canadian singer and songwriter Shania Twain has performed and toured various cities in North America. One of those being Ottawa, Canada. In her 1997 tour, Come On Over, the family band Leahy and country artist Shane Minor performed the opening act. In the second concert tour (Up! Tour), Canadian country music band Emerson Drive performed the opening act. In the third tour, Rock This Country (2015), Canadian country musician under the stage name Wes Mack served as the only opening act. In her fourth headlining concert tour (2018), The Now Tour, was opened by Swiss singer Bastian Baker.",
+        "In Ottawa on the Rock This Country Tour, Wes Mack, Wesley MacInnes, Dan + Shay, Dan Smyers, Shay Mooney, and The Doobie Brothers will open for Shania Twain. Also in Ottawa, Emerson Drive will open for Twain on the Up! Tour, Bastian Baker will open for Twain on the Now Tour, and Leahy and Shane Minor will open for Twain on the Come On Over Tour."
+      ],
+      "RetrievedDocIds": [
+        "doc0267",
+        "doc0256",
+        "doc0037",
+        "doc0152",
+        "doc0045",
+        "doc0011",
+        "doc0036",
+        "doc0113",
+        "doc0120",
+        "doc0153"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-5001543574321430501",
+      "Question": "As blues moved into chicago's south side what style of blues developed?",
+      "TargetDocIds": [
+        "doc0038",
+        "doc0039"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Chicago blues",
+        "NormalizedValue": "chicago blues",
+        "Aliases": [
+          "Chicago blues",
+          "British blues"
+        ],
+        "NormalizedAliases": [
+          "chicago blues",
+          "british blues"
+        ]
+      },
+      "LongAnswers": [
+        "As blues moved into Chicago's south side, an electric blues style of urban blues known as Chicago blues was developed. The promotion of record companies such as Paramount Records, RCA Victor, and Columbia Records drove blues to the international stage and influenced young British musicians, resulting in the British blues movement.",
+        "Chicago blues is a form of blues music developed in Chicago, Illinois. It is based on earlier blues idioms, such as Delta blues, but performed in an urban style. The first blues clubs in Chicago were mostly in predominantly black neighborhoods on the South Side, with a few in the smaller black neighborhoods on the West Side. As the new style of music eventually reached Europe and the United Kingdom, young British musicians were highly influenced by Chicago blues, resulting in the British blues movement."
+      ],
+      "RetrievedDocIds": [
+        "doc0064",
+        "doc0019",
+        "doc0111",
+        "doc0201",
+        "doc0135",
+        "doc0020",
+        "doc0069",
+        "doc0121",
+        "doc0138",
+        "doc0285"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_-8031333510244771356",
+      "Question": "Who threw the last perfect game in mlb?",
+      "TargetDocIds": [
+        "doc0040",
+        "doc0041",
+        "doc0042"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "King Félix",
+        "NormalizedValue": "king félix",
+        "Aliases": [
+          "King Félix",
+          "Félix Abraham Graham Hernández García",
+          "Félix Hernández",
+          "Roy Halladay",
+          "Harry Leroy \"Roy\" Halladay III",
+          "Doc",
+          "Mark Buehrle",
+          "Felix Hernandez",
+          "Matt Cain",
+          "Philip Humber"
+        ],
+        "NormalizedAliases": [
+          "king félix",
+          "félix abraham graham hernández garcía",
+          "félix hernández",
+          "roy halladay",
+          "harry leroy roy halladay iii",
+          "doc",
+          "mark buehrle",
+          "felix hernandez",
+          "matt cain",
+          "philip humber"
+        ]
+      },
+      "LongAnswers": [
+        "In Major League Baseball, a perfect game is when a pitcher (or combination of pitchers) pitches a game that lasts a minimum of nine innings with no batter reaching first base. Between 2009 and 2012, perfect games have been thrown by Mark Buehrle on July 23, 2009, Roy Halladay on May 29, 2010, Philip Humber on April 21, 2012, Matt Cain on June 13, 2012 and Felix Hernández on August 15, 2012.",
+        "A perfect game in Major League Baseball is a game by a pitcher that lasts a minimum of nine innings with no batter reaching first base. Over the 150 years of Major League Baseball history, there have been 23 official perfect games by the current definition. Mark Buehrle of the Chicago White Sox pitched a perfect game against the Tampa Bay Rays on Thursday, July 23, 2009. Roy Halladay of the Philadelphia Phillies pitched a perfect game on May 29, 2010 against the Florida Marlins, the second and last perfect game of the 2010 season. On April 21, 2012, Philip Humber of the Chicago White Sox pitched a perfect game, on June 13, 2012, Matt Cain of the San Francisco Giants pitched a perfect game, and on August 15, 2012, Felix Hernandez, nicknamed King Félix, threw the last perfect game of 2012."
+      ],
+      "RetrievedDocIds": [
+        "doc0179",
+        "doc0143",
+        "doc0124",
+        "doc0249",
+        "doc0048",
+        "doc0195",
+        "doc0030",
+        "doc0257",
+        "doc0058",
+        "doc0077"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_8583207657424207460",
+      "Question": "When did the new york rangers last win the stanley cup?",
+      "TargetDocIds": [
+        "doc0043"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "1993–94",
+        "NormalizedValue": "1993–94",
+        "Aliases": [
+          "1993–94",
+          "1994 Stanley Cup Finals",
+          "June 14 1994",
+          "1993–94 NHL season.",
+          "1939–40 NHL season.",
+          "1927–28 NHL season."
+        ],
+        "NormalizedAliases": [
+          "1993–94",
+          "1994 stanley cup finals",
+          "june 14 1994",
+          "1993–94 nhl season",
+          "1939–40 nhl season",
+          "1927–28 nhl season"
+        ]
+      },
+      "LongAnswers": [
+        "The New York Rangers professional ice hockey team has won a number of Stanley Cup championships, dating back to the 1920s when they won the 1927-28 NHL seasons' championship match. In the 1940s, they won the 1939-40 NHL seasons' championship. They also went on to win the 1993-94 NHL seasons' championship match played on June 14 1994.",
+        "The New York Rangers are a professional ice hockey team based in New York City. The 1993–94 season was a successful one for Rangers fans, as Mike Keenan led the Rangers to their first Stanley Cup championship in 54 years on June 14 1994. The New York Rangers won the Stanley Cup in the 1927–28 NHL season. The also won the Stanley Cup in the 1939–40 NHL season. They have not won the Stanley Cup since the 1993–94 NHL season."
+      ],
+      "RetrievedDocIds": [
+        "doc0058",
+        "doc0219",
+        "doc0183",
+        "doc0175",
+        "doc0101",
+        "doc0106",
+        "doc0111",
+        "doc0192",
+        "doc0043",
+        "doc0030"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-3279585462082900736",
+      "Question": "Who gets fired on grey's anatomy season 6?",
+      "TargetDocIds": [
+        "doc0044"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Izzie Stevens",
+        "NormalizedValue": "izzie stevens",
+        "Aliases": [
+          "Izzie Stevens",
+          "Izzie",
+          "Katherine Heigl",
+          "Katherine Marie Heigl",
+          "April Kepner",
+          "Sarah White Drew",
+          "Sarah Drew",
+          "Webber",
+          "Richard Webber",
+          "James Pickens Jr."
+        ],
+        "NormalizedAliases": [
+          "izzie stevens",
+          "izzie",
+          "katherine heigl",
+          "katherine marie heigl",
+          "april kepner",
+          "sarah white drew",
+          "sarah drew",
+          "webber",
+          "richard webber",
+          "james pickens jr"
+        ]
+      },
+      "LongAnswers": [
+        "Grey's Anatomy, a medical drama on ABC, has had drama of its own with multiple departures of actors. In season 6, characters Izzie Stevens (played by Katherine Marie Heigl) and Richard Webber (played by James Pickens Jr.) all left the show. Katherine Heigl left the show 18 months early from her contract and her character, Izzie, ends of in a divorce. Webber is caught drinking on the job and was fired. April Kepner (played by Sarah White Drew) first appeared in the sixth season episode “Invasion.\" In March 2018, it was announced that Drew, along with Jessica Capshaw, would be exiting the series.",
+        "Grey's Anatomy is an American medical drama television series that premiered on March 27, 2005, on the American Broadcasting Company (ABC). Several characters on fired on season 6 of the series. On episode 5 of season 6, Izzie Stevens, played by American actress, producer and former fashion model Katherine Heigl is fired. On episode 6 of season 6, April Kepner, played by American actress and director Sarah White Drew, is fired. On episode 12 of season 6, Richard Webber, played by American actor James Pickens Jr., is fired."
+      ],
+      "RetrievedDocIds": [
+        "doc0194",
+        "doc0161",
+        "doc0110",
+        "doc0146",
+        "doc0237",
+        "doc0006",
+        "doc0249",
+        "doc0137",
+        "doc0111",
+        "doc0049"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_4736010675551913156",
+      "Question": "When did the lion king debut on broadway?",
+      "TargetDocIds": [
+        "doc0045"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "October 15, 1997",
+        "NormalizedValue": "october 15 1997",
+        "Aliases": [
+          "October 15, 1997",
+          "November 13, 1997"
+        ],
+        "NormalizedAliases": [
+          "october 15 1997",
+          "november 13 1997"
+        ]
+      },
+      "LongAnswers": [
+        "The Lion King musical debuted on July 8, 1997 in Minneapolis, Minnesota at the Orpheum Theatre and was successful before premiering on Broadway at the New Amsterdam Theatre on October 15, 1997 in previews, with the official opening on November 13, 1997.",
+        "The Lion King opened on Broadway more than once. It premiered on Broadway at the New Amsterdam Theatre in previews on October 15, 1997, then officially opened on Broadway on November 13, 1997. On June 13, 2006, the Broadway production moved to the Minskoff Theatre, another Broadway theater, where it is still running after more than 9,000 performances."
+      ],
+      "RetrievedDocIds": [
+        "doc0175",
+        "doc0134",
+        "doc0025",
+        "doc0024",
+        "doc0193",
+        "doc0147",
+        "doc0064",
+        "doc0157",
+        "doc0023",
+        "doc0149"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_2469112227919120438",
+      "Question": "The creation of the senate was based on the?",
+      "TargetDocIds": [
+        "doc0046",
+        "doc0047"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Roman Senate",
+        "NormalizedValue": "roman senate",
+        "Aliases": [
+          "Roman Senate",
+          "House of Peers",
+          "House of Lords",
+          "Lords",
+          "A:Equal distribution of the states",
+          "equal apportionment"
+        ],
+        "NormalizedAliases": [
+          "roman senate",
+          "house of peers",
+          "house of lords",
+          "lords",
+          "equal distribution of states",
+          "equal apportionment"
+        ]
+      },
+      "LongAnswers": [
+        "The United States Senate is the upper chamber of the United States Congress that is located in the north wing of the Capitol Building in Washington, D.C. The creation of the US senate was named after the ancient body of the Roman Senate in ancient Rome. The creation of the US senate was based on the House of Peers or Lords, a British entity or government. The House of Lords was admired by the Founding Fathers of the United States for its system of governance. The desire for its creation was to have equal apportionment and the equal distribution of the states.",
+        "The United States Senate is the upper chamber of the United States Congress, which along with the United States House of Representatives—the lower chamber—comprises the legislative branch of the federal government of the United States. The U.S. Senate, named after the ancient Roman Senate, was designed as a more deliberative body than the U.S. House. Despite their past grievances with specific ruling British governments, many among the Founding Fathers had retained a great admiration for the British system of governance. In general, they viewed the Senate to be an American version of House of Lords. The Senate was also intended to give states with smaller populations equal standing with larger states, which is equal apportionment."
+      ],
+      "RetrievedDocIds": [
+        "doc0077",
+        "doc0046",
+        "doc0274",
+        "doc0272",
+        "doc0053",
+        "doc0054",
+        "doc0211",
+        "doc0061",
+        "doc0094",
+        "doc0047"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-5842265707961388968",
+      "Question": "Who beat villanova last year in the ncaa tournament?",
+      "TargetDocIds": [
+        "doc0048",
+        "doc0049"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "University of Wisconsin–Madison",
+        "NormalizedValue": "university of wisconsin–madison",
+        "Aliases": [
+          "University of Wisconsin–Madison",
+          "Wisconsin",
+          "the Badgers",
+          "Wisconsin Badgers",
+          "NC State",
+          "the Wolfpack",
+          "NC State Wolfpack",
+          "North Carolina State University",
+          "University of Connecticut",
+          "the Huskies",
+          "UConn",
+          "UConn Huskies",
+          "North Carolina State",
+          "Connecticut"
+        ],
+        "NormalizedAliases": [
+          "university of wisconsin–madison",
+          "wisconsin",
+          "badgers",
+          "wisconsin badgers",
+          "nc state",
+          "wolfpack",
+          "nc state wolfpack",
+          "north carolina state university",
+          "university of connecticut",
+          "huskies",
+          "uconn",
+          "uconn huskies",
+          "north carolina state",
+          "connecticut"
+        ]
+      },
+      "LongAnswers": [
+        "The 2013–14 Villanova Wildcats finished the season with a record of 16–2 in the Big East regular season. After upsetting Seton Hall in the Big East tournament quarterfinals, they were invited to the 2014 NCAA Men's Division I Basketball Tournament in which they lost to Connecticut in the third round. In the following season 2014-15, they defeated Marquette, Providence, and Xavier in the Big East tournament but lost to North Carolina State (NC State, the Wolfpack) in the third round of the 2015 NCAA Tournament. During the 2015-16 season, the Wildcats lost to Wisconsin in the first round of the 2017 NCAA tournament.",
+        "The NCAA Division I Men's Basketball Tournament, also known and branded as NCAA March  The Villanova Wildcats have appeared in the NCAA Tournament 39 times, the eighth highest total in NCAA history.  March Madness, is a single-elimination tournament played each spring in the United States, currently featuring 68 college basketball teams from the Division I level of the National Collegiate Athletic Association, NCAA, to determine the national championship. In 2014 The Connecticut Uconn Huskies beat Villanova Wildcats, 2015 they were beat by North Carolina State University Wolfpack and in 2017 the were beat by the Wisconsin Badgers."
+      ],
+      "RetrievedDocIds": [
+        "doc0049",
+        "doc0146",
+        "doc0099",
+        "doc0174",
+        "doc0098",
+        "doc0111",
+        "doc0249",
+        "doc0124",
+        "doc0048",
+        "doc0192"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-881464876144297194",
+      "Question": "Who played the weasley brothers in harry potter?",
+      "TargetDocIds": [
+        "doc0050",
+        "doc0051"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Richard Fish",
+        "NormalizedValue": "richard fish",
+        "Aliases": [
+          "Richard Fish",
+          "Chris Rankin",
+          "James Phelps",
+          "Rupert Grint",
+          "Oliver Phelps",
+          "Domhnall Gleeson"
+        ],
+        "NormalizedAliases": [
+          "richard fish",
+          "chris rankin",
+          "james phelps",
+          "rupert grint",
+          "oliver phelps",
+          "domhnall gleeson"
+        ]
+      },
+      "LongAnswers": [
+        "Rupert Grint played Ron Weasley in all the Harry Potter films.  Richard Fish appeared as Bill Weasley briefly in the film adaptation of \"Harry Potter and the Prisoner of Azkaban\". Domhnall Gleeson plays Bill Weasley in \"Harry Potter and the Deathly Hallows\" and the roller coaster ride \"Harry Potter and the Escape from Gringotts\" at The Wizarding World of Harry Potter – Diagon Alley in Universal Studios Florida. James Phelps and Oliver Phelps played Fred and George Weasley in the Harry Potter film series from 2001 to 2011. Chris Rankin plays Percy Weasley in the Harry Potter film franchise.",
+        "The Weasely family is a family of wizards including Molly and Arthur Weasely as well as their seven children. Richard Fish appeared as Bill briefly in the film adaptation of Harry Potter and the Prisoner of Azkaban. Domhnall Gleeson, the son of actor Brendan Gleeson (Alastor Moody in the series), played Bill Weasley in Harry Potter and the Deathly Hallows. Chris Rankin played Percy Weasely and Fred and George Weasely were played by identical twins James Phelps and Oliver Phelps. Rupert Grint played Ron Weasely."
+      ],
+      "RetrievedDocIds": [
+        "doc0203",
+        "doc0162",
+        "doc0267",
+        "doc0050",
+        "doc0051",
+        "doc0092",
+        "doc0106",
+        "doc0180",
+        "doc0098",
+        "doc0082"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_8216960630679687356",
+      "Question": "Who coined the phrase manifest destiny and what does it mean?",
+      "TargetDocIds": [
+        "doc0052"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "John O'Sullivan",
+        "NormalizedValue": "john o sullivan",
+        "Aliases": [
+          "John O'Sullivan",
+          "Jane Cazneau",
+          "extending the area of freedom",
+          "\"a sense of mission to redeem the Old World by high example ... generated by the potentialities of a new earth for building a new heaven"
+        ],
+        "NormalizedAliases": [
+          "john o sullivan",
+          "jane cazneau",
+          "extending area of freedom",
+          "sense of mission to redeem old world by high example generated by potentialities of new earth for building new heaven"
+        ]
+      },
+      "LongAnswers": [
+        "Manifest destiny was a widely held cultural belief in the 19th-century United States. Newspaper editor John O'Sullivan is generally credited with coining the term \"manifest destiny\" in 1845. Jane Cazneau is thought to be the one who, in the annexation, coined the phrase. Manifest Destiny means the extending the area of freedom or a sense of mission to redeem the Old World by high example ... generated by the potentialities of a new earth for building a new heaven.",
+        "Manifest destiny was a widely held cultural belief in the 19th-century United States that American settlers were destined to expand across North America. Newspaper editor John O'Sullivan is generally credited with coining the term \"manifest destiny\" in 1845 to describe the essence of this mindset, which was a rhetorical tone. The unsigned editorial titled \"Annexation\" in which it first appeared was arguably written by journalist and annexation advocate Jane Cazneau. Manifest Destiny means \"a sense of mission to redeem the Old World by high example ... generated by the potentialities of a new earth for building a new heaven\" as well as extending the area of freedom."
+      ],
+      "RetrievedDocIds": [
+        "doc0221",
+        "doc0052",
+        "doc0170",
+        "doc0080",
+        "doc0241",
+        "doc0284",
+        "doc0003",
+        "doc0060",
+        "doc0262",
+        "doc0266"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_6769751506580038561",
+      "Question": "Who serves as the president of the senate in the texas legislature?",
+      "TargetDocIds": [
+        "doc0053",
+        "doc0054"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Lieutenant Governor of Texas",
+        "NormalizedValue": "lieutenant governor of texas",
+        "Aliases": [
+          "Lieutenant Governor of Texas",
+          "The Lieutenant Governor of Texas",
+          "Dan Patrick",
+          "Dan Goeb Patrick",
+          "David Dewhurst",
+          "David Henry Dewhurst",
+          "Bill Ratliff",
+          "William Roark Ratliff"
+        ],
+        "NormalizedAliases": [
+          "lieutenant governor of texas",
+          "dan patrick",
+          "dan goeb patrick",
+          "david dewhurst",
+          "david henry dewhurst",
+          "bill ratliff",
+          "william roark ratliff"
+        ]
+      },
+      "LongAnswers": [
+        "The Lieutenant Governor of Texas serves as the President of the Senate.  For this term of the Legislature the President of the Senate is Texas Lieutenant Governor Dan Patrick. Prior to Dan Patrick, David Dewhurst served as president of the senate in the Texas Legislature from 2003 to 2015. Between 2000 and 2003 Bill Ratliff served as the 40th Lieutenant Governor of Texas, after previous Lieutenant Governor Rick Perry replaced George W. Bush, who resigned to become president of the United States.",
+        "The Lieutenant Governor of Texas is the position that generally serves as the President of the Senate in the Texas Legislature. The current Lieutenant Governor of Texas is Dan Patrick, who has served in this position since 2015. Patrick was preceded by David Dewhurst from 2003 to 2015 and Bill Ratliff from 2000 to 2003."
+      ],
+      "RetrievedDocIds": [
+        "doc0052",
+        "doc0056",
+        "doc0047",
+        "doc0046",
+        "doc0251",
+        "doc0202",
+        "doc0266",
+        "doc0189",
+        "doc0054",
+        "doc0142"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_33253381210996239",
+      "Question": "When does spring break start in the us?",
+      "TargetDocIds": [
+        "doc0055"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "before or after Easter",
+        "NormalizedValue": "before or after easter",
+        "Aliases": [
+          "before or after Easter",
+          "from March to April",
+          "week of the third Monday in April"
+        ],
+        "NormalizedAliases": [
+          "before or after easter",
+          "from march to april",
+          "week of third monday in april"
+        ]
+      },
+      "LongAnswers": [
+        "In the United States, spring break for K–12 institutions, universities and colleges can occur between March to April, depending on term dates and when Easter holiday falls. It is usually about one week long and takes place in the weeks before or after Easter. However, in the states of Massachusetts and Maine, schools typically schedule spring break for the week of the third Monday in April to coincide with Patriots' Day.",
+        "In the US, spring break occurs from March to April in the weeks before or after Easter. In the states of Massachusetts and Maine, spring break typically starts the week of the third Monday in April, as schools in those states typically schedule it to coincide with Patriots' Day."
+      ],
+      "RetrievedDocIds": [
+        "doc0097",
+        "doc0281",
+        "doc0262",
+        "doc0055",
+        "doc0093",
+        "doc0108",
+        "doc0135",
+        "doc0170",
+        "doc0080",
+        "doc0284"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-6253059790504461986",
+      "Question": "What do you use to test for lipids?",
+      "TargetDocIds": [
+        "doc0056",
+        "doc0057"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "lipid panel",
+        "NormalizedValue": "lipid panel",
+        "Aliases": [
+          "lipid panel",
+          "Lipid profile",
+          "Emulsion test",
+          "Lipid panel test"
+        ],
+        "NormalizedAliases": [
+          "lipid panel",
+          "lipid profile",
+          "emulsion test",
+          "lipid panel test"
+        ]
+      },
+      "LongAnswers": [
+        "A lipid profile or \"lipid panel\" is a panel of blood tests that serves as an initial screening tool for abnormalities in lipids, such as cholesterol and triglycerides in the body. The emulsion test however, is a method to determine the presence of lipids using wet chemistry. This same method can test for lipids in food as well.",
+        "Lipid profile or a lipid panel test, is a panel of blood tests that serves as an initial screening tool for abnormalities in lipids, such as cholesterol and triglycerides, as well as certain genetic diseases. The emulsion test is a method to determine the presence of lipids using wet chemistry. The procedure is for the sample to be suspended in ethanol, allowing lipids present to dissolve. The liquid, which is alcohol with dissolved fat, is then decanted into water. Since lipids do not dissolve in water, when the ethanol is diluted, it falls out of the solution to give a cloudy white emulsion."
+      ],
+      "RetrievedDocIds": [
+        "doc0095",
+        "doc0278",
+        "doc0072",
+        "doc0094",
+        "doc0265",
+        "doc0207",
+        "doc0016",
+        "doc0193",
+        "doc0215",
+        "doc0056"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_8630912480840635425",
+      "Question": "Why did the st louis cardinals move to arizona?",
+      "TargetDocIds": [
+        "doc0058"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "overall mediocrity of the Cardinals",
+        "NormalizedValue": "overall mediocrity of cardinals",
+        "Aliases": [
+          "overall mediocrity of the Cardinals",
+          "old stadium",
+          "game attendance to dwindle"
+        ],
+        "NormalizedAliases": [
+          "overall mediocrity of cardinals",
+          "old stadium",
+          "game attendance to dwindle"
+        ]
+      },
+      "LongAnswers": [
+        "On March 15, 1988, the NFL team owners voted to allow Bidwill to move the Cardinals from St. Louis to Tempe, Arizona for the 1988 NFL season due to the overall mediocrity of the Cardinals, combined with an old stadium, which caused game attendance to dwindle.",
+        "The professional American football team now known as the Arizona Cardinals previously played in St. Louis, Missouri as the St. Louis Cardinals from 1960 to 1987 before relocating to Tempe, Arizona in 1988. The overall mediocrity of the Cardinals, combined with an old stadium, caused game attendance to dwindle, and once again the Bidwills, American businessman and the owner of the Arizona Cardinals, decided to move the team."
+      ],
+      "RetrievedDocIds": [
+        "doc0208",
+        "doc0137",
+        "doc0191",
+        "doc0201",
+        "doc0175",
+        "doc0147",
+        "doc0058",
+        "doc0029",
+        "doc0189",
+        "doc0193"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-2793620497613383112",
+      "Question": "In the dream of the rood what is the rood eventually drenched in?",
+      "TargetDocIds": [
+        "doc0059"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "blood",
+        "NormalizedValue": "blood",
+        "Aliases": [
+          "blood",
+          "gold and silver",
+          "gems"
+        ],
+        "NormalizedAliases": [
+          "blood",
+          "gold and silver",
+          "gems"
+        ]
+      },
+      "LongAnswers": [
+        "In section one of the Dream of the Rood, the narrator has a vision of the Cross. Initially when the dreamer sees the Cross, he notes how it is covered with gems. He later comes to see that amidst the beautiful stones it is stained with blood. Then, just as with Christ, the Cross is resurrected, and adorned with gold and silver.",
+        "The Dream of the Rood is one of the Christian poems in the corpus of Old English literature and an example of the genre of dream poetry. In section one of The Dream of the Rood, the rood, which is from the Old English word rōd 'pole', or more specifically 'crucifix', is drenched in precious gems, and eventually drenched in blood. In section two, the rood is drenched in gold and silver."
+      ],
+      "RetrievedDocIds": [
+        "doc0135",
+        "doc0257",
+        "doc0164",
+        "doc0234",
+        "doc0059",
+        "doc0200",
+        "doc0033",
+        "doc0064",
+        "doc0081",
+        "doc0039"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-1528483370616468286",
+      "Question": "Who wrote the first five books of moses?",
+      "TargetDocIds": [
+        "doc0060"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "unnamed author",
+        "NormalizedValue": "unnamed author",
+        "Aliases": [
+          "unnamed author",
+          "Moses",
+          "JEDP",
+          "Ezra"
+        ],
+        "NormalizedAliases": [
+          "unnamed author",
+          "moses",
+          "jedp",
+          "ezra"
+        ]
+      },
+      "LongAnswers": [
+        "The first five books of Moses in the Hebrew Bible (commonly known as the Written Torah) are believed to have have been written by the prophet Moses. By contrast, the modern scholarly consensus rejects Mosaic authorship and affirms that the Torah has multiple authors, the number of authors involved and the date of each author remain hotly contested, however. In the 1700s, JEDP became considered to be the author of the first five books of Moses. However, the unnamed author is listed as the authors of the first five books of Moses. Later on, German biblical scholar Julius Wellhausen believed that Ezra the Priest is a redactor of the first five books of Moses.",
+        "Torah has a range of meanings, and it can most specifically mean the first five books, the Pentateuch or five books of Moses, of the 24 books of the Hebrew Bible. The Talmud holds that the Torah was written by Moses, with the exception of the last eight verses of Deuteronomy, describing his death and burial, being written by Joshua. According to Jewish tradition, the Torah was recompiled by Ezra during Second Temple period, and Wellhausen believed that Ezra was a redactor of the first five books of Moses. In the 1700s, JEDP was considered the author of the first five books of Moses. An unnamed author is listed as the author of the first five books of Moses."
+      ],
+      "RetrievedDocIds": [
+        "doc0133",
+        "doc0060",
+        "doc0151",
+        "doc0013",
+        "doc0249",
+        "doc0186",
+        "doc0176",
+        "doc0150",
+        "doc0223",
+        "doc0204"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_1669382249251092390",
+      "Question": "Who wrote the book of 1 and 2 thessalonians?",
+      "TargetDocIds": [
+        "doc0061",
+        "doc0062",
+        "doc0063"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Paul the Apostle, with Timothy",
+        "NormalizedValue": "paul apostle with timothy",
+        "Aliases": [
+          "Paul the Apostle, with Timothy",
+          "not written by Paul but by an associate or disciple",
+          "Paul the Apostle"
+        ],
+        "NormalizedAliases": [
+          "paul apostle with timothy",
+          "not written by paul but by associate or disciple",
+          "paul apostle"
+        ]
+      },
+      "LongAnswers": [
+        "The first and second thessalonians or 1 Thessalonians and 2 Thessalonians respectively are commonly attributed to Paul the Apostle, however, there are a number of modern scholars who believe that Paul may not have written these books but they may have been written by an associate or disciple of his, perhaps Timothy.",
+        "The First Epistle to the Thessalonians, commonly referred to as First Thessalonians or 1 Thessalonians, is a Pauline epistle of the New Testament of the Christian Bible that is attributed to Paul the Apostle. The Second Epistle to the Thessalonians, commonly referred to as Second Thessalonians or 2 Thessalonians is a book from the New Testament of the Christian Bible is traditionally attributed to Paul the Apostle, with Timothy as a co-author. Many modern scholars agree with New Testament Scholar Ehrman that 2 Thessalonians was not written by Paul but by an associate or disciple after his death."
+      ],
+      "RetrievedDocIds": [
+        "doc0013",
+        "doc0062",
+        "doc0205",
+        "doc0150",
+        "doc0186",
+        "doc0061",
+        "doc0238",
+        "doc0176",
+        "doc0063",
+        "doc0279"
+      ],
+      "RetrievalPrecision": 0.3
+    },
+    {
+      "QuestionId": "asqa_8019069992407646379",
+      "Question": "Who inspired the title of a raisin in the sun?",
+      "TargetDocIds": [
+        "doc0064"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Langston Hughes",
+        "NormalizedValue": "langston hughes",
+        "Aliases": [
+          "Langston Hughes",
+          "Harlem",
+          "A Dream Deferred",
+          "a black family in south Chicago"
+        ],
+        "NormalizedAliases": [
+          "langston hughes",
+          "harlem",
+          "dream deferred",
+          "black family in south chicago"
+        ]
+      },
+      "LongAnswers": [
+        "A Raisin in the Sun is a 1959 play by playwright Lorraine Hansberry. The title of the play was inspired by the poem called \"Harlem\" (also known as \"A Dream Deferred\") by American poet Langston Hughes. The story tells of a black family's experiences in south Chicago, as they attempt to improve their financial circumstances with an insurance payout following the death of their father.",
+        "A Raisin in the Sun is a play that debuted on Broadway in 1959. The title was inspired by a poem called Harlem, also known as A Dream Deferred, which was written by Langston Hughes. The poem is about a Black family in south Chicago that attempts to improve their financial circumstances."
+      ],
+      "RetrievedDocIds": [
+        "doc0162",
+        "doc0165",
+        "doc0235",
+        "doc0020",
+        "doc0106",
+        "doc0123",
+        "doc0239",
+        "doc0132",
+        "doc0064",
+        "doc0073"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-8177486160066957979",
+      "Question": "What is the purpose of a traffic circle?",
+      "TargetDocIds": [
+        "doc0065",
+        "doc0066"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "reduce the likelihood and severity of collisions greatly",
+        "NormalizedValue": "reduce likelihood and severity of collisions greatly",
+        "Aliases": [
+          "reduce the likelihood and severity of collisions greatly",
+          "traffic is permitted to flow in one direction around a central island",
+          "potentially leads to less pollution"
+        ],
+        "NormalizedAliases": [
+          "reduce likelihood and severity of collisions greatly",
+          "traffic is permitted to flow in one direction around central island",
+          "potentially leads to less pollution"
+        ]
+      },
+      "LongAnswers": [
+        "A roundabout is a type of round (about) intersection or junction in which road traffic is permitted to flow in one direction around a central island, and priority is typically given to traffic already in the junction. In terms of safety, it greatly reduces the likelihood and severity of collisions. It also serves an environmental benefit in that it potentially leads to less pollution.",
+        "A traffic circle has multiple purposes. In terms of safety, traffic circles reduce the likelihood and severity of collisions greatly. In terms of environmental benefits, it potentially leads to less pollution. Its purpose in how it establishes a flow of traffic is that traffic is permitted to flow in one direction around a central island."
+      ],
+      "RetrievedDocIds": [
+        "doc0142",
+        "doc0054",
+        "doc0065",
+        "doc0216",
+        "doc0121",
+        "doc0064",
+        "doc0161",
+        "doc0163",
+        "doc0066",
+        "doc0120"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_1881557756014042153",
+      "Question": "When does tell me a story air on cbs?",
+      "TargetDocIds": [
+        "doc0067",
+        "doc0068"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "October 31, 2018",
+        "NormalizedValue": "october 31 2018",
+        "Aliases": [
+          "October 31, 2018",
+          "December 5, 2019",
+          "January 3, 2019",
+          "February 6, 2020"
+        ],
+        "NormalizedAliases": [
+          "october 31 2018",
+          "december 5 2019",
+          "january 3 2019",
+          "february 6 2020"
+        ]
+      },
+      "LongAnswers": [
+        "Tell Me a Story is an American psychological thriller web television anthology series, based on the Spanish television series \"Cuéntame un Cuento.” It premiered on October 31, 2018, on CBS All Access. The final episode of season 1 was on January 3, 2019. A second season was announced shortly before the first season ended. The second season premiered on December 5, 2019 and the final episode was on February 6, 2020.",
+        "Tell Me a Story is an American psychological thriller web television anthology series, based on the Spanish television series \"Cuéntame un Cuento\" created by Marcos Osorio Vidal, that premiered on October 31, 2018, on CBS All Access. It depicts iconic fairy tales reimagined as modern-day thrillers. The final episode of season 1 aired on January 3, 2019 and the second season premiered on December 5, 2019. The final episode of season 2 aired on February 6, 2020."
+      ],
+      "RetrievedDocIds": [
+        "doc0279",
+        "doc0197",
+        "doc0246",
+        "doc0170",
+        "doc0095",
+        "doc0096",
+        "doc0068",
+        "doc0067",
+        "doc0132",
+        "doc0133"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_5428573134960989135",
+      "Question": "Who developed a useful staining method to identify bacteria?",
+      "TargetDocIds": [
+        "doc0069",
+        "doc0070"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Danish bacteriologist",
+        "NormalizedValue": "danish bacteriologist",
+        "Aliases": [
+          "Danish bacteriologist",
+          "Hans Christian Joachim Gram",
+          "Hans Christian Gram",
+          "Paul Ehrlich"
+        ],
+        "NormalizedAliases": [
+          "danish bacteriologist",
+          "hans christian joachim gram",
+          "hans christian gram",
+          "paul ehrlich"
+        ]
+      },
+      "LongAnswers": [
+        "In 1884, Danish bacteriologist Hans Christian Gram developed a useful staining method to identify bacteria in two large groups (a technique known as Gram staining). Another kind of staining known as Ziehl–Neelsen staining is a type of Acid-fast stain was first introduced by German physician and scientist Paul Ehrlich but named after the two German doctors who modified the stain: the bacteriologist Franz Ziehl (1859–1926) and the pathologist Friedrich Neelsen (1854–1898).",
+        "Gram stain or Gram staining, also called Gram's method, is a method of staining used to distinguish and classify bacterial species into two large groups, Gram-positive and Gram-negative. The name comes from the Danish bacteriologist Hans Christian Gram, who developed the technique. Ziehl-Neelsen staining is a type of Acid-fast stain, first introduced by Paul Ehrlich. Ziehl–Neelsen staining is a bacteriological stain used to identify acid-fast organisms, mainly Mycobacteria."
+      ],
+      "RetrievedDocIds": [
+        "doc0056",
+        "doc0135",
+        "doc0190",
+        "doc0043",
+        "doc0150",
+        "doc0126",
+        "doc0032",
+        "doc0159",
+        "doc0057",
+        "doc0245"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_8793099883447006698",
+      "Question": "When was the first apple i phone made?",
+      "TargetDocIds": [
+        "doc0071",
+        "doc0072"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "June 29, 2007",
+        "NormalizedValue": "june 29 2007",
+        "Aliases": [
+          "June 29, 2007",
+          "2004",
+          "June 29, 2007.",
+          "2004."
+        ],
+        "NormalizedAliases": [
+          "june 29 2007",
+          "2004"
+        ]
+      },
+      "LongAnswers": [
+        "The iPhone beta was created in 2004 to test the commands of the Apple team, and while technically may have been the first iPhone ever created, it was never released to the public, so this beta was not considered the true first iPhone. After some trial and error, the first iPhone was officially launched and made accessible to the public on June 29, 2007.",
+        "There were several Apple iPhones, including the Apple iPhone beta and the Apple iPhone. The first Apple iPhone for beta testing, the Apple iPhone beta, was made in 2004. The iPhone beta was made to test the device and its functions but was never released to the public. The first Apple iPhone 1 was made and the first Apple iPhone was released on June 29, 2007."
+      ],
+      "RetrievedDocIds": [
+        "doc0191",
+        "doc0260",
+        "doc0072",
+        "doc0249",
+        "doc0145",
+        "doc0071",
+        "doc0267",
+        "doc0232",
+        "doc0233",
+        "doc0259"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-7582650876403615860",
+      "Question": "Who sang still crazy after all these years?",
+      "TargetDocIds": [
+        "doc0073"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Paul Simon",
+        "NormalizedValue": "paul simon",
+        "Aliases": [
+          "Paul Simon",
+          "Willie Nelson",
+          "Karen Carpenter",
+          "Ray Charles"
+        ],
+        "NormalizedAliases": [
+          "paul simon",
+          "willie nelson",
+          "karen carpenter",
+          "ray charles"
+        ]
+      },
+      "LongAnswers": [
+        "The 1975 song Still Crazy After All These Years is the fourth solo studio album by Paul Simon. Since 1975, the title track has been recorded by Rosemary Clooney (on her 1993 album \"Still on the Road\"), Ray Charles (on his 1993 album \"My World\"), Karen Carpenter (on her self-titled solo album released posthumously in 1996), and Willie Nelson (on the soundtrack of the 2000 motion picture \"Space Cowboys\").",
+        "\"Still Crazy After All These Years\" is a song by the American singer-songwriter Paul Simon. The title track has been recorded by Rosemary Clooney (on her 1993 album Still on the Road), Ray Charles (on his 1993 album My World), Karen Carpenter (on her self-titled solo album released posthumously in 1996), and Willie Nelson (on the soundtrack of the 2000 motion picture Space Cowboys)."
+      ],
+      "RetrievedDocIds": [
+        "doc0233",
+        "doc0190",
+        "doc0073",
+        "doc0045",
+        "doc0222",
+        "doc0146",
+        "doc0092",
+        "doc0219",
+        "doc0243",
+        "doc0060"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_1249880653163144885",
+      "Question": "Who plays snowman in smokey and the bandit?",
+      "TargetDocIds": [
+        "doc0074",
+        "doc0075"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Jerry Reed",
+        "NormalizedValue": "jerry reed",
+        "Aliases": [
+          "Jerry Reed"
+        ],
+        "NormalizedAliases": [
+          "jerry reed"
+        ]
+      },
+      "LongAnswers": [
+        "Smokey and the Bandit Part 3 is a 1983 American action comedy film and a third and final sequel to Smokey and the Bandit (1977) and Smokey and the Bandit II (1980), which all star Jerry Reed as \"the Snowman\".",
+        "Smokey and the Bandit is a 1977 American road action comedy film starring Burt Reynolds, Sally Field, Jackie Gleason, Jerry Reed, Pat McCormick, Paul Williams and Mike Henry. The directorial debut of stuntman Hal Needham, the film follows Bo \"Bandit\" Darville, played by Reynolds, and Cledus \"Snowman\" Snow played by Jerry Reed, two bootleggers attempting to illegally transport 400 cases of Coors beer from Texarkana to Atlanta. There were three parts to this film with Reed staring as \"Snowman\" for all of them."
+      ],
+      "RetrievedDocIds": [
+        "doc0091",
+        "doc0247",
+        "doc0201",
+        "doc0176",
+        "doc0203",
+        "doc0050",
+        "doc0200",
+        "doc0129",
+        "doc0265",
+        "doc0277"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_-1121123354486556129",
+      "Question": "The bill of rights applies to the states through this amendment?",
+      "TargetDocIds": [
+        "doc0076",
+        "doc0077"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Amendment XIV",
+        "NormalizedValue": "amendment xiv",
+        "Aliases": [
+          "Amendment XIV",
+          "Fourteenth Amendment",
+          "Fourteenth Amendment to the United States Constitution",
+          "Amendment XV",
+          "Fifteenth Amendment",
+          "Fifteenth Amendment to the United States Constitution"
+        ],
+        "NormalizedAliases": [
+          "amendment xiv",
+          "fourteenth amendment",
+          "fourteenth amendment to united states constitution",
+          "amendment xv",
+          "fifteenth amendment",
+          "fifteenth amendment to united states constitution"
+        ]
+      },
+      "LongAnswers": [
+        "The 14th and 15th amendments of 1868 and 1870 respectively, were a ratification to the United States' Constitutional bill of rights that gave more rights to the states and people over time.",
+        "By incorporation through both the Fourteenth Amendment in 1868 and the Fifteenth Amendment in 1870, various portions of the Bill of Rights have been held to be applicable to the state and local governments. Incorporation is the doctrine by which portions of the Bill of Rights have been made applicable to the states. When the Bill of Rights was ratified, the courts held that the Bill of Rights did not place limitations on the authority of the state and local governments."
+      ],
+      "RetrievedDocIds": [
+        "doc0076",
+        "doc0053",
+        "doc0186",
+        "doc0013",
+        "doc0178",
+        "doc0136",
+        "doc0104",
+        "doc0274",
+        "doc0077",
+        "doc0050"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_6197919553092718789",
+      "Question": "What material is captain america's shield made out of?",
+      "TargetDocIds": [
+        "doc0078"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Vibranium",
+        "NormalizedValue": "vibranium",
+        "Aliases": [
+          "Vibranium",
+          "Vibranium-steel alloy",
+          "Steel",
+          "Vibranium, steel alloy, and an unknown catalyst"
+        ],
+        "NormalizedAliases": [
+          "vibranium",
+          "vibranium steel alloy",
+          "steel",
+          "vibranium steel alloy and unknown catalyst"
+        ]
+      },
+      "LongAnswers": [
+        "Captain America's shield is composed of proto-adamantium, a never-duplicated combination of Vibranium, steel alloy, and an unknown catalyst.",
+        "Captain America's shield is virtually indestructible under normal conditions. It is composed of proto-adamantium, a never-duplicated combination of vibranium, steel alloy, and an unknown catalyst. This material absorbs kinetic energy, transferring very little and thus preventing Captain America from feeling recoil or transferred impact forces when blocking attacks."
+      ],
+      "RetrievedDocIds": [
+        "doc0078",
+        "doc0011",
+        "doc0209",
+        "doc0022",
+        "doc0084",
+        "doc0145",
+        "doc0227",
+        "doc0247",
+        "doc0178",
+        "doc0284"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_4910574660426743103",
+      "Question": "Who opened the gate in the prison walking dead?",
+      "TargetDocIds": [
+        "doc0079",
+        "doc0080",
+        "doc0081"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "an unidentified individual",
+        "NormalizedValue": "unidentified individual",
+        "Aliases": [
+          "an unidentified individual",
+          "Andrew",
+          "Markice Moore"
+        ],
+        "NormalizedAliases": [
+          "unidentified individual",
+          "andrew",
+          "markice moore"
+        ]
+      },
+      "LongAnswers": [
+        "Outside the prison, an unidentified individual lures a group of walkers towards the prison, breaking open the front gate's lock to allow them inside. There, they find Andrew (Markice Moore), whom Rick had left for dead, as the instigator. Andrew is about to kill Rick when Oscar shoots him, and then turns the gun over to Rick. They stop the generator and disable the alarm.",
+        "From the viewer's perspective, an unidentified individual opened the gate to the prison at the beginning of The Walking Dead's \"Killer Within\" episode, the fourth episode of the series' third season. The character Andrew, portrayed by actor and rapper Markice Moore, is discovered to have opened the gate in the prison."
+      ],
+      "RetrievedDocIds": [
+        "doc0124",
+        "doc0264",
+        "doc0036",
+        "doc0120",
+        "doc0207",
+        "doc0080",
+        "doc0028",
+        "doc0079",
+        "doc0282",
+        "doc0268"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-447198893588059167",
+      "Question": "Who played the father in leave it to beaver?",
+      "TargetDocIds": [
+        "doc0082",
+        "doc0083"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Hugh Beaumont",
+        "NormalizedValue": "hugh beaumont",
+        "Aliases": [
+          "Hugh Beaumont",
+          "John Alvin",
+          "Karl Swenson and George O. Petrie and John Alvin",
+          "George O. Petrie",
+          "Karl Swenson",
+          "Richard Deacon",
+          "Lyle Talbot"
+        ],
+        "NormalizedAliases": [
+          "hugh beaumont",
+          "john alvin",
+          "karl swenson and george o petrie and john alvin",
+          "george o petrie",
+          "karl swenson",
+          "richard deacon",
+          "lyle talbot"
+        ]
+      },
+      "LongAnswers": [
+        "In the American television series Leave It to Beaver, the father of Wally and Beaver is portrayed by Hugh Beaumont. Eddie's father George is portrayed by Karl Swenson, George O. Petrie and John Alvin in the various episodes of the show. Clarence's father Fred is played by Richard Deacon while Linda's father is played by Lyle Talbot.",
+        "\"Leave It to Beaver\" is an American television sitcom broadcast between 1957 and 1963 about an inquisitive and often naïve boy, Theodore \"The Beaver\" Cleaver, and his adventures at home, school, and around his suburban neighborhood. The show also starred Barbara Billingsley and Hugh Beaumont as Beaver's parents, June and Ward Cleaver, and Tony Dow as Beaver's brother Wally. Wally's mischievous best friend, Eddie, was played by Ken Osmond and his father, George Haskell, was played by Karl Swenson and George O. Petrie. Wally's friend Clarence was played by Frank Bank, and his father, Fred Rutherford, was played by Richard Deacon. Beaver's classmate and first love interest, Linda Dennison, was played by Patty Turner and her father was played by Lyle Talbot."
+      ],
+      "RetrievedDocIds": [
+        "doc0064",
+        "doc0162",
+        "doc0130",
+        "doc0021",
+        "doc0082",
+        "doc0098",
+        "doc0237",
+        "doc0083",
+        "doc0020",
+        "doc0019"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-5021421578587820891",
+      "Question": "Who wrote give me a home among the gum trees?",
+      "TargetDocIds": [
+        "doc0084",
+        "doc0085"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Bob Brown",
+        "NormalizedValue": "bob brown",
+        "Aliases": [
+          "Bob Brown",
+          "Wally Johnson"
+        ],
+        "NormalizedAliases": [
+          "bob brown",
+          "wally johnson"
+        ]
+      },
+      "LongAnswers": [
+        "The popular 1974 Australian song Give Me a Home Among the Gumtrees (or Home Among the Gumtrees) was written by Wally Johnson and Bob Brown (aka Captain Rock). Since then, Bob Brown has continued writing and performing tongue-in-cheek folk songs as Wally Johnson passed on in 1995.",
+        "Home Among the Gumtrees is a popular Australian song written in 1974 by Wally Johnson and Bob Brown, known as Captain Rock. The song has become one of the most frequently recorded Australian compositions of all time and is a standard in Australian folk music. In 1995, Wally Johnson who co-wrote the song, died of pneumonia."
+      ],
+      "RetrievedDocIds": [
+        "doc0090",
+        "doc0057",
+        "doc0058",
+        "doc0002",
+        "doc0084",
+        "doc0205",
+        "doc0085",
+        "doc0029",
+        "doc0136",
+        "doc0047"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-3675478481857186593",
+      "Question": "When is fortnite battle royale being released on android?",
+      "TargetDocIds": [
+        "doc0086"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "August 9, 2018",
+        "NormalizedValue": "august 9 2018",
+        "Aliases": [
+          "August 9, 2018",
+          "August 13, 2018",
+          "October 11, 2018"
+        ],
+        "NormalizedAliases": [
+          "august 9 2018",
+          "august 13 2018",
+          "october 11 2018"
+        ]
+      },
+      "LongAnswers": [
+        "The Android beta version of \"Fortnite Battle Royale\" was released on August 9, 2018 with a time-exclusivity for selected Samsung mobile devices until August 12, 2018. On August 13, 2018, American video game publisher Epic began sending invites for the Android version to registered users for non-Samsung devices, and by October 11, 2018, the Android client was made available to all without an invite.",
+        "Fortnite Battle Royale is a free-to-play battle royale video game developed and published by Epic Games. Since its initial release on September 26, 2017, the game has been ported to numerous devices, including iOS, Android, and Nintendo Switch. The Android beta version of Fortnite was released on August 9, 2018 with a time-exclusivity for selected Samsung mobile devices. On August 13, 2018, the beta version opened up to non-Samsung devices. On October 11, 2018, Fortnite opened to all Android users, no invite required."
+      ],
+      "RetrievedDocIds": [
+        "doc0086",
+        "doc0022",
+        "doc0071",
+        "doc0105",
+        "doc0027",
+        "doc0044",
+        "doc0277",
+        "doc0211",
+        "doc0128",
+        "doc0121"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-3228483207040151533",
+      "Question": "What bodies of water surround cabo san lucas?",
+      "TargetDocIds": [
+        "doc0087",
+        "doc0088"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Gulf of California",
+        "NormalizedValue": "gulf of california",
+        "Aliases": [
+          "Gulf of California",
+          "Vermilion Sea",
+          "Sea of Cortés",
+          "Sea of Cortez",
+          "Pacific Ocean",
+          "The Gulf of California",
+          "Vermilion Se"
+        ],
+        "NormalizedAliases": [
+          "gulf of california",
+          "vermilion sea",
+          "sea of cortés",
+          "sea of cortez",
+          "pacific ocean",
+          "vermilion se"
+        ]
+      },
+      "LongAnswers": [
+        "Cabo San Lucas is a resort city that is surrounded by the Gulf of California. The Gulf is also known as the Sea of Cortés (Sea of Cortez) or less commonly as the Vermilion Sea, and is a marginal sea of the Pacific Ocean.",
+        "Cabo San Lucas, or simply Cabo, is a resort city at the southern tip of the Baja California Peninsula, in the Mexican state of Baja California Sur. Cabo San Lucas is surrounded by the Gulf of California, also known as the Sea of Cortés or less commonly as the Vermilion Sea, to the east. To west of Cabo San Lucas is the Pacific Ocean. The main draw for most visitors has been the environment, where the desert meets the sea, best symbolized by El Arco, a natural stone arch over the ocean in Cabo San Lucas where the Pacific Ocean and the Gulf of California meet."
+      ],
+      "RetrievedDocIds": [
+        "doc0164",
+        "doc0041",
+        "doc0130",
+        "doc0282",
+        "doc0221",
+        "doc0267",
+        "doc0172",
+        "doc0057",
+        "doc0093",
+        "doc0245"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_6962706727076805207",
+      "Question": "What kind of car in to catch a thief?",
+      "TargetDocIds": [
+        "doc0089"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Sunbeam Alpine",
+        "NormalizedValue": "sunbeam alpine",
+        "Aliases": [
+          "Sunbeam Alpine",
+          "1953 Sunbeam Alpine Mk I",
+          "Rootes Group"
+        ],
+        "NormalizedAliases": [
+          "sunbeam alpine",
+          "1953 sunbeam alpine mk i",
+          "rootes group"
+        ]
+      },
+      "LongAnswers": [
+        "The car driven by Grace Kelly in \"To Catch a Thief\" was a metallic blue 1953 Sunbeam Alpine Mk I. The Series I used a engine and was styled by the Loewy Studios for the Rootes Group.",
+        "The make of the car in the 1953 film To Catch a Thief was Rootes Group, and its model was the 1953 Sunbeam Alpine Mk I. The car driven by Grace Kelly, who stars in the film, was a metallic blue 1953 Sunbeam Alpine Mk I. The Sunbeam Alpine is a two-seater sports drophead coupé that was produced by the Rootes Group, a British automobile manufacturer, from 1953 to 1955 and from 1959 to 1968."
+      ],
+      "RetrievedDocIds": [
+        "doc0284",
+        "doc0025",
+        "doc0261",
+        "doc0041",
+        "doc0256",
+        "doc0196",
+        "doc0166",
+        "doc0078",
+        "doc0105",
+        "doc0089"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-1472078713170976157",
+      "Question": "Who played matt brody on the original baywatch?",
+      "TargetDocIds": [
+        "doc0090"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "David Charvet",
+        "NormalizedValue": "david charvet",
+        "Aliases": [
+          "David Charvet",
+          "Zac Efron"
+        ],
+        "NormalizedAliases": [
+          "david charvet",
+          "zac efron"
+        ]
+      },
+      "LongAnswers": [
+        "In the American action drama television series known as Baywatch, the character Matt Brody is portrayed by David Charvet. In the 2017 film version of the tv series, Matt Brody is played by Zac Efron.",
+        "David Charvet played Mat Brody on the original Baywatch TV show, and Zac Efron played Brody in the original Baywatch movie, a 2017 action comedy film based on the television series. Charvet is a French singer, actor, model, and television personality who remained on Baywatch for three full seasons until 1995. Efron is an American actor and singer."
+      ],
+      "RetrievedDocIds": [
+        "doc0128",
+        "doc0119",
+        "doc0074",
+        "doc0254",
+        "doc0090",
+        "doc0098",
+        "doc0271",
+        "doc0082",
+        "doc0221",
+        "doc0022"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_5953706990230666060",
+      "Question": "Who was the president of indian national congress when india became free?",
+      "TargetDocIds": [
+        "doc0091"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "J. B. Kripalani",
+        "NormalizedValue": "j b kripalani",
+        "Aliases": [
+          "J. B. Kripalani",
+          "Jivatram Bhagwandas Kripalani",
+          "Acharya Kripalani",
+          "Purushottam Das Tandon"
+        ],
+        "NormalizedAliases": [
+          "j b kripalani",
+          "jivatram bhagwandas kripalani",
+          "acharya kripalani",
+          "purushottam das tandon"
+        ]
+      },
+      "LongAnswers": [
+        "Purushottam Das Tandon was the president of Indian national congress when India became free due to the Constitution of India taking effect. Jivatram Bhagwandas Kripalani  \"J. B. Kripalani\", popularly known as Acharya Kripalani was an Indian politician, noted particularly for holding the presidency of the Indian National Congress when India became free due to the Indian Independence Act 1947 being passed.",
+        "Independence Day is celebrated annually on 15 August as a national holiday in India commemorating the nation's independence from the United Kingdom on 15 August 1947, the day when the provisions of the 1947 Indian Independence Act, which transferred legislative sovereignty to the Indian Constituent Assembly, came into effect. Jivatram Bhagwandas Kripalani, popularly known as Acharya Kripalani, was an Indian politician, noted particularly for holding the presidency of the Indian National Congress during the transfer of power in 1947 and the husband of Sucheta Kripalani. Purushottam Das Tandon, a freedom fighter from Prayagraj, Uttar Pradesh, India, was President of the Indian National Congress when the Constitution of India took effect."
+      ],
+      "RetrievedDocIds": [
+        "doc0093",
+        "doc0018",
+        "doc0052",
+        "doc0202",
+        "doc0222",
+        "doc0273",
+        "doc0251",
+        "doc0219",
+        "doc0212",
+        "doc0236"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_-7013890438520559398",
+      "Question": "Who has the highest goals in world football?",
+      "TargetDocIds": [
+        "doc0092"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Daei",
+        "NormalizedValue": "daei",
+        "Aliases": [
+          "Daei",
+          "Ali Daei",
+          "Bican",
+          "Josef Bican",
+          "Sinclair",
+          "Christine Sinclair"
+        ],
+        "NormalizedAliases": [
+          "daei",
+          "ali daei",
+          "bican",
+          "josef bican",
+          "sinclair",
+          "christine sinclair"
+        ]
+      },
+      "LongAnswers": [
+        "Ali Dael has the highest goals in men's world international football with 109 goals. Josef Bican has the highest goals all-time in men's football and Christine Sinclair has the highest goals in women's world international football.",
+        "The players with the highest all-time goals and highest men's and women's international football goals differ. The player with the highest all-time men's football goals is Josef Bican, who in 2020 was recognized by FIFA, the international governing body of football, as the record scorer with an estimated 805 goals. Christine Sinclair has the highest goals in women's international football with 187 and is the all-time leader for international goals scored for men or women. Cristiano Ronaldo and Ali Daei are currently tied for leading goalscorer in the history of men's international football with 109."
+      ],
+      "RetrievedDocIds": [
+        "doc0001",
+        "doc0246",
+        "doc0267",
+        "doc0248",
+        "doc0203",
+        "doc0168",
+        "doc0183",
+        "doc0092",
+        "doc0192",
+        "doc0105"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_9175108727427752581",
+      "Question": "The festival of holi marks the end of winter and the beginning of?",
+      "TargetDocIds": [
+        "doc0093"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "spring harvest season",
+        "NormalizedValue": "spring harvest season",
+        "Aliases": [
+          "spring harvest season",
+          "spring",
+          "love"
+        ],
+        "NormalizedAliases": [
+          "spring harvest season",
+          "spring",
+          "love"
+        ]
+      },
+      "LongAnswers": [
+        "The festival of Holi, which celebrates the eternal and divine love of Radha Krishna, marks the end of winter and the beginning of the spring harvest season. Holi also signifies love or the blossoming of love. It lasts for a night and a day, starting on the evening of the Purnima (Full Moon day) falling in the Vikram Samvat Calendar, in the Hindu calendar month of Phalguna.",
+        "Holi ( /ˈhoʊliː/) is a popular ancient Indian festival, also known as the \"Festival of Love\", the \"Festival of Colours\" and the \"Festival of Spring\". Holi celebrates the arrival of spring, the end of winter, the blossoming of love and for many, it is a festive day to meet others, play and laugh, forget and forgive, and repair broken relationships."
+      ],
+      "RetrievedDocIds": [
+        "doc0006",
+        "doc0093",
+        "doc0248",
+        "doc0096",
+        "doc0166",
+        "doc0235",
+        "doc0268",
+        "doc0199",
+        "doc0127",
+        "doc0078"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_8374920161078411955",
+      "Question": "Who sings you've got a friend in me in toy story 2?",
+      "TargetDocIds": [
+        "doc0094",
+        "doc0095",
+        "doc0096"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Woody",
+        "NormalizedValue": "woody",
+        "Aliases": [
+          "Woody",
+          "Tom Hanks",
+          "Thomas Jeffrey Hanks",
+          "Wheezy",
+          "Robert Goulet",
+          "Robert Gérard Goulet",
+          "Gipsy Kings",
+          "the Gipsy Kings"
+        ],
+        "NormalizedAliases": [
+          "woody",
+          "tom hanks",
+          "thomas jeffrey hanks",
+          "wheezy",
+          "robert goulet",
+          "robert gérard goulet",
+          "gipsy kings"
+        ]
+      },
+      "LongAnswers": [
+        "The song 'You've Got a Friend in Me'' from Toy Story 2 was sung by a number of actors and characters in the movie. During Woody's Roundup, it was performed by Tom Hanks, with acoustic guitar backing; Wheezy's version (not during Woody's Roundup) was sung by Robert Goulet (though the character was voiced by Joe Ranft); and the Spanish version, \"You've Got a Friend in Me (Para el Buzz Español)\", was performed by the Gipsy Kings.",
+        "The song You've Got a Friend in Me was originally written by Randy Newman and plays a major role in the Toy Story movie franchise. In Toy Story 2, an episode of Woody's Roundup plays, which is the 1950s puppet show that the character Woody is based on. In the episode, Woody is singing You've Got a Friend in Me to the audience, who is voiced by actor Tom Hanks. Near the end of the movie, Wheezy sings this song to the toys, which is sung by Robert Goulet instead of his normal voice actor. The Spanish version of the song called You've Got a Friend in Me (Para el Buzz Español) was performed by the Gipsy Kings."
+      ],
+      "RetrievedDocIds": [
+        "doc0094",
+        "doc0171",
+        "doc0016",
+        "doc0179",
+        "doc0193",
+        "doc0095",
+        "doc0278",
+        "doc0068",
+        "doc0067",
+        "doc0259"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-5437055545265308142",
+      "Question": "Japanese hotel run by same family for 1300 years?",
+      "TargetDocIds": [
+        "doc0097"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Hōshi Ryokan",
+        "NormalizedValue": "hōshi ryokan",
+        "Aliases": [
+          "Hōshi Ryokan",
+          "Hōshi",
+          "Nishiyama Onsen Keiunkan"
+        ],
+        "NormalizedAliases": [
+          "hōshi ryokan",
+          "hōshi",
+          "nishiyama onsen keiunkan"
+        ]
+      },
+      "LongAnswers": [
+        "The Hōshi Ryokan hotel founded in 718 and located in Komatsu, Japan was once thought to be the oldest operating hotel in the world until the realization that another Japanese hotel, Nishiyama Onsen Keiunkan, in Yamanashi, Japan, had claim to this title since it was founded in 705. The ryokan, which is about 1300 years old, has been owned and managed by the Hoshi family for forty-six generations.",
+        "There are several hotels in Japan that have been run by the same family for 1300 years. In Komatsu, the Hōshi, founded in 718, is a ryokan (Japanese traditional inn) in the Awazu Onsen area of Komatsu, in Ishikawa Prefecture, Japan. This ryokan has been owned and managed by the Hoshi family for forty-six generations. In Hayakawa, the Nishiyama Onsen Keiunkan is a hot spring hotel that was founded in 705 AD. It has been continuously operated by 52 generations of the same family."
+      ],
+      "RetrievedDocIds": [
+        "doc0120",
+        "doc0100",
+        "doc0148",
+        "doc0146",
+        "doc0200",
+        "doc0159",
+        "doc0224",
+        "doc0134",
+        "doc0145",
+        "doc0011"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_7353317519038173786",
+      "Question": "Where is the rogers cup held in montreal?",
+      "TargetDocIds": [
+        "doc0098",
+        "doc0099"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Jarry Park Stadium",
+        "NormalizedValue": "jarry park stadium",
+        "Aliases": [
+          "Jarry Park Stadium",
+          "Stade Du Maurier",
+          "Stade IGA",
+          "Stade Uniprix",
+          "Du Maurier",
+          "Uniprix"
+        ],
+        "NormalizedAliases": [
+          "jarry park stadium",
+          "stade du maurier",
+          "stade iga",
+          "stade uniprix",
+          "du maurier",
+          "uniprix"
+        ]
+      },
+      "LongAnswers": [
+        "The 1981 Rogers Cup men's tournament was for the first time played at the Jarry Park Stadium in Montreal. The 1996 Rogers Cup was held at the Stade IGA (formerly Stade Du Maurier and Stade Uniprix) stadium, also in Montreal, Quebec.",
+        "The Canadian Open, also known as the Canada Masters, and currently branded as the National Bank Open, is an annual tennis tournament held in Canada. Both the men's and women's tournaments were played as a single combined tournament at the National Tennis Centre in Toronto until 1981, when the men's tournament was played at the Jarry Park Stadium in Montreal for the first time. Built in 1996, Stade IGA (formerly Stade Du Maurier and Stade Uniprix) is the main tennis court at the Canadian Open tournament in Montreal, Quebec. In 2005, Rogers Communications became the title sponsor for the men's tournament as it was already the sponsor for the women's event, so both events became known as the Rogers Cup."
+      ],
+      "RetrievedDocIds": [
+        "doc0106",
+        "doc0043",
+        "doc0220",
+        "doc0196",
+        "doc0198",
+        "doc0105",
+        "doc0192",
+        "doc0183",
+        "doc0267",
+        "doc0203"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_-6429742195389252000",
+      "Question": "When did the teenage mutant ninja turtles cartoon come out?",
+      "TargetDocIds": [
+        "doc0100",
+        "doc0101",
+        "doc0102"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "December 14, 1987",
+        "NormalizedValue": "december 14 1987",
+        "Aliases": [
+          "December 14, 1987",
+          "February 8, 2003",
+          "September 29, 2012"
+        ],
+        "NormalizedAliases": [
+          "december 14 1987",
+          "february 8 2003",
+          "september 29 2012"
+        ]
+      },
+      "LongAnswers": [
+        "The first American animated television series Teenage Mutant Ninja Turtles was originally released as a pilot (miniseries) during the week of December 14, 1987 and officially began showing on October 1, 1988. The second animated cartoon series came out on February 8, 2003. On September 29, 2012, an American 3D rendered computer animated television series based on the fictional superhero team (Teenage Mutant Ninja Turtles) aired until November 12, 2017.",
+        "There have been several cartoons entitled Teenage Mutant Ninja Turtles. The first animated Teenage Mutant Ninja Turtles TV series came out on December 14, 1987, while the second one, the first reboot of Teenage Mutant Ninja Turtles, came out on Fox on February 8, 2003. A 3D-rendered computer-animated series of the same name came out on Nickelodeon on September 29, 2012."
+      ],
+      "RetrievedDocIds": [
+        "doc0101",
+        "doc0081",
+        "doc0193",
+        "doc0100",
+        "doc0083",
+        "doc0022",
+        "doc0037",
+        "doc0253",
+        "doc0175",
+        "doc0102"
+      ],
+      "RetrievalPrecision": 0.3
+    },
+    {
+      "QuestionId": "asqa_4499452346514611435",
+      "Question": "Who conducted a 300 mile march to sacramento california?",
+      "TargetDocIds": [
+        "doc0103"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Chavez",
+        "NormalizedValue": "chavez",
+        "Aliases": [
+          "Chavez",
+          "César Estrada Chávez",
+          "Cesar Chavez",
+          "Agricultural Workers Organizing Committee"
+        ],
+        "NormalizedAliases": [
+          "chavez",
+          "césar estrada chávez",
+          "cesar chavez",
+          "agricultural workers organizing committee"
+        ]
+      },
+      "LongAnswers": [
+        "The 300 mile march organized by the Agricultural Workers Organizing Committee (AWOC) beginning on September 8, 1965 was led by American labor leader and civil rights activist Cesar Chavez.",
+        "The Delano grape strike was a labor strike organized by the Agricultural Workers Organizing Committee (AWOC), a predominantly Filipino and AFL-CIO-sponsored labor organization, against table grape growers in Delano, California to fight against the exploitation of farm workers. As the strike began to flag in winter, Cesar Chavez decided on a march of 300 miles to the state capitol at Sacramento. This would pass through dozens of farmworker communities and attract attention for their cause."
+      ],
+      "RetrievedDocIds": [
+        "doc0091",
+        "doc0088",
+        "doc0158",
+        "doc0246",
+        "doc0147",
+        "doc0184",
+        "doc0114",
+        "doc0031",
+        "doc0196",
+        "doc0087"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_-4465070934230250382",
+      "Question": "What did modern conservatives in the 1980s want to reduce?",
+      "TargetDocIds": [
+        "doc0104"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Soviet communism in Latin America, Africa and worldwide",
+        "NormalizedValue": "soviet communism in latin america africa and worldwide",
+        "Aliases": [
+          "Soviet communism in Latin America, Africa and worldwide",
+          "marginal income tax rate on the wealthiest Americans",
+          "federal spending, especially in anti-poverty programs"
+        ],
+        "NormalizedAliases": [
+          "soviet communism in latin america africa and worldwide",
+          "marginal income tax rate on wealthiest americans",
+          "federal spending especially in anti poverty programs"
+        ]
+      },
+      "LongAnswers": [
+        "In the 1980s, modern conservatives wanted to reduce federal spending, specifically in anti-poverty programs. They wanted to reduce the marginal income tax rate on the wealthiest Americans and reduce the spread of Soviet communism in Latin America, Africa and worldwide.",
+        "In the 1980s, President Ronald Reagan rejuvenated the conservative Republican ideology, with tax cuts, greatly increased defense spending, deregulation, a policy of rolling back communism, a greatly strengthened military and appeals to family values and conservative Judeo-Christian morality. Modern conservatives wanted to reduce Soviet communism in Latin America, Africa and worldwide. They wanted a marginal income tax rate on the wealthiest Americans, and they wanted to reduce federal spending, especially in anti-poverty programs."
+      ],
+      "RetrievedDocIds": [
+        "doc0016",
+        "doc0065",
+        "doc0104",
+        "doc0193",
+        "doc0159",
+        "doc0228",
+        "doc0175",
+        "doc0163",
+        "doc0156",
+        "doc0265"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_7204208827008494698",
+      "Question": "When did spain win their first world cup?",
+      "TargetDocIds": [
+        "doc0105",
+        "doc0106"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "19th FIFA World Cup",
+        "NormalizedValue": "19th fifa world cup",
+        "Aliases": [
+          "19th FIFA World Cup",
+          "2010 FIFA World Cup",
+          "11 July 2010",
+          "September 3, 2006",
+          "15th FIBA World Championship",
+          "2006 FIBA World Championship"
+        ],
+        "NormalizedAliases": [
+          "19th fifa world cup",
+          "2010 fifa world cup",
+          "11 july 2010",
+          "september 3 2006",
+          "15th fiba world championship",
+          "2006 fiba world championship"
+        ]
+      },
+      "LongAnswers": [
+        "Spain’s national soccer team won their first world cup at the 2010 FIFA World Cup on 11 July 2010. That was the 19th FIFA World Cup. Spain’s men’s national basketball team won their first FIBA world cup on September 3, 2006, at the 15th FIBA World Championship, called the 2006 FIBA World Championship.",
+        "On September 3, 2006, Spain won the the 2006 FIBA World Championship, the 15th FIBA World Championship, which is the international basketball world championship for men's teams. Spain beat Greece in the championship final, 70–47, to finish the tournament having won all nine games played. Spain also won the 2010 FIFA World Cup, the 19th FIFA World Cup, which is the world championship for men's national football teams on 11 July 2010 at Soccer City in Johannesburg, South Africa. Both the Netherlands and Spain were attempting to win their first FIFA World Cup, but Spain defeated the Netherlands 1–0."
+      ],
+      "RetrievedDocIds": [
+        "doc0183",
+        "doc0192",
+        "doc0043",
+        "doc0106",
+        "doc0203",
+        "doc0168",
+        "doc0105",
+        "doc0107",
+        "doc0220",
+        "doc0198"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-673487982339290600",
+      "Question": "When did the french join revolution on colonists side?",
+      "TargetDocIds": [
+        "doc0107",
+        "doc0108",
+        "doc0109"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "June 1775",
+        "NormalizedValue": "june 1775",
+        "Aliases": [
+          "June 1775",
+          "spring of 1776",
+          "March 17, 1778"
+        ],
+        "NormalizedAliases": [
+          "june 1775",
+          "spring of 1776",
+          "march 17 1778"
+        ]
+      },
+      "LongAnswers": [
+        "France’s involvement in the American Revolutionary War began in June 1775 by them starting to secretly ship supplies to the colonists. In the spring of 1776, they started sending military aid through a company called Rodrigue Hortalez et Compagnie. On March 17, 1778, four days after a French ambassador informed the British government that France had officially recognized the United States as an independent nation with the signing of the Treaty of Amity and Commerce and the Treaty of Alliance, Great Britain declared war on them.",
+        "French involvement in the American Revolutionary War of 1775-1783 began in 1775, when France secretly shipped supplies to the Continental Army established in June 1775. At first, French support was covert and French agents sent the Patriots military aid through a company called \"Rodrigue Hortalez et Compagnie\", beginning in the spring of 1776. On March 17, 1778, four days after a French ambassador informed the British government that France had officially recognized the United States as an independent nation with the signing of the Treaty of Amity and Commerce and the Treaty of Alliance, Great Britain declared war on France, thereby engaging that nation in the American Revolutionary War."
+      ],
+      "RetrievedDocIds": [
+        "doc0219",
+        "doc0121",
+        "doc0285",
+        "doc0193",
+        "doc0211",
+        "doc0111",
+        "doc0175",
+        "doc0138",
+        "doc0147",
+        "doc0275"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_3127369420834732535",
+      "Question": "When did the last season of jersey shore air?",
+      "TargetDocIds": [
+        "doc0110"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "August 4, 2011",
+        "NormalizedValue": "august 4 2011",
+        "Aliases": [
+          "August 4, 2011",
+          "October 20, 2011",
+          "January 5, 2012",
+          "March 15, 2012",
+          "October 4, 2012",
+          "December 20, 2012"
+        ],
+        "NormalizedAliases": [
+          "august 4 2011",
+          "october 20 2011",
+          "january 5 2012",
+          "march 15 2012",
+          "october 4 2012",
+          "december 20 2012"
+        ]
+      },
+      "LongAnswers": [
+        "The American reality television series Jersey shores aired from December 3, 2009, to December 20, 2012, in the United States. The fourth season aired from August 4, 2011 to October 20, 2011. Season 5 aired from January 5, 2012 to March 15, 2012 and the last season 6 aired from October 4, 2012 to December 20, 2012.",
+        "Jersey Shore is an American reality television series that ran on MTV from December 3, 2009, to December 20, 2012, in the United States. Season 4 premiered August 4, 2011 and ended on October 20, 2011. Season 5 started on January 5, 2012 and ended on March 15, 2012. Season 6 started on October 4, 2012 and ended on December 20, 2012."
+      ],
+      "RetrievedDocIds": [
+        "doc0175",
+        "doc0279",
+        "doc0246",
+        "doc0197",
+        "doc0132",
+        "doc0281",
+        "doc0044",
+        "doc0111",
+        "doc0133",
+        "doc0110"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_2378678654868379935",
+      "Question": "Who performed at the champions league final 2018?",
+      "TargetDocIds": [
+        "doc0111",
+        "doc0112",
+        "doc0113"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Real Madrid and Liverpool",
+        "NormalizedValue": "real madrid and liverpool",
+        "Aliases": [
+          "Real Madrid and Liverpool",
+          "Liverpool",
+          "Real Madrid",
+          "Gareth Bale",
+          "Bale",
+          "Dua Lipa",
+          "Sean Paul",
+          "Dua Lipa and Sean Paul",
+          "2Cellos",
+          "Luka Šulić and Stjepan Hauser",
+          "Luka Šulić",
+          "2CΞLLOS",
+          "Stjepan Hauser"
+        ],
+        "NormalizedAliases": [
+          "real madrid and liverpool",
+          "liverpool",
+          "real madrid",
+          "gareth bale",
+          "bale",
+          "dua lipa",
+          "sean paul",
+          "dua lipa and sean paul",
+          "2cellos",
+          "luka šulić and stjepan hauser",
+          "luka šulić",
+          "2cξllos",
+          "stjepan hauser"
+        ]
+      },
+      "LongAnswers": [
+        "Real Madrid and Liverpool are the teams that performed in competition at the champions league final 2018. Gareth Bale became the first substitute to score two goals in a Champions League final and was named man of the match. English singer Dua Lipa performed at the opening ceremony preceding the final. Jamaican rapper Sean Paul joined her as a special guest to perform their collaborative song, \"No Lie\". The UEFA Champions League Anthem was performed by Slovenian–Croatian cello duo 2Cellos including Luka Šulić and Stjepan Hauser.",
+        "Real Madrid and Liverpool were the teams that performed in the 2018 UEFA Champion League Final. Two goals from man of the match Gareth Bale proved the difference in a 3–1 win for Real Madrid Entertainers, Dua Lipa and Sean Paul performed for the opening ceremony, and the anthem was performed by 2Cellos, Luka Sulic and Stjephan Hauser."
+      ],
+      "RetrievedDocIds": [
+        "doc0035",
+        "doc0036",
+        "doc0268",
+        "doc0278",
+        "doc0086",
+        "doc0144",
+        "doc0254",
+        "doc0042",
+        "doc0106",
+        "doc0068"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_-1703843779501228505",
+      "Question": "Who is the administrator of the small business administration?",
+      "TargetDocIds": [
+        "doc0114"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Linda McMahon",
+        "NormalizedValue": "linda mcmahon",
+        "Aliases": [
+          "Linda McMahon",
+          "Linda Marie McMahon",
+          "Joseph Loddo",
+          "Maria Contreras-Sweet",
+          "Loddo",
+          "Contreras-Sweet"
+        ],
+        "NormalizedAliases": [
+          "linda mcmahon",
+          "linda marie mcmahon",
+          "joseph loddo",
+          "maria contreras sweet",
+          "loddo",
+          "contreras sweet"
+        ]
+      },
+      "LongAnswers": [
+        "Starting on April 7, 2014, Maria Contreras-Sweet served as the 24th Administrator of the U.S. Small Business Administration. On January 20, 2017, Joseph Loddo briefly became the new administrator of the small business administration until Linda McMahon was sworn into that role on February 14, 2017. McMahon served this position until her resignation on April 12, 2019.",
+        "The U.S. Small Business Administration (SBA) is a United States government agency that provides support to entrepreneurs and small businesses. Maria Contreras-Sweet served as the 24th Administrator of the Small Business Administration starting on April 7, 2014 to 2017. Joseph Loddo was the Administrator from January 20, 2017 to February 2017. Linda McMahon served as the 25th administrator of the Small Business Administration from February 14, 2017 to 2019."
+      ],
+      "RetrievedDocIds": [
+        "doc0191",
+        "doc0236",
+        "doc0141",
+        "doc0229",
+        "doc0094",
+        "doc0131",
+        "doc0221",
+        "doc0227",
+        "doc0104",
+        "doc0190"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_-8184134749620599612",
+      "Question": "When did the great fire of london happen?",
+      "TargetDocIds": [
+        "doc0115"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "2 September to 6 September 1666",
+        "NormalizedValue": "2 september to 6 september 1666",
+        "Aliases": [
+          "2 September to 6 September 1666",
+          "Sunday , 2 September"
+        ],
+        "NormalizedAliases": [
+          "2 september to 6 september 1666",
+          "sunday 2 september"
+        ]
+      },
+      "LongAnswers": [
+        "The Great Fire of London occurred from 2 September to 6 September 1666. It started on Sunday, 2 September and gutted the medieval City of London inside the old Roman city wall from a fire that started at a bakery.",
+        "The Great Fire of London started on Sunday , 2 September and occurred from 2 September to 6 September 1666. It started at a baker's house on Pudding Lane and spread rapidly across the City of London."
+      ],
+      "RetrievedDocIds": [
+        "doc0175",
+        "doc0141",
+        "doc0212",
+        "doc0162",
+        "doc0177",
+        "doc0281",
+        "doc0203",
+        "doc0193",
+        "doc0115",
+        "doc0266"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-3262390042909001900",
+      "Question": "What is a set of kettledrums in an orchestra called?",
+      "TargetDocIds": [
+        "doc0116",
+        "doc0117"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Timpani",
+        "NormalizedValue": "timpani",
+        "Aliases": [
+          "Timpani",
+          "timps",
+          "tympany",
+          "timpany",
+          "tympani"
+        ],
+        "NormalizedAliases": [
+          "timpani",
+          "timps",
+          "tympany",
+          "timpany",
+          "tympani"
+        ]
+      },
+      "LongAnswers": [
+        "Timpani or kettledrums (also informally called timps) are musical instruments in the percussion family. In older English texts dating back to the late 19th century, kettledrums were called \"tympani\", \"tympany\", or \"timpany\".",
+        "A set of kettledrums in an orchestra is called a Timpani, also informally called timps in modern English. Alternative spellings with \"y\" in place of either or both \"i\"'s—\"tympani\", \"tympany\", or \"timpany\"—are occasionally encountered in older English texts."
+      ],
+      "RetrievedDocIds": [
+        "doc0214",
+        "doc0088",
+        "doc0116",
+        "doc0149",
+        "doc0266",
+        "doc0282",
+        "doc0069",
+        "doc0117",
+        "doc0066",
+        "doc0200"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-6359539096826078233",
+      "Question": "When was the first piece of music made?",
+      "TargetDocIds": [
+        "doc0118"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "c. 3.3 million years ago",
+        "NormalizedValue": "c 3 3 million years ago",
+        "Aliases": [
+          "c. 3.3 million years ago",
+          "prior to the Paleolithic age",
+          "3400 years ago"
+        ],
+        "NormalizedAliases": [
+          "c 3 3 million years ago",
+          "prior to paleolithic age",
+          "3400 years ago"
+        ]
+      },
+      "LongAnswers": [
+        "The history of music covers the historical development and evolution of music from prehistoric times to present day. The \"oldest known song\" was written in cuneiform, dating to 3400 years ago from Ugarit in Syria. The first piece of unwritten music was made prior to the Paleolithic age 3.3 million years ago.",
+        "Though definitions of music vary wildly throughout the world, every known culture partakes in it, and music is thus considered a cultural universal. The first piece of non-written music was made prior to the Paleolithic age, circa 3.3 million years ago. The \"oldest known song\" was written in cuneiform, dating to 3400 years ago from Ugarit in Syria."
+      ],
+      "RetrievedDocIds": [
+        "doc0260",
+        "doc0145",
+        "doc0123",
+        "doc0271",
+        "doc0038",
+        "doc0118",
+        "doc0247",
+        "doc0019",
+        "doc0186",
+        "doc0224"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-1004998905086430798",
+      "Question": "When was the bellagio in las vegas built?",
+      "TargetDocIds": [
+        "doc0119",
+        "doc0120"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "May, 1996",
+        "NormalizedValue": "may 1996",
+        "Aliases": [
+          "May, 1996",
+          "October 15, 1998",
+          "May 1996"
+        ],
+        "NormalizedAliases": [
+          "may 1996",
+          "october 15 1998"
+        ]
+      },
+      "LongAnswers": [
+        "Construction on the luxury hotel and casino, the Bellagio located on the Las Vegas Strip began in May 1996 and was completed before it's opening on October 15, 1998.",
+        "While construction on the Bellagio began in the month of May, 1996 was the year it began, and construction lasted from May 1996 until it was finished being built on October 15, 1998, the day it also opened. Atlandia Design managed the design, construction, and furnishing of the facility."
+      ],
+      "RetrievedDocIds": [
+        "doc0055",
+        "doc0089",
+        "doc0079",
+        "doc0120",
+        "doc0218",
+        "doc0145",
+        "doc0099",
+        "doc0157",
+        "doc0158",
+        "doc0178"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_6616209317221884290",
+      "Question": "Who wrote the lyrics to in the ghetto?",
+      "TargetDocIds": [
+        "doc0121",
+        "doc0122"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Morris Mac Davis",
+        "NormalizedValue": "morris mac davis",
+        "Aliases": [
+          "Morris Mac Davis",
+          "Mac Davis",
+          "Rick James"
+        ],
+        "NormalizedAliases": [
+          "morris mac davis",
+          "mac davis",
+          "rick james"
+        ]
+      },
+      "LongAnswers": [
+        "The 1969 song \"In the Ghetto\" (originally titled \"The Vicious Circle\") was recorded by American singer and actor Elvis Presley and written by Mac Davis. Another song by the same title from American rapper and record producer Busta Rhymes' \"The Big Bang\" album was written by R&B singer Rick James.",
+        "Elvis and Busta Rhymes each released a unique song called In The Ghetto. Elvis' 1969 song was written by Mac Davis while Busta Rhymes' 2006 song was written by Rick James."
+      ],
+      "RetrievedDocIds": [
+        "doc0200",
+        "doc0121",
+        "doc0176",
+        "doc0167",
+        "doc0179",
+        "doc0122",
+        "doc0150",
+        "doc0193",
+        "doc0013",
+        "doc0205"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_3801633590593331870",
+      "Question": "When did all eyez on me come out album?",
+      "TargetDocIds": [
+        "doc0123"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "February 13, 1996",
+        "NormalizedValue": "february 13 1996",
+        "Aliases": [
+          "February 13, 1996",
+          "October 21, 2002",
+          "November 12, 2002"
+        ],
+        "NormalizedAliases": [
+          "february 13 1996",
+          "october 21 2002",
+          "november 12 2002"
+        ]
+      },
+      "LongAnswers": [
+        "All Eyez on Me album by 2Pac came out on February 13, 1996, and was the last album to be released during his lifetime. All Eyez on Me album by Monica came out October 21, 2002, in Japan and November 12, 2002, in the United States.",
+        "There are several albums called \"All Eyez on Me\". One \"All Eyez on Me\" is an album by 2Pac which came out on February 13, 1996. Another \"All Eyez on ME\" is an album by Monica, which came out in the US on November 12, 2002 and in Japan on October 21, 2002."
+      ],
+      "RetrievedDocIds": [
+        "doc0232",
+        "doc0181",
+        "doc0027",
+        "doc0022",
+        "doc0037",
+        "doc0175",
+        "doc0073",
+        "doc0223",
+        "doc0123",
+        "doc0193"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_6535013039679844492",
+      "Question": "Who was the last person hanged in england?",
+      "TargetDocIds": [
+        "doc0124"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Peter Anthony Allen",
+        "NormalizedValue": "peter anthony allen",
+        "Aliases": [
+          "Peter Anthony Allen",
+          "Peter Allen",
+          "Allen",
+          "Gwynne Owen Evans",
+          "Evans"
+        ],
+        "NormalizedAliases": [
+          "peter anthony allen",
+          "peter allen",
+          "allen",
+          "gwynne owen evans",
+          "evans"
+        ]
+      },
+      "LongAnswers": [
+        "Peter Anthony Allen was the last person hung in England. On August 13, 1964, Peter Allen, was hung at Walton Prison in Liverpool. Gwynne Owen Evans was hung on April 7, 1964, at Strangeways Prison in Manchester. Evans was executed for the murder of John Alan West. Allen is the last person executed in Britain.",
+        "The last executions in the United Kingdom were by hanging, and took place in 1964, before capital punishment was suspended for murder in 1965 and finally abolished for murder in 1969 (1973 in Northern Ireland). The last two people hanged were Peter Anthony Allen, at Walton Prison in Liverpool, and Gwynne Owen Evans, at Strangeways Prison in Manchester, who were executed for the murder of John Alan West."
+      ],
+      "RetrievedDocIds": [
+        "doc0013",
+        "doc0203",
+        "doc0077",
+        "doc0001",
+        "doc0257",
+        "doc0106",
+        "doc0175",
+        "doc0196",
+        "doc0124",
+        "doc0120"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-8636176444481722834",
+      "Question": "Who acted as harley quinn in suicide squad?",
+      "TargetDocIds": [
+        "doc0125",
+        "doc0126"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Margot Robbie",
+        "NormalizedValue": "margot robbie",
+        "Aliases": [
+          "Margot Robbie",
+          "Tara Strong"
+        ],
+        "NormalizedAliases": [
+          "margot robbie",
+          "tara strong"
+        ]
+      },
+      "LongAnswers": [
+        "In the 2016 American superhero film Suicide Squad, fictional character Harley Quinn is portrayed by actress Margot Robbie. This character role is however voiced by Tara Strong in the 2018 adult animated superhero film Suicide Squad: Hell to Pay. In the most recent 2021 Suicide Squad film, Margot Robbie reprising her role as Harley Quinn.",
+        "Harley Quinn (Dr. Harleen Frances Quinzel) is a character appearing in American comic books published by DC Comics. The character made her live-action feature film debut in the 2016 film \"Suicide Squad\", portrayed by Margot Robbie. Robbie will reprise the role in \"Birds of Prey\" (2020) and \"The Suicide Squad\" (2021). Tara Strong played Harley Quinn in Suicide Squad: Hell to Pay."
+      ],
+      "RetrievedDocIds": [
+        "doc0277",
+        "doc0142",
+        "doc0126",
+        "doc0078",
+        "doc0212",
+        "doc0110",
+        "doc0117",
+        "doc0253",
+        "doc0125",
+        "doc0051"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_8959142203012458666",
+      "Question": "Who sponsored the first season of the tv cartoon show the flintstones?",
+      "TargetDocIds": [
+        "doc0127",
+        "doc0128"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Winston cigarettes",
+        "NormalizedValue": "winston cigarettes",
+        "Aliases": [
+          "Winston cigarettes",
+          "Winston",
+          "Miles Laboratories",
+          "Miles Laboratories and their One-A-Day vitamin brand"
+        ],
+        "NormalizedAliases": [
+          "winston cigarettes",
+          "winston",
+          "miles laboratories",
+          "miles laboratories and their one day vitamin brand"
+        ]
+      },
+      "LongAnswers": [
+        "The primary sponsor of the first season of the Flintstones, an American animated television show, was Winston cigarettes. Winston was the primary and Miles Laboratories was the alternate sponsor. Miles Laboratories and their One-A-Day vitamin brand introduced Flintstones Chewable Vitamins, a fruit-flavored multivitamin tablet for children.",
+        "Winston cigarettes was the primary sponsor of the first season of the TV cartoon show The Flintstones, while Miles Laboratories and their One-A-Day vitamin brand was its alternate sponsor. Winston is an American brand of cigarettes, currently owned and manufactured by ITG Brands, a subsidiary of Imperial Tobacco in the United States, and by Japan Tobacco outside the U.S."
+      ],
+      "RetrievedDocIds": [
+        "doc0110",
+        "doc0249",
+        "doc0103",
+        "doc0197",
+        "doc0194",
+        "doc0127",
+        "doc0081",
+        "doc0101",
+        "doc0146",
+        "doc0128"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-4827500054960103969",
+      "Question": "Who played the leprechaun in the movies leprechaun?",
+      "TargetDocIds": [
+        "doc0129",
+        "doc0130"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Warwick Ashley Davis",
+        "NormalizedValue": "warwick ashley davis",
+        "Aliases": [
+          "Warwick Ashley Davis",
+          "Warwick Davis",
+          "Dylan Postl",
+          "Dylan Mark Postl",
+          "Linden Porco"
+        ],
+        "NormalizedAliases": [
+          "warwick ashley davis",
+          "warwick davis",
+          "dylan postl",
+          "dylan mark postl",
+          "linden porco"
+        ]
+      },
+      "LongAnswers": [
+        "Warwick Davis, Dylan Postl, and Linden Porco all played the malevolent and murderous leprechaun named \"Lubdan\" (although he never reveals his name), who, when his gold is taken from him, resorts to any means necessary to reclaim it. Warwick Ashley Davis plays the title role in every Leprechaun movie except for the reboot, and the TV movie, \"Leprechaun Returns\". In the reboot, Dylan Mark Postl portrays Lubdan in Leprechaun: Origins and in Leprechaun Returns, the creature is played by Linden Porco.",
+        "Leprechaun is a series of horror comedy films consisting of eight films. Beginning with 1993's \"Leprechaun\"  the series centers on a malevolent and murderous leprechaun named \"Lubdan\", who resorts to any means necessary to reclaim his gold from those who stole it. Warwick Davis plays the Lubdan role in every film except for the reboot. In the 2014 reboot, Dylan Postl, of WWE fame, portrays the creature and in the 2018 TV movie \"Leprechaun Returns\", the creature is played by Linden Porco."
+      ],
+      "RetrievedDocIds": [
+        "doc0098",
+        "doc0180",
+        "doc0082",
+        "doc0106",
+        "doc0203",
+        "doc0092",
+        "doc0096",
+        "doc0130",
+        "doc0129",
+        "doc0162"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_1719387094791600068",
+      "Question": "What are the muscle fibers under the control of a single motor axon?",
+      "TargetDocIds": [
+        "doc0131"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "motor unit",
+        "NormalizedValue": "motor unit",
+        "Aliases": [
+          "motor unit",
+          "skeletal",
+          "skeletal muscle"
+        ],
+        "NormalizedAliases": [
+          "motor unit",
+          "skeletal",
+          "skeletal muscle"
+        ]
+      },
+      "LongAnswers": [
+        "The group of muscle fibers under the control of a single motor axon are called motor units. The type of muscle that controls a single motor axon is skeletal. The skeletal muscle can have thousands of fibers.",
+        "A motor unit is made up of a motor neuron and all of the skeletal muscle fibers, also known as sarcomere innervated by the neuron's axon terminals. Groups of motor units often work together as a motor pool to coordinate the contractions of a single muscle. For example, thigh muscles can have a thousand fibers in each unit, while extraocular muscles might have ten. Muscles which possess more motor units, have greater individual motor neuron innervation, and are able to control force output more finely."
+      ],
+      "RetrievedDocIds": [
+        "doc0226",
+        "doc0131",
+        "doc0172",
+        "doc0232",
+        "doc0175",
+        "doc0139",
+        "doc0123",
+        "doc0027",
+        "doc0022",
+        "doc0177"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_3399525087413728510",
+      "Question": "Was the memphis belle the first to complete 25 missions?",
+      "TargetDocIds": [
+        "doc0132",
+        "doc0133"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "No",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "No",
+          "one of the first",
+          "no",
+          "Hell's Angels (41-24577) of the 303rd Bomb Group completed 25 combat missions on 13 May 1943, becoming the first B-17 to complete the feat, one week before the Memphis Belle",
+          "Hell's Angels"
+        ],
+        "NormalizedAliases": [
+          "no",
+          "one of first",
+          "hell s angels 41 24577 of 303rd bomb group completed 25 combat missions on 13 may 1943 becoming first b 17 to complete feat one week before memphis belle",
+          "hell s angels"
+        ]
+      },
+      "LongAnswers": [
+        "The first B-17 was not the Memphis Belle, a Boeing B-17F Flying Fortress, to complete 25 missions. It was a group called “Hell’s Angels.” Hell's Angels (41-24577) of the 303rd Bomb Group completed 25 combat missions on 13 May 1943, becoming the first B-17 to complete the feat, one week before the Memphis Belle.",
+        "Memphis Belle is a Boeing B-17F Flying Fortress used during the Second World War. The aircraft was one of the first United States Army Air Forces B-17 heavy bombers to complete 25 combat missions, but no, it was not the first. Hell's Angels of the 303rd Bomb Group completed 25 combat missions on 13 May 1943, becoming the first B-17 to complete the feat, one week before the Memphis Belle."
+      ],
+      "RetrievedDocIds": [
+        "doc0098",
+        "doc0200",
+        "doc0157",
+        "doc0042",
+        "doc0063",
+        "doc0106",
+        "doc0265",
+        "doc0112",
+        "doc0133",
+        "doc0132"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_5881756658805354957",
+      "Question": "When did the ancient chinese civilization begin and end?",
+      "TargetDocIds": [
+        "doc0134",
+        "doc0135"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "2070 BC",
+        "NormalizedValue": "2070 bc",
+        "Aliases": [
+          "2070 BC",
+          "221 BC",
+          "Xia dynasty",
+          "Warring States period"
+        ],
+        "NormalizedAliases": [
+          "2070 bc",
+          "221 bc",
+          "xia dynasty",
+          "warring states period"
+        ]
+      },
+      "LongAnswers": [
+        "Ancient chinese civilization began in 2070 BC and ended in 221 BC at the time of the Xia dynasty. The end of this ancient civilization is also referred to as the Warring States period.",
+        "China is one of the world's oldest civilizations. The ancient Chinese civilization began in 2070 BC with the Xia dynasty of China, the first dynasty to be described in ancient historical records. By the end of the 5th century, seven prominent states remained and these few states battled each other during the Warring States period. In 221 BC, Qin Shi Huang conquered the various warring states, marking the beginning of imperial China and the end of the ancient Chinese civilization."
+      ],
+      "RetrievedDocIds": [
+        "doc0152",
+        "doc0270",
+        "doc0281",
+        "doc0096",
+        "doc0093",
+        "doc0193",
+        "doc0163",
+        "doc0268",
+        "doc0118",
+        "doc0175"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_8314084536670330783",
+      "Question": "When did the song country roads come out?",
+      "TargetDocIds": [
+        "doc0136"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "April 12, 1971",
+        "NormalizedValue": "april 12 1971",
+        "Aliases": [
+          "April 12, 1971",
+          "February 1971",
+          "November 25, 1985"
+        ],
+        "NormalizedAliases": [
+          "april 12 1971",
+          "february 1971",
+          "november 25 1985"
+        ]
+      },
+      "LongAnswers": [
+        "“Country Roads” is the name of a James Taylor’s song and “Take Me Home, Country Roads” by John Denver. A song called “Fast Lanes and Country Roads” came out on November 25, 1985, by Barbara Mandrell. Taylor’s song was released in February 1971 while Denver’s released on April 12, 1971.",
+        "There are several songs with the title \"Country Roads\". \"Country Road\" is a song written and performed by James Taylor and was released in February 1971. \"Take Me Home, Country Roads\", also known as \"Take Me Home\" or \"Country Roads\", is a song written by Bill Danoff, Taffy Nivert, and John Denver about West Virginia. It was released as a single performed by Denver on April 12, 1971. \"Fast Lanes and Country Roads\" is a song written by Roger Murrah and Steve Dean and recorded by American country music artist Barbara Mandrell that was released on November 25, 1985 as the second single from the album Get to the Heart."
+      ],
+      "RetrievedDocIds": [
+        "doc0186",
+        "doc0235",
+        "doc0167",
+        "doc0205",
+        "doc0232",
+        "doc0037",
+        "doc0193",
+        "doc0008",
+        "doc0220",
+        "doc0175"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_19984783779385550",
+      "Question": "What season is the plane crash greys anatomy?",
+      "TargetDocIds": [
+        "doc0137"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "eleventh season",
+        "NormalizedValue": "eleventh season",
+        "Aliases": [
+          "eleventh season",
+          "Season 11",
+          "eighth season",
+          "Season 8",
+          "the eighth season"
+        ],
+        "NormalizedAliases": [
+          "eleventh season",
+          "season 11",
+          "eighth season",
+          "season 8"
+        ]
+      },
+      "LongAnswers": [
+        "Grey's Anatomy is an American medical drama television series that premiered on March 27, 2005, on the American Broadcasting Company (ABC) as a mid-season replacement. \"One Flight Down\" is the twentieth episode of the eleventh season, and it features a plane crash in Seattle bringing patients to Grey Sloan Memorial and old memories of the season 8's tragic plane crash that claimed the lives of Mark Sloan (Eric Dane) and Lexie Grey (Chyler Leigh) back to Meredith Grey, Arizona Robbins, Derek Shepherd and Cristina Yang.",
+        "There were several planes crashes on the TV series \"Grey's Anatomy\". \"Flight\" is the twenty-fourth episode and the season finale of the eighth season and the show's 172nd episode overall. In the episode, 6 doctors from Seattle Grace Mercy West Hospital who are victims of an aviation accident fight to stay alive. \"One Flight Down\" is the twentieth episode of the eleventh season and is the 240th episode overall. The episode features a plane crash in Seattle bringing patients to Grey Sloan Memorial and brings back old memories of season 8's tragic plane crash that claimed the lives of Mark Sloan and Lexie Grey."
+      ],
+      "RetrievedDocIds": [
+        "doc0049",
+        "doc0145",
+        "doc0068",
+        "doc0194",
+        "doc0044",
+        "doc0081",
+        "doc0111",
+        "doc0146",
+        "doc0110",
+        "doc0249"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_4421895045446492516",
+      "Question": "The movement of food in food pipe is called?",
+      "TargetDocIds": [
+        "doc0138",
+        "doc0139"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "swallowing",
+        "NormalizedValue": "swallowing",
+        "Aliases": [
+          "swallowing",
+          "peristalsis"
+        ],
+        "NormalizedAliases": [
+          "swallowing",
+          "peristalsis"
+        ]
+      },
+      "LongAnswers": [
+        "Swallowing is the mechanical action that moves food into the esophagus. The autonomic function that moves food from the esophagus to the stomach is known as peristalsis.",
+        "The mechanical action that moves food into the esophagus is called swallowing. Swallowing is an important part of eating and drinking. The autonomic function that moves food from the esophagus to the stomach is called peristalsis. In much of a digestive tract such as the human gastrointestinal tract, smooth muscle tissue contracts in sequence to produce a peristaltic wave, which propels a ball of food along the tract."
+      ],
+      "RetrievedDocIds": [
+        "doc0247",
+        "doc0083",
+        "doc0191",
+        "doc0039",
+        "doc0116",
+        "doc0282",
+        "doc0008",
+        "doc0139",
+        "doc0088",
+        "doc0138"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-2084343930513014478",
+      "Question": "Who plays eun jae in hello my twenties?",
+      "TargetDocIds": [
+        "doc0140"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Park Hye-su",
+        "NormalizedValue": "park hye su",
+        "Aliases": [
+          "Park Hye-su",
+          "Lee Na-yoon",
+          "Ji Woo"
+        ],
+        "NormalizedAliases": [
+          "park hye su",
+          "lee na yoon",
+          "ji woo"
+        ]
+      },
+      "LongAnswers": [
+        "Park Hye-su portrays Eun Jae in Hello My Twenties! Season 1 and Ji Woo portrays the role in Season 2. Lee Na-yoon portrays the young Eun Jae in Hello My Twenties! Season 1.",
+        "Hello, My Twenties! is a South Korean television series starring Han Ye-ri, Han Seung-yeon, Park Eun-bin, Ryu Hwa-young, Park Hye-su, Ji Woo and Choi Ara. Park Hye-su, a South Korean actress and singer, plays adult Eun Jae in series 1. Lee Na-yoon plays young Eun Jae in series 1. Hello, My Twenties! 2, the sequel to the 2016 series \"Hello, My Twenties!\", stars Han Ye-ri, Han Seung-yeon, Park Eun-bin, Ji Woo and Choi Ah-ra. South Korean actress Ji Woo plays Eun Jae in series 2."
+      ],
+      "RetrievedDocIds": [
+        "doc0271",
+        "doc0129",
+        "doc0247",
+        "doc0176",
+        "doc0083",
+        "doc0201",
+        "doc0277",
+        "doc0219",
+        "doc0042",
+        "doc0050"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_-5589376280063795615",
+      "Question": "Where does places in the heart take place?",
+      "TargetDocIds": [
+        "doc0141",
+        "doc0142"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Waxahachie, Texas",
+        "NormalizedValue": "waxahachie texas",
+        "Aliases": [
+          "Waxahachie, Texas",
+          "a farm",
+          "Waxahachie, Texas, on Jack Davis' farm"
+        ],
+        "NormalizedAliases": [
+          "waxahachie texas",
+          "farm",
+          "waxahachie texas on jack davis farm"
+        ]
+      },
+      "LongAnswers": [
+        "Places in the Heart was a 1984 movie that was filmed in Waxahachie, Texas, on Jack Davis' farm. The film starred Sally Field, who won an Academy Award for her performance in the movie, and is set on a farm in 1935 that is in the midst of the Great Depression.",
+        "Places in the Heart is a 1984 American drama film that takes place on a farm. It was filmed in Waxahachie, Texas, on Jack Davis' farm. The film stars Sally Field, Lindsay Crouse, Ed Harris, Ray Baker, Amy Madigan, John Malkovich, Danny Glover, Jerry Haynes and Terry O'Quinn. The film received seven nominations at the 57th Academy Awards including for the Best Picture and won two: Best Actress (for Field), and Best Original Screenplay."
+      ],
+      "RetrievedDocIds": [
+        "doc0170",
+        "doc0234",
+        "doc0008",
+        "doc0166",
+        "doc0055",
+        "doc0080",
+        "doc0142",
+        "doc0136",
+        "doc0141",
+        "doc0260"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-1278536303436180098",
+      "Question": "When did they put the 3 point line in?",
+      "TargetDocIds": [
+        "doc0143",
+        "doc0144",
+        "doc0145",
+        "doc0146"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "1945",
+        "NormalizedValue": "1945",
+        "Aliases": [
+          "1945",
+          "1961",
+          "June, 1979",
+          "1988",
+          "1980-81 season",
+          "1987"
+        ],
+        "NormalizedAliases": [
+          "1945",
+          "1961",
+          "june 1979",
+          "1988",
+          "1980 81 season",
+          "1987"
+        ]
+      },
+      "LongAnswers": [
+        "A three-point field goal, or a 3-pointer, is a field goal in a basketball game made from beyond the three-point line. It was first tested at the collegiate level in 1945. The American Basketball League became the first basketball league to institute the rule in 1961 and then the NBA adopted it for a one-year trial in June of 1979. The first NCAA conference used the 3 point line during the 1980-81 season, leading to high schools, elementary schools, and middle schools in 1987. The Olympics decided to finally use it in 1988.",
+        "The three-point line was first tested at the collegiate level in 1945, with a 21-foot line, in a game between Columbia and Fordham, but it was not kept as a rule. The American Basketball League became the first basketball league to institute the rule in 1961 and in June 1979, the NBA adopted the three-point line for a one-year trial. The 1980-81 season was the first time a NCAA conference used the 3 point line. The 3 point line was put in for high schools, elementary schools, and middle schools in 1987, and in 1988 it was first used in the Olympics."
+      ],
+      "RetrievedDocIds": [
+        "doc0116",
+        "doc0193",
+        "doc0009",
+        "doc0107",
+        "doc0261",
+        "doc0147",
+        "doc0019",
+        "doc0175",
+        "doc0259",
+        "doc0049"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_4486111538345595292",
+      "Question": "Where was the movie the summer of 42 filmed?",
+      "TargetDocIds": [
+        "doc0147"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Mendocino, California",
+        "NormalizedValue": "mendocino california",
+        "Aliases": [
+          "Mendocino, California",
+          "West Coast of the US"
+        ],
+        "NormalizedAliases": [
+          "mendocino california",
+          "west coast of us"
+        ]
+      },
+      "LongAnswers": [
+        "Summer of '42 is a 1971 American coming-of-age film. It was filmed on the West Coast of the US. The location of the movie is in Mendocino, California.",
+        "Summer of '42 is a 1971 American coming-of-age film based on the memoirs of screenwriter Herman \"Hermie\" Raucher. It tells the story of how Raucher, in his early teens on his 1942 summer vacation on Nantucket Island (off the coast of Cape Cod), embarks on a one-sided romance with a young woman, Dorothy, whose husband has gone off to fight in World War II. Nantucket Island was too far modernized in 1970 to be convincingly transformed to resemble an early 1940s resort, so production was taken to Mendocino, California, on the West Coast of the US."
+      ],
+      "RetrievedDocIds": [
+        "doc0256",
+        "doc0090",
+        "doc0154",
+        "doc0218",
+        "doc0068",
+        "doc0222",
+        "doc0255",
+        "doc0241",
+        "doc0147",
+        "doc0129"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_4322211220355622112",
+      "Question": "What is the botanical name of lady finger?",
+      "TargetDocIds": [
+        "doc0148"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Echinocereus pentalophus",
+        "NormalizedValue": "echinocereus pentalophus",
+        "Aliases": [
+          "Echinocereus pentalophus",
+          "Mammillaria elongata",
+          "Abelmoschus esculentus",
+          "Musa acuminata"
+        ],
+        "NormalizedAliases": [
+          "echinocereus pentalophus",
+          "mammillaria elongata",
+          "abelmoschus esculentus",
+          "musa acuminata"
+        ]
+      },
+      "LongAnswers": [
+        "The word, lady finger, is the name of a variety of items like the name of a food or drink, botany or simply plants and music titles. The lady finger okra, cactus and banana are called still called lady fingers, but their botanical names are echinocereus pentalophus for the cactus, abelmoschus esculentus for the okra and musa acuminata for the banana.",
+        "There is a ladyfinger cactus, a ladyfinger banana, and ladyfinger okra, each with a different botanical name. The botanical or scientific name of ladyfinger okra is Abelmoschus esculentus. For the ladyfinger cactus, the botanical name is Echinocereus pentalophus or Mammillaria elongata. There are also lady finger bananas, which have the botanical name Musa acuminata."
+      ],
+      "RetrievedDocIds": [
+        "doc0206",
+        "doc0187",
+        "doc0148",
+        "doc0099",
+        "doc0205",
+        "doc0069",
+        "doc0227",
+        "doc0164",
+        "doc0214",
+        "doc0188"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_531835759431685810",
+      "Question": "Who produced the ten commandments of computer ethics?",
+      "TargetDocIds": [
+        "doc0149"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Computer Ethics Institute",
+        "NormalizedValue": "computer ethics institute",
+        "Aliases": [
+          "Computer Ethics Institute",
+          "the Computer Ethics Institute",
+          "Ramon C. Barquin"
+        ],
+        "NormalizedAliases": [
+          "computer ethics institute",
+          "ramon c barquin"
+        ]
+      },
+      "LongAnswers": [
+        "The Ten Commandments of Computer Ethics were created by the Computer Ethics Institute that was based off the King James Bible's Ten Commandments and quoted in computer ethics literature. The commandments were introduced in the paper \"In Pursuit of a 'Ten Commandments' for Computer Ethics\" by Ramon C. Barquin.",
+        "The Ten Commandments of Computer Ethics were created in 1992 by the Computer Ethics Institute. The commandments were introduced in the paper \"In Pursuit of a 'Ten Commandments' for Computer Ethics\" by Ramon C. Barquin as a means to create \"a set of standards to guide and instruct people in the ethical use of computers.\""
+      ],
+      "RetrievedDocIds": [
+        "doc0122",
+        "doc0023",
+        "doc0251",
+        "doc0028",
+        "doc0228",
+        "doc0025",
+        "doc0102",
+        "doc0016",
+        "doc0149",
+        "doc0027"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_1029755223764707835",
+      "Question": "Who wrote the book of the new testament?",
+      "TargetDocIds": [
+        "doc0150",
+        "doc0151",
+        "doc0152",
+        "doc0153"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Jewish disciples of Christ",
+        "NormalizedValue": "jewish disciples of christ",
+        "Aliases": [
+          "Jewish disciples of Christ",
+          "Jewish Christians",
+          "Luke",
+          "Matthew, Mark, Luke, John",
+          "Paul of Tarsus",
+          "James, a servant of God",
+          "Peter, an apostle of Jesus Christ"
+        ],
+        "NormalizedAliases": [
+          "jewish disciples of christ",
+          "jewish christians",
+          "luke",
+          "matthew mark luke john",
+          "paul of tarsus",
+          "james servant of god",
+          "peter apostle of jesus christ"
+        ]
+      },
+      "LongAnswers": [
+        "The books of the New Testament were all or nearly all written by Jewish Christians (Jewish disciples of Christ) who lived in the Roman Empire, however, not all the authors were Jewish Christians. It is believed that disciples Matthew, Mark, Luke, John wrote the gospels of the New Testament. The other books like the Pauline epistles are traditionally attributed to Paul of Tarsus, the Epistle of James is attributed to  James (a servant of God), while Peter, an apostle of Jesus Christ wrote the First Epistle of Peter. A number of scholars are divided as to whether Luke (who wrote the Gospel of Luke) was a Gentile or a Hellenistic Jew.",
+        "The New Testament of the Bible is primarily written in parts with the majority of it written by Jewish disciples of Christ. Matthew, Mark, Luke, John wrote the gospels. The First Epistle of Peter was written by Peter, an apostle of Jesus Christ, Epistle of James was written by James, a servant of God, and the Pauline Epistles was written by Paul of Tarsus."
+      ],
+      "RetrievedDocIds": [
+        "doc0186",
+        "doc0229",
+        "doc0013",
+        "doc0279",
+        "doc0238",
+        "doc0027",
+        "doc0176",
+        "doc0061",
+        "doc0205",
+        "doc0063"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_3228155858422343609",
+      "Question": "Microsoft live movie maker is an example of free?",
+      "TargetDocIds": [
+        "doc0154"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "freeware",
+        "NormalizedValue": "freeware",
+        "Aliases": [
+          "freeware",
+          "Video editing software"
+        ],
+        "NormalizedAliases": [
+          "freeware",
+          "video editing software"
+        ]
+      },
+      "LongAnswers": [
+        "The Microsoft Windows live movie maker is an example of a freely licensed software called freeware. The 2009 and 2011 releases were used to create, edit and publish videos on OneDrive, Facebook, Vimeo and other media platforms.",
+        "Windows Movie Maker, known as Windows Live Movie Maker for the 2009 and 2011 releases, is a discontinued video editing software program by Microsoft. It is an example of freely licensed software, known as freeware."
+      ],
+      "RetrievedDocIds": [
+        "doc0125",
+        "doc0154",
+        "doc0231",
+        "doc0207",
+        "doc0118",
+        "doc0129",
+        "doc0090",
+        "doc0062",
+        "doc0219",
+        "doc0222"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_2922743497163713778",
+      "Question": "How many square feet is a studio apartment?",
+      "TargetDocIds": [
+        "doc0155"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "500 to 600 sq ft",
+        "NormalizedValue": "500 to 600 sq ft",
+        "Aliases": [
+          "500 to 600 sq ft",
+          "110 sq ft",
+          "200 to 450 square feet",
+          "500 to 600",
+          "110",
+          "200 to 450"
+        ],
+        "NormalizedAliases": [
+          "500 to 600 sq ft",
+          "110 sq ft",
+          "200 to 450 square feet",
+          "500 to 600",
+          "110",
+          "200 to 450"
+        ]
+      },
+      "LongAnswers": [
+        "A studio apartment or a studio flat is a combination of a living room, bedroom and kitchen in one single room.  The average apartment studio in the United States is 500 to 600 sq ft and 200 to 450 square feet in India. A mini apartment in Hong Kong is 110 sq ft.",
+        "Studio apartment sizes vary considerably. In the United States, the average size is 500 to 600 sq ft. In Hong Kong, studio apartment is a mini apartment around 10 square meters, or 110 sq ft. In India, studio apartments in general are called one room kitchen apartment featuring a hallway with a bedroom with a bathroom and an attached kitchenette to the hall, mostly used by one or two people or a small family, ranging from 200 to 450 square feet."
+      ],
+      "RetrievedDocIds": [
+        "doc0023",
+        "doc0027",
+        "doc0009",
+        "doc0102",
+        "doc0155",
+        "doc0256",
+        "doc0024",
+        "doc0006",
+        "doc0186",
+        "doc0123"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-8793431850990091319",
+      "Question": "Who presented the first this is your life?",
+      "TargetDocIds": [
+        "doc0156"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Ralph Edwards",
+        "NormalizedValue": "ralph edwards",
+        "Aliases": [
+          "Ralph Edwards",
+          "NBC"
+        ],
+        "NormalizedAliases": [
+          "ralph edwards",
+          "nbc"
+        ]
+      },
+      "LongAnswers": [
+        "The presenter on the original NBC radio show, This Is Your Life, was its creator and producer Ralph Edwards. NBC first aired presentations of the original show from 1952 to 1961. The idea for This Is Your Life arose while Edwards was working on Truth or Consequences.",
+        "This Is Your Life was an American reality documentary series broadcast on NBC radio from 1948 to 1952, and on NBC television from 1952 to 1961. It was originally hosted by its creator and producer Ralph Edwards."
+      ],
+      "RetrievedDocIds": [
+        "doc0200",
+        "doc0060",
+        "doc0130",
+        "doc0236",
+        "doc0023",
+        "doc0047",
+        "doc0275",
+        "doc0025",
+        "doc0071",
+        "doc0024"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "asqa_8462960156086716818",
+      "Question": "Who was the first pharaoh to be buried in a pyramid?",
+      "TargetDocIds": [
+        "doc0157",
+        "doc0158"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Piye",
+        "NormalizedValue": "piye",
+        "Aliases": [
+          "Piye",
+          "Djoser"
+        ],
+        "NormalizedAliases": [
+          "piye",
+          "djoser"
+        ]
+      },
+      "LongAnswers": [
+        "Piye, the king of Kush, was the first Egyptian pharaoh to be buried in a pyramid in centuries. The first pharaoh to be buried in a pyramid according to archeological history was Djoser from the Third Dynasty.",
+        "Piye, the king of Kush who became the first ruler of the Twenty-fifth Dynasty of Egypt, built a pyramid at El-Kurru. He was the first Egyptian pharaoh to be buried in a pyramid in centuries. The first historically documented Egyptian pyramid is attributed by Egyptologists to the 3rd Dynasty pharaoh Djoser. According to archeological history, Djoser is the first pharaoh to be buried in a pyramid."
+      ],
+      "RetrievedDocIds": [
+        "doc0281",
+        "doc0063",
+        "doc0157",
+        "doc0098",
+        "doc0158",
+        "doc0071",
+        "doc0106",
+        "doc0265",
+        "doc0197",
+        "doc0233"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-3235975868779554978",
+      "Question": "When did the kim family come to power?",
+      "TargetDocIds": [
+        "doc0159"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "262",
+        "NormalizedValue": "262",
+        "Aliases": [
+          "262",
+          "532",
+          "1948"
+        ],
+        "NormalizedAliases": [
+          "262",
+          "532",
+          "1948"
+        ]
+      },
+      "LongAnswers": [
+        "The family name of Kim has ruled countries like North Korea and ruled in Silla and  Geumgwan Gaya. They came to power in Silla in 262 and in 532, they ruled Geumgwan Gaya. The Kim dynasty of North Korea is a three-generation lineage of North Korean leadership descended from the country's first leader, Kim Il-sung, since 1948 after the region split due to Japan's rule of the country.",
+        "There are several Kim families. The Gyeongju Kims trace their descent from the ruling family of Silla, where Alji's seventh-generation descendant was the first member of the clan to take the throne, as King Michu of Silla in the year 262. Geumgwan Gaya was the ruling city-state of the Gaya confederacy during the Three Kingdoms Period in Korea. The Kim family came to power there in 532. Then, the Kim dynasty, referred to in North Korea as the Mount Paektu Bloodline, is a three-generation lineage of North Korean leadership descended from the country's first leader, Kim Il-sung. In 1948, Kim came to rule the North after the end of Japanese rule in 1945 split the region."
+      ],
+      "RetrievedDocIds": [
+        "doc0176",
+        "doc0193",
+        "doc0044",
+        "doc0159",
+        "doc0037",
+        "doc0148",
+        "doc0091",
+        "doc0224",
+        "doc0205",
+        "doc0175"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-2873644080731615948",
+      "Question": "Where was in the dark tv series filmed?",
+      "TargetDocIds": [
+        "doc0160"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Manchester",
+        "NormalizedValue": "manchester",
+        "Aliases": [
+          "Manchester",
+          "Marsden",
+          "Toronto, Ontario",
+          "Toronto, Ontario, Canada",
+          "Toronto"
+        ],
+        "NormalizedAliases": [
+          "manchester",
+          "marsden",
+          "toronto ontario",
+          "toronto ontario canada",
+          "toronto"
+        ]
+      },
+      "LongAnswers": [
+        "The American version of the crime drama television series Dark tv was filmed in Toronto and Cambridge in Ontario, Canada. The British In the Dark tv series was filmed in April 2017 in Manchester and Marsden.",
+        "There were several television series named In the Dark. Filming for the British series, a four-part British crime drama that premiered on BBC One in 2017, took place in Marsden and Manchester in England. Filming for the American crime drama series created for The CW took place in Toronto in the Canadian province of Ontario."
+      ],
+      "RetrievedDocIds": [
+        "doc0129",
+        "doc0160",
+        "doc0024",
+        "doc0256",
+        "doc0110",
+        "doc0101",
+        "doc0140",
+        "doc0218",
+        "doc0255",
+        "doc0067"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "asqa_-4728900912577712058",
+      "Question": "Who played kelly on the drew carey show?",
+      "TargetDocIds": [
+        "doc0161",
+        "doc0162"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Cynthia Watros",
+        "NormalizedValue": "cynthia watros",
+        "Aliases": [
+          "Cynthia Watros",
+          "Jenny McCarthy",
+          "Brett Butler",
+          "Brett Anderson",
+          "Anna Gunn"
+        ],
+        "NormalizedAliases": [
+          "cynthia watros",
+          "jenny mccarthy",
+          "brett butler",
+          "brett anderson",
+          "anna gunn"
+        ]
+      },
+      "LongAnswers": [
+        "The Drew Carey Show is an American television sitcom that has had a few actresses with the name Kelly. There was Cynthia Watros who played Kellie Newmark, Marlo Kelly played by Jenny McCarthy, Grace Kelly played by Brett Butler (Brett Anderson) and Kelly Walker played by Anna Gunn.",
+        "The Drew Carey Show is an American television sitcom that aired on ABC from September 13, 1995, to September 8, 2004. Cynthia Watros, an American actress recognized for her roles in both daytime and primetime television, played Kellie Newmark on the show. Jenny McCarthy, an American actress, model, activist, media personality, and author, played Marlo Kelly on the show. Brett Butler, born Brett Anderson, an American actress, writer, and stand-up comedian, played Grace Kelly on the show. American actress Anna Gunn played Kelly Walker on the show."
+      ],
+      "RetrievedDocIds": [
+        "doc0163",
+        "doc0004",
+        "doc0082",
+        "doc0161",
+        "doc0054",
+        "doc0100",
+        "doc0098",
+        "doc0162",
+        "doc0062",
+        "doc0230"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_1459956625476131080",
+      "Question": "What was jesse's wife's name on full house?",
+      "TargetDocIds": [
+        "doc0163",
+        "doc0164"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Rebecca Donaldson Katsopolis",
+        "NormalizedValue": "rebecca donaldson katsopolis",
+        "Aliases": [
+          "Rebecca Donaldson Katsopolis",
+          "Rebecca Donaldson \"Becky\" Katsopolis",
+          "Lori Loughlin",
+          "Lori Anne Loughlin",
+          "Becky",
+          "Loughlin"
+        ],
+        "NormalizedAliases": [
+          "rebecca donaldson katsopolis",
+          "rebecca donaldson becky katsopolis",
+          "lori loughlin",
+          "lori anne loughlin",
+          "becky",
+          "loughlin"
+        ]
+      },
+      "LongAnswers": [
+        "In the  American television sitcom named Full House, Rebecca Donaldson \"Becky\" Katsopolis (portrayed by Lori Anne Loughlin) is the love interest and later wife of Jesse Katsopolis. Her character started as a six-episode romance plot in 1988 but ended up staying until the end of the show.",
+        "Full House is an American television sitcom created by Jeff Franklin for ABC. The show chronicles the events of widowed father Danny Tanner who enlists his brother-in-law Jesse Katsopolis and best friend Joey Gladstone to help raise his three daughters, eldest D.J., middle child Stephanie and youngest Michelle in his San Francisco home. Jesse Katsopolis, portrayed by John Stamos, is married to Rebecca Donaldson \"Becky\" Katsopolis. \"Becky\" is portrayed by Lori Loughlin."
+      ],
+      "RetrievedDocIds": [
+        "doc0164",
+        "doc0069",
+        "doc0013",
+        "doc0047",
+        "doc0261",
+        "doc0046",
+        "doc0163",
+        "doc0275",
+        "doc0130",
+        "doc0237"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "asqa_-8427881359135461020",
+      "Question": "Who does christine end up with in the phantom of the opera?",
+      "TargetDocIds": [
+        "doc0165"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Viscount Raoul de Chagny",
+        "NormalizedValue": "viscount raoul de chagny",
+        "Aliases": [
+          "Viscount Raoul de Chagny",
+          "Raul",
+          "Raoul",
+          "Raoul de Chagny",
+          "Vicomte Raoul de Chagny",
+          "neither one of them"
+        ],
+        "NormalizedAliases": [
+          "viscount raoul de chagny",
+          "raul",
+          "raoul",
+          "raoul de chagny",
+          "vicomte raoul de chagny",
+          "neither one of them"
+        ]
+      },
+      "LongAnswers": [
+        "Christine Daaé is a fictional character and the female protagonist of Gaston Leroux's 1910 novel The Phantom of the Opera and of the various adaptations of the work. In the 1986 musical , she ends up with Viscount Raoul de Chagny (Raul) just like in the 1925 and 2004 film when she is made to choose between the Phantom and Raoul. In the 1943 film she chooses neither one of them but to instead pursue her singing career.  Raoul’s character goes by the names of Raoul, Vicomte de Chagny, Viscount Raoul de Chagny, Raul, and Raoul de Chagny.",
+        "Christine Daaé is a fictional character and the female protagonist of Gaston Leroux's 1910 novel The Phantom of the Opera and of the various adaptations of the work. Erik, the Phantom of the Opera and Viscount Raoul de Chagny both fall in love with her. In the 1925 film, she surprises them by choosing to marry neither one of them, instead pursuing her singing career. In the 1943 and 2004 film, along with the musical, Christine ends up with Viscount Raoul de Chagny."
+      ],
+      "RetrievedDocIds": [
+        "doc0074",
+        "doc0092",
+        "doc0127",
+        "doc0165",
+        "doc0170",
+        "doc0262",
+        "doc0284",
+        "doc0230",
+        "doc0180",
+        "doc0096"
+      ],
+      "RetrievalPrecision": 0.1
+    }
+  ],
+  "Seed": 42,
+  "NumSamples": 100,
+  "CorpusStats": {
+    "TotalCorpusDocs": 285,
+    "UniqueTargetDocs": 165,
+    "NonTargetNoiseDocs": 120,
+    "ExtraUnreferencedDocIds": [
+      "doc0166",
+      "doc0167",
+      "doc0168",
+      "doc0169",
+      "doc0170",
+      "doc0171",
+      "doc0172",
+      "doc0173",
+      "doc0174",
+      "doc0175",
+      "doc0176",
+      "doc0177",
+      "doc0178",
+      "doc0179",
+      "doc0180",
+      "doc0181",
+      "doc0182",
+      "doc0183",
+      "doc0184",
+      "doc0185",
+      "doc0186",
+      "doc0187",
+      "doc0188",
+      "doc0189",
+      "doc0190",
+      "doc0191",
+      "doc0192",
+      "doc0193",
+      "doc0194",
+      "doc0195",
+      "doc0196",
+      "doc0197",
+      "doc0198",
+      "doc0199",
+      "doc0200",
+      "doc0201",
+      "doc0202",
+      "doc0203",
+      "doc0204",
+      "doc0205",
+      "doc0206",
+      "doc0207",
+      "doc0208",
+      "doc0209",
+      "doc0210",
+      "doc0211",
+      "doc0212",
+      "doc0213",
+      "doc0214",
+      "doc0215",
+      "doc0216",
+      "doc0217",
+      "doc0218",
+      "doc0219",
+      "doc0220",
+      "doc0221",
+      "doc0222",
+      "doc0223",
+      "doc0224",
+      "doc0225",
+      "doc0226",
+      "doc0227",
+      "doc0228",
+      "doc0229",
+      "doc0230",
+      "doc0231",
+      "doc0232",
+      "doc0233",
+      "doc0234",
+      "doc0235",
+      "doc0236",
+      "doc0237",
+      "doc0238",
+      "doc0239",
+      "doc0240",
+      "doc0241",
+      "doc0242",
+      "doc0243",
+      "doc0244",
+      "doc0245",
+      "doc0246",
+      "doc0247",
+      "doc0248",
+      "doc0249",
+      "doc0250",
+      "doc0251",
+      "doc0252",
+      "doc0253",
+      "doc0254",
+      "doc0255",
+      "doc0256",
+      "doc0257",
+      "doc0258",
+      "doc0259",
+      "doc0260",
+      "doc0261",
+      "doc0262",
+      "doc0263",
+      "doc0264",
+      "doc0265",
+      "doc0266",
+      "doc0267",
+      "doc0268",
+      "doc0269",
+      "doc0270",
+      "doc0271",
+      "doc0272",
+      "doc0273",
+      "doc0274",
+      "doc0275",
+      "doc0276",
+      "doc0277",
+      "doc0278",
+      "doc0279",
+      "doc0280",
+      "doc0281",
+      "doc0282",
+      "doc0283",
+      "doc0284",
+      "doc0285"
+    ]
+  }
+}

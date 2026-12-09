@@ -1,0 +1,4063 @@
+{
+  "Data": [
+    {
+      "QuestionId": "rgb_106",
+      "Question": "When does The Amazing Race Season 34 premiere?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0001",
+        "doc0002",
+        "doc0003",
+        "doc0004",
+        "doc0005"
+      ],
+      "DistractorDocIds": [
+        "doc0001",
+        "doc0002",
+        "doc0003",
+        "doc0004",
+        "doc0005"
+      ],
+      "Answer": {
+        "Value": "September 21",
+        "NormalizedValue": "september 21",
+        "Aliases": [
+          "September 21",
+          "Sep 21",
+          "Sep. 21",
+          "21 September",
+          "21 Sep",
+          "21 Sep.",
+          "Sept 21",
+          "Sept. 21",
+          "21 Sept",
+          "21 Sept."
+        ],
+        "NormalizedAliases": [
+          "september 21",
+          "sep 21",
+          "21 september",
+          "21 sep",
+          "sept 21",
+          "21 sept"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0001",
+        "doc0002",
+        "doc0003",
+        "doc0004",
+        "doc0005"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_239",
+      "Question": "When does Scream VI release?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0006",
+        "doc0007",
+        "doc0008",
+        "doc0009",
+        "doc0010"
+      ],
+      "DistractorDocIds": [
+        "doc0006",
+        "doc0007",
+        "doc0008",
+        "doc0009",
+        "doc0010"
+      ],
+      "Answer": {
+        "Value": "March 10",
+        "NormalizedValue": "march 10",
+        "Aliases": [
+          "March 10",
+          "Mar 10",
+          "Mar. 10",
+          "10 March",
+          "10 Mar",
+          "10 Mar."
+        ],
+        "NormalizedAliases": [
+          "march 10",
+          "mar 10",
+          "10 march",
+          "10 mar"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0006",
+        "doc0007",
+        "doc0008",
+        "doc0009",
+        "doc0010"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_37",
+      "Question": "Who is being honored with the 2022 Warrior Award?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0011",
+        "doc0012",
+        "doc0013",
+        "doc0014",
+        "doc0015"
+      ],
+      "DistractorDocIds": [
+        "doc0011",
+        "doc0012",
+        "doc0013",
+        "doc0014",
+        "doc0015"
+      ],
+      "Answer": {
+        "Value": "Shad Gaspard",
+        "NormalizedValue": "shad gaspard",
+        "Aliases": [
+          "Shad Gaspard"
+        ],
+        "NormalizedAliases": [
+          "shad gaspard"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0011",
+        "doc0012",
+        "doc0013",
+        "doc0014",
+        "doc0015"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_89",
+      "Question": "When did Neal Lemlein pass away?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0016",
+        "doc0017",
+        "doc0018",
+        "doc0019",
+        "doc0020"
+      ],
+      "DistractorDocIds": [
+        "doc0016",
+        "doc0017",
+        "doc0018",
+        "doc0019",
+        "doc0020"
+      ],
+      "Answer": {
+        "Value": "July 22 2022",
+        "NormalizedValue": "july 22 2022",
+        "Aliases": [
+          "July 22 2022",
+          "Jul 22, 2022",
+          "Jul. 22, 2022",
+          "July 22, 2022",
+          "22 July 2022",
+          "22 Jul, 2022",
+          "22 Jul., 2022",
+          "22 July, 2022"
+        ],
+        "NormalizedAliases": [
+          "july 22 2022",
+          "jul 22 2022",
+          "22 july 2022",
+          "22 jul 2022"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0016",
+        "doc0017",
+        "doc0018",
+        "doc0019",
+        "doc0020"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_32",
+      "Question": "Who won the ACC Tournament in 2022?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0021",
+        "doc0022",
+        "doc0023",
+        "doc0024",
+        "doc0025"
+      ],
+      "DistractorDocIds": [
+        "doc0021",
+        "doc0022",
+        "doc0023",
+        "doc0024",
+        "doc0025"
+      ],
+      "Answer": {
+        "Value": "Virginia Tech",
+        "NormalizedValue": "virginia tech",
+        "Aliases": [
+          "Virginia Tech"
+        ],
+        "NormalizedAliases": [
+          "virginia tech"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0021",
+        "doc0022",
+        "doc0023",
+        "doc0024",
+        "doc0025"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_250",
+      "Question": "What technology has Microsoft incorporated into the new Bing?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0026",
+        "doc0027",
+        "doc0028",
+        "doc0029",
+        "doc0030"
+      ],
+      "DistractorDocIds": [
+        "doc0026",
+        "doc0027",
+        "doc0028",
+        "doc0029",
+        "doc0030"
+      ],
+      "Answer": {
+        "Value": "GPT",
+        "NormalizedValue": "gpt",
+        "Aliases": [
+          "GPT"
+        ],
+        "NormalizedAliases": [
+          "gpt"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0026",
+        "doc0027",
+        "doc0028",
+        "doc0029",
+        "doc0030"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_192",
+      "Question": "How much does the YouTube Premium family plan cost now?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0031",
+        "doc0032",
+        "doc0033",
+        "doc0034",
+        "doc0035"
+      ],
+      "DistractorDocIds": [
+        "doc0031",
+        "doc0032",
+        "doc0033",
+        "doc0034",
+        "doc0035"
+      ],
+      "Answer": {
+        "Value": "22.99 per month",
+        "NormalizedValue": "22 99 per month",
+        "Aliases": [
+          "22.99 per month"
+        ],
+        "NormalizedAliases": [
+          "22 99 per month"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0031",
+        "doc0032",
+        "doc0033",
+        "doc0034",
+        "doc0035"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_120",
+      "Question": "Who is the head coach of Virginia Tech football?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0036",
+        "doc0037",
+        "doc0038",
+        "doc0039",
+        "doc0040"
+      ],
+      "DistractorDocIds": [
+        "doc0036",
+        "doc0037",
+        "doc0038",
+        "doc0039",
+        "doc0040"
+      ],
+      "Answer": {
+        "Value": "Brent Pry",
+        "NormalizedValue": "brent pry",
+        "Aliases": [
+          "Brent Pry"
+        ],
+        "NormalizedAliases": [
+          "brent pry"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0036",
+        "doc0037",
+        "doc0038",
+        "doc0039",
+        "doc0040"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_19",
+      "Question": "When do the Paralympic Winter Games 2022 start?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0041",
+        "doc0042",
+        "doc0043",
+        "doc0044",
+        "doc0045"
+      ],
+      "DistractorDocIds": [
+        "doc0041",
+        "doc0042",
+        "doc0043",
+        "doc0044",
+        "doc0045"
+      ],
+      "Answer": {
+        "Value": "March 4",
+        "NormalizedValue": "march 4",
+        "Aliases": [
+          "March 4",
+          "Mar 4",
+          "Mar. 4",
+          "4 March",
+          "4 Mar",
+          "4 Mar."
+        ],
+        "NormalizedAliases": [
+          "march 4",
+          "mar 4",
+          "4 march",
+          "4 mar"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0041",
+        "doc0042",
+        "doc0043",
+        "doc0044",
+        "doc0045"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_225",
+      "Question": "When is the championship game of the Patriot League Men’s Lacrosse Championship 2023?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0046",
+        "doc0047",
+        "doc0048",
+        "doc0049",
+        "doc0050"
+      ],
+      "DistractorDocIds": [
+        "doc0046",
+        "doc0047",
+        "doc0048",
+        "doc0049",
+        "doc0050"
+      ],
+      "Answer": {
+        "Value": "May 7",
+        "NormalizedValue": "may 7",
+        "Aliases": [
+          "May 7",
+          "May. 7",
+          "7 May",
+          "7 May."
+        ],
+        "NormalizedAliases": [
+          "may 7",
+          "7 may"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0046",
+        "doc0047",
+        "doc0048",
+        "doc0049",
+        "doc0050"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_24",
+      "Question": "When was Lost Ark game release on Steam?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0051",
+        "doc0052",
+        "doc0053",
+        "doc0054",
+        "doc0055"
+      ],
+      "DistractorDocIds": [
+        "doc0051",
+        "doc0052",
+        "doc0053",
+        "doc0054",
+        "doc0055"
+      ],
+      "Answer": {
+        "Value": "February 11",
+        "NormalizedValue": "february 11",
+        "Aliases": [
+          "February 11",
+          "Feb 11",
+          "Feb. 11",
+          "11 February",
+          "11 Feb",
+          "11 Feb."
+        ],
+        "NormalizedAliases": [
+          "february 11",
+          "feb 11",
+          "11 february",
+          "11 feb"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0051",
+        "doc0052",
+        "doc0053",
+        "doc0054",
+        "doc0055"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_295",
+      "Question": "What is the name of Apple's headset?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0056",
+        "doc0057",
+        "doc0058",
+        "doc0059",
+        "doc0060"
+      ],
+      "DistractorDocIds": [
+        "doc0056",
+        "doc0057",
+        "doc0058",
+        "doc0059",
+        "doc0060"
+      ],
+      "Answer": {
+        "Value": "Vision Pro",
+        "NormalizedValue": "vision pro",
+        "Aliases": [
+          "Vision Pro"
+        ],
+        "NormalizedAliases": [
+          "vision pro"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0056",
+        "doc0057",
+        "doc0058",
+        "doc0059",
+        "doc0060"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_103",
+      "Question": "What is the new venture launched by Tiger Woods and Rory McIlroy?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0061",
+        "doc0062",
+        "doc0063",
+        "doc0064",
+        "doc0065"
+      ],
+      "DistractorDocIds": [
+        "doc0061",
+        "doc0062",
+        "doc0063",
+        "doc0064",
+        "doc0065"
+      ],
+      "Answer": {
+        "Value": "TMRW Sports",
+        "NormalizedValue": "tmrw sports",
+        "Aliases": [
+          "TMRW Sports"
+        ],
+        "NormalizedAliases": [
+          "tmrw sports"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0061",
+        "doc0062",
+        "doc0063",
+        "doc0064",
+        "doc0065"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_220",
+      "Question": "Which company won Yahoo Finance's 2022 \"Company of the Year\" Award?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0066",
+        "doc0067",
+        "doc0068",
+        "doc0069",
+        "doc0070"
+      ],
+      "DistractorDocIds": [
+        "doc0066",
+        "doc0067",
+        "doc0068",
+        "doc0069",
+        "doc0070"
+      ],
+      "Answer": {
+        "Value": "Costco",
+        "NormalizedValue": "costco",
+        "Aliases": [
+          "Costco"
+        ],
+        "NormalizedAliases": [
+          "costco"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0066",
+        "doc0067",
+        "doc0068",
+        "doc0069",
+        "doc0070"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_205",
+      "Question": "Who designed Naomi Biden's wedding dress?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0071",
+        "doc0072",
+        "doc0073",
+        "doc0074",
+        "doc0075"
+      ],
+      "DistractorDocIds": [
+        "doc0071",
+        "doc0072",
+        "doc0073",
+        "doc0074",
+        "doc0075"
+      ],
+      "Answer": {
+        "Value": "Ralph Lauren",
+        "NormalizedValue": "ralph lauren",
+        "Aliases": [
+          "Ralph Lauren"
+        ],
+        "NormalizedAliases": [
+          "ralph lauren"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0071",
+        "doc0072",
+        "doc0073",
+        "doc0074",
+        "doc0075"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_297",
+      "Question": "Who won the U.S. Open golf tournament 2023?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0076",
+        "doc0077",
+        "doc0078",
+        "doc0079",
+        "doc0080"
+      ],
+      "DistractorDocIds": [
+        "doc0076",
+        "doc0077",
+        "doc0078",
+        "doc0079",
+        "doc0080"
+      ],
+      "Answer": {
+        "Value": "Wyndham Clark",
+        "NormalizedValue": "wyndham clark",
+        "Aliases": [
+          "Wyndham Clark"
+        ],
+        "NormalizedAliases": [
+          "wyndham clark"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0076",
+        "doc0077",
+        "doc0078",
+        "doc0079",
+        "doc0080"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_291",
+      "Question": "What is the name of Google's AI image editing tool?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0081",
+        "doc0082",
+        "doc0083",
+        "doc0084",
+        "doc0085"
+      ],
+      "DistractorDocIds": [
+        "doc0081",
+        "doc0082",
+        "doc0083",
+        "doc0084",
+        "doc0085"
+      ],
+      "Answer": {
+        "Value": "Magic Editor",
+        "NormalizedValue": "magic editor",
+        "Aliases": [
+          "Magic Editor"
+        ],
+        "NormalizedAliases": [
+          "magic editor"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0081",
+        "doc0082",
+        "doc0083",
+        "doc0084",
+        "doc0085"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_38",
+      "Question": "What is the weight of the Surface Laptop SE?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0086",
+        "doc0087",
+        "doc0088",
+        "doc0089",
+        "doc0090"
+      ],
+      "DistractorDocIds": [
+        "doc0086",
+        "doc0087",
+        "doc0088",
+        "doc0089",
+        "doc0090"
+      ],
+      "Answer": {
+        "Value": "2.45",
+        "NormalizedValue": "2 45",
+        "Aliases": [
+          "2.45",
+          "1,112.4"
+        ],
+        "NormalizedAliases": [
+          "2 45",
+          "1 112 4"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0086",
+        "doc0087",
+        "doc0088",
+        "doc0089",
+        "doc0090"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_158",
+      "Question": "What is the date of the Wine OFF the Fox benefit concert?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0091",
+        "doc0092",
+        "doc0093",
+        "doc0094",
+        "doc0095"
+      ],
+      "DistractorDocIds": [
+        "doc0091",
+        "doc0092",
+        "doc0093",
+        "doc0094",
+        "doc0095"
+      ],
+      "Answer": {
+        "Value": "October 22",
+        "NormalizedValue": "october 22",
+        "Aliases": [
+          "October 22",
+          "Oct 22",
+          "Oct. 22",
+          "22 October",
+          "22 Oct",
+          "22 Oct."
+        ],
+        "NormalizedAliases": [
+          "october 22",
+          "oct 22",
+          "22 october",
+          "22 oct"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0091",
+        "doc0092",
+        "doc0093",
+        "doc0094",
+        "doc0095"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_173",
+      "Question": "when was the State funeral of Shinzo Abe",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0096",
+        "doc0097",
+        "doc0098",
+        "doc0099",
+        "doc0100"
+      ],
+      "DistractorDocIds": [
+        "doc0096",
+        "doc0097",
+        "doc0098",
+        "doc0099",
+        "doc0100"
+      ],
+      "Answer": {
+        "Value": "September 27 2022",
+        "NormalizedValue": "september 27 2022",
+        "Aliases": [
+          "September 27 2022",
+          "Sep 27, 2022",
+          "Sep. 27, 2022",
+          "September 27, 2022",
+          "27 September 2022",
+          "27 Sep, 2022",
+          "27 Sep., 2022",
+          "27 September, 2022",
+          "Sept 27, 2022",
+          "Sept. 27, 2022",
+          "27 Sept, 2022",
+          "27 Sept., 2022"
+        ],
+        "NormalizedAliases": [
+          "september 27 2022",
+          "sep 27 2022",
+          "27 september 2022",
+          "27 sep 2022",
+          "sept 27 2022",
+          "27 sept 2022"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0096",
+        "doc0097",
+        "doc0098",
+        "doc0099",
+        "doc0100"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_245",
+      "Question": "What is the title of the AI-generated episode of Seinfeld?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0101",
+        "doc0102",
+        "doc0103",
+        "doc0104",
+        "doc0105"
+      ],
+      "DistractorDocIds": [
+        "doc0101",
+        "doc0102",
+        "doc0103",
+        "doc0104",
+        "doc0105"
+      ],
+      "Answer": {
+        "Value": "Nothing, Forever",
+        "NormalizedValue": "nothing forever",
+        "Aliases": [
+          "Nothing, Forever"
+        ],
+        "NormalizedAliases": [
+          "nothing forever"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0101",
+        "doc0102",
+        "doc0103",
+        "doc0104",
+        "doc0105"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_1",
+      "Question": "The genre of the drama \"Good Sam\" is what?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0106",
+        "doc0107",
+        "doc0108",
+        "doc0109",
+        "doc0110"
+      ],
+      "DistractorDocIds": [
+        "doc0106",
+        "doc0107",
+        "doc0108",
+        "doc0109",
+        "doc0110"
+      ],
+      "Answer": {
+        "Value": "medical",
+        "NormalizedValue": "medical",
+        "Aliases": [
+          "medical"
+        ],
+        "NormalizedAliases": [
+          "medical"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0106",
+        "doc0107",
+        "doc0108",
+        "doc0109",
+        "doc0110"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_224",
+      "Question": "Who is the 2022 CNN Hero of the Year?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0111",
+        "doc0112",
+        "doc0113",
+        "doc0114",
+        "doc0115"
+      ],
+      "DistractorDocIds": [
+        "doc0111",
+        "doc0112",
+        "doc0113",
+        "doc0114",
+        "doc0115"
+      ],
+      "Answer": {
+        "Value": "Nelly Cheboi",
+        "NormalizedValue": "nelly cheboi",
+        "Aliases": [
+          "Nelly Cheboi"
+        ],
+        "NormalizedAliases": [
+          "nelly cheboi"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0111",
+        "doc0112",
+        "doc0113",
+        "doc0114",
+        "doc0115"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_251",
+      "Question": "Who is the new CEO of Pinterest?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0116",
+        "doc0117",
+        "doc0118",
+        "doc0119",
+        "doc0120"
+      ],
+      "DistractorDocIds": [
+        "doc0116",
+        "doc0117",
+        "doc0118",
+        "doc0119",
+        "doc0120"
+      ],
+      "Answer": {
+        "Value": "Bill Ready",
+        "NormalizedValue": "bill ready",
+        "Aliases": [
+          "Bill Ready"
+        ],
+        "NormalizedAliases": [
+          "bill ready"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0116",
+        "doc0117",
+        "doc0118",
+        "doc0119",
+        "doc0120"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_144",
+      "Question": "Who was playing Lex Luthor in Titans?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0121",
+        "doc0122",
+        "doc0123",
+        "doc0124",
+        "doc0125"
+      ],
+      "DistractorDocIds": [
+        "doc0121",
+        "doc0122",
+        "doc0123",
+        "doc0124",
+        "doc0125"
+      ],
+      "Answer": {
+        "Value": "Titus Welliver",
+        "NormalizedValue": "titus welliver",
+        "Aliases": [
+          "Titus Welliver"
+        ],
+        "NormalizedAliases": [
+          "titus welliver"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0121",
+        "doc0122",
+        "doc0123",
+        "doc0124",
+        "doc0125"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_133",
+      "Question": "How did Bernard Shaw die?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0126",
+        "doc0127",
+        "doc0128",
+        "doc0129",
+        "doc0130"
+      ],
+      "DistractorDocIds": [
+        "doc0126",
+        "doc0127",
+        "doc0128",
+        "doc0129",
+        "doc0130"
+      ],
+      "Answer": {
+        "Value": "pneumonia",
+        "NormalizedValue": "pneumonia",
+        "Aliases": [
+          "pneumonia"
+        ],
+        "NormalizedAliases": [
+          "pneumonia"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0126",
+        "doc0127",
+        "doc0128",
+        "doc0129",
+        "doc0130"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_246",
+      "Question": "What is the voucher amount per student in the Students First Act?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0131",
+        "doc0132",
+        "doc0133",
+        "doc0134",
+        "doc0135"
+      ],
+      "DistractorDocIds": [
+        "doc0131",
+        "doc0132",
+        "doc0133",
+        "doc0134",
+        "doc0135"
+      ],
+      "Answer": {
+        "Value": "7,598",
+        "NormalizedValue": "7 598",
+        "Aliases": [
+          "7,598",
+          "7598"
+        ],
+        "NormalizedAliases": [
+          "7 598",
+          "7598"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0131",
+        "doc0132",
+        "doc0133",
+        "doc0134",
+        "doc0135"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_206",
+      "Question": "What grouping is France in World Cup 2022?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0136",
+        "doc0137",
+        "doc0138",
+        "doc0139",
+        "doc0140"
+      ],
+      "DistractorDocIds": [
+        "doc0136",
+        "doc0137",
+        "doc0138",
+        "doc0139",
+        "doc0140"
+      ],
+      "Answer": {
+        "Value": "Group D",
+        "NormalizedValue": "group d",
+        "Aliases": [
+          "Group D"
+        ],
+        "NormalizedAliases": [
+          "group d"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0136",
+        "doc0137",
+        "doc0138",
+        "doc0139",
+        "doc0140"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_86",
+      "Question": "What was the revenue of AWS in Q2 2022?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0141",
+        "doc0142",
+        "doc0143",
+        "doc0144",
+        "doc0145"
+      ],
+      "DistractorDocIds": [
+        "doc0141",
+        "doc0142",
+        "doc0143",
+        "doc0144",
+        "doc0145"
+      ],
+      "Answer": {
+        "Value": "19.7 billion",
+        "NormalizedValue": "19 7 billion",
+        "Aliases": [
+          "19.7 billion"
+        ],
+        "NormalizedAliases": [
+          "19 7 billion"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0141",
+        "doc0142",
+        "doc0143",
+        "doc0144",
+        "doc0145"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_5",
+      "Question": "Which company acquired ShowBiz Cinemas?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0146",
+        "doc0147",
+        "doc0148",
+        "doc0149",
+        "doc0150"
+      ],
+      "DistractorDocIds": [
+        "doc0146",
+        "doc0147",
+        "doc0148",
+        "doc0149",
+        "doc0150"
+      ],
+      "Answer": {
+        "Value": "EVO Entertainment Group",
+        "NormalizedValue": "evo entertainment group",
+        "Aliases": [
+          "EVO Entertainment Group"
+        ],
+        "NormalizedAliases": [
+          "evo entertainment group"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0146",
+        "doc0147",
+        "doc0148",
+        "doc0149",
+        "doc0150"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_283",
+      "Question": "Who hosted the 2023 White House Correspondents' Dinner?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0151",
+        "doc0152",
+        "doc0153",
+        "doc0154",
+        "doc0155"
+      ],
+      "DistractorDocIds": [
+        "doc0151",
+        "doc0152",
+        "doc0153",
+        "doc0154",
+        "doc0155"
+      ],
+      "Answer": {
+        "Value": "Roy Wood Jr.",
+        "NormalizedValue": "roy wood jr",
+        "Aliases": [
+          "Roy Wood Jr."
+        ],
+        "NormalizedAliases": [
+          "roy wood jr"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0151",
+        "doc0152",
+        "doc0153",
+        "doc0154",
+        "doc0155"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_123",
+      "Question": "What is the release date of Jackie Evancho's album Carousel of Time?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0156",
+        "doc0157",
+        "doc0158",
+        "doc0159",
+        "doc0160"
+      ],
+      "DistractorDocIds": [
+        "doc0156",
+        "doc0157",
+        "doc0158",
+        "doc0159",
+        "doc0160"
+      ],
+      "Answer": {
+        "Value": "September 9",
+        "NormalizedValue": "september 9",
+        "Aliases": [
+          "September 9",
+          "Sep 9",
+          "Sep. 9",
+          "9 September",
+          "9 Sep",
+          "9 Sep.",
+          "Sept 9",
+          "Sept. 9",
+          "9 Sept",
+          "9 Sept."
+        ],
+        "NormalizedAliases": [
+          "september 9",
+          "sep 9",
+          "9 september",
+          "9 sep",
+          "sept 9",
+          "9 sept"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0156",
+        "doc0157",
+        "doc0158",
+        "doc0159",
+        "doc0160"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_190",
+      "Question": "What is the subscriber growth of Netflix in Q3 2022?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0161",
+        "doc0162",
+        "doc0163",
+        "doc0164",
+        "doc0165"
+      ],
+      "DistractorDocIds": [
+        "doc0161",
+        "doc0162",
+        "doc0163",
+        "doc0164",
+        "doc0165"
+      ],
+      "Answer": {
+        "Value": "2.41 million",
+        "NormalizedValue": "2 41 million",
+        "Aliases": [
+          "2.41 million"
+        ],
+        "NormalizedAliases": [
+          "2 41 million"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0161",
+        "doc0162",
+        "doc0163",
+        "doc0164",
+        "doc0165"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_34",
+      "Question": "When is Google I/O 2022 scheduled to take place?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0166",
+        "doc0167",
+        "doc0168",
+        "doc0169",
+        "doc0170"
+      ],
+      "DistractorDocIds": [
+        "doc0166",
+        "doc0167",
+        "doc0168",
+        "doc0169",
+        "doc0170"
+      ],
+      "Answer": {
+        "Value": "May 11",
+        "NormalizedValue": "may 11",
+        "Aliases": [
+          "May 11",
+          "12"
+        ],
+        "NormalizedAliases": [
+          "may 11",
+          "12"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0166",
+        "doc0167",
+        "doc0168",
+        "doc0169",
+        "doc0170"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_231",
+      "Question": "When was the Final Fantasy Pixel Remaster Series be released on Nintendo Switch?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0171",
+        "doc0172",
+        "doc0173",
+        "doc0174",
+        "doc0175"
+      ],
+      "DistractorDocIds": [
+        "doc0171",
+        "doc0172",
+        "doc0173",
+        "doc0174",
+        "doc0175"
+      ],
+      "Answer": {
+        "Value": "April 19 2023",
+        "NormalizedValue": "april 19 2023",
+        "Aliases": [
+          "April 19 2023",
+          "Apr 19, 2023",
+          "Apr. 19, 2023",
+          "April 19, 2023",
+          "19 April 2023",
+          "19 Apr, 2023",
+          "19 Apr., 2023",
+          "19 April, 2023"
+        ],
+        "NormalizedAliases": [
+          "april 19 2023",
+          "apr 19 2023",
+          "19 april 2023",
+          "19 apr 2023"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0171",
+        "doc0172",
+        "doc0173",
+        "doc0174",
+        "doc0175"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_181",
+      "Question": "who played Adrianna Tomaz in Black Adam?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0176",
+        "doc0177",
+        "doc0178",
+        "doc0179",
+        "doc0180"
+      ],
+      "DistractorDocIds": [
+        "doc0176",
+        "doc0177",
+        "doc0178",
+        "doc0179",
+        "doc0180"
+      ],
+      "Answer": {
+        "Value": "Sarah Shahi",
+        "NormalizedValue": "sarah shahi",
+        "Aliases": [
+          "Sarah Shahi"
+        ],
+        "NormalizedAliases": [
+          "sarah shahi"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0176",
+        "doc0177",
+        "doc0178",
+        "doc0179",
+        "doc0180"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_252",
+      "Question": "What is the release date for Pikmin 4 on Nintendo Switch?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0181",
+        "doc0182",
+        "doc0183",
+        "doc0184",
+        "doc0185"
+      ],
+      "DistractorDocIds": [
+        "doc0181",
+        "doc0182",
+        "doc0183",
+        "doc0184",
+        "doc0185"
+      ],
+      "Answer": {
+        "Value": "July 21",
+        "NormalizedValue": "july 21",
+        "Aliases": [
+          "July 21",
+          "Jul 21",
+          "Jul. 21",
+          "21 July",
+          "21 Jul",
+          "21 Jul."
+        ],
+        "NormalizedAliases": [
+          "july 21",
+          "jul 21",
+          "21 july",
+          "21 jul"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0181",
+        "doc0182",
+        "doc0183",
+        "doc0184",
+        "doc0185"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_107",
+      "Question": "Who is the chairman of Toulouse and under whose ownership are they currently?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0186",
+        "doc0187",
+        "doc0188",
+        "doc0189",
+        "doc0190"
+      ],
+      "DistractorDocIds": [
+        "doc0186",
+        "doc0187",
+        "doc0188",
+        "doc0189",
+        "doc0190"
+      ],
+      "Answer": {
+        "Value": "Damien Comolli",
+        "NormalizedValue": "damien comolli",
+        "Aliases": [
+          "Damien Comolli"
+        ],
+        "NormalizedAliases": [
+          "damien comolli"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0186",
+        "doc0187",
+        "doc0188",
+        "doc0189",
+        "doc0190"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_115",
+      "Question": "Who acquired a stake in FromSoftware?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0191",
+        "doc0192",
+        "doc0193",
+        "doc0194",
+        "doc0195"
+      ],
+      "DistractorDocIds": [
+        "doc0191",
+        "doc0192",
+        "doc0193",
+        "doc0194",
+        "doc0195"
+      ],
+      "Answer": {
+        "Value": "Sony",
+        "NormalizedValue": "sony",
+        "Aliases": [
+          "Sony",
+          "Tencent"
+        ],
+        "NormalizedAliases": [
+          "sony",
+          "tencent"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0191",
+        "doc0192",
+        "doc0193",
+        "doc0194",
+        "doc0195"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_48",
+      "Question": "Who acquired Twitter?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0196",
+        "doc0197",
+        "doc0198",
+        "doc0199",
+        "doc0200"
+      ],
+      "DistractorDocIds": [
+        "doc0196",
+        "doc0197",
+        "doc0198",
+        "doc0199",
+        "doc0200"
+      ],
+      "Answer": {
+        "Value": "Elon Musk",
+        "NormalizedValue": "elon musk",
+        "Aliases": [
+          "Elon Musk"
+        ],
+        "NormalizedAliases": [
+          "elon musk"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0196",
+        "doc0197",
+        "doc0198",
+        "doc0199",
+        "doc0200"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_253",
+      "Question": "How many employees did Meta lay off in November?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0201",
+        "doc0202",
+        "doc0203",
+        "doc0204",
+        "doc0205"
+      ],
+      "DistractorDocIds": [
+        "doc0201",
+        "doc0202",
+        "doc0203",
+        "doc0204",
+        "doc0205"
+      ],
+      "Answer": {
+        "Value": "11,000",
+        "NormalizedValue": "11 000",
+        "Aliases": [
+          "11,000",
+          "11000"
+        ],
+        "NormalizedAliases": [
+          "11 000",
+          "11000"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0201",
+        "doc0202",
+        "doc0203",
+        "doc0204",
+        "doc0205"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_242",
+      "Question": "Who was the runner-up of the 2022 World Cup?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0206",
+        "doc0207",
+        "doc0208",
+        "doc0209",
+        "doc0210"
+      ],
+      "DistractorDocIds": [
+        "doc0206",
+        "doc0207",
+        "doc0208",
+        "doc0209",
+        "doc0210"
+      ],
+      "Answer": {
+        "Value": "France",
+        "NormalizedValue": "france",
+        "Aliases": [
+          "France"
+        ],
+        "NormalizedAliases": [
+          "france"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0206",
+        "doc0207",
+        "doc0208",
+        "doc0209",
+        "doc0210"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_276",
+      "Question": "Who is the lead actress in Prima Facie?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0211",
+        "doc0212",
+        "doc0213",
+        "doc0214",
+        "doc0215"
+      ],
+      "DistractorDocIds": [
+        "doc0211",
+        "doc0212",
+        "doc0213",
+        "doc0214",
+        "doc0215"
+      ],
+      "Answer": {
+        "Value": "Jodie Comer",
+        "NormalizedValue": "jodie comer",
+        "Aliases": [
+          "Jodie Comer"
+        ],
+        "NormalizedAliases": [
+          "jodie comer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0211",
+        "doc0212",
+        "doc0213",
+        "doc0214",
+        "doc0215"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_73",
+      "Question": "When did Orrin G. Hatch pass away?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0216",
+        "doc0217",
+        "doc0218",
+        "doc0219",
+        "doc0220"
+      ],
+      "DistractorDocIds": [
+        "doc0216",
+        "doc0217",
+        "doc0218",
+        "doc0219",
+        "doc0220"
+      ],
+      "Answer": {
+        "Value": "April 23 2022",
+        "NormalizedValue": "april 23 2022",
+        "Aliases": [
+          "April 23 2022",
+          "Apr 23, 2022",
+          "Apr. 23, 2022",
+          "April 23, 2022",
+          "23 April 2022",
+          "23 Apr, 2022",
+          "23 Apr., 2022",
+          "23 April, 2022"
+        ],
+        "NormalizedAliases": [
+          "april 23 2022",
+          "apr 23 2022",
+          "23 april 2022",
+          "23 apr 2022"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0216",
+        "doc0217",
+        "doc0218",
+        "doc0219",
+        "doc0220"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_268",
+      "Question": "What is the name of Elon Musk's new AI company?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0221",
+        "doc0222",
+        "doc0223",
+        "doc0224",
+        "doc0225"
+      ],
+      "DistractorDocIds": [
+        "doc0221",
+        "doc0222",
+        "doc0223",
+        "doc0224",
+        "doc0225"
+      ],
+      "Answer": {
+        "Value": "X.AI",
+        "NormalizedValue": "x ai",
+        "Aliases": [
+          "X.AI",
+          "xAI"
+        ],
+        "NormalizedAliases": [
+          "x ai",
+          "xai"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0221",
+        "doc0222",
+        "doc0223",
+        "doc0224",
+        "doc0225"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_100",
+      "Question": "What is the new price of Tesla's Full-Self Driving (FSD) software?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0226",
+        "doc0227",
+        "doc0228",
+        "doc0229",
+        "doc0230"
+      ],
+      "DistractorDocIds": [
+        "doc0226",
+        "doc0227",
+        "doc0228",
+        "doc0229",
+        "doc0230"
+      ],
+      "Answer": {
+        "Value": "$15,000",
+        "NormalizedValue": "15 000",
+        "Aliases": [
+          "$15,000"
+        ],
+        "NormalizedAliases": [
+          "15 000"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0226",
+        "doc0227",
+        "doc0228",
+        "doc0229",
+        "doc0230"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_261",
+      "Question": "Who won Best Actress at the 95th Academy Awards Ceremony?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0231",
+        "doc0232",
+        "doc0233",
+        "doc0234",
+        "doc0235"
+      ],
+      "DistractorDocIds": [
+        "doc0231",
+        "doc0232",
+        "doc0233",
+        "doc0234",
+        "doc0235"
+      ],
+      "Answer": {
+        "Value": "Michelle Yeoh",
+        "NormalizedValue": "michelle yeoh",
+        "Aliases": [
+          "Michelle Yeoh"
+        ],
+        "NormalizedAliases": [
+          "michelle yeoh"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0231",
+        "doc0232",
+        "doc0233",
+        "doc0234",
+        "doc0235"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_159",
+      "Question": "When is the funeral of Queen Elizabeth II?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0236",
+        "doc0237",
+        "doc0238",
+        "doc0239",
+        "doc0240"
+      ],
+      "DistractorDocIds": [
+        "doc0236",
+        "doc0237",
+        "doc0238",
+        "doc0239",
+        "doc0240"
+      ],
+      "Answer": {
+        "Value": "September 19",
+        "NormalizedValue": "september 19",
+        "Aliases": [
+          "September 19",
+          "Sep 19",
+          "Sep. 19",
+          "19 September",
+          "19 Sep",
+          "19 Sep.",
+          "Sept 19",
+          "Sept. 19",
+          "19 Sept",
+          "19 Sept."
+        ],
+        "NormalizedAliases": [
+          "september 19",
+          "sep 19",
+          "19 september",
+          "19 sep",
+          "sept 19",
+          "19 sept"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0236",
+        "doc0237",
+        "doc0238",
+        "doc0239",
+        "doc0240"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_208",
+      "Question": "What grouping is Argentina in World Cup 2022?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0241",
+        "doc0242",
+        "doc0243",
+        "doc0244",
+        "doc0245"
+      ],
+      "DistractorDocIds": [
+        "doc0241",
+        "doc0242",
+        "doc0243",
+        "doc0244",
+        "doc0245"
+      ],
+      "Answer": {
+        "Value": "Group C",
+        "NormalizedValue": "group c",
+        "Aliases": [
+          "Group C"
+        ],
+        "NormalizedAliases": [
+          "group c"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0241",
+        "doc0242",
+        "doc0243",
+        "doc0244",
+        "doc0245"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_55",
+      "Question": "Who won the women's singles French Open 2022?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0246",
+        "doc0247",
+        "doc0248",
+        "doc0249",
+        "doc0250"
+      ],
+      "DistractorDocIds": [
+        "doc0246",
+        "doc0247",
+        "doc0248",
+        "doc0249",
+        "doc0250"
+      ],
+      "Answer": {
+        "Value": "Iga Swiatek",
+        "NormalizedValue": "iga swiatek",
+        "Aliases": [
+          "Iga Swiatek"
+        ],
+        "NormalizedAliases": [
+          "iga swiatek"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0246",
+        "doc0247",
+        "doc0248",
+        "doc0249",
+        "doc0250"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_26",
+      "Question": "What is the genre of The Endgame (TV show)?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0258",
+        "doc0259",
+        "doc0260",
+        "doc0261",
+        "doc0262"
+      ],
+      "DistractorDocIds": [
+        "doc0258",
+        "doc0259",
+        "doc0260",
+        "doc0261",
+        "doc0262"
+      ],
+      "Answer": {
+        "Value": "crime",
+        "NormalizedValue": "crime",
+        "Aliases": [
+          "crime"
+        ],
+        "NormalizedAliases": [
+          "crime"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0258",
+        "doc0259",
+        "doc0260",
+        "doc0261",
+        "doc0262"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_233",
+      "Question": "Who discovered asteroid 2022 YG?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0263",
+        "doc0264",
+        "doc0265",
+        "doc0266",
+        "doc0267"
+      ],
+      "DistractorDocIds": [
+        "doc0263",
+        "doc0264",
+        "doc0265",
+        "doc0266",
+        "doc0267"
+      ],
+      "Answer": {
+        "Value": "Gennadiy Borisov",
+        "NormalizedValue": "gennadiy borisov",
+        "Aliases": [
+          "Gennadiy Borisov"
+        ],
+        "NormalizedAliases": [
+          "gennadiy borisov"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0263",
+        "doc0264",
+        "doc0265",
+        "doc0266",
+        "doc0267"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_113",
+      "Question": "Who is the new head of development at Riff Raff Entertainment?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0268",
+        "doc0269",
+        "doc0270",
+        "doc0271",
+        "doc0272"
+      ],
+      "DistractorDocIds": [
+        "doc0268",
+        "doc0269",
+        "doc0270",
+        "doc0271",
+        "doc0272"
+      ],
+      "Answer": {
+        "Value": "Katie Sinclair",
+        "NormalizedValue": "katie sinclair",
+        "Aliases": [
+          "Katie Sinclair"
+        ],
+        "NormalizedAliases": [
+          "katie sinclair"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0268",
+        "doc0269",
+        "doc0270",
+        "doc0271",
+        "doc0272"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_139",
+      "Question": "When does the iPhone 14 Plus release?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0273",
+        "doc0274",
+        "doc0275",
+        "doc0276",
+        "doc0277"
+      ],
+      "DistractorDocIds": [
+        "doc0273",
+        "doc0274",
+        "doc0275",
+        "doc0276",
+        "doc0277"
+      ],
+      "Answer": {
+        "Value": "October 7",
+        "NormalizedValue": "october 7",
+        "Aliases": [
+          "October 7",
+          "Oct 7",
+          "Oct. 7",
+          "7 October",
+          "7 Oct",
+          "7 Oct."
+        ],
+        "NormalizedAliases": [
+          "october 7",
+          "oct 7",
+          "7 october",
+          "7 oct"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0273",
+        "doc0274",
+        "doc0275",
+        "doc0276",
+        "doc0277"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_153",
+      "Question": "When is ACL 2023 taking place?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0278",
+        "doc0279",
+        "doc0280",
+        "doc0281",
+        "doc0282"
+      ],
+      "DistractorDocIds": [
+        "doc0278",
+        "doc0279",
+        "doc0280",
+        "doc0281",
+        "doc0282"
+      ],
+      "Answer": {
+        "Value": "July 9",
+        "NormalizedValue": "july 9",
+        "Aliases": [
+          "July 9",
+          "Jul 9",
+          "Jul. 9",
+          "9 July",
+          "9 Jul",
+          "9 Jul."
+        ],
+        "NormalizedAliases": [
+          "july 9",
+          "jul 9",
+          "9 july",
+          "9 jul"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0278",
+        "doc0279",
+        "doc0280",
+        "doc0281",
+        "doc0282"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_105",
+      "Question": "Who is the Heisman Trophy winner in 2022?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0283",
+        "doc0284",
+        "doc0285",
+        "doc0286",
+        "doc0287"
+      ],
+      "DistractorDocIds": [
+        "doc0283",
+        "doc0284",
+        "doc0285",
+        "doc0286",
+        "doc0287"
+      ],
+      "Answer": {
+        "Value": "Caleb Williams",
+        "NormalizedValue": "caleb williams",
+        "Aliases": [
+          "Caleb Williams"
+        ],
+        "NormalizedAliases": [
+          "caleb williams"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0283",
+        "doc0284",
+        "doc0285",
+        "doc0286",
+        "doc0287"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_284",
+      "Question": "Which city will host The World Games 2025?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0288",
+        "doc0289",
+        "doc0290",
+        "doc0291",
+        "doc0292"
+      ],
+      "DistractorDocIds": [
+        "doc0288",
+        "doc0289",
+        "doc0290",
+        "doc0291",
+        "doc0292"
+      ],
+      "Answer": {
+        "Value": "Chengdu",
+        "NormalizedValue": "chengdu",
+        "Aliases": [
+          "Chengdu"
+        ],
+        "NormalizedAliases": [
+          "chengdu"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0288",
+        "doc0289",
+        "doc0290",
+        "doc0291",
+        "doc0292"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_189",
+      "Question": "Who is the new CEO of Yahoo?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0293",
+        "doc0294",
+        "doc0295",
+        "doc0296",
+        "doc0297"
+      ],
+      "DistractorDocIds": [
+        "doc0293",
+        "doc0294",
+        "doc0295",
+        "doc0296",
+        "doc0297"
+      ],
+      "Answer": {
+        "Value": "Jim Lanzone",
+        "NormalizedValue": "jim lanzone",
+        "Aliases": [
+          "Jim Lanzone"
+        ],
+        "NormalizedAliases": [
+          "jim lanzone"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0293",
+        "doc0294",
+        "doc0295",
+        "doc0296",
+        "doc0297"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_232",
+      "Question": "What movie won the Oscar for Best Animated Film in 2023?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0298",
+        "doc0299",
+        "doc0300",
+        "doc0301",
+        "doc0302"
+      ],
+      "DistractorDocIds": [
+        "doc0298",
+        "doc0299",
+        "doc0300",
+        "doc0301",
+        "doc0302"
+      ],
+      "Answer": {
+        "Value": "Guillermo del Toro's Pinocchio",
+        "NormalizedValue": "guillermo del toro s pinocchio",
+        "Aliases": [
+          "Guillermo del Toro's Pinocchio"
+        ],
+        "NormalizedAliases": [
+          "guillermo del toro s pinocchio"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0298",
+        "doc0299",
+        "doc0300",
+        "doc0301",
+        "doc0302"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_243",
+      "Question": "When is the congressional hearing for TikTok CEO Shou Zi Chew?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0303",
+        "doc0304",
+        "doc0305",
+        "doc0306",
+        "doc0307"
+      ],
+      "DistractorDocIds": [
+        "doc0303",
+        "doc0304",
+        "doc0305",
+        "doc0306",
+        "doc0307"
+      ],
+      "Answer": {
+        "Value": "March 23",
+        "NormalizedValue": "march 23",
+        "Aliases": [
+          "March 23",
+          "Mar 23",
+          "Mar. 23",
+          "23 March",
+          "23 Mar",
+          "23 Mar."
+        ],
+        "NormalizedAliases": [
+          "march 23",
+          "mar 23",
+          "23 march",
+          "23 mar"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0303",
+        "doc0304",
+        "doc0305",
+        "doc0306",
+        "doc0307"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_46",
+      "Question": "When is the final of the 2022 FIFA World Cup?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0308",
+        "doc0309",
+        "doc0310",
+        "doc0311",
+        "doc0312"
+      ],
+      "DistractorDocIds": [
+        "doc0308",
+        "doc0309",
+        "doc0310",
+        "doc0311",
+        "doc0312"
+      ],
+      "Answer": {
+        "Value": "December 18",
+        "NormalizedValue": "december 18",
+        "Aliases": [
+          "December 18",
+          "Dec 18",
+          "Dec. 18",
+          "18 December",
+          "18 Dec",
+          "18 Dec."
+        ],
+        "NormalizedAliases": [
+          "december 18",
+          "dec 18",
+          "18 december",
+          "18 dec"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0308",
+        "doc0309",
+        "doc0310",
+        "doc0311",
+        "doc0312"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_256",
+      "Question": "How much did SM Entertainment's revenue grow in 2022?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0313",
+        "doc0314",
+        "doc0315",
+        "doc0316",
+        "doc0317"
+      ],
+      "DistractorDocIds": [
+        "doc0313",
+        "doc0314",
+        "doc0315",
+        "doc0316",
+        "doc0317"
+      ],
+      "Answer": {
+        "Value": "18.7%",
+        "NormalizedValue": "18 7",
+        "Aliases": [
+          "18.7%"
+        ],
+        "NormalizedAliases": [
+          "18 7"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0313",
+        "doc0314",
+        "doc0315",
+        "doc0316",
+        "doc0317"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_228",
+      "Question": "who is the ceo of twitter?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0318",
+        "doc0319",
+        "doc0320",
+        "doc0321",
+        "doc0322"
+      ],
+      "DistractorDocIds": [
+        "doc0318",
+        "doc0319",
+        "doc0320",
+        "doc0321",
+        "doc0322"
+      ],
+      "Answer": {
+        "Value": "Linda Yaccarino",
+        "NormalizedValue": "linda yaccarino",
+        "Aliases": [
+          "Linda Yaccarino"
+        ],
+        "NormalizedAliases": [
+          "linda yaccarino"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0318",
+        "doc0319",
+        "doc0320",
+        "doc0321",
+        "doc0322"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_217",
+      "Question": "Who won the election in Georgia?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0323",
+        "doc0324",
+        "doc0325",
+        "doc0326",
+        "doc0327"
+      ],
+      "DistractorDocIds": [
+        "doc0323",
+        "doc0324",
+        "doc0325",
+        "doc0326",
+        "doc0327"
+      ],
+      "Answer": {
+        "Value": "Brian Kemp",
+        "NormalizedValue": "brian kemp",
+        "Aliases": [
+          "Brian Kemp"
+        ],
+        "NormalizedAliases": [
+          "brian kemp"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0323",
+        "doc0324",
+        "doc0325",
+        "doc0326",
+        "doc0327"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_236",
+      "Question": "What is the price of Microsoft 365 Basic per month?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0328",
+        "doc0329",
+        "doc0330",
+        "doc0331",
+        "doc0332"
+      ],
+      "DistractorDocIds": [
+        "doc0328",
+        "doc0329",
+        "doc0330",
+        "doc0331",
+        "doc0332"
+      ],
+      "Answer": {
+        "Value": "$1.99",
+        "NormalizedValue": "1 99",
+        "Aliases": [
+          "$1.99"
+        ],
+        "NormalizedAliases": [
+          "1 99"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0328",
+        "doc0329",
+        "doc0330",
+        "doc0331",
+        "doc0332"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_132",
+      "Question": "When was Gotham Knights released?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0333",
+        "doc0334",
+        "doc0335",
+        "doc0336",
+        "doc0337"
+      ],
+      "DistractorDocIds": [
+        "doc0333",
+        "doc0334",
+        "doc0335",
+        "doc0336",
+        "doc0337"
+      ],
+      "Answer": {
+        "Value": "October 21",
+        "NormalizedValue": "october 21",
+        "Aliases": [
+          "October 21",
+          "Oct 21",
+          "Oct. 21",
+          "21 October",
+          "21 Oct",
+          "21 Oct."
+        ],
+        "NormalizedAliases": [
+          "october 21",
+          "oct 21",
+          "21 october",
+          "21 oct"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0333",
+        "doc0334",
+        "doc0335",
+        "doc0336",
+        "doc0337"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_65",
+      "Question": "who the women's singles U.S. Open 2022?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0338",
+        "doc0339",
+        "doc0340",
+        "doc0341",
+        "doc0342"
+      ],
+      "DistractorDocIds": [
+        "doc0338",
+        "doc0339",
+        "doc0340",
+        "doc0341",
+        "doc0342"
+      ],
+      "Answer": {
+        "Value": "Iga Swiatek",
+        "NormalizedValue": "iga swiatek",
+        "Aliases": [
+          "Iga Swiatek"
+        ],
+        "NormalizedAliases": [
+          "iga swiatek"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0338",
+        "doc0339",
+        "doc0340",
+        "doc0341",
+        "doc0342"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_207",
+      "Question": "What grouping is U.S. in World Cup 2022?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0343",
+        "doc0344",
+        "doc0345",
+        "doc0346",
+        "doc0347"
+      ],
+      "DistractorDocIds": [
+        "doc0343",
+        "doc0344",
+        "doc0345",
+        "doc0346",
+        "doc0347"
+      ],
+      "Answer": {
+        "Value": "Group B",
+        "NormalizedValue": "group b",
+        "Aliases": [
+          "Group B"
+        ],
+        "NormalizedAliases": [
+          "group b"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0343",
+        "doc0344",
+        "doc0345",
+        "doc0346",
+        "doc0347"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_42",
+      "Question": "What film won the 2022 Academy Award for Best Picture?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0348",
+        "doc0349",
+        "doc0350",
+        "doc0351",
+        "doc0352"
+      ],
+      "DistractorDocIds": [
+        "doc0348",
+        "doc0349",
+        "doc0350",
+        "doc0351",
+        "doc0352"
+      ],
+      "Answer": {
+        "Value": "CODA",
+        "NormalizedValue": "coda",
+        "Aliases": [
+          "CODA"
+        ],
+        "NormalizedAliases": [
+          "coda"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0348",
+        "doc0349",
+        "doc0350",
+        "doc0351",
+        "doc0352"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_131",
+      "Question": "How much is the fine that Meta is facing for failing to safeguard children's information on Instagram?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0353",
+        "doc0354",
+        "doc0355",
+        "doc0356",
+        "doc0357"
+      ],
+      "DistractorDocIds": [
+        "doc0353",
+        "doc0354",
+        "doc0355",
+        "doc0356",
+        "doc0357"
+      ],
+      "Answer": {
+        "Value": "405 million euros",
+        "NormalizedValue": "405 million euros",
+        "Aliases": [
+          "405 million euros"
+        ],
+        "NormalizedAliases": [
+          "405 million euros"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0353",
+        "doc0354",
+        "doc0355",
+        "doc0356",
+        "doc0357"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_270",
+      "Question": "Who was named the 2023 National Teacher of the Year?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0358",
+        "doc0359",
+        "doc0360",
+        "doc0361",
+        "doc0362"
+      ],
+      "DistractorDocIds": [
+        "doc0358",
+        "doc0359",
+        "doc0360",
+        "doc0361",
+        "doc0362"
+      ],
+      "Answer": {
+        "Value": "Rebecka Peterson",
+        "NormalizedValue": "rebecka peterson",
+        "Aliases": [
+          "Rebecka Peterson"
+        ],
+        "NormalizedAliases": [
+          "rebecka peterson"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0358",
+        "doc0359",
+        "doc0360",
+        "doc0361",
+        "doc0362"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_271",
+      "Question": "When does the 2023 Douglas County Fair & Rodeo start?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0363",
+        "doc0364",
+        "doc0365",
+        "doc0366",
+        "doc0367"
+      ],
+      "DistractorDocIds": [
+        "doc0363",
+        "doc0364",
+        "doc0365",
+        "doc0366",
+        "doc0367"
+      ],
+      "Answer": {
+        "Value": "July 28",
+        "NormalizedValue": "july 28",
+        "Aliases": [
+          "July 28",
+          "Jul 28",
+          "Jul. 28",
+          "28 July",
+          "28 Jul",
+          "28 Jul."
+        ],
+        "NormalizedAliases": [
+          "july 28",
+          "jul 28",
+          "28 july",
+          "28 jul"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0363",
+        "doc0364",
+        "doc0365",
+        "doc0366",
+        "doc0367"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_227",
+      "Question": "Who is the new president of the NCAA?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0368",
+        "doc0369",
+        "doc0370",
+        "doc0371",
+        "doc0372"
+      ],
+      "DistractorDocIds": [
+        "doc0368",
+        "doc0369",
+        "doc0370",
+        "doc0371",
+        "doc0372"
+      ],
+      "Answer": {
+        "Value": "Charlie Baker",
+        "NormalizedValue": "charlie baker",
+        "Aliases": [
+          "Charlie Baker"
+        ],
+        "NormalizedAliases": [
+          "charlie baker"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0368",
+        "doc0369",
+        "doc0370",
+        "doc0371",
+        "doc0372"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_9",
+      "Question": "How much are GA Tech softball 2022 season tickets?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0373",
+        "doc0374",
+        "doc0375",
+        "doc0376",
+        "doc0377"
+      ],
+      "DistractorDocIds": [
+        "doc0373",
+        "doc0374",
+        "doc0375",
+        "doc0376",
+        "doc0377"
+      ],
+      "Answer": {
+        "Value": "$100 per seat",
+        "NormalizedValue": "100 per seat",
+        "Aliases": [
+          "$100 per seat"
+        ],
+        "NormalizedAliases": [
+          "100 per seat"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0373",
+        "doc0374",
+        "doc0375",
+        "doc0376",
+        "doc0377"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_134",
+      "Question": "When did Queen Elizabeth II die?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0378",
+        "doc0379",
+        "doc0380",
+        "doc0381",
+        "doc0382"
+      ],
+      "DistractorDocIds": [
+        "doc0378",
+        "doc0379",
+        "doc0380",
+        "doc0381",
+        "doc0382"
+      ],
+      "Answer": {
+        "Value": "September 8",
+        "NormalizedValue": "september 8",
+        "Aliases": [
+          "September 8",
+          "Sep 8",
+          "Sep. 8",
+          "8 September",
+          "8 Sep",
+          "8 Sep.",
+          "Sept 8",
+          "Sept. 8",
+          "8 Sept",
+          "8 Sept."
+        ],
+        "NormalizedAliases": [
+          "september 8",
+          "sep 8",
+          "8 september",
+          "8 sep",
+          "sept 8",
+          "8 sept"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0378",
+        "doc0379",
+        "doc0380",
+        "doc0381",
+        "doc0382"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_99",
+      "Question": "Who won the U.S. all-around title at the U.S. Gymnastics Nationals 2022?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0383",
+        "doc0384",
+        "doc0385",
+        "doc0386",
+        "doc0387"
+      ],
+      "DistractorDocIds": [
+        "doc0383",
+        "doc0384",
+        "doc0385",
+        "doc0386",
+        "doc0387"
+      ],
+      "Answer": {
+        "Value": "Konnor McClain",
+        "NormalizedValue": "konnor mcclain",
+        "Aliases": [
+          "Konnor McClain"
+        ],
+        "NormalizedAliases": [
+          "konnor mcclain"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0383",
+        "doc0384",
+        "doc0385",
+        "doc0386",
+        "doc0387"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_275",
+      "Question": "When is the Google I/O conference 2023?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0388",
+        "doc0389",
+        "doc0390",
+        "doc0391",
+        "doc0392"
+      ],
+      "DistractorDocIds": [
+        "doc0388",
+        "doc0389",
+        "doc0390",
+        "doc0391",
+        "doc0392"
+      ],
+      "Answer": {
+        "Value": "May 10",
+        "NormalizedValue": "may 10",
+        "Aliases": [
+          "May 10",
+          "May. 10",
+          "10 May",
+          "10 May."
+        ],
+        "NormalizedAliases": [
+          "may 10",
+          "10 may"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0388",
+        "doc0389",
+        "doc0390",
+        "doc0391",
+        "doc0392"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_156",
+      "Question": "Where is EMNLP 2023 taking place?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0393",
+        "doc0394",
+        "doc0395",
+        "doc0396",
+        "doc0397"
+      ],
+      "DistractorDocIds": [
+        "doc0393",
+        "doc0394",
+        "doc0395",
+        "doc0396",
+        "doc0397"
+      ],
+      "Answer": {
+        "Value": "Singapore",
+        "NormalizedValue": "singapore",
+        "Aliases": [
+          "Singapore"
+        ],
+        "NormalizedAliases": [
+          "singapore"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0393",
+        "doc0394",
+        "doc0395",
+        "doc0396",
+        "doc0397"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_266",
+      "Question": "Which network received the most nominations for the 2023 Sports Emmy Awards?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0398",
+        "doc0399",
+        "doc0400",
+        "doc0401",
+        "doc0402"
+      ],
+      "DistractorDocIds": [
+        "doc0398",
+        "doc0399",
+        "doc0400",
+        "doc0401",
+        "doc0402"
+      ],
+      "Answer": {
+        "Value": "ESPN",
+        "NormalizedValue": "espn",
+        "Aliases": [
+          "ESPN"
+        ],
+        "NormalizedAliases": [
+          "espn"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0398",
+        "doc0399",
+        "doc0400",
+        "doc0401",
+        "doc0402"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_151",
+      "Question": "when was The Legend of Zelda: Tears of the Kingdom released?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0403",
+        "doc0404",
+        "doc0405",
+        "doc0406",
+        "doc0407"
+      ],
+      "DistractorDocIds": [
+        "doc0403",
+        "doc0404",
+        "doc0405",
+        "doc0406",
+        "doc0407"
+      ],
+      "Answer": {
+        "Value": "May 12 2023",
+        "NormalizedValue": "may 12 2023",
+        "Aliases": [
+          "May 12 2023",
+          "May 12, 2023",
+          "May. 12, 2023",
+          "12 May 2023",
+          "12 May, 2023",
+          "12 May., 2023"
+        ],
+        "NormalizedAliases": [
+          "may 12 2023",
+          "12 may 2023"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0403",
+        "doc0404",
+        "doc0405",
+        "doc0406",
+        "doc0407"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_157",
+      "Question": "What is the starting price for Virginia Tech 2023 football season tickets?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0408",
+        "doc0409",
+        "doc0410",
+        "doc0411",
+        "doc0412"
+      ],
+      "DistractorDocIds": [
+        "doc0408",
+        "doc0409",
+        "doc0410",
+        "doc0411",
+        "doc0412"
+      ],
+      "Answer": {
+        "Value": "$350",
+        "NormalizedValue": "350",
+        "Aliases": [
+          "$350"
+        ],
+        "NormalizedAliases": [
+          "350"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0408",
+        "doc0409",
+        "doc0410",
+        "doc0411",
+        "doc0412"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_222",
+      "Question": "Who won the Maxwell Award 2022 in college football?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0413",
+        "doc0414",
+        "doc0415",
+        "doc0416",
+        "doc0417"
+      ],
+      "DistractorDocIds": [
+        "doc0413",
+        "doc0414",
+        "doc0415",
+        "doc0416",
+        "doc0417"
+      ],
+      "Answer": {
+        "Value": "Caleb Williams",
+        "NormalizedValue": "caleb williams",
+        "Aliases": [
+          "Caleb Williams"
+        ],
+        "NormalizedAliases": [
+          "caleb williams"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0413",
+        "doc0414",
+        "doc0415",
+        "doc0416",
+        "doc0417"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_148",
+      "Question": "What was the inflation rate in the U.S. in August 2022?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0418",
+        "doc0419",
+        "doc0420",
+        "doc0421",
+        "doc0422"
+      ],
+      "DistractorDocIds": [
+        "doc0418",
+        "doc0419",
+        "doc0420",
+        "doc0421",
+        "doc0422"
+      ],
+      "Answer": {
+        "Value": "8.3%",
+        "NormalizedValue": "8 3",
+        "Aliases": [
+          "8.3%"
+        ],
+        "NormalizedAliases": [
+          "8 3"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0418",
+        "doc0419",
+        "doc0420",
+        "doc0421",
+        "doc0422"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_210",
+      "Question": "Who is Nebraska's new head football coach?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0423",
+        "doc0424",
+        "doc0425",
+        "doc0426",
+        "doc0427"
+      ],
+      "DistractorDocIds": [
+        "doc0423",
+        "doc0424",
+        "doc0425",
+        "doc0426",
+        "doc0427"
+      ],
+      "Answer": {
+        "Value": "Matt Rhule",
+        "NormalizedValue": "matt rhule",
+        "Aliases": [
+          "Matt Rhule"
+        ],
+        "NormalizedAliases": [
+          "matt rhule"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0423",
+        "doc0424",
+        "doc0425",
+        "doc0426",
+        "doc0427"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_31",
+      "Question": "Who won the Male Vocalist of the Year at the 2022 CMA ?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0428",
+        "doc0429",
+        "doc0430",
+        "doc0431",
+        "doc0432"
+      ],
+      "DistractorDocIds": [
+        "doc0428",
+        "doc0429",
+        "doc0430",
+        "doc0431",
+        "doc0432"
+      ],
+      "Answer": {
+        "Value": "Chris Stapleton",
+        "NormalizedValue": "chris stapleton",
+        "Aliases": [
+          "Chris Stapleton"
+        ],
+        "NormalizedAliases": [
+          "chris stapleton"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0428",
+        "doc0429",
+        "doc0430",
+        "doc0431",
+        "doc0432"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_288",
+      "Question": "How many jobs were created in April 2023?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0433",
+        "doc0434",
+        "doc0435",
+        "doc0436",
+        "doc0437"
+      ],
+      "DistractorDocIds": [
+        "doc0433",
+        "doc0434",
+        "doc0435",
+        "doc0436",
+        "doc0437"
+      ],
+      "Answer": {
+        "Value": "253,000",
+        "NormalizedValue": "253 000",
+        "Aliases": [
+          "253,000",
+          "253000"
+        ],
+        "NormalizedAliases": [
+          "253 000",
+          "253000"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0433",
+        "doc0434",
+        "doc0435",
+        "doc0436",
+        "doc0437"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_299",
+      "Question": "Who was the MVP of Super Bowl 2022?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0438",
+        "doc0439",
+        "doc0440",
+        "doc0441",
+        "doc0442"
+      ],
+      "DistractorDocIds": [
+        "doc0438",
+        "doc0439",
+        "doc0440",
+        "doc0441",
+        "doc0442"
+      ],
+      "Answer": {
+        "Value": "Cooper Kupp",
+        "NormalizedValue": "cooper kupp",
+        "Aliases": [
+          "Cooper Kupp"
+        ],
+        "NormalizedAliases": [
+          "cooper kupp"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0438",
+        "doc0439",
+        "doc0440",
+        "doc0441",
+        "doc0442"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_66",
+      "Question": "Who won the men's singles U.S. Open 2022?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0443",
+        "doc0444",
+        "doc0445",
+        "doc0446",
+        "doc0447"
+      ],
+      "DistractorDocIds": [
+        "doc0443",
+        "doc0444",
+        "doc0445",
+        "doc0446",
+        "doc0447"
+      ],
+      "Answer": {
+        "Value": "Carlos Alcaraz",
+        "NormalizedValue": "carlos alcaraz",
+        "Aliases": [
+          "Carlos Alcaraz"
+        ],
+        "NormalizedAliases": [
+          "carlos alcaraz"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0443",
+        "doc0444",
+        "doc0445",
+        "doc0446",
+        "doc0447"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_177",
+      "Question": "Who was awarded the 2022 Nobel Prize for Physiology and Medicine?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0448",
+        "doc0449",
+        "doc0450",
+        "doc0451",
+        "doc0452"
+      ],
+      "DistractorDocIds": [
+        "doc0448",
+        "doc0449",
+        "doc0450",
+        "doc0451",
+        "doc0452"
+      ],
+      "Answer": {
+        "Value": "Svante Pääbo",
+        "NormalizedValue": "svante pääbo",
+        "Aliases": [
+          "Svante Pääbo",
+          "Svante Paabo"
+        ],
+        "NormalizedAliases": [
+          "svante pääbo",
+          "svante paabo"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0448",
+        "doc0449",
+        "doc0450",
+        "doc0451",
+        "doc0452"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_267",
+      "Question": "Who is the Chairman of NBCUniversal Telemundo Enterprises?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0453",
+        "doc0454",
+        "doc0455",
+        "doc0456",
+        "doc0457"
+      ],
+      "DistractorDocIds": [
+        "doc0453",
+        "doc0454",
+        "doc0455",
+        "doc0456",
+        "doc0457"
+      ],
+      "Answer": {
+        "Value": "Beau Ferrari",
+        "NormalizedValue": "beau ferrari",
+        "Aliases": [
+          "Beau Ferrari"
+        ],
+        "NormalizedAliases": [
+          "beau ferrari"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0453",
+        "doc0454",
+        "doc0455",
+        "doc0456",
+        "doc0457"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_209",
+      "Question": "What is the title of the new season of \"Criminal Minds\"?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0458",
+        "doc0459",
+        "doc0460",
+        "doc0461",
+        "doc0462"
+      ],
+      "DistractorDocIds": [
+        "doc0458",
+        "doc0459",
+        "doc0460",
+        "doc0461",
+        "doc0462"
+      ],
+      "Answer": {
+        "Value": "Evolution",
+        "NormalizedValue": "evolution",
+        "Aliases": [
+          "Evolution"
+        ],
+        "NormalizedAliases": [
+          "evolution"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0458",
+        "doc0459",
+        "doc0460",
+        "doc0461",
+        "doc0462"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_85",
+      "Question": "Who won the 2022 Atlanta Open?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0463",
+        "doc0464",
+        "doc0465",
+        "doc0466",
+        "doc0467"
+      ],
+      "DistractorDocIds": [
+        "doc0463",
+        "doc0464",
+        "doc0465",
+        "doc0466",
+        "doc0467"
+      ],
+      "Answer": {
+        "Value": "Alex de Minaur",
+        "NormalizedValue": "alex de minaur",
+        "Aliases": [
+          "Alex de Minaur"
+        ],
+        "NormalizedAliases": [
+          "alex de minaur"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0463",
+        "doc0464",
+        "doc0465",
+        "doc0466",
+        "doc0467"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_51",
+      "Question": "Who won the women's singles Australian Open 2022?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0468",
+        "doc0469",
+        "doc0470",
+        "doc0471",
+        "doc0472"
+      ],
+      "DistractorDocIds": [
+        "doc0468",
+        "doc0469",
+        "doc0470",
+        "doc0471",
+        "doc0472"
+      ],
+      "Answer": {
+        "Value": "Ashleigh Barty",
+        "NormalizedValue": "ashleigh barty",
+        "Aliases": [
+          "Ashleigh Barty"
+        ],
+        "NormalizedAliases": [
+          "ashleigh barty"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0468",
+        "doc0469",
+        "doc0470",
+        "doc0471",
+        "doc0472"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_138",
+      "Question": "What is Trace Adkins' role in \"Monarch\"?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0473",
+        "doc0474",
+        "doc0475",
+        "doc0476",
+        "doc0477"
+      ],
+      "DistractorDocIds": [
+        "doc0473",
+        "doc0474",
+        "doc0475",
+        "doc0476",
+        "doc0477"
+      ],
+      "Answer": {
+        "Value": "Albie Roman",
+        "NormalizedValue": "albie roman",
+        "Aliases": [
+          "Albie Roman"
+        ],
+        "NormalizedAliases": [
+          "albie roman"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0473",
+        "doc0474",
+        "doc0475",
+        "doc0476",
+        "doc0477"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_91",
+      "Question": "When was BlenderBot 3 released?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0478",
+        "doc0479",
+        "doc0480",
+        "doc0481",
+        "doc0482"
+      ],
+      "DistractorDocIds": [
+        "doc0478",
+        "doc0479",
+        "doc0480",
+        "doc0481",
+        "doc0482"
+      ],
+      "Answer": {
+        "Value": "August 5",
+        "NormalizedValue": "august 5",
+        "Aliases": [
+          "August 5",
+          "Aug 5",
+          "Aug. 5",
+          "5 August",
+          "5 Aug",
+          "5 Aug."
+        ],
+        "NormalizedAliases": [
+          "august 5",
+          "aug 5",
+          "5 august",
+          "5 aug"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0478",
+        "doc0479",
+        "doc0480",
+        "doc0481",
+        "doc0482"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_241",
+      "Question": "Who will be playing the role of Billy Batson in Shazam! Fury of the Gods?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0483",
+        "doc0484",
+        "doc0485",
+        "doc0486",
+        "doc0487"
+      ],
+      "DistractorDocIds": [
+        "doc0483",
+        "doc0484",
+        "doc0485",
+        "doc0486",
+        "doc0487"
+      ],
+      "Answer": {
+        "Value": "Zachary Levi",
+        "NormalizedValue": "zachary levi",
+        "Aliases": [
+          "Zachary Levi"
+        ],
+        "NormalizedAliases": [
+          "zachary levi"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0483",
+        "doc0484",
+        "doc0485",
+        "doc0486",
+        "doc0487"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_88",
+      "Question": "What is the name of the horse in the movie \"Nope\"?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0488",
+        "doc0489",
+        "doc0490",
+        "doc0491",
+        "doc0492"
+      ],
+      "DistractorDocIds": [
+        "doc0488",
+        "doc0489",
+        "doc0490",
+        "doc0491",
+        "doc0492"
+      ],
+      "Answer": {
+        "Value": "Ghost",
+        "NormalizedValue": "ghost",
+        "Aliases": [
+          "Ghost"
+        ],
+        "NormalizedAliases": [
+          "ghost"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0488",
+        "doc0489",
+        "doc0490",
+        "doc0491",
+        "doc0492"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_161",
+      "Question": "Who were the top two contestants in the America's Got Talent Season 17 finale?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0493",
+        "doc0494",
+        "doc0495",
+        "doc0496",
+        "doc0497"
+      ],
+      "DistractorDocIds": [
+        "doc0493",
+        "doc0494",
+        "doc0495",
+        "doc0496",
+        "doc0497"
+      ],
+      "Answer": {
+        "Value": "Mayyas",
+        "NormalizedValue": "mayyas",
+        "Aliases": [
+          "Mayyas",
+          "Kristy Sellars"
+        ],
+        "NormalizedAliases": [
+          "mayyas",
+          "kristy sellars"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0493",
+        "doc0494",
+        "doc0495",
+        "doc0496",
+        "doc0497"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_96",
+      "Question": "What is the location of the Major League Baseball Field of Dreams Game 2022?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0498",
+        "doc0499",
+        "doc0500",
+        "doc0501",
+        "doc0502"
+      ],
+      "DistractorDocIds": [
+        "doc0498",
+        "doc0499",
+        "doc0500",
+        "doc0501",
+        "doc0502"
+      ],
+      "Answer": {
+        "Value": "Dyersville, Iowa",
+        "NormalizedValue": "dyersville iowa",
+        "Aliases": [
+          "Dyersville, Iowa"
+        ],
+        "NormalizedAliases": [
+          "dyersville iowa"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0498",
+        "doc0499",
+        "doc0500",
+        "doc0501",
+        "doc0502"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "rgb_215",
+      "Question": "Who did the USA play in the round of 16 at 2022 FIFA World Cup?",
+      "TargetDocIds": [],
+      "NegativeDocIds": [
+        "doc0503",
+        "doc0504",
+        "doc0505",
+        "doc0506",
+        "doc0507"
+      ],
+      "DistractorDocIds": [
+        "doc0503",
+        "doc0504",
+        "doc0505",
+        "doc0506",
+        "doc0507"
+      ],
+      "Answer": {
+        "Value": "Netherlands",
+        "NormalizedValue": "netherlands",
+        "Aliases": [
+          "Netherlands"
+        ],
+        "NormalizedAliases": [
+          "netherlands"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0503",
+        "doc0504",
+        "doc0505",
+        "doc0506",
+        "doc0507"
+      ],
+      "RetrievalPrecision": 0.0
+    }
+  ],
+  "Seed": 42,
+  "NumSamples": 100,
+  "CorpusStats": {
+    "TotalCorpusDocs": 627,
+    "UniqueTargetDocs": 0,
+    "NonTargetNoiseDocs": 627,
+    "ExtraUnreferencedDocIds": [
+      "doc0508",
+      "doc0509",
+      "doc0510",
+      "doc0511",
+      "doc0512",
+      "doc0513",
+      "doc0514",
+      "doc0515",
+      "doc0516",
+      "doc0517",
+      "doc0518",
+      "doc0519",
+      "doc0520",
+      "doc0521",
+      "doc0522",
+      "doc0523",
+      "doc0524",
+      "doc0525",
+      "doc0526",
+      "doc0527",
+      "doc0528",
+      "doc0529",
+      "doc0530",
+      "doc0531",
+      "doc0532",
+      "doc0533",
+      "doc0534",
+      "doc0535",
+      "doc0536",
+      "doc0537",
+      "doc0538",
+      "doc0539",
+      "doc0540",
+      "doc0541",
+      "doc0542",
+      "doc0543",
+      "doc0544",
+      "doc0545",
+      "doc0546",
+      "doc0547",
+      "doc0548",
+      "doc0549",
+      "doc0550",
+      "doc0551",
+      "doc0552",
+      "doc0553",
+      "doc0554",
+      "doc0555",
+      "doc0556",
+      "doc0557",
+      "doc0558",
+      "doc0559",
+      "doc0560",
+      "doc0561",
+      "doc0562",
+      "doc0563",
+      "doc0564",
+      "doc0565",
+      "doc0566",
+      "doc0567",
+      "doc0568",
+      "doc0569",
+      "doc0570",
+      "doc0571",
+      "doc0572",
+      "doc0573",
+      "doc0574",
+      "doc0575",
+      "doc0576",
+      "doc0577",
+      "doc0578",
+      "doc0579",
+      "doc0580",
+      "doc0581",
+      "doc0582",
+      "doc0583",
+      "doc0584",
+      "doc0585",
+      "doc0586",
+      "doc0587",
+      "doc0588",
+      "doc0589",
+      "doc0590",
+      "doc0591",
+      "doc0592",
+      "doc0593",
+      "doc0594",
+      "doc0595",
+      "doc0596",
+      "doc0597",
+      "doc0598",
+      "doc0599",
+      "doc0600",
+      "doc0601",
+      "doc0602",
+      "doc0603",
+      "doc0604",
+      "doc0605",
+      "doc0606",
+      "doc0607",
+      "doc0608",
+      "doc0609",
+      "doc0610",
+      "doc0611",
+      "doc0612",
+      "doc0613",
+      "doc0614",
+      "doc0615",
+      "doc0616",
+      "doc0617",
+      "doc0618",
+      "doc0619",
+      "doc0620",
+      "doc0621",
+      "doc0622",
+      "doc0623",
+      "doc0624",
+      "doc0625",
+      "doc0626",
+      "doc0627"
+    ]
+  }
+}

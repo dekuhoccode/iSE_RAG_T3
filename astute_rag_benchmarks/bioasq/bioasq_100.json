@@ -1,0 +1,3725 @@
+{
+  "Data": [
+    {
+      "QuestionId": "bioasq_4129",
+      "Question": "Which CYP gene polymorphism is a well-known predictor of efavirenz disposition?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0001"
+      ],
+      "Answer": {
+        "Value": "Cytochrome P450 (CYP) CYP2B6 G516T (rs3745274) is a well-known predictor of efavirenz disposition.",
+        "NormalizedValue": "cytochrome p450 cyp cyp2b6 g516t rs3745274 is well known predictor of efavirenz disposition",
+        "Aliases": [
+          "Cytochrome P450 (CYP) CYP2B6 G516T (rs3745274) is a well-known predictor of efavirenz disposition."
+        ],
+        "NormalizedAliases": [
+          "cytochrome p450 cyp cyp2b6 g516t rs3745274 is well known predictor of efavirenz disposition"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0285",
+        "doc0344",
+        "doc0021",
+        "doc0002",
+        "doc0398",
+        "doc0001",
+        "doc0065",
+        "doc0477",
+        "doc0394",
+        "doc0629"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_4540",
+      "Question": "Do only changes in coding regions of MEF2C cause developmental disorders?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "No. Non-coding region variants upstream of MEF2C cause severe developmental disorder through three distinct loss-of-function mechanisms.",
+        "NormalizedValue": "no non coding region variants upstream of mef2c cause severe developmental disorder through three distinct loss of function mechanisms",
+        "Aliases": [
+          "No. Non-coding region variants upstream of MEF2C cause severe developmental disorder through three distinct loss-of-function mechanisms."
+        ],
+        "NormalizedAliases": [
+          "no non coding region variants upstream of mef2c cause severe developmental disorder through three distinct loss of function mechanisms"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0208",
+        "doc0637",
+        "doc0544",
+        "doc0023",
+        "doc0174",
+        "doc0011",
+        "doc0346",
+        "doc0231",
+        "doc0368",
+        "doc0653"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_1549",
+      "Question": "Other than protein coding potential, what features set apart long non-coding RNAs from protein coding genes?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0002",
+        "doc0003",
+        "doc0004",
+        "doc0005",
+        "doc0006",
+        "doc0007",
+        "doc0008",
+        "doc0009",
+        "doc0010",
+        "doc0011",
+        "doc0012"
+      ],
+      "Answer": {
+        "Value": "Compared to protein coding genes, long non-coding RNAs (lncRNAs) display a bias towards two-exon transcripts. They are predominantly localized in the chromatin and nucleous. They are lower expressed and display a more tissue-specific expression pattern. LncRNAs are overall more weakly conserved than protein coding genes.",
+        "NormalizedValue": "compared to protein coding genes long non coding rnas lncrnas display bias towards two exon transcripts they are predominantly localized in chromatin and nucleous they are lower expressed and display more tissue specific expression pattern lncrnas are overall more weakly conserved than protein coding genes",
+        "Aliases": [
+          "Compared to protein coding genes, long non-coding RNAs (lncRNAs) display a bias towards two-exon transcripts. They are predominantly localized in the chromatin and nucleous. They are lower expressed and display a more tissue-specific expression pattern. LncRNAs are overall more weakly conserved than protein coding genes."
+        ],
+        "NormalizedAliases": [
+          "compared to protein coding genes long non coding rnas lncrnas display bias towards two exon transcripts they are predominantly localized in chromatin and nucleous they are lower expressed and display more tissue specific expression pattern lncrnas are overall more weakly conserved than protein coding genes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0008",
+        "doc0002",
+        "doc0004",
+        "doc0007",
+        "doc0011",
+        "doc0006",
+        "doc0005",
+        "doc0003",
+        "doc0010",
+        "doc0009"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2556",
+      "Question": "What is Alzheimers disease resilience?",
+      "TargetDocIds": [
+        "doc0013"
+      ],
+      "DistractorDocIds": [
+        "doc0014"
+      ],
+      "Answer": {
+        "Value": "Some 30 to 50% of older individuals who harbor AD pathology do not become symptomatic in their lifetime. It is hypothesized that such individuals exhibit cognitive resilience that protects against AD dementia.",
+        "NormalizedValue": "some 30 to 50 of older individuals who harbor ad pathology do not become symptomatic in their lifetime it is hypothesized that such individuals exhibit cognitive resilience that protects against ad dementia",
+        "Aliases": [
+          "Some 30 to 50% of older individuals who harbor AD pathology do not become symptomatic in their lifetime. It is hypothesized that such individuals exhibit cognitive resilience that protects against AD dementia."
+        ],
+        "NormalizedAliases": [
+          "some 30 to 50 of older individuals who harbor ad pathology do not become symptomatic in their lifetime it is hypothesized that such individuals exhibit cognitive resilience that protects against ad dementia"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0635",
+        "doc0013",
+        "doc0324",
+        "doc0564",
+        "doc0014",
+        "doc0403",
+        "doc0599",
+        "doc0318",
+        "doc0329",
+        "doc0273"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bioasq_1657",
+      "Question": "What is an approximate number of CTCF binding sites in the human genome?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0015",
+        "doc0016",
+        "doc0017",
+        "doc0018",
+        "doc0019",
+        "doc0020",
+        "doc0021",
+        "doc0022"
+      ],
+      "Answer": {
+        "Value": "The number of CTCF binding sites in the human genome lies between 31,000 and 50,000.",
+        "NormalizedValue": "number of ctcf binding sites in human genome lies between 31 000 and 50 000",
+        "Aliases": [
+          "The number of CTCF binding sites in the human genome lies between 31,000 and 50,000."
+        ],
+        "NormalizedAliases": [
+          "number of ctcf binding sites in human genome lies between 31 000 and 50 000"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0021",
+        "doc0020",
+        "doc0016",
+        "doc0346",
+        "doc0018",
+        "doc0022",
+        "doc0017",
+        "doc0019",
+        "doc0015",
+        "doc0063"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_1966",
+      "Question": "What is the function of yeast Clr4 on chromatin?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0023",
+        "doc0024",
+        "doc0025",
+        "doc0026",
+        "doc0027",
+        "doc0028",
+        "doc0029"
+      ],
+      "Answer": {
+        "Value": "Clr4 is known to regulate silencing and switching at the mating-type loci and to affect chromatin structure at centromeres. The Clr4 methyltransferase determines the subnuclear localization of the mating-type region in fission yeast. Heterochromatin assembly in fission yeast depends on the Clr4 histone methyltransferase, which targets H3K9.",
+        "NormalizedValue": "clr4 is known to regulate silencing and switching at mating type loci and to affect chromatin structure at centromeres clr4 methyltransferase determines subnuclear localization of mating type region in fission yeast heterochromatin assembly in fission yeast depends on clr4 histone methyltransferase which targets h3k9",
+        "Aliases": [
+          "Clr4 is known to regulate silencing and switching at the mating-type loci and to affect chromatin structure at centromeres. The Clr4 methyltransferase determines the subnuclear localization of the mating-type region in fission yeast. Heterochromatin assembly in fission yeast depends on the Clr4 histone methyltransferase, which targets H3K9."
+        ],
+        "NormalizedAliases": [
+          "clr4 is known to regulate silencing and switching at mating type loci and to affect chromatin structure at centromeres clr4 methyltransferase determines subnuclear localization of mating type region in fission yeast heterochromatin assembly in fission yeast depends on clr4 histone methyltransferase which targets h3k9"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0023",
+        "doc0026",
+        "doc0699",
+        "doc0029",
+        "doc0239",
+        "doc0028",
+        "doc0024",
+        "doc0027",
+        "doc0025",
+        "doc0133"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_1419",
+      "Question": "What is the prevalence of short QT syndrome?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0030",
+        "doc0031"
+      ],
+      "Answer": {
+        "Value": "The prevalence of short QT syndrome is low and varies between 0.01% and 0.1%",
+        "NormalizedValue": "prevalence of short qt syndrome is low and varies between 0 01 and 0 1",
+        "Aliases": [
+          "The prevalence of short QT syndrome is low and varies between 0.01% and 0.1%"
+        ],
+        "NormalizedAliases": [
+          "prevalence of short qt syndrome is low and varies between 0 01 and 0 1"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0030",
+        "doc0563",
+        "doc0367",
+        "doc0605",
+        "doc0031",
+        "doc0056",
+        "doc0479",
+        "doc0663",
+        "doc0372",
+        "doc0236"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_4067",
+      "Question": "Please list 3 small molecule CGRP-Receptor antagonists for migraine",
+      "TargetDocIds": [
+        "doc0039"
+      ],
+      "DistractorDocIds": [
+        "doc0032",
+        "doc0033",
+        "doc0034",
+        "doc0035",
+        "doc0036",
+        "doc0037",
+        "doc0038",
+        "doc0040",
+        "doc0041"
+      ],
+      "Answer": {
+        "Value": "Rimegepant and ubrogepant have been developed for acute migraine treatment, while atogepant is studied for migraine prophylaxis.",
+        "NormalizedValue": "rimegepant and ubrogepant have been developed for acute migraine treatment while atogepant is studied for migraine prophylaxis",
+        "Aliases": [
+          "Rimegepant and ubrogepant have been developed for acute migraine treatment, while atogepant is studied for migraine prophylaxis."
+        ],
+        "NormalizedAliases": [
+          "rimegepant and ubrogepant have been developed for acute migraine treatment while atogepant is studied for migraine prophylaxis"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0033",
+        "doc0035",
+        "doc0034",
+        "doc0038",
+        "doc0040",
+        "doc0039",
+        "doc0032",
+        "doc0036",
+        "doc0041",
+        "doc0037"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bioasq_119",
+      "Question": "Which kinase is inhibited by the small molecule KN-93?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0042",
+        "doc0043",
+        "doc0044",
+        "doc0045",
+        "doc0046",
+        "doc0047",
+        "doc0048",
+        "doc0049",
+        "doc0050",
+        "doc0051",
+        "doc0052"
+      ],
+      "Answer": {
+        "Value": "The calcium/calmodulin-dependent protein kinase-II (CaMK-II) is inhibited by the small molecule KN-93. KN-93 is a membrane-permeant calcium/calmodulin- dependent kinase II (CaMK-II)-selective inhibitor",
+        "NormalizedValue": "calcium calmodulin dependent protein kinase ii camk ii is inhibited by small molecule kn 93 kn 93 is membrane permeant calcium calmodulin dependent kinase ii camk ii selective inhibitor",
+        "Aliases": [
+          "The calcium/calmodulin-dependent protein kinase-II (CaMK-II) is inhibited by the small molecule KN-93. KN-93 is a membrane-permeant calcium/calmodulin- dependent kinase II (CaMK-II)-selective inhibitor"
+        ],
+        "NormalizedAliases": [
+          "calcium calmodulin dependent protein kinase ii camk ii is inhibited by small molecule kn 93 kn 93 is membrane permeant calcium calmodulin dependent kinase ii camk ii selective inhibitor"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0049",
+        "doc0044",
+        "doc0048",
+        "doc0042",
+        "doc0051",
+        "doc0046",
+        "doc0043",
+        "doc0045",
+        "doc0050",
+        "doc0047"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_732",
+      "Question": "Is autism one of the characteristics of Moebius syndrome?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0053",
+        "doc0054",
+        "doc0055",
+        "doc0056",
+        "doc0057"
+      ],
+      "Answer": {
+        "Value": "Moebius syndrome is a rare congenital disorder usually defined as a combination of facial weakness with impairment of ocular abduction. A strong association of Moebius syndrome with autism spectrum disorders (ASDs) has been suggested in early studies with heterogenous age groups.",
+        "NormalizedValue": "moebius syndrome is rare congenital disorder usually defined as combination of facial weakness with impairment of ocular abduction strong association of moebius syndrome with autism spectrum disorders asds has been suggested in early studies with heterogenous age groups",
+        "Aliases": [
+          "Moebius syndrome is a rare congenital disorder usually defined as a combination of facial weakness with impairment of ocular abduction. A strong association of Moebius syndrome with autism spectrum disorders (ASDs) has been suggested in early studies with heterogenous age groups."
+        ],
+        "NormalizedAliases": [
+          "moebius syndrome is rare congenital disorder usually defined as combination of facial weakness with impairment of ocular abduction strong association of moebius syndrome with autism spectrum disorders asds has been suggested in early studies with heterogenous age groups"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0053",
+        "doc0679",
+        "doc0057",
+        "doc0432",
+        "doc0055",
+        "doc0054",
+        "doc0288",
+        "doc0704",
+        "doc0527",
+        "doc0056"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_4711",
+      "Question": "Can METTL3 methylate long noncoding RNAs?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0058"
+      ],
+      "Answer": {
+        "Value": "Yes, METTL3 can modulate methylation and expression of lncRNA.",
+        "NormalizedValue": "yes mettl3 can modulate methylation and expression of lncrna",
+        "Aliases": [
+          "Yes, METTL3 can modulate methylation and expression of lncRNA."
+        ],
+        "NormalizedAliases": [
+          "yes mettl3 can modulate methylation and expression of lncrna"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0008",
+        "doc0003",
+        "doc0058",
+        "doc0240",
+        "doc0002",
+        "doc0012",
+        "doc0009",
+        "doc0006",
+        "doc0004",
+        "doc0007"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_3710",
+      "Question": "Has ORMD-0801 been tested in patients?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0059"
+      ],
+      "Answer": {
+        "Value": "Yes, ORMD-0801 has been tested in patients.",
+        "NormalizedValue": "yes ormd 0801 has been tested in patients",
+        "Aliases": [
+          "Yes, ORMD-0801 has been tested in patients."
+        ],
+        "NormalizedAliases": [
+          "yes ormd 0801 has been tested in patients"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0398",
+        "doc0312",
+        "doc0208",
+        "doc0059",
+        "doc0279",
+        "doc0548",
+        "doc0552",
+        "doc0466",
+        "doc0105",
+        "doc0155"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2326",
+      "Question": "How may CTCF mediate splicing?",
+      "TargetDocIds": [
+        "doc0066"
+      ],
+      "DistractorDocIds": [
+        "doc0060",
+        "doc0061",
+        "doc0062",
+        "doc0063",
+        "doc0064",
+        "doc0065"
+      ],
+      "Answer": {
+        "Value": "Two different mechanisms convey DNA methylation information into the regulation of alternative splicing. The first involves modulation of the elongation rate of RNA polymerase II (Pol II) by CCCTC-binding factor (CTCF) and methyl-CpG binding protein 2 (MeCP2); the second involves the formation of a protein bridge by heterochromatin protein 1 (HP1) that recruits splicing factors onto transcribed alternative exons.",
+        "NormalizedValue": "two different mechanisms convey dna methylation information into regulation of alternative splicing first involves modulation of elongation rate of rna polymerase ii pol ii by ccctc binding factor ctcf and methyl cpg binding protein 2 mecp2 second involves formation of protein bridge by heterochromatin protein 1 hp1 that recruits splicing factors onto transcribed alternative exons",
+        "Aliases": [
+          "Two different mechanisms convey DNA methylation information into the regulation of alternative splicing. The first involves modulation of the elongation rate of RNA polymerase II (Pol II) by CCCTC-binding factor (CTCF) and methyl-CpG binding protein 2 (MeCP2); the second involves the formation of a protein bridge by heterochromatin protein 1 (HP1) that recruits splicing factors onto transcribed alternative exons."
+        ],
+        "NormalizedAliases": [
+          "two different mechanisms convey dna methylation information into regulation of alternative splicing first involves modulation of elongation rate of rna polymerase ii pol ii by ccctc binding factor ctcf and methyl cpg binding protein 2 mecp2 second involves formation of protein bridge by heterochromatin protein 1 hp1 that recruits splicing factors onto transcribed alternative exons"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0063",
+        "doc0016",
+        "doc0066",
+        "doc0064",
+        "doc0062",
+        "doc0061",
+        "doc0060",
+        "doc0020",
+        "doc0065",
+        "doc0017"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bioasq_126",
+      "Question": "What are 'vildagliptin', 'sitagliptin', 'saxagliptin', 'alogliptin', 'linagliptin', and 'dutogliptin'?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0067",
+        "doc0068",
+        "doc0069",
+        "doc0070",
+        "doc0071",
+        "doc0072",
+        "doc0073",
+        "doc0074",
+        "doc0075",
+        "doc0076",
+        "doc0077",
+        "doc0078",
+        "doc0079",
+        "doc0080",
+        "doc0081",
+        "doc0082",
+        "doc0083",
+        "doc0084",
+        "doc0085",
+        "doc0086",
+        "doc0087",
+        "doc0088"
+      ],
+      "Answer": {
+        "Value": "\"Sitagliptin,\" \"vildagliptin,\" \"saxagliptin,\" \"alogliptin,\" \"linagliptin,\" and \"dutogliptin\" are dipeptidyl peptidase-4 (DPP-4) inhibitors.",
+        "NormalizedValue": "sitagliptin vildagliptin saxagliptin alogliptin linagliptin and dutogliptin are dipeptidyl peptidase 4 dpp 4 inhibitors",
+        "Aliases": [
+          "\"Sitagliptin,\" \"vildagliptin,\" \"saxagliptin,\" \"alogliptin,\" \"linagliptin,\" and \"dutogliptin\" are dipeptidyl peptidase-4 (DPP-4) inhibitors."
+        ],
+        "NormalizedAliases": [
+          "sitagliptin vildagliptin saxagliptin alogliptin linagliptin and dutogliptin are dipeptidyl peptidase 4 dpp 4 inhibitors"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0069",
+        "doc0072",
+        "doc0067",
+        "doc0068",
+        "doc0076",
+        "doc0070",
+        "doc0071",
+        "doc0074",
+        "doc0075",
+        "doc0073"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_1855",
+      "Question": "Which server is used for simulation of macromolecular diffusional association?",
+      "TargetDocIds": [
+        "doc0089"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Macromolecular interactions play a crucial role in biological systems. Simulation of diffusional association (SDA) is a software for carrying out Brownian dynamics simulations that can be used to study the interactions between two or more biological macromolecules. webSDA allows users to run Brownian dynamics simulations with SDA to study bimolecular association and encounter complex formation, to compute association rate constants, and to investigate macromolecular crowding using atomically detailed macromolecular structures. webSDA facilitates and automates the use of the SDA software, and offers user-friendly visualization of results.",
+        "NormalizedValue": "macromolecular interactions play crucial role in biological systems simulation of diffusional association sda is software for carrying out brownian dynamics simulations that can be used to study interactions between two or more biological macromolecules websda allows users to run brownian dynamics simulations with sda to study bimolecular association and encounter complex formation to compute association rate constants and to investigate macromolecular crowding using atomically detailed macromolecular structures websda facilitates and automates use of sda software and offers user friendly visualization of results",
+        "Aliases": [
+          "Macromolecular interactions play a crucial role in biological systems. Simulation of diffusional association (SDA) is a software for carrying out Brownian dynamics simulations that can be used to study the interactions between two or more biological macromolecules. webSDA allows users to run Brownian dynamics simulations with SDA to study bimolecular association and encounter complex formation, to compute association rate constants, and to investigate macromolecular crowding using atomically detailed macromolecular structures. webSDA facilitates and automates the use of the SDA software, and offers user-friendly visualization of results."
+        ],
+        "NormalizedAliases": [
+          "macromolecular interactions play crucial role in biological systems simulation of diffusional association sda is software for carrying out brownian dynamics simulations that can be used to study interactions between two or more biological macromolecules websda allows users to run brownian dynamics simulations with sda to study bimolecular association and encounter complex formation to compute association rate constants and to investigate macromolecular crowding using atomically detailed macromolecular structures websda facilitates and automates use of sda software and offers user friendly visualization of results"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0089",
+        "doc0312",
+        "doc0652",
+        "doc0565",
+        "doc0597",
+        "doc0402",
+        "doc0119",
+        "doc0294",
+        "doc0645",
+        "doc0705"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bioasq_1454",
+      "Question": "What is the association between moon cycle and rupture risk of intracranial aneurysms?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "The lunar cycle seems to affect the incidence of intracranial aneurysm rupture, with the new moon being associated with an increased risk of aneurysmal SAH.",
+        "NormalizedValue": "lunar cycle seems to affect incidence of intracranial aneurysm rupture with new moon being associated with increased risk of aneurysmal sah",
+        "Aliases": [
+          "The lunar cycle seems to affect the incidence of intracranial aneurysm rupture, with the new moon being associated with an increased risk of aneurysmal SAH."
+        ],
+        "NormalizedAliases": [
+          "lunar cycle seems to affect incidence of intracranial aneurysm rupture with new moon being associated with increased risk of aneurysmal sah"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0625",
+        "doc0523",
+        "doc0563",
+        "doc0526",
+        "doc0527",
+        "doc0402",
+        "doc0312",
+        "doc0279",
+        "doc0562",
+        "doc0565"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_1019",
+      "Question": "Which disease has been associated to a disruptive ALX1 protein?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0090",
+        "doc0091",
+        "doc0092",
+        "doc0093",
+        "doc0094",
+        "doc0095"
+      ],
+      "Answer": {
+        "Value": "Disruption of ALX1 causes extreme microphthalmia and severe facial clefting: expanding the spectrum of autosomal-recessive ALX-related frontonasal dysplasia.",
+        "NormalizedValue": "disruption of alx1 causes extreme microphthalmia and severe facial clefting expanding spectrum of autosomal recessive alx related frontonasal dysplasia",
+        "Aliases": [
+          "Disruption of ALX1 causes extreme microphthalmia and severe facial clefting: expanding the spectrum of autosomal-recessive ALX-related frontonasal dysplasia."
+        ],
+        "NormalizedAliases": [
+          "disruption of alx1 causes extreme microphthalmia and severe facial clefting expanding spectrum of autosomal recessive alx related frontonasal dysplasia"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0093",
+        "doc0611",
+        "doc0695",
+        "doc0091",
+        "doc0090",
+        "doc0318",
+        "doc0643",
+        "doc0092",
+        "doc0094",
+        "doc0095"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_4175",
+      "Question": "Which recombinant antibody therapeutics were granted marketing approval in 2014?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0096"
+      ],
+      "Answer": {
+        "Value": "Six recombinant antibody therapeutics (vedolizumab, siltuximab, ramucirumab, pembrolizumab, nivolumab, blinatumomab) were granted their first marketing approvals in 2014.",
+        "NormalizedValue": "six recombinant antibody therapeutics vedolizumab siltuximab ramucirumab pembrolizumab nivolumab blinatumomab were granted their first marketing approvals in 2014",
+        "Aliases": [
+          "Six recombinant antibody therapeutics (vedolizumab, siltuximab, ramucirumab, pembrolizumab, nivolumab, blinatumomab) were granted their first marketing approvals in 2014."
+        ],
+        "NormalizedAliases": [
+          "six recombinant antibody therapeutics vedolizumab siltuximab ramucirumab pembrolizumab nivolumab blinatumomab were granted their first marketing approvals in 2014"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0096",
+        "doc0249",
+        "doc0677",
+        "doc0478",
+        "doc0148",
+        "doc0036",
+        "doc0109",
+        "doc0323",
+        "doc0331",
+        "doc0531"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_1168",
+      "Question": "Which is the target of bortezomib used in cancer therapy?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0097",
+        "doc0098",
+        "doc0099",
+        "doc0100",
+        "doc0101",
+        "doc0102",
+        "doc0103",
+        "doc0104",
+        "doc0105",
+        "doc0106",
+        "doc0107",
+        "doc0108",
+        "doc0109",
+        "doc0110",
+        "doc0111",
+        "doc0112",
+        "doc0113",
+        "doc0114"
+      ],
+      "Answer": {
+        "Value": "Bortezomib is a potent and specific reversible ubiquitin/proteasome pathway inhibitor, which has shown strong in vitro antitumor activity as single agent and in combination with other cytotoxic drugs in a broad spectrum of hematological and solid malignancies.",
+        "NormalizedValue": "bortezomib is potent and specific reversible ubiquitin proteasome pathway inhibitor which has shown strong in vitro antitumor activity as single agent and in combination with other cytotoxic drugs in broad spectrum of hematological and solid malignancies",
+        "Aliases": [
+          "Bortezomib is a potent and specific reversible ubiquitin/proteasome pathway inhibitor, which has shown strong in vitro antitumor activity as single agent and in combination with other cytotoxic drugs in a broad spectrum of hematological and solid malignancies."
+        ],
+        "NormalizedAliases": [
+          "bortezomib is potent and specific reversible ubiquitin proteasome pathway inhibitor which has shown strong in vitro antitumor activity as single agent and in combination with other cytotoxic drugs in broad spectrum of hematological and solid malignancies"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0099",
+        "doc0101",
+        "doc0100",
+        "doc0103",
+        "doc0102",
+        "doc0098",
+        "doc0105",
+        "doc0106",
+        "doc0097",
+        "doc0104"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_431",
+      "Question": "Is invasion and metastasis one of the hallmarks of cancer?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0115"
+      ],
+      "Answer": {
+        "Value": "Yes, invasion and metastasis are one of the so-called hallmarks of cancer.",
+        "NormalizedValue": "yes invasion and metastasis are one of so called hallmarks of cancer",
+        "Aliases": [
+          "Yes, invasion and metastasis are one of the so-called hallmarks of cancer."
+        ],
+        "NormalizedAliases": [
+          "yes invasion and metastasis are one of so called hallmarks of cancer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0115",
+        "doc0134",
+        "doc0633",
+        "doc0296",
+        "doc0560",
+        "doc0711",
+        "doc0575",
+        "doc0346",
+        "doc0652",
+        "doc0299"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_1041",
+      "Question": "Which classes of endogenous retroelements are known to date?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0116",
+        "doc0117"
+      ],
+      "Answer": {
+        "Value": "Endogenous retroelements fall into two distinct classes: retrotransposons containing LTRs (Long Terminal Repeats), and retrostransposons lacking LTRs.",
+        "NormalizedValue": "endogenous retroelements fall into two distinct classes retrotransposons containing ltrs long terminal repeats and retrostransposons lacking ltrs",
+        "Aliases": [
+          "Endogenous retroelements fall into two distinct classes: retrotransposons containing LTRs (Long Terminal Repeats), and retrostransposons lacking LTRs."
+        ],
+        "NormalizedAliases": [
+          "endogenous retroelements fall into two distinct classes retrotransposons containing ltrs long terminal repeats and retrostransposons lacking ltrs"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0199",
+        "doc0172",
+        "doc0116",
+        "doc0117",
+        "doc0270",
+        "doc0503",
+        "doc0658",
+        "doc0228",
+        "doc0147",
+        "doc0359"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_294",
+      "Question": "What distinguishes lantibiotics from antibiotics?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0118",
+        "doc0119",
+        "doc0120",
+        "doc0121",
+        "doc0122",
+        "doc0123",
+        "doc0124",
+        "doc0125"
+      ],
+      "Answer": {
+        "Value": "Lantibiotic compounds are ribosomally synthesized antimicrobial peptides against which bacteria are not able to produce resistance, hence making them a good alternative to antibiotics. It is interesting that low levels of resistance have been reported for lantibiotics compared with commercial antibiotics. Given that there are very few examples of naturally occurring lantibiotic resistance, attempts have been made to deliberately induce resistance phenotypes in order to investigate this phenomenon. Other general forms of resistance include the formation of spores or biofilms, which are a common mechanistic response to many classes of antimicrobials.",
+        "NormalizedValue": "lantibiotic compounds are ribosomally synthesized antimicrobial peptides against which bacteria are not able to produce resistance hence making them good alternative to antibiotics it is interesting that low levels of resistance have been reported for lantibiotics compared with commercial antibiotics given that there are very few examples of naturally occurring lantibiotic resistance attempts have been made to deliberately induce resistance phenotypes in order to investigate this phenomenon other general forms of resistance include formation of spores or biofilms which are common mechanistic response to many classes of antimicrobials",
+        "Aliases": [
+          "Lantibiotic compounds are ribosomally synthesized antimicrobial peptides against which bacteria are not able to produce resistance, hence making them a good alternative to antibiotics. It is interesting that low levels of resistance have been reported for lantibiotics compared with commercial antibiotics. Given that there are very few examples of naturally occurring lantibiotic resistance, attempts have been made to deliberately induce resistance phenotypes in order to investigate this phenomenon. Other general forms of resistance include the formation of spores or biofilms, which are a common mechanistic response to many classes of antimicrobials."
+        ],
+        "NormalizedAliases": [
+          "lantibiotic compounds are ribosomally synthesized antimicrobial peptides against which bacteria are not able to produce resistance hence making them good alternative to antibiotics it is interesting that low levels of resistance have been reported for lantibiotics compared with commercial antibiotics given that there are very few examples of naturally occurring lantibiotic resistance attempts have been made to deliberately induce resistance phenotypes in order to investigate this phenomenon other general forms of resistance include formation of spores or biofilms which are common mechanistic response to many classes of antimicrobials"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0119",
+        "doc0125",
+        "doc0118",
+        "doc0625",
+        "doc0120",
+        "doc0123",
+        "doc0122",
+        "doc0121",
+        "doc0512",
+        "doc0124"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2320",
+      "Question": "Which topoisomerase is essential in yeast?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0126",
+        "doc0127",
+        "doc0128",
+        "doc0129",
+        "doc0130",
+        "doc0131",
+        "doc0132",
+        "doc0133",
+        "doc0134",
+        "doc0135",
+        "doc0136",
+        "doc0137"
+      ],
+      "Answer": {
+        "Value": "Eukaryotic DNA topoisomerase II is an abundant nuclear enzyme that is essential for cell proliferation. Yeast DNA topoisomerase II is encoded by a single-copy, essential gene.",
+        "NormalizedValue": "eukaryotic dna topoisomerase ii is abundant nuclear enzyme that is essential for cell proliferation yeast dna topoisomerase ii is encoded by single copy essential gene",
+        "Aliases": [
+          "Eukaryotic DNA topoisomerase II is an abundant nuclear enzyme that is essential for cell proliferation. Yeast DNA topoisomerase II is encoded by a single-copy, essential gene."
+        ],
+        "NormalizedAliases": [
+          "eukaryotic dna topoisomerase ii is abundant nuclear enzyme that is essential for cell proliferation yeast dna topoisomerase ii is encoded by single copy essential gene"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0130",
+        "doc0133",
+        "doc0131",
+        "doc0135",
+        "doc0132",
+        "doc0134",
+        "doc0126",
+        "doc0129",
+        "doc0127",
+        "doc0128"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_4606",
+      "Question": "Is REGN5458 a single-targeted antibody?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "No, REGN5458 is a bispecific antibody.",
+        "NormalizedValue": "no regn5458 is bispecific antibody",
+        "Aliases": [
+          "No, REGN5458 is a bispecific antibody."
+        ],
+        "NormalizedAliases": [
+          "no regn5458 is bispecific antibody"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0328",
+        "doc0065",
+        "doc0032",
+        "doc0594",
+        "doc0577",
+        "doc0596",
+        "doc0039",
+        "doc0384",
+        "doc0107",
+        "doc0552"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2000",
+      "Question": "List metalloenzyme inhibitors.",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0138",
+        "doc0139",
+        "doc0140",
+        "doc0141",
+        "doc0142",
+        "doc0143",
+        "doc0144",
+        "doc0145"
+      ],
+      "Answer": {
+        "Value": "Foscarnet\nVT-1129\nVT-1161 \nBB-3497\nhydroxamate molecules\nsiderophores",
+        "NormalizedValue": "foscarnet vt 1129 vt 1161 bb 3497 hydroxamate molecules siderophores",
+        "Aliases": [
+          "Foscarnet\nVT-1129\nVT-1161 \nBB-3497\nhydroxamate molecules\nsiderophores"
+        ],
+        "NormalizedAliases": [
+          "foscarnet vt 1129 vt 1161 bb 3497 hydroxamate molecules siderophores"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0142",
+        "doc0138",
+        "doc0143",
+        "doc0141",
+        "doc0139",
+        "doc0140",
+        "doc0144",
+        "doc0070",
+        "doc0073",
+        "doc0145"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_4275",
+      "Question": "Which disease is treated with Risdiplam?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0146",
+        "doc0147",
+        "doc0148",
+        "doc0149",
+        "doc0150",
+        "doc0151",
+        "doc0152",
+        "doc0153",
+        "doc0154",
+        "doc0155",
+        "doc0156",
+        "doc0157",
+        "doc0158",
+        "doc0159"
+      ],
+      "Answer": {
+        "Value": "Risdiplam is approved for spinal muscular atrophy.",
+        "NormalizedValue": "risdiplam is approved for spinal muscular atrophy",
+        "Aliases": [
+          "Risdiplam is approved for spinal muscular atrophy."
+        ],
+        "NormalizedAliases": [
+          "risdiplam is approved for spinal muscular atrophy"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0155",
+        "doc0146",
+        "doc0152",
+        "doc0154",
+        "doc0149",
+        "doc0148",
+        "doc0150",
+        "doc0151",
+        "doc0153",
+        "doc0147"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_221",
+      "Question": "What is the generic name of Gliolan?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0160",
+        "doc0161",
+        "doc0162",
+        "doc0163",
+        "doc0164"
+      ],
+      "Answer": {
+        "Value": "5-aminolevulinic acid (or 5-ALA) is the generic name of Gliolan. It is approved for fluorescence-guided resections of adult malignant gliomas.",
+        "NormalizedValue": "5 aminolevulinic acid or 5 ala is generic name of gliolan it is approved for fluorescence guided resections of adult malignant gliomas",
+        "Aliases": [
+          "5-aminolevulinic acid (or 5-ALA) is the generic name of Gliolan. It is approved for fluorescence-guided resections of adult malignant gliomas."
+        ],
+        "NormalizedAliases": [
+          "5 aminolevulinic acid or 5 ala is generic name of gliolan it is approved for fluorescence guided resections of adult malignant gliomas"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0163",
+        "doc0293",
+        "doc0160",
+        "doc0080",
+        "doc0073",
+        "doc0161",
+        "doc0164",
+        "doc0162",
+        "doc0713",
+        "doc0331"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_962",
+      "Question": "What is DeepCAGE?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0165"
+      ],
+      "Answer": {
+        "Value": "The cap analysis of gene expression (CAGE) technology has been established to detect transcriptional starting sites (TSSs) and expression levels by utilizing 5' cDNA tags and PCR. It has been reported that the amount of templates is proportional to the amplification efficiency of PCR. CAGE has been used as a key technique for analyzing promoter activity and finding new transcripts including alternative spliced products and noncoding transcripts. DeepCAGE can be utilized for high-throughput next-generation sequencing technology. DeepCAGE can produce much deeper transcriptome datasets and can reveal more details of the regulatory network.",
+        "NormalizedValue": "cap analysis of gene expression cage technology has been established to detect transcriptional starting sites tsss and expression levels by utilizing 5 cdna tags and pcr it has been reported that amount of templates is proportional to amplification efficiency of pcr cage has been used as key technique for analyzing promoter activity and finding new transcripts including alternative spliced products and noncoding transcripts deepcage can be utilized for high throughput next generation sequencing technology deepcage can produce much deeper transcriptome datasets and can reveal more details of regulatory network",
+        "Aliases": [
+          "The cap analysis of gene expression (CAGE) technology has been established to detect transcriptional starting sites (TSSs) and expression levels by utilizing 5' cDNA tags and PCR. It has been reported that the amount of templates is proportional to the amplification efficiency of PCR. CAGE has been used as a key technique for analyzing promoter activity and finding new transcripts including alternative spliced products and noncoding transcripts. DeepCAGE can be utilized for high-throughput next-generation sequencing technology. DeepCAGE can produce much deeper transcriptome datasets and can reveal more details of the regulatory network."
+        ],
+        "NormalizedAliases": [
+          "cap analysis of gene expression cage technology has been established to detect transcriptional starting sites tsss and expression levels by utilizing 5 cdna tags and pcr it has been reported that amount of templates is proportional to amplification efficiency of pcr cage has been used as key technique for analyzing promoter activity and finding new transcripts including alternative spliced products and noncoding transcripts deepcage can be utilized for high throughput next generation sequencing technology deepcage can produce much deeper transcriptome datasets and can reveal more details of regulatory network"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0413",
+        "doc0232",
+        "doc0165",
+        "doc0135",
+        "doc0569",
+        "doc0130",
+        "doc0145",
+        "doc0163",
+        "doc0519",
+        "doc0283"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_1684",
+      "Question": "List some ways to reverse Tau hyperphosphorylation in Tauopathies?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0166",
+        "doc0167",
+        "doc0168",
+        "doc0169",
+        "doc0170"
+      ],
+      "Answer": {
+        "Value": "Different ways have been used to try to reverse Tau hyperphosphorylation through administration of inhibitors such as: 7-nitroindazole,  memantine, glycogen synthase kinase-3 inhibitors. \nOther approaches are transplantation of Human umbilical cord blood-derived mesenchymal stem cells and administration of M1 muscarinic agonists.",
+        "NormalizedValue": "different ways have been used to try to reverse tau hyperphosphorylation through administration of inhibitors such as 7 nitroindazole memantine glycogen synthase kinase 3 inhibitors other approaches are transplantation of human umbilical cord blood derived mesenchymal stem cells and administration of m1 muscarinic agonists",
+        "Aliases": [
+          "Different ways have been used to try to reverse Tau hyperphosphorylation through administration of inhibitors such as: 7-nitroindazole,  memantine, glycogen synthase kinase-3 inhibitors. \nOther approaches are transplantation of Human umbilical cord blood-derived mesenchymal stem cells and administration of M1 muscarinic agonists."
+        ],
+        "NormalizedAliases": [
+          "different ways have been used to try to reverse tau hyperphosphorylation through administration of inhibitors such as 7 nitroindazole memantine glycogen synthase kinase 3 inhibitors other approaches are transplantation of human umbilical cord blood derived mesenchymal stem cells and administration of m1 muscarinic agonists"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0167",
+        "doc0166",
+        "doc0654",
+        "doc0468",
+        "doc0170",
+        "doc0116",
+        "doc0169",
+        "doc0168",
+        "doc0387",
+        "doc0474"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_4022",
+      "Question": "What is a likely origin of intronless genes?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0171",
+        "doc0172",
+        "doc0173",
+        "doc0174",
+        "doc0175"
+      ],
+      "Answer": {
+        "Value": "More than half of SEGs identified in most of the species have at least one ortholog multiple exon gene in the same genome, which provides insight to their possible origin by retrotransposition",
+        "NormalizedValue": "more than half of segs identified in most of species have at least one ortholog multiple exon gene in same genome which provides insight to their possible origin by retrotransposition",
+        "Aliases": [
+          "More than half of SEGs identified in most of the species have at least one ortholog multiple exon gene in the same genome, which provides insight to their possible origin by retrotransposition"
+        ],
+        "NormalizedAliases": [
+          "more than half of segs identified in most of species have at least one ortholog multiple exon gene in same genome which provides insight to their possible origin by retrotransposition"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0173",
+        "doc0171",
+        "doc0648",
+        "doc0193",
+        "doc0175",
+        "doc0253",
+        "doc0037",
+        "doc0019",
+        "doc0172",
+        "doc0174"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2818",
+      "Question": "Describe OligoSTORM",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "OligoSTORM and OligoDNA-PAINT meld the Oligopaint technology for fluorescent in situ hybridization (FISH) with, respectively, Stochastic Optical Reconstruction Microscopy (STORM) and DNA-based Point Accumulation for Imaging in Nanoscale Topography (DNA-PAINT) to enable in situ single-molecule super-resolution imaging of nucleic acids. Both strategies enable ≤20 nm resolution and are appropriate for imaging nanoscale features of the genomes of a wide range of species, including human, mouse, and fruit fly (Drosophila).",
+        "NormalizedValue": "oligostorm and oligodna paint meld oligopaint technology for fluorescent in situ hybridization fish with respectively stochastic optical reconstruction microscopy storm and dna based point accumulation for imaging in nanoscale topography dna paint to enable in situ single molecule super resolution imaging of nucleic acids both strategies enable ≤20 nm resolution and are appropriate for imaging nanoscale features of genomes of wide range of species including human mouse and fruit fly drosophila",
+        "Aliases": [
+          "OligoSTORM and OligoDNA-PAINT meld the Oligopaint technology for fluorescent in situ hybridization (FISH) with, respectively, Stochastic Optical Reconstruction Microscopy (STORM) and DNA-based Point Accumulation for Imaging in Nanoscale Topography (DNA-PAINT) to enable in situ single-molecule super-resolution imaging of nucleic acids. Both strategies enable ≤20 nm resolution and are appropriate for imaging nanoscale features of the genomes of a wide range of species, including human, mouse, and fruit fly (Drosophila)."
+        ],
+        "NormalizedAliases": [
+          "oligostorm and oligodna paint meld oligopaint technology for fluorescent in situ hybridization fish with respectively stochastic optical reconstruction microscopy storm and dna based point accumulation for imaging in nanoscale topography dna paint to enable in situ single molecule super resolution imaging of nucleic acids both strategies enable ≤20 nm resolution and are appropriate for imaging nanoscale features of genomes of wide range of species including human mouse and fruit fly drosophila"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0368",
+        "doc0523",
+        "doc0516",
+        "doc0254",
+        "doc0054",
+        "doc0399",
+        "doc0640",
+        "doc0574",
+        "doc0521",
+        "doc0085"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_1012",
+      "Question": "List interaction partners for the protein GATA1.",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0176",
+        "doc0177",
+        "doc0178",
+        "doc0179",
+        "doc0180"
+      ],
+      "Answer": {
+        "Value": "GATA-1 interact with factor Gfi-1b, the repressive MeCP1 complex, the chromatin remodeling ACF/WCRF complex, FOG-1, TAL-1, Ldb-1 and LMO2-C.",
+        "NormalizedValue": "gata 1 interact with factor gfi 1b repressive mecp1 complex chromatin remodeling acf wcrf complex fog 1 tal 1 ldb 1 and lmo2 c",
+        "Aliases": [
+          "GATA-1 interact with factor Gfi-1b, the repressive MeCP1 complex, the chromatin remodeling ACF/WCRF complex, FOG-1, TAL-1, Ldb-1 and LMO2-C."
+        ],
+        "NormalizedAliases": [
+          "gata 1 interact with factor gfi 1b repressive mecp1 complex chromatin remodeling acf wcrf complex fog 1 tal 1 ldb 1 and lmo2 c"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0180",
+        "doc0594",
+        "doc0008",
+        "doc0177",
+        "doc0176",
+        "doc0547",
+        "doc0179",
+        "doc0178",
+        "doc0198",
+        "doc0710"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_949",
+      "Question": "Do R-loops tend to form at sites of DNA replication?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0181",
+        "doc0182",
+        "doc0183",
+        "doc0184",
+        "doc0185",
+        "doc0186",
+        "doc0187",
+        "doc0188",
+        "doc0189",
+        "doc0190",
+        "doc0191",
+        "doc0192",
+        "doc0193",
+        "doc0194"
+      ],
+      "Answer": {
+        "Value": "R-loops co-localize with the ORC within the same CpG island region in a significant fraction of these efficient replication origins. Physiological R-loop formation at CpG island promoters can contribute to DNA replication origin specification at these regions, the most efficient replication initiation sites in mammalian cells. One mechanism may be that downstream of a replication block, RNA at R-loops is extended by DNA polymerase I, opening up the DNA duplex and leading to the recruitment of the replisome. This would allow replication to proceed while the original block is repaired or bypassed. Thus, the organized structure of the R-loop is critical for primer RNA function in vivo with important implications for the RNA processing and DNA replication machinery.",
+        "NormalizedValue": "r loops co localize with orc within same cpg island region in significant fraction of these efficient replication origins physiological r loop formation at cpg island promoters can contribute to dna replication origin specification at these regions most efficient replication initiation sites in mammalian cells one mechanism may be that downstream of replication block rna at r loops is extended by dna polymerase i opening up dna duplex and leading to recruitment of replisome this would allow replication to proceed while original block is repaired or bypassed thus organized structure of r loop is critical for primer rna function in vivo with important implications for rna processing and dna replication machinery",
+        "Aliases": [
+          "R-loops co-localize with the ORC within the same CpG island region in a significant fraction of these efficient replication origins. Physiological R-loop formation at CpG island promoters can contribute to DNA replication origin specification at these regions, the most efficient replication initiation sites in mammalian cells. One mechanism may be that downstream of a replication block, RNA at R-loops is extended by DNA polymerase I, opening up the DNA duplex and leading to the recruitment of the replisome. This would allow replication to proceed while the original block is repaired or bypassed. Thus, the organized structure of the R-loop is critical for primer RNA function in vivo with important implications for the RNA processing and DNA replication machinery."
+        ],
+        "NormalizedAliases": [
+          "r loops co localize with orc within same cpg island region in significant fraction of these efficient replication origins physiological r loop formation at cpg island promoters can contribute to dna replication origin specification at these regions most efficient replication initiation sites in mammalian cells one mechanism may be that downstream of replication block rna at r loops is extended by dna polymerase i opening up dna duplex and leading to recruitment of replisome this would allow replication to proceed while original block is repaired or bypassed thus organized structure of r loop is critical for primer rna function in vivo with important implications for rna processing and dna replication machinery"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0190",
+        "doc0185",
+        "doc0188",
+        "doc0189",
+        "doc0182",
+        "doc0187",
+        "doc0183",
+        "doc0186",
+        "doc0181",
+        "doc0184"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_100",
+      "Question": "What is the function of the AIRE gene at the embryonic stage?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0195",
+        "doc0196",
+        "doc0197",
+        "doc0198"
+      ],
+      "Answer": {
+        "Value": "Aire regulates the expression of differentiation-associated genes and self-renewal of embryonic stem cells. Aire and Deaf1 help regulate the ectopic expression of diverse tissue-specific antigens to establish self-immune tolerance. Knockdown of Aire in mouse ESCs resulted in significantly decreased clone-forming efficiency as well as attenuated cell cycle, suggesting Aire plays a role in ESC self-renewal. Aire promotes the expression of the pluripotent factor Lin28 and the self-renewal of ES cells.",
+        "NormalizedValue": "aire regulates expression of differentiation associated genes and self renewal of embryonic stem cells aire and deaf1 help regulate ectopic expression of diverse tissue specific antigens to establish self immune tolerance knockdown of aire in mouse escs resulted in significantly decreased clone forming efficiency as well as attenuated cell cycle suggesting aire plays role in esc self renewal aire promotes expression of pluripotent factor lin28 and self renewal of es cells",
+        "Aliases": [
+          "Aire regulates the expression of differentiation-associated genes and self-renewal of embryonic stem cells. Aire and Deaf1 help regulate the ectopic expression of diverse tissue-specific antigens to establish self-immune tolerance. Knockdown of Aire in mouse ESCs resulted in significantly decreased clone-forming efficiency as well as attenuated cell cycle, suggesting Aire plays a role in ESC self-renewal. Aire promotes the expression of the pluripotent factor Lin28 and the self-renewal of ES cells."
+        ],
+        "NormalizedAliases": [
+          "aire regulates expression of differentiation associated genes and self renewal of embryonic stem cells aire and deaf1 help regulate ectopic expression of diverse tissue specific antigens to establish self immune tolerance knockdown of aire in mouse escs resulted in significantly decreased clone forming efficiency as well as attenuated cell cycle suggesting aire plays role in esc self renewal aire promotes expression of pluripotent factor lin28 and self renewal of es cells"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0630",
+        "doc0187",
+        "doc0198",
+        "doc0196",
+        "doc0197",
+        "doc0266",
+        "doc0195",
+        "doc0090",
+        "doc0589",
+        "doc0049"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_39",
+      "Question": "What are the effects of depleting protein  km23-1 (DYNLRB1)  in a cell?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0199",
+        "doc0200",
+        "doc0201",
+        "doc0202",
+        "doc0203"
+      ],
+      "Answer": {
+        "Value": "The knockdown of km23-1 results in numerous effects at the cellular level, such as decreased cell migration. Additionaly, km23-1 is involved in signalling pathways and its knockdown results in decreased RhoA activation, inhibition of TGFβ-mediated activation of ERK and JNK, phosphorylation of c-Jun, transactivation of the c-Jun promoter and decreased TGFbeta responses.",
+        "NormalizedValue": "knockdown of km23 1 results in numerous effects at cellular level such as decreased cell migration additionaly km23 1 is involved in signalling pathways and its knockdown results in decreased rhoa activation inhibition of tgfβ mediated activation of erk and jnk phosphorylation of c jun transactivation of c jun promoter and decreased tgfbeta responses",
+        "Aliases": [
+          "The knockdown of km23-1 results in numerous effects at the cellular level, such as decreased cell migration. Additionaly, km23-1 is involved in signalling pathways and its knockdown results in decreased RhoA activation, inhibition of TGFβ-mediated activation of ERK and JNK, phosphorylation of c-Jun, transactivation of the c-Jun promoter and decreased TGFbeta responses."
+        ],
+        "NormalizedAliases": [
+          "knockdown of km23 1 results in numerous effects at cellular level such as decreased cell migration additionaly km23 1 is involved in signalling pathways and its knockdown results in decreased rhoa activation inhibition of tgfβ mediated activation of erk and jnk phosphorylation of c jun transactivation of c jun promoter and decreased tgfbeta responses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0486",
+        "doc0201",
+        "doc0309",
+        "doc0483",
+        "doc0203",
+        "doc0202",
+        "doc0496",
+        "doc0200",
+        "doc0179",
+        "doc0199"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_371",
+      "Question": "How homoplasy affects phylogenetic reconstruction?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0204",
+        "doc0205",
+        "doc0206",
+        "doc0207",
+        "doc0208",
+        "doc0209",
+        "doc0210",
+        "doc0211",
+        "doc0212",
+        "doc0213",
+        "doc0214",
+        "doc0215",
+        "doc0216",
+        "doc0217",
+        "doc0218",
+        "doc0219",
+        "doc0220",
+        "doc0221",
+        "doc0222",
+        "doc0223"
+      ],
+      "Answer": {
+        "Value": "Evolutionary processes create both newly derived characteristics shared by related descendant lineages (homology) and \"false\" similarities which confound phylogenetic reconstruction (homoplasy). Homology arises by divergent evolution from a common ancestor and provides us with a phylogenetic signal, while homoplasy arises by convergent evolution or random coincidence. Homoplastic characters do not allows branch points and clade membership to be accurately estimated, as they may group unrelated taxa together. Such characters add \"noise\" in phylogenetic analysis and are not informative for the population genetics and the phylogenetic reconstruction of closely related taxa. In phylogenetic reconstruction, homoplasy leads to inaccurate conclusions about phylogenetic relationships among operational taxonomic units, and characters with high degree of homoplasy result in incongruences of cladistic relationships.",
+        "NormalizedValue": "evolutionary processes create both newly derived characteristics shared by related descendant lineages homology and false similarities which confound phylogenetic reconstruction homoplasy homology arises by divergent evolution from common ancestor and provides us with phylogenetic signal while homoplasy arises by convergent evolution or random coincidence homoplastic characters do not allows branch points and clade membership to be accurately estimated as they may group unrelated taxa together such characters add noise in phylogenetic analysis and are not informative for population genetics and phylogenetic reconstruction of closely related taxa in phylogenetic reconstruction homoplasy leads to inaccurate conclusions about phylogenetic relationships among operational taxonomic units and characters with high degree of homoplasy result in incongruences of cladistic relationships",
+        "Aliases": [
+          "Evolutionary processes create both newly derived characteristics shared by related descendant lineages (homology) and \"false\" similarities which confound phylogenetic reconstruction (homoplasy). Homology arises by divergent evolution from a common ancestor and provides us with a phylogenetic signal, while homoplasy arises by convergent evolution or random coincidence. Homoplastic characters do not allows branch points and clade membership to be accurately estimated, as they may group unrelated taxa together. Such characters add \"noise\" in phylogenetic analysis and are not informative for the population genetics and the phylogenetic reconstruction of closely related taxa. In phylogenetic reconstruction, homoplasy leads to inaccurate conclusions about phylogenetic relationships among operational taxonomic units, and characters with high degree of homoplasy result in incongruences of cladistic relationships."
+        ],
+        "NormalizedAliases": [
+          "evolutionary processes create both newly derived characteristics shared by related descendant lineages homology and false similarities which confound phylogenetic reconstruction homoplasy homology arises by divergent evolution from common ancestor and provides us with phylogenetic signal while homoplasy arises by convergent evolution or random coincidence homoplastic characters do not allows branch points and clade membership to be accurately estimated as they may group unrelated taxa together such characters add noise in phylogenetic analysis and are not informative for population genetics and phylogenetic reconstruction of closely related taxa in phylogenetic reconstruction homoplasy leads to inaccurate conclusions about phylogenetic relationships among operational taxonomic units and characters with high degree of homoplasy result in incongruences of cladistic relationships"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0213",
+        "doc0204",
+        "doc0211",
+        "doc0208",
+        "doc0207",
+        "doc0205",
+        "doc0206",
+        "doc0209",
+        "doc0210",
+        "doc0212"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_4247",
+      "Question": "Summarize the cause of autosomal dominant Spinocerebellar Ataxia type 3.",
+      "TargetDocIds": [
+        "doc0227"
+      ],
+      "DistractorDocIds": [
+        "doc0224",
+        "doc0225",
+        "doc0226",
+        "doc0228",
+        "doc0229",
+        "doc0230"
+      ],
+      "Answer": {
+        "Value": "Spinocerebellar ataxia type 3/Machado-Joseph disease (SCA3/MJD) is a progressive autosomal dominant neurodegenerative disease caused by abnormal CAG repeats in the exon 10 of ATXN3.",
+        "NormalizedValue": "spinocerebellar ataxia type 3 machado joseph disease sca3 mjd is progressive autosomal dominant neurodegenerative disease caused by abnormal cag repeats in exon 10 of atxn3",
+        "Aliases": [
+          "Spinocerebellar ataxia type 3/Machado-Joseph disease (SCA3/MJD) is a progressive autosomal dominant neurodegenerative disease caused by abnormal CAG repeats in the exon 10 of ATXN3."
+        ],
+        "NormalizedAliases": [
+          "spinocerebellar ataxia type 3 machado joseph disease sca3 mjd is progressive autosomal dominant neurodegenerative disease caused by abnormal cag repeats in exon 10 of atxn3"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0627",
+        "doc0190",
+        "doc0226",
+        "doc0228",
+        "doc0225",
+        "doc0224",
+        "doc0230",
+        "doc0229",
+        "doc0470",
+        "doc0092"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2182",
+      "Question": "What is the CEGA catalog?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0231"
+      ],
+      "Answer": {
+        "Value": "CEGA is a catalog of conserved elements from genomic alignments. Harnessing the power of multiple species comparisons to detect genomic elements under purifying selection, CEGA provides a comprehensive set of CNCs identified at different radiations along the vertebrate lineage. Evolutionary constraint is identified using threshold-free phylogenetic modeling of unbiased and sensitive global alignments of genomic synteny blocks identified using protein orthology. The dynamic CEGA web interface displays alignments, genomic locations, as well as biologically relevant data to help prioritize and select CNCs of interest for further functional investigations.",
+        "NormalizedValue": "cega is catalog of conserved elements from genomic alignments harnessing power of multiple species comparisons to detect genomic elements under purifying selection cega provides comprehensive set of cncs identified at different radiations along vertebrate lineage evolutionary constraint is identified using threshold free phylogenetic modeling of unbiased and sensitive global alignments of genomic synteny blocks identified using protein orthology dynamic cega web interface displays alignments genomic locations as well as biologically relevant data to help prioritize and select cncs of interest for further functional investigations",
+        "Aliases": [
+          "CEGA is a catalog of conserved elements from genomic alignments. Harnessing the power of multiple species comparisons to detect genomic elements under purifying selection, CEGA provides a comprehensive set of CNCs identified at different radiations along the vertebrate lineage. Evolutionary constraint is identified using threshold-free phylogenetic modeling of unbiased and sensitive global alignments of genomic synteny blocks identified using protein orthology. The dynamic CEGA web interface displays alignments, genomic locations, as well as biologically relevant data to help prioritize and select CNCs of interest for further functional investigations."
+        ],
+        "NormalizedAliases": [
+          "cega is catalog of conserved elements from genomic alignments harnessing power of multiple species comparisons to detect genomic elements under purifying selection cega provides comprehensive set of cncs identified at different radiations along vertebrate lineage evolutionary constraint is identified using threshold free phylogenetic modeling of unbiased and sensitive global alignments of genomic synteny blocks identified using protein orthology dynamic cega web interface displays alignments genomic locations as well as biologically relevant data to help prioritize and select cncs of interest for further functional investigations"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0339",
+        "doc0221",
+        "doc0709",
+        "doc0461",
+        "doc0099",
+        "doc0002",
+        "doc0231",
+        "doc0329",
+        "doc0297",
+        "doc0594"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_7",
+      "Question": "Which acetylcholinesterase inhibitors are used for treatment of myasthenia gravis?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0232",
+        "doc0233",
+        "doc0234",
+        "doc0235",
+        "doc0236"
+      ],
+      "Answer": {
+        "Value": "Pyridostigmine and neostygmine are acetylcholinesterase inhibitors that are used as first-line therapy for symptomatic treatment of myasthenia gravis. Pyridostigmine is the most widely used acetylcholinesterase inhibitor. Extended release pyridotsygmine and novel acetylcholinesterase inhibitors inhibitors with oral antisense oligonucleotides are being studied.",
+        "NormalizedValue": "pyridostigmine and neostygmine are acetylcholinesterase inhibitors that are used as first line therapy for symptomatic treatment of myasthenia gravis pyridostigmine is most widely used acetylcholinesterase inhibitor extended release pyridotsygmine and novel acetylcholinesterase inhibitors inhibitors with oral antisense oligonucleotides are being studied",
+        "Aliases": [
+          "Pyridostigmine and neostygmine are acetylcholinesterase inhibitors that are used as first-line therapy for symptomatic treatment of myasthenia gravis. Pyridostigmine is the most widely used acetylcholinesterase inhibitor. Extended release pyridotsygmine and novel acetylcholinesterase inhibitors inhibitors with oral antisense oligonucleotides are being studied."
+        ],
+        "NormalizedAliases": [
+          "pyridostigmine and neostygmine are acetylcholinesterase inhibitors that are used as first line therapy for symptomatic treatment of myasthenia gravis pyridostigmine is most widely used acetylcholinesterase inhibitor extended release pyridotsygmine and novel acetylcholinesterase inhibitors inhibitors with oral antisense oligonucleotides are being studied"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0236",
+        "doc0232",
+        "doc0233",
+        "doc0082",
+        "doc0234",
+        "doc0142",
+        "doc0235",
+        "doc0069",
+        "doc0628",
+        "doc0380"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_3785",
+      "Question": "Is yeast fbp1 affected by glucose starvation stress?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0237",
+        "doc0238",
+        "doc0239",
+        "doc0240",
+        "doc0241"
+      ],
+      "Answer": {
+        "Value": "The chromatin configuration is altered into an accessible state within 290 bp downstream from the initiation site of metabolic-stress-induced lncRNAs (mlonRNAs) in the promoter of the fission yeast fbp1 gene, whose transcription is massively induced upon glucose starvation . We investigated the mechanisms by which chromatin is reconstituted .",
+        "NormalizedValue": "chromatin configuration is altered into accessible state within 290 bp downstream from initiation site of metabolic stress induced lncrnas mlonrnas in promoter of fission yeast fbp1 gene whose transcription is massively induced upon glucose starvation we investigated mechanisms by which chromatin is reconstituted",
+        "Aliases": [
+          "The chromatin configuration is altered into an accessible state within 290 bp downstream from the initiation site of metabolic-stress-induced lncRNAs (mlonRNAs) in the promoter of the fission yeast fbp1 gene, whose transcription is massively induced upon glucose starvation . We investigated the mechanisms by which chromatin is reconstituted ."
+        ],
+        "NormalizedAliases": [
+          "chromatin configuration is altered into accessible state within 290 bp downstream from initiation site of metabolic stress induced lncrnas mlonrnas in promoter of fission yeast fbp1 gene whose transcription is massively induced upon glucose starvation we investigated mechanisms by which chromatin is reconstituted"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0130",
+        "doc0429",
+        "doc0137",
+        "doc0237",
+        "doc0133",
+        "doc0598",
+        "doc0239",
+        "doc0241",
+        "doc0240",
+        "doc0238"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_1932",
+      "Question": "What is the drug target for Simtuzumab?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0242",
+        "doc0243"
+      ],
+      "Answer": {
+        "Value": "These results suggest that LOXL2 could be an appealing target for treatment of scar formation after glaucoma surgery, and point to the potential therapeutic benefits of simtuzumab, a humanized monoclonal antibody derived from GS-607601.",
+        "NormalizedValue": "these results suggest that loxl2 could be appealing target for treatment of scar formation after glaucoma surgery and point to potential therapeutic benefits of simtuzumab humanized monoclonal antibody derived from gs 607601",
+        "Aliases": [
+          "These results suggest that LOXL2 could be an appealing target for treatment of scar formation after glaucoma surgery, and point to the potential therapeutic benefits of simtuzumab, a humanized monoclonal antibody derived from GS-607601."
+        ],
+        "NormalizedAliases": [
+          "these results suggest that loxl2 could be appealing target for treatment of scar formation after glaucoma surgery and point to potential therapeutic benefits of simtuzumab humanized monoclonal antibody derived from gs 607601"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0242",
+        "doc0571",
+        "doc0097",
+        "doc0074",
+        "doc0696",
+        "doc0104",
+        "doc0111",
+        "doc0102",
+        "doc0243",
+        "doc0538"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_4645",
+      "Question": "What is the use of the Canadian C-Spine Rule?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0244",
+        "doc0245",
+        "doc0246",
+        "doc0247",
+        "doc0248"
+      ],
+      "Answer": {
+        "Value": "The Canadian C-spine rule clinically clears cervical spine fracture without imaging.",
+        "NormalizedValue": "canadian c spine rule clinically clears cervical spine fracture without imaging",
+        "Aliases": [
+          "The Canadian C-spine rule clinically clears cervical spine fracture without imaging."
+        ],
+        "NormalizedAliases": [
+          "canadian c spine rule clinically clears cervical spine fracture without imaging"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0614",
+        "doc0265",
+        "doc0696",
+        "doc0247",
+        "doc0248",
+        "doc0107",
+        "doc0244",
+        "doc0245",
+        "doc0246",
+        "doc0013"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_3353",
+      "Question": "Is there a vaccine for peanut allergy?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0249",
+        "doc0250",
+        "doc0251"
+      ],
+      "Answer": {
+        "Value": "Yes, there is a vaccine for peanut allergy.",
+        "NormalizedValue": "yes there is vaccine for peanut allergy",
+        "Aliases": [
+          "Yes, there is a vaccine for peanut allergy."
+        ],
+        "NormalizedAliases": [
+          "yes there is vaccine for peanut allergy"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0251",
+        "doc0249",
+        "doc0313",
+        "doc0391",
+        "doc0386",
+        "doc0314",
+        "doc0242",
+        "doc0250",
+        "doc0596",
+        "doc0273"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2121",
+      "Question": "What percentage of rheumatoid arthritis patients are responsive to anti-TNF therapy?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0252",
+        "doc0253"
+      ],
+      "Answer": {
+        "Value": "Despite this, a substantial proportion of patients (approximately 30-40%) fail to respond to these potentially toxic and expensive therapies. Treatment strategies blocking tumor necrosis factor (anti-TNF) have proven very successful in patients with rheumatoid arthritis (RA), showing beneficial effects in approximately 50-60% of the patients.",
+        "NormalizedValue": "despite this substantial proportion of patients approximately 30 40 fail to respond to these potentially toxic and expensive therapies treatment strategies blocking tumor necrosis factor anti tnf have proven very successful in patients with rheumatoid arthritis ra showing beneficial effects in approximately 50 60 of patients",
+        "Aliases": [
+          "Despite this, a substantial proportion of patients (approximately 30-40%) fail to respond to these potentially toxic and expensive therapies. Treatment strategies blocking tumor necrosis factor (anti-TNF) have proven very successful in patients with rheumatoid arthritis (RA), showing beneficial effects in approximately 50-60% of the patients."
+        ],
+        "NormalizedAliases": [
+          "despite this substantial proportion of patients approximately 30 40 fail to respond to these potentially toxic and expensive therapies treatment strategies blocking tumor necrosis factor anti tnf have proven very successful in patients with rheumatoid arthritis ra showing beneficial effects in approximately 50 60 of patients"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0689",
+        "doc0542",
+        "doc0252",
+        "doc0643",
+        "doc0312",
+        "doc0623",
+        "doc0712",
+        "doc0253",
+        "doc0410",
+        "doc0677"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2003",
+      "Question": "Which library is used for fixed-length approximate string matching?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0254"
+      ],
+      "Answer": {
+        "Value": "libFLASM is a free open-source C++ software library for solving fixed-length approximate string matching under both the edit and the Hamming distance models.",
+        "NormalizedValue": "libflasm is free open source c software library for solving fixed length approximate string matching under both edit and hamming distance models",
+        "Aliases": [
+          "libFLASM is a free open-source C++ software library for solving fixed-length approximate string matching under both the edit and the Hamming distance models."
+        ],
+        "NormalizedAliases": [
+          "libflasm is free open source c software library for solving fixed length approximate string matching under both edit and hamming distance models"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0422",
+        "doc0390",
+        "doc0121",
+        "doc0140",
+        "doc0456",
+        "doc0254",
+        "doc0386",
+        "doc0143",
+        "doc0131",
+        "doc0608"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2924",
+      "Question": "What is the 3D tomography imaging technique for diagnosis of  eye disease?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0255",
+        "doc0256",
+        "doc0257",
+        "doc0258",
+        "doc0259"
+      ],
+      "Answer": {
+        "Value": "Currently, eye care professionals use optical coherence tomography (OCT) scans to help diagnose eye conditions.",
+        "NormalizedValue": "currently eye care professionals use optical coherence tomography oct scans to help diagnose eye conditions",
+        "Aliases": [
+          "Currently, eye care professionals use optical coherence tomography (OCT) scans to help diagnose eye conditions."
+        ],
+        "NormalizedAliases": [
+          "currently eye care professionals use optical coherence tomography oct scans to help diagnose eye conditions"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0455",
+        "doc0256",
+        "doc0527",
+        "doc0258",
+        "doc0276",
+        "doc0255",
+        "doc0465",
+        "doc0259",
+        "doc0257",
+        "doc0460"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_4466",
+      "Question": "What is the white mutation in Drosophila affecting?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0260"
+      ],
+      "Answer": {
+        "Value": "Βeyond the classical eye-color phenotype, mutations in Drosophila white gene could impair several biological functions affecting parameters like mobility, life span and stress tolerance.",
+        "NormalizedValue": "βeyond classical eye color phenotype mutations in drosophila white gene could impair several biological functions affecting parameters like mobility life span and stress tolerance",
+        "Aliases": [
+          "Βeyond the classical eye-color phenotype, mutations in Drosophila white gene could impair several biological functions affecting parameters like mobility, life span and stress tolerance."
+        ],
+        "NormalizedAliases": [
+          "βeyond classical eye color phenotype mutations in drosophila white gene could impair several biological functions affecting parameters like mobility life span and stress tolerance"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0285",
+        "doc0612",
+        "doc0230",
+        "doc0065",
+        "doc0162",
+        "doc0130",
+        "doc0027",
+        "doc0260",
+        "doc0274",
+        "doc0287"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_578",
+      "Question": "What are the mobile applications fields of use for patients ?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0261",
+        "doc0262",
+        "doc0263",
+        "doc0264",
+        "doc0265"
+      ],
+      "Answer": {
+        "Value": "Weight-loss mobile applications\npediatric obesity prevention and treatment, healthy eating, and physical activity promotion\nA total of 229 dermatology-related apps were identified in the following categories: general dermatology reference (61 [26.6%]), self-surveillance/diagnosis (41 [17.9%]), disease guide (39 [17.0%]), educational aid (20 [8.7%]), sunscreen/UV recommendation (19 [8.3%]), calculator (12 [5.2%]), teledermatology (8 [3.5%]), conference (6 [2.6%]), journal (6 [2.6%]), photograph storage/sharing (5 [2.2%]), dermoscopy (2 [0.9%]), pathology (2 [0.9%]), and other (8 [3.5%]). The most reviewed apps included Ultraviolet ~ UV Index (355 reviews), VisualDx (306), SPF (128), iSore (61), and SpotMole (50)\nmobile health and fitness app\nalcohol-use behavior change or recovery\nMore than 17,000 mHealth apps now are available for smart phones and other devices, and they do everything from monitoring urine flow for patients with enlarged prostates to reminding people prone to kidney stones to drink more water.",
+        "NormalizedValue": "weight loss mobile applications pediatric obesity prevention and treatment healthy eating and physical activity promotion total of 229 dermatology related apps were identified in following categories general dermatology reference 61 26 6 self surveillance diagnosis 41 17 9 disease guide 39 17 0 educational aid 20 8 7 sunscreen uv recommendation 19 8 3 calculator 12 5 2 teledermatology 8 3 5 conference 6 2 6 journal 6 2 6 photograph storage sharing 5 2 2 dermoscopy 2 0 9 pathology 2 0 9 and other 8 3 5 most reviewed apps included ultraviolet uv index 355 reviews visualdx 306 spf 128 isore 61 and spotmole 50 mobile health and fitness app alcohol use behavior change or recovery more than 17 000 mhealth apps now are available for smart phones and other devices and they do everything from monitoring urine flow for patients with enlarged prostates to reminding people prone to kidney stones to drink more water",
+        "Aliases": [
+          "Weight-loss mobile applications\npediatric obesity prevention and treatment, healthy eating, and physical activity promotion\nA total of 229 dermatology-related apps were identified in the following categories: general dermatology reference (61 [26.6%]), self-surveillance/diagnosis (41 [17.9%]), disease guide (39 [17.0%]), educational aid (20 [8.7%]), sunscreen/UV recommendation (19 [8.3%]), calculator (12 [5.2%]), teledermatology (8 [3.5%]), conference (6 [2.6%]), journal (6 [2.6%]), photograph storage/sharing (5 [2.2%]), dermoscopy (2 [0.9%]), pathology (2 [0.9%]), and other (8 [3.5%]). The most reviewed apps included Ultraviolet ~ UV Index (355 reviews), VisualDx (306), SPF (128), iSore (61), and SpotMole (50)\nmobile health and fitness app\nalcohol-use behavior change or recovery\nMore than 17,000 mHealth apps now are available for smart phones and other devices, and they do everything from monitoring urine flow for patients with enlarged prostates to reminding people prone to kidney stones to drink more water."
+        ],
+        "NormalizedAliases": [
+          "weight loss mobile applications pediatric obesity prevention and treatment healthy eating and physical activity promotion total of 229 dermatology related apps were identified in following categories general dermatology reference 61 26 6 self surveillance diagnosis 41 17 9 disease guide 39 17 0 educational aid 20 8 7 sunscreen uv recommendation 19 8 3 calculator 12 5 2 teledermatology 8 3 5 conference 6 2 6 journal 6 2 6 photograph storage sharing 5 2 2 dermoscopy 2 0 9 pathology 2 0 9 and other 8 3 5 most reviewed apps included ultraviolet uv index 355 reviews visualdx 306 spf 128 isore 61 and spotmole 50 mobile health and fitness app alcohol use behavior change or recovery more than 17 000 mhealth apps now are available for smart phones and other devices and they do everything from monitoring urine flow for patients with enlarged prostates to reminding people prone to kidney stones to drink more water"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0265",
+        "doc0264",
+        "doc0650",
+        "doc0204",
+        "doc0261",
+        "doc0245",
+        "doc0246",
+        "doc0702",
+        "doc0262",
+        "doc0263"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_1334",
+      "Question": "Is protein Fbw7 a SCF type of E3 ubiquitin ligase?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0266",
+        "doc0267",
+        "doc0268",
+        "doc0269",
+        "doc0270",
+        "doc0271",
+        "doc0272"
+      ],
+      "Answer": {
+        "Value": "Fbxw7 (also known as Fbw7, SEL-10, hCdc4, or hAgo) is the F-box protein subunit of an Skp1-Cul1-F-box protein (SCF)-type ubiquitin ligase complex that plays a central role in the degradation of Notch family members.The F-box protein Fbw7 (also known as Fbxw7, hCdc4 and Sel-10) functions as a substrate recognition component of a SCF-type E3 ubiquitin ligase. SCF(Fbw7) facilitates polyubiquitination and subsequent degradation of various proteins such as Notch, cyclin E, c-Myc and c-Jun.",
+        "NormalizedValue": "fbxw7 also known as fbw7 sel 10 hcdc4 or hago is f box protein subunit of skp1 cul1 f box protein scf type ubiquitin ligase complex that plays central role in degradation of notch family members f box protein fbw7 also known as fbxw7 hcdc4 and sel 10 functions as substrate recognition component of scf type e3 ubiquitin ligase scf fbw7 facilitates polyubiquitination and subsequent degradation of various proteins such as notch cyclin e c myc and c jun",
+        "Aliases": [
+          "Fbxw7 (also known as Fbw7, SEL-10, hCdc4, or hAgo) is the F-box protein subunit of an Skp1-Cul1-F-box protein (SCF)-type ubiquitin ligase complex that plays a central role in the degradation of Notch family members.The F-box protein Fbw7 (also known as Fbxw7, hCdc4 and Sel-10) functions as a substrate recognition component of a SCF-type E3 ubiquitin ligase. SCF(Fbw7) facilitates polyubiquitination and subsequent degradation of various proteins such as Notch, cyclin E, c-Myc and c-Jun."
+        ],
+        "NormalizedAliases": [
+          "fbxw7 also known as fbw7 sel 10 hcdc4 or hago is f box protein subunit of skp1 cul1 f box protein scf type ubiquitin ligase complex that plays central role in degradation of notch family members f box protein fbw7 also known as fbxw7 hcdc4 and sel 10 functions as substrate recognition component of scf type e3 ubiquitin ligase scf fbw7 facilitates polyubiquitination and subsequent degradation of various proteins such as notch cyclin e c myc and c jun"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0266",
+        "doc0271",
+        "doc0098",
+        "doc0269",
+        "doc0441",
+        "doc0268",
+        "doc0270",
+        "doc0272",
+        "doc0107",
+        "doc0267"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2385",
+      "Question": "What is LHON, also known as Lebers syndrome?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0273",
+        "doc0274",
+        "doc0275",
+        "doc0276",
+        "doc0277",
+        "doc0278",
+        "doc0279",
+        "doc0280",
+        "doc0281",
+        "doc0282",
+        "doc0283",
+        "doc0284",
+        "doc0285",
+        "doc0286",
+        "doc0287",
+        "doc0288"
+      ],
+      "Answer": {
+        "Value": "Leber's hereditary optic neuropathy (LHON) is a common inherited mitochondrial disorder that is characterized by the degeneration of the optic nerves, leading to vision loss.",
+        "NormalizedValue": "leber s hereditary optic neuropathy lhon is common inherited mitochondrial disorder that is characterized by degeneration of optic nerves leading to vision loss",
+        "Aliases": [
+          "Leber's hereditary optic neuropathy (LHON) is a common inherited mitochondrial disorder that is characterized by the degeneration of the optic nerves, leading to vision loss."
+        ],
+        "NormalizedAliases": [
+          "leber s hereditary optic neuropathy lhon is common inherited mitochondrial disorder that is characterized by degeneration of optic nerves leading to vision loss"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0282",
+        "doc0274",
+        "doc0276",
+        "doc0278",
+        "doc0273",
+        "doc0281",
+        "doc0279",
+        "doc0280",
+        "doc0277",
+        "doc0275"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_4177",
+      "Question": "Should cerebrolysin be used for aneurysmal subarachnoid hemorrhage?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0289"
+      ],
+      "Answer": {
+        "Value": "No. Randomized clinical trial did not find any superior effects of cerebrolysin for patients with aneurysmal subarachnoid hemorrhage.",
+        "NormalizedValue": "no randomized clinical trial did not find any superior effects of cerebrolysin for patients with aneurysmal subarachnoid hemorrhage",
+        "Aliases": [
+          "No. Randomized clinical trial did not find any superior effects of cerebrolysin for patients with aneurysmal subarachnoid hemorrhage."
+        ],
+        "NormalizedAliases": [
+          "no randomized clinical trial did not find any superior effects of cerebrolysin for patients with aneurysmal subarachnoid hemorrhage"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0247",
+        "doc0314",
+        "doc0635",
+        "doc0232",
+        "doc0276",
+        "doc0526",
+        "doc0233",
+        "doc0289",
+        "doc0275",
+        "doc0527"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_4520",
+      "Question": "Computational tools for predicting allosteric pathways in proteins",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0290",
+        "doc0291",
+        "doc0292",
+        "doc0293",
+        "doc0294",
+        "doc0295"
+      ],
+      "Answer": {
+        "Value": "CorrSite identifies potential allosteric ligand-binding sites based on motion correlation analyses between cavities.",
+        "NormalizedValue": "corrsite identifies potential allosteric ligand binding sites based on motion correlation analyses between cavities",
+        "Aliases": [
+          "CorrSite identifies potential allosteric ligand-binding sites based on motion correlation analyses between cavities."
+        ],
+        "NormalizedAliases": [
+          "corrsite identifies potential allosteric ligand binding sites based on motion correlation analyses between cavities"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0293",
+        "doc0098",
+        "doc0291",
+        "doc0295",
+        "doc0102",
+        "doc0222",
+        "doc0110",
+        "doc0290",
+        "doc0292",
+        "doc0294"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_769",
+      "Question": "Which growth factors are known to be involved in the induction of EMT?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0296",
+        "doc0297",
+        "doc0298",
+        "doc0299",
+        "doc0300",
+        "doc0301",
+        "doc0302",
+        "doc0303",
+        "doc0304",
+        "doc0305",
+        "doc0306",
+        "doc0307"
+      ],
+      "Answer": {
+        "Value": "EMT is characterized by acquisition of cell motility, modifications of cell morphology, and cell dissociation correlating with the loss of desmosomes from the cellular cortex. A number of growth factors have been shown to be involved in this process. These include fibroblast growth factors (FGFs), TGF-β1, TGF-β2, TNF-α, CCN family, Sonic Hedgehog (SHh), Notch1, GF-β, Wnt, EGF, bFGF, IGF-I and IGF-II.",
+        "NormalizedValue": "emt is characterized by acquisition of cell motility modifications of cell morphology and cell dissociation correlating with loss of desmosomes from cellular cortex number of growth factors have been shown to be involved in this process these include fibroblast growth factors fgfs tgf β1 tgf β2 tnf α ccn family sonic hedgehog shh notch1 gf β wnt egf bfgf igf i and igf ii",
+        "Aliases": [
+          "EMT is characterized by acquisition of cell motility, modifications of cell morphology, and cell dissociation correlating with the loss of desmosomes from the cellular cortex. A number of growth factors have been shown to be involved in this process. These include fibroblast growth factors (FGFs), TGF-β1, TGF-β2, TNF-α, CCN family, Sonic Hedgehog (SHh), Notch1, GF-β, Wnt, EGF, bFGF, IGF-I and IGF-II."
+        ],
+        "NormalizedAliases": [
+          "emt is characterized by acquisition of cell motility modifications of cell morphology and cell dissociation correlating with loss of desmosomes from cellular cortex number of growth factors have been shown to be involved in this process these include fibroblast growth factors fgfs tgf β1 tgf β2 tnf α ccn family sonic hedgehog shh notch1 gf β wnt egf bfgf igf i and igf ii"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0298",
+        "doc0301",
+        "doc0304",
+        "doc0296",
+        "doc0302",
+        "doc0303",
+        "doc0297",
+        "doc0305",
+        "doc0300",
+        "doc0299"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_754",
+      "Question": "What is the role of Hsp90 inhibition in cancer therapy?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0308",
+        "doc0309"
+      ],
+      "Answer": {
+        "Value": "Hsp90 inhibition is followed by G1/S cell cycle arrest, downregulation of key signalling proteins such as IGF-IR, Akt, IKK-α, IKK-β, FOXO1, ERK1/2 and c-Met, and sequestration-mediated inactivation of NF-κB, resulting in disruption of oncogenic signalling integrity, reduced cell proliferation, decline of cell motility, enhanced apoptotic cell death, and finally, sensitization of cancer cells to additional chemotherapy and/or radiotherapy.",
+        "NormalizedValue": "hsp90 inhibition is followed by g1 s cell cycle arrest downregulation of key signalling proteins such as igf ir akt ikk α ikk β foxo1 erk1 2 and c met and sequestration mediated inactivation of nf κb resulting in disruption of oncogenic signalling integrity reduced cell proliferation decline of cell motility enhanced apoptotic cell death and finally sensitization of cancer cells to additional chemotherapy and or radiotherapy",
+        "Aliases": [
+          "Hsp90 inhibition is followed by G1/S cell cycle arrest, downregulation of key signalling proteins such as IGF-IR, Akt, IKK-α, IKK-β, FOXO1, ERK1/2 and c-Met, and sequestration-mediated inactivation of NF-κB, resulting in disruption of oncogenic signalling integrity, reduced cell proliferation, decline of cell motility, enhanced apoptotic cell death, and finally, sensitization of cancer cells to additional chemotherapy and/or radiotherapy."
+        ],
+        "NormalizedAliases": [
+          "hsp90 inhibition is followed by g1 s cell cycle arrest downregulation of key signalling proteins such as igf ir akt ikk α ikk β foxo1 erk1 2 and c met and sequestration mediated inactivation of nf κb resulting in disruption of oncogenic signalling integrity reduced cell proliferation decline of cell motility enhanced apoptotic cell death and finally sensitization of cancer cells to additional chemotherapy and or radiotherapy"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0540",
+        "doc0309",
+        "doc0308",
+        "doc0590",
+        "doc0112",
+        "doc0106",
+        "doc0101",
+        "doc0104",
+        "doc0110",
+        "doc0677"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_3107",
+      "Question": "Which curated databases exist for spider-venom toxins?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0310",
+        "doc0311"
+      ],
+      "Answer": {
+        "Value": "ArachnoServer and its updated version ArachnoServer 2.0 are manually curated databases providing information on the sequence, structure and biological activity of protein toxins from spider venoms.",
+        "NormalizedValue": "arachnoserver and its updated version arachnoserver 2 0 are manually curated databases providing information on sequence structure and biological activity of protein toxins from spider venoms",
+        "Aliases": [
+          "ArachnoServer and its updated version ArachnoServer 2.0 are manually curated databases providing information on the sequence, structure and biological activity of protein toxins from spider venoms."
+        ],
+        "NormalizedAliases": [
+          "arachnoserver and its updated version arachnoserver 2 0 are manually curated databases providing information on sequence structure and biological activity of protein toxins from spider venoms"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0311",
+        "doc0614",
+        "doc0226",
+        "doc0310",
+        "doc0622",
+        "doc0651",
+        "doc0664",
+        "doc0201",
+        "doc0191",
+        "doc0467"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2213",
+      "Question": "Which gene mutations are predictive of response to anti-TNF therapy in Rheumatoid Arthritis patients?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0312",
+        "doc0253"
+      ],
+      "Answer": {
+        "Value": "Μutations in TLR5 and TLR1 genes contribute to differential response to anti-TNF treatment in RA. Variation at FCGR2A and functionally related genes such as DHX32 and RGS12 is also associated with the response to anti-TNF therapy in rheumatoid arthritis.",
+        "NormalizedValue": "μutations in tlr5 and tlr1 genes contribute to differential response to anti tnf treatment in ra variation at fcgr2a and functionally related genes such as dhx32 and rgs12 is also associated with response to anti tnf therapy in rheumatoid arthritis",
+        "Aliases": [
+          "Μutations in TLR5 and TLR1 genes contribute to differential response to anti-TNF treatment in RA. Variation at FCGR2A and functionally related genes such as DHX32 and RGS12 is also associated with the response to anti-TNF therapy in rheumatoid arthritis."
+        ],
+        "NormalizedAliases": [
+          "μutations in tlr5 and tlr1 genes contribute to differential response to anti tnf treatment in ra variation at fcgr2a and functionally related genes such as dhx32 and rgs12 is also associated with response to anti tnf therapy in rheumatoid arthritis"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0312",
+        "doc0556",
+        "doc0663",
+        "doc0689",
+        "doc0643",
+        "doc0252",
+        "doc0554",
+        "doc0542",
+        "doc0623",
+        "doc0253"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2202",
+      "Question": "The MMR vaccine protects against what 3 viruses?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0313",
+        "doc0314"
+      ],
+      "Answer": {
+        "Value": "The MMR vaccine provides immunity to measles, mumps and rubella.",
+        "NormalizedValue": "mmr vaccine provides immunity to measles mumps and rubella",
+        "Aliases": [
+          "The MMR vaccine provides immunity to measles, mumps and rubella."
+        ],
+        "NormalizedAliases": [
+          "mmr vaccine provides immunity to measles mumps and rubella"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0314",
+        "doc0013",
+        "doc0381",
+        "doc0249",
+        "doc0653",
+        "doc0596",
+        "doc0379",
+        "doc0386",
+        "doc0313",
+        "doc0060"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_3658",
+      "Question": "What is the mechanism of action of rogaratinib?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0315",
+        "doc0316",
+        "doc0317"
+      ],
+      "Answer": {
+        "Value": "Rogaratinib is a highly potent and selective small-molecule pan-fibroblast growth factor receptor (FGFR) inhibitor (FGFR1-4) for oral application currently being investigated in phase 1 clinical trials for the treatment of cancer.",
+        "NormalizedValue": "rogaratinib is highly potent and selective small molecule pan fibroblast growth factor receptor fgfr inhibitor fgfr1 4 for oral application currently being investigated in phase 1 clinical trials for treatment of cancer",
+        "Aliases": [
+          "Rogaratinib is a highly potent and selective small-molecule pan-fibroblast growth factor receptor (FGFR) inhibitor (FGFR1-4) for oral application currently being investigated in phase 1 clinical trials for the treatment of cancer."
+        ],
+        "NormalizedAliases": [
+          "rogaratinib is highly potent and selective small molecule pan fibroblast growth factor receptor fgfr inhibitor fgfr1 4 for oral application currently being investigated in phase 1 clinical trials for treatment of cancer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0315",
+        "doc0485",
+        "doc0080",
+        "doc0317",
+        "doc0316",
+        "doc0494",
+        "doc0497",
+        "doc0487",
+        "doc0106",
+        "doc0488"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2021",
+      "Question": "Is siltuximab effective for Castleman disease?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0318",
+        "doc0319",
+        "doc0320",
+        "doc0321",
+        "doc0322",
+        "doc0323",
+        "doc0324",
+        "doc0325",
+        "doc0326",
+        "doc0327",
+        "doc0328",
+        "doc0329",
+        "doc0330",
+        "doc0331",
+        "doc0332"
+      ],
+      "Answer": {
+        "Value": "Yes, siltuximab , a chimeric human-mouse monoclonal antibody to IL6, is approved for the treatment of patients with multicentric Castleman disease who are human immunodeficiency virus negative and human herpesvirus-8 negative.",
+        "NormalizedValue": "yes siltuximab chimeric human mouse monoclonal antibody to il6 is approved for treatment of patients with multicentric castleman disease who are human immunodeficiency virus negative and human herpesvirus 8 negative",
+        "Aliases": [
+          "Yes, siltuximab , a chimeric human-mouse monoclonal antibody to IL6, is approved for the treatment of patients with multicentric Castleman disease who are human immunodeficiency virus negative and human herpesvirus-8 negative."
+        ],
+        "NormalizedAliases": [
+          "yes siltuximab chimeric human mouse monoclonal antibody to il6 is approved for treatment of patients with multicentric castleman disease who are human immunodeficiency virus negative and human herpesvirus 8 negative"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0325",
+        "doc0324",
+        "doc0327",
+        "doc0318",
+        "doc0321",
+        "doc0319",
+        "doc0320",
+        "doc0322",
+        "doc0323",
+        "doc0326"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_4194",
+      "Question": "Is adenosine signaling prognostic for cancer outcome?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Yes, adenosine signaling has been shown to be prognostic for cancer outcome.",
+        "NormalizedValue": "yes adenosine signaling has been shown to be prognostic for cancer outcome",
+        "Aliases": [
+          "Yes, adenosine signaling has been shown to be prognostic for cancer outcome."
+        ],
+        "NormalizedAliases": [
+          "yes adenosine signaling has been shown to be prognostic for cancer outcome"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0112",
+        "doc0698",
+        "doc0345",
+        "doc0115",
+        "doc0305",
+        "doc0575",
+        "doc0309",
+        "doc0459",
+        "doc0308",
+        "doc0619"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2524",
+      "Question": "List four principles of medical ethics.",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0333",
+        "doc0334",
+        "doc0335",
+        "doc0336",
+        "doc0337",
+        "doc0338",
+        "doc0339",
+        "doc0340",
+        "doc0341"
+      ],
+      "Answer": {
+        "Value": "The four principles of medical ethics proposed by Beauchamp and Childress are autonomy, non-maleficence, beneficence and justice. They have been extremely influential in the field of medical ethics, and are fundamental for understanding the current approach to ethical assessment in health care.",
+        "NormalizedValue": "four principles of medical ethics proposed by beauchamp and childress are autonomy non maleficence beneficence and justice they have been extremely influential in field of medical ethics and are fundamental for understanding current approach to ethical assessment in health care",
+        "Aliases": [
+          "The four principles of medical ethics proposed by Beauchamp and Childress are autonomy, non-maleficence, beneficence and justice. They have been extremely influential in the field of medical ethics, and are fundamental for understanding the current approach to ethical assessment in health care."
+        ],
+        "NormalizedAliases": [
+          "four principles of medical ethics proposed by beauchamp and childress are autonomy non maleficence beneficence and justice they have been extremely influential in field of medical ethics and are fundamental for understanding current approach to ethical assessment in health care"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0341",
+        "doc0334",
+        "doc0337",
+        "doc0073",
+        "doc0333",
+        "doc0340",
+        "doc0338",
+        "doc0339",
+        "doc0335",
+        "doc0336"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2568",
+      "Question": "How do circRNAs relate to tumorigenesis?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0342",
+        "doc0343"
+      ],
+      "Answer": {
+        "Value": "Circular RNA may promote or repress tumorigenesis.",
+        "NormalizedValue": "circular rna may promote or repress tumorigenesis",
+        "Aliases": [
+          "Circular RNA may promote or repress tumorigenesis."
+        ],
+        "NormalizedAliases": [
+          "circular rna may promote or repress tumorigenesis"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0343",
+        "doc0397",
+        "doc0136",
+        "doc0342",
+        "doc0268",
+        "doc0339",
+        "doc0578",
+        "doc0472",
+        "doc0296",
+        "doc0269"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_3587",
+      "Question": "Does Estrogen lead to forkhead FoxA1 activation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0344",
+        "doc0345",
+        "doc0346",
+        "doc0347",
+        "doc0348",
+        "doc0349"
+      ],
+      "Answer": {
+        "Value": "The pioneer transcription factor FoxA1 plays an important role in estrogen signaling by opening closed chromatin and promoting recruitment of the estrogen receptor to its target regions in DNA.",
+        "NormalizedValue": "pioneer transcription factor foxa1 plays important role in estrogen signaling by opening closed chromatin and promoting recruitment of estrogen receptor to its target regions in dna",
+        "Aliases": [
+          "The pioneer transcription factor FoxA1 plays an important role in estrogen signaling by opening closed chromatin and promoting recruitment of the estrogen receptor to its target regions in DNA."
+        ],
+        "NormalizedAliases": [
+          "pioneer transcription factor foxa1 plays important role in estrogen signaling by opening closed chromatin and promoting recruitment of estrogen receptor to its target regions in dna"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0167",
+        "doc0348",
+        "doc0345",
+        "doc0132",
+        "doc0100",
+        "doc0344",
+        "doc0346",
+        "doc0347",
+        "doc0382",
+        "doc0349"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_4324",
+      "Question": "Which CD38 antibody has been shown to be effective for Lupus Erythematosus?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0350"
+      ],
+      "Answer": {
+        "Value": "Daratumumab, a human monoclonal antibody that targets CD38, has been used to treat Lupus Erythematosus.",
+        "NormalizedValue": "daratumumab human monoclonal antibody that targets cd38 has been used to treat lupus erythematosus",
+        "Aliases": [
+          "Daratumumab, a human monoclonal antibody that targets CD38, has been used to treat Lupus Erythematosus."
+        ],
+        "NormalizedAliases": [
+          "daratumumab human monoclonal antibody that targets cd38 has been used to treat lupus erythematosus"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0350",
+        "doc0329",
+        "doc0561",
+        "doc0562",
+        "doc0565",
+        "doc0564",
+        "doc0460",
+        "doc0563",
+        "doc0321",
+        "doc0328"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_3579",
+      "Question": "Which receptor is inhibited by Tivozanib?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0351",
+        "doc0352",
+        "doc0353",
+        "doc0354",
+        "doc0355",
+        "doc0356",
+        "doc0357",
+        "doc0358",
+        "doc0359",
+        "doc0360",
+        "doc0361",
+        "doc0362",
+        "doc0363",
+        "doc0364",
+        "doc0365"
+      ],
+      "Answer": {
+        "Value": "Tivozanib is a selective inhibitor of vascular endothelial growth factor receptors (VEGFRs) 1, 2 and 3 tyrosine kinases.",
+        "NormalizedValue": "tivozanib is selective inhibitor of vascular endothelial growth factor receptors vegfrs 1 2 and 3 tyrosine kinases",
+        "Aliases": [
+          "Tivozanib is a selective inhibitor of vascular endothelial growth factor receptors (VEGFRs) 1, 2 and 3 tyrosine kinases."
+        ],
+        "NormalizedAliases": [
+          "tivozanib is selective inhibitor of vascular endothelial growth factor receptors vegfrs 1 2 and 3 tyrosine kinases"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0354",
+        "doc0359",
+        "doc0358",
+        "doc0351",
+        "doc0352",
+        "doc0355",
+        "doc0356",
+        "doc0360",
+        "doc0357",
+        "doc0353"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_3913",
+      "Question": "Explain the action of Balovaptan.",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0366"
+      ],
+      "Answer": {
+        "Value": "Balovaptan is a low-molecular-weight, orally active, hydrophilic non-peptide molecule that blocks Vasopressin-1a. It is approved for the treatment of autism spectrum disorders (ASD).",
+        "NormalizedValue": "balovaptan is low molecular weight orally active hydrophilic non peptide molecule that blocks vasopressin 1a it is approved for treatment of autism spectrum disorders asd",
+        "Aliases": [
+          "Balovaptan is a low-molecular-weight, orally active, hydrophilic non-peptide molecule that blocks Vasopressin-1a. It is approved for the treatment of autism spectrum disorders (ASD)."
+        ],
+        "NormalizedAliases": [
+          "balovaptan is low molecular weight orally active hydrophilic non peptide molecule that blocks vasopressin 1a it is approved for treatment of autism spectrum disorders asd"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0494",
+        "doc0080",
+        "doc0050",
+        "doc0366",
+        "doc0448",
+        "doc0487",
+        "doc0485",
+        "doc0291",
+        "doc0488",
+        "doc0497"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_1381",
+      "Question": "What is a benefit of being g6PD-deficient?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0367",
+        "doc0368",
+        "doc0369",
+        "doc0370",
+        "doc0371",
+        "doc0372",
+        "doc0373",
+        "doc0374",
+        "doc0375",
+        "doc0376",
+        "doc0377"
+      ],
+      "Answer": {
+        "Value": "Increased resistance to malaria, reduces the risk of coronary diseases, beneficial effect in terms of longevity",
+        "NormalizedValue": "increased resistance to malaria reduces risk of coronary diseases beneficial effect in terms of longevity",
+        "Aliases": [
+          "Increased resistance to malaria, reduces the risk of coronary diseases, beneficial effect in terms of longevity"
+        ],
+        "NormalizedAliases": [
+          "increased resistance to malaria reduces risk of coronary diseases beneficial effect in terms of longevity"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0373",
+        "doc0368",
+        "doc0372",
+        "doc0375",
+        "doc0376",
+        "doc0371",
+        "doc0370",
+        "doc0367",
+        "doc0369",
+        "doc0374"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2835",
+      "Question": "Describe the mechanism of action of ibalizumab.",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0378",
+        "doc0379",
+        "doc0380",
+        "doc0381",
+        "doc0382",
+        "doc0383",
+        "doc0384",
+        "doc0385",
+        "doc0386"
+      ],
+      "Answer": {
+        "Value": "Ibalizumab is a humanized monoclonal antibody that acts as post-attachment inhibitor by binding CD4 2nd domain of T lymphocyte and preventing HIV connection to CCR5 or CXCR4. It has been recently approved by Food and Drug Administration as a new intravenous antiretroviral agent for heavily treated HIV adults with multi -drug resistant infection.",
+        "NormalizedValue": "ibalizumab is humanized monoclonal antibody that acts as post attachment inhibitor by binding cd4 2nd domain of t lymphocyte and preventing hiv connection to ccr5 or cxcr4 it has been recently approved by food and drug administration as new intravenous antiretroviral agent for heavily treated hiv adults with multi drug resistant infection",
+        "Aliases": [
+          "Ibalizumab is a humanized monoclonal antibody that acts as post-attachment inhibitor by binding CD4 2nd domain of T lymphocyte and preventing HIV connection to CCR5 or CXCR4. It has been recently approved by Food and Drug Administration as a new intravenous antiretroviral agent for heavily treated HIV adults with multi -drug resistant infection."
+        ],
+        "NormalizedAliases": [
+          "ibalizumab is humanized monoclonal antibody that acts as post attachment inhibitor by binding cd4 2nd domain of t lymphocyte and preventing hiv connection to ccr5 or cxcr4 it has been recently approved by food and drug administration as new intravenous antiretroviral agent for heavily treated hiv adults with multi drug resistant infection"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0385",
+        "doc0497",
+        "doc0382",
+        "doc0380",
+        "doc0378",
+        "doc0381",
+        "doc0383",
+        "doc0384",
+        "doc0386",
+        "doc0379"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_65",
+      "Question": "What is clathrin?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0387",
+        "doc0388",
+        "doc0389",
+        "doc0390",
+        "doc0391",
+        "doc0392",
+        "doc0393"
+      ],
+      "Answer": {
+        "Value": "Clathrin helps build small vesicles in order to safely transport molecules within and between cells.",
+        "NormalizedValue": "clathrin helps build small vesicles in order to safely transport molecules within and between cells",
+        "Aliases": [
+          "Clathrin helps build small vesicles in order to safely transport molecules within and between cells."
+        ],
+        "NormalizedAliases": [
+          "clathrin helps build small vesicles in order to safely transport molecules within and between cells"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0393",
+        "doc0389",
+        "doc0080",
+        "doc0280",
+        "doc0003",
+        "doc0392",
+        "doc0390",
+        "doc0391",
+        "doc0388",
+        "doc0387"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2699",
+      "Question": "With which personality traits has the human monoamine oxidase A (MAOA) gene been associated?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0394",
+        "doc0395",
+        "doc0396",
+        "doc0397",
+        "doc0398",
+        "doc0399",
+        "doc0400",
+        "doc0401",
+        "doc0402",
+        "doc0403",
+        "doc0404"
+      ],
+      "Answer": {
+        "Value": "Association studies suggest that the low activity variant of the monoamine oxidase A (MAOA)-uVNTR polymorphism confers risk for emotional disturbances associated with antisocial traits, particularly in males. These include antisocial and borderline personality disorders and antisocial aggression.",
+        "NormalizedValue": "association studies suggest that low activity variant of monoamine oxidase maoa uvntr polymorphism confers risk for emotional disturbances associated with antisocial traits particularly in males these include antisocial and borderline personality disorders and antisocial aggression",
+        "Aliases": [
+          "Association studies suggest that the low activity variant of the monoamine oxidase A (MAOA)-uVNTR polymorphism confers risk for emotional disturbances associated with antisocial traits, particularly in males. These include antisocial and borderline personality disorders and antisocial aggression."
+        ],
+        "NormalizedAliases": [
+          "association studies suggest that low activity variant of monoamine oxidase maoa uvntr polymorphism confers risk for emotional disturbances associated with antisocial traits particularly in males these include antisocial and borderline personality disorders and antisocial aggression"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0395",
+        "doc0400",
+        "doc0399",
+        "doc0403",
+        "doc0396",
+        "doc0402",
+        "doc0397",
+        "doc0394",
+        "doc0398",
+        "doc0401"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2623",
+      "Question": "Which algorithms are used for compression of SAM files?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0405",
+        "doc0406",
+        "doc0407",
+        "doc0408"
+      ],
+      "Answer": {
+        "Value": "The most popular format for genomic data is the SAM (Sequence Alignment/Map) format, which contains information such as alignment, quality values, etc. These files are large (on the order of terabytes), which necessitates compression. GeneComp, NGC, SAMZIP and QVZ are algorithms which perform compression of data stored in SAM files.",
+        "NormalizedValue": "most popular format for genomic data is sam sequence alignment map format which contains information such as alignment quality values etc these files are large on order of terabytes which necessitates compression genecomp ngc samzip and qvz are algorithms which perform compression of data stored in sam files",
+        "Aliases": [
+          "The most popular format for genomic data is the SAM (Sequence Alignment/Map) format, which contains information such as alignment, quality values, etc. These files are large (on the order of terabytes), which necessitates compression. GeneComp, NGC, SAMZIP and QVZ are algorithms which perform compression of data stored in SAM files."
+        ],
+        "NormalizedAliases": [
+          "most popular format for genomic data is sam sequence alignment map format which contains information such as alignment quality values etc these files are large on order of terabytes which necessitates compression genecomp ngc samzip and qvz are algorithms which perform compression of data stored in sam files"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0244",
+        "doc0406",
+        "doc0405",
+        "doc0408",
+        "doc0637",
+        "doc0407",
+        "doc0142",
+        "doc0111",
+        "doc0033",
+        "doc0041"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_3392",
+      "Question": "What is known about Opicinumab for multiple sclerosis?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0409",
+        "doc0410",
+        "doc0411"
+      ],
+      "Answer": {
+        "Value": "Opicinumab is a new Anti lingo 1 monoclonal antibody that is tested in relapsing remitting multiple sclerosis. The anti-LINGO-1 trial showed that the drug is safe and tolerable. A future phase II trial will provide more insights regarding the compound.",
+        "NormalizedValue": "opicinumab is new anti lingo 1 monoclonal antibody that is tested in relapsing remitting multiple sclerosis anti lingo 1 trial showed that drug is safe and tolerable future phase ii trial will provide more insights regarding compound",
+        "Aliases": [
+          "Opicinumab is a new Anti lingo 1 monoclonal antibody that is tested in relapsing remitting multiple sclerosis. The anti-LINGO-1 trial showed that the drug is safe and tolerable. A future phase II trial will provide more insights regarding the compound."
+        ],
+        "NormalizedAliases": [
+          "opicinumab is new anti lingo 1 monoclonal antibody that is tested in relapsing remitting multiple sclerosis anti lingo 1 trial showed that drug is safe and tolerable future phase ii trial will provide more insights regarding compound"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0599",
+        "doc0409",
+        "doc0261",
+        "doc0117",
+        "doc0658",
+        "doc0411",
+        "doc0056",
+        "doc0410",
+        "doc0012",
+        "doc0636"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2242",
+      "Question": "What is the function of the exosome?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0412",
+        "doc0413",
+        "doc0414",
+        "doc0415",
+        "doc0416",
+        "doc0417",
+        "doc0418",
+        "doc0419",
+        "doc0420",
+        "doc0421",
+        "doc0422",
+        "doc0423",
+        "doc0424",
+        "doc0425",
+        "doc0426"
+      ],
+      "Answer": {
+        "Value": "Exosomes are 40-100-nm vesicles released by most cell types after fusion of multivesicular endosomes with the plasma membrane. Exosomes contain proteins and RNA species and can mediate communication and immune responses.",
+        "NormalizedValue": "exosomes are 40 100 nm vesicles released by most cell types after fusion of multivesicular endosomes with plasma membrane exosomes contain proteins and rna species and can mediate communication and immune responses",
+        "Aliases": [
+          "Exosomes are 40-100-nm vesicles released by most cell types after fusion of multivesicular endosomes with the plasma membrane. Exosomes contain proteins and RNA species and can mediate communication and immune responses."
+        ],
+        "NormalizedAliases": [
+          "exosomes are 40 100 nm vesicles released by most cell types after fusion of multivesicular endosomes with plasma membrane exosomes contain proteins and rna species and can mediate communication and immune responses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0413",
+        "doc0412",
+        "doc0419",
+        "doc0420",
+        "doc0416",
+        "doc0421",
+        "doc0415",
+        "doc0414",
+        "doc0417",
+        "doc0418"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_1658",
+      "Question": "Does cucumber lower blood sugar in diabetics?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0427",
+        "doc0428",
+        "doc0429",
+        "doc0430",
+        "doc0431",
+        "doc0432",
+        "doc0433",
+        "doc0434",
+        "doc0435",
+        "doc0436",
+        "doc0437",
+        "doc0438"
+      ],
+      "Answer": {
+        "Value": "Yes. Based on several scientific reports, ethanolic extract of cucumber and some other Cucurbitaceae plants are associated with a significant reduction of elevated blood glucose level, suggesting that cucumber could have antidiabetic activity.",
+        "NormalizedValue": "yes based on several scientific reports ethanolic extract of cucumber and some other cucurbitaceae plants are associated with significant reduction of elevated blood glucose level suggesting that cucumber could have antidiabetic activity",
+        "Aliases": [
+          "Yes. Based on several scientific reports, ethanolic extract of cucumber and some other Cucurbitaceae plants are associated with a significant reduction of elevated blood glucose level, suggesting that cucumber could have antidiabetic activity."
+        ],
+        "NormalizedAliases": [
+          "yes based on several scientific reports ethanolic extract of cucumber and some other cucurbitaceae plants are associated with significant reduction of elevated blood glucose level suggesting that cucumber could have antidiabetic activity"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0432",
+        "doc0433",
+        "doc0427",
+        "doc0428",
+        "doc0429",
+        "doc0434",
+        "doc0430",
+        "doc0436",
+        "doc0435",
+        "doc0431"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_821",
+      "Question": "Is K-63 linked protein ubiquitination related to proteasomal degradation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0439",
+        "doc0440",
+        "doc0441"
+      ],
+      "Answer": {
+        "Value": "Ubiquitination is best known for its role in targeting proteins for degradation by the proteasome, but evidence of the nonproteolytic functions of ubiquitin is also rapidly accumulating. One example of the regulatory, rather than proteolytic, function of ubiquitin is provided by study of the tumor necrosis factor (TNF) receptor-associated factor (TRAF) proteins, which function as ubiquitin ligases to synthesize lysine 63 (K(63))-linked polyubiquitin chains to mediate protein kinase activation through a proteasome-independent mechanism. Some TRAF proteins, such as TRAF2 and TRAF3, have recently been shown to have a positive role in the canonical pathway that activates nuclear factor kappaB (NF-kappaB) through IkappaB kinase beta (IKKbeta), but a negative role in the noncanonical pathway that activates NF-kappaB through IKKalpha. These opposing roles of TRAF proteins may be linked to their ability to synthesize distinct forms of polyubiquitin chains. Indeed, the TRAF2-interacting protein RIP can mediate IKK activation when it is modified by K(63) polyubiquitin chains, but is targeted to degradation by the proteasome when it is K(48)-polyubiquitinted by the NF-kappaB inhibitor A20. Thus, ubiquitin chains are dynamic switches that can influence signaling outputs in dramatically different ways.In contrast to K48-linked polyubiquitin chains, K63-linked polyubiquitin chains function in nonproteasomal biological processes.",
+        "NormalizedValue": "ubiquitination is best known for its role in targeting proteins for degradation by proteasome but evidence of nonproteolytic functions of ubiquitin is also rapidly accumulating one example of regulatory rather than proteolytic function of ubiquitin is provided by study of tumor necrosis factor tnf receptor associated factor traf proteins which function as ubiquitin ligases to synthesize lysine 63 k 63 linked polyubiquitin chains to mediate protein kinase activation through proteasome independent mechanism some traf proteins such as traf2 and traf3 have recently been shown to have positive role in canonical pathway that activates nuclear factor kappab nf kappab through ikappab kinase beta ikkbeta but negative role in noncanonical pathway that activates nf kappab through ikkalpha these opposing roles of traf proteins may be linked to their ability to synthesize distinct forms of polyubiquitin chains indeed traf2 interacting protein rip can mediate ikk activation when it is modified by k 63 polyubiquitin chains but is targeted to degradation by proteasome when it is k 48 polyubiquitinted by nf kappab inhibitor a20 thus ubiquitin chains are dynamic switches that can influence signaling outputs in dramatically different ways in contrast to k48 linked polyubiquitin chains k63 linked polyubiquitin chains function in nonproteasomal biological processes",
+        "Aliases": [
+          "Ubiquitination is best known for its role in targeting proteins for degradation by the proteasome, but evidence of the nonproteolytic functions of ubiquitin is also rapidly accumulating. One example of the regulatory, rather than proteolytic, function of ubiquitin is provided by study of the tumor necrosis factor (TNF) receptor-associated factor (TRAF) proteins, which function as ubiquitin ligases to synthesize lysine 63 (K(63))-linked polyubiquitin chains to mediate protein kinase activation through a proteasome-independent mechanism. Some TRAF proteins, such as TRAF2 and TRAF3, have recently been shown to have a positive role in the canonical pathway that activates nuclear factor kappaB (NF-kappaB) through IkappaB kinase beta (IKKbeta), but a negative role in the noncanonical pathway that activates NF-kappaB through IKKalpha. These opposing roles of TRAF proteins may be linked to their ability to synthesize distinct forms of polyubiquitin chains. Indeed, the TRAF2-interacting protein RIP can mediate IKK activation when it is modified by K(63) polyubiquitin chains, but is targeted to degradation by the proteasome when it is K(48)-polyubiquitinted by the NF-kappaB inhibitor A20. Thus, ubiquitin chains are dynamic switches that can influence signaling outputs in dramatically different ways.In contrast to K48-linked polyubiquitin chains, K63-linked polyubiquitin chains function in nonproteasomal biological processes."
+        ],
+        "NormalizedAliases": [
+          "ubiquitination is best known for its role in targeting proteins for degradation by proteasome but evidence of nonproteolytic functions of ubiquitin is also rapidly accumulating one example of regulatory rather than proteolytic function of ubiquitin is provided by study of tumor necrosis factor tnf receptor associated factor traf proteins which function as ubiquitin ligases to synthesize lysine 63 k 63 linked polyubiquitin chains to mediate protein kinase activation through proteasome independent mechanism some traf proteins such as traf2 and traf3 have recently been shown to have positive role in canonical pathway that activates nuclear factor kappab nf kappab through ikappab kinase beta ikkbeta but negative role in noncanonical pathway that activates nf kappab through ikkalpha these opposing roles of traf proteins may be linked to their ability to synthesize distinct forms of polyubiquitin chains indeed traf2 interacting protein rip can mediate ikk activation when it is modified by k 63 polyubiquitin chains but is targeted to degradation by proteasome when it is k 48 polyubiquitinted by nf kappab inhibitor a20 thus ubiquitin chains are dynamic switches that can influence signaling outputs in dramatically different ways in contrast to k48 linked polyubiquitin chains k63 linked polyubiquitin chains function in nonproteasomal biological processes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0267",
+        "doc0439",
+        "doc0108",
+        "doc0416",
+        "doc0440",
+        "doc0441",
+        "doc0103",
+        "doc0272",
+        "doc0305",
+        "doc0113"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_273",
+      "Question": "What is the Barr body?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0442",
+        "doc0443",
+        "doc0444",
+        "doc0445",
+        "doc0446",
+        "doc0447",
+        "doc0448",
+        "doc0449",
+        "doc0450"
+      ],
+      "Answer": {
+        "Value": "The Barr body is the inactive X chromosome in a female somatic cell. It is readily identified as plano-convex structure of 2-3 micron in diameter on the periphery of the nuclear membrane.   One of the X-chromosomes by a random inactivation process condenses to form X-chromatin (Barr body) in early embryonic life. Once this occurs, it is final and fixed for that cell and all its descendants (1,2).  Barr body is an inactivated X chromosome in the normal female somatic cell. Inactivation of these chromosomes is known as Lyonization. Lyonization has both genetic and clinical significance. Barr body can be easily identified with ordinary stains. It also helps in identifying the sex of an individual when used judiciously.   The Barr body has long been recognized as the cytological manifestation of the inactive X chromosome (Xi) in interphase nuclei. Despite being known for over 50 years, relatively few components of the Barr body have been identified.",
+        "NormalizedValue": "barr body is inactive x chromosome in female somatic cell it is readily identified as plano convex structure of 2 3 micron in diameter on periphery of nuclear membrane one of x chromosomes by random inactivation process condenses to form x chromatin barr body in early embryonic life once this occurs it is final and fixed for that cell and all its descendants 1 2 barr body is inactivated x chromosome in normal female somatic cell inactivation of these chromosomes is known as lyonization lyonization has both genetic and clinical significance barr body can be easily identified with ordinary stains it also helps in identifying sex of individual when used judiciously barr body has long been recognized as cytological manifestation of inactive x chromosome xi in interphase nuclei despite being known for over 50 years relatively few components of barr body have been identified",
+        "Aliases": [
+          "The Barr body is the inactive X chromosome in a female somatic cell. It is readily identified as plano-convex structure of 2-3 micron in diameter on the periphery of the nuclear membrane.   One of the X-chromosomes by a random inactivation process condenses to form X-chromatin (Barr body) in early embryonic life. Once this occurs, it is final and fixed for that cell and all its descendants (1,2).  Barr body is an inactivated X chromosome in the normal female somatic cell. Inactivation of these chromosomes is known as Lyonization. Lyonization has both genetic and clinical significance. Barr body can be easily identified with ordinary stains. It also helps in identifying the sex of an individual when used judiciously.   The Barr body has long been recognized as the cytological manifestation of the inactive X chromosome (Xi) in interphase nuclei. Despite being known for over 50 years, relatively few components of the Barr body have been identified."
+        ],
+        "NormalizedAliases": [
+          "barr body is inactive x chromosome in female somatic cell it is readily identified as plano convex structure of 2 3 micron in diameter on periphery of nuclear membrane one of x chromosomes by random inactivation process condenses to form x chromatin barr body in early embryonic life once this occurs it is final and fixed for that cell and all its descendants 1 2 barr body is inactivated x chromosome in normal female somatic cell inactivation of these chromosomes is known as lyonization lyonization has both genetic and clinical significance barr body can be easily identified with ordinary stains it also helps in identifying sex of individual when used judiciously barr body has long been recognized as cytological manifestation of inactive x chromosome xi in interphase nuclei despite being known for over 50 years relatively few components of barr body have been identified"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0449",
+        "doc0443",
+        "doc0211",
+        "doc0450",
+        "doc0446",
+        "doc0448",
+        "doc0447",
+        "doc0445",
+        "doc0444",
+        "doc0442"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_915",
+      "Question": "Which are the biotracers used for detection of Alzheimer's disease using PET?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0451",
+        "doc0452",
+        "doc0453",
+        "doc0454",
+        "doc0455",
+        "doc0456",
+        "doc0457",
+        "doc0458",
+        "doc0459",
+        "doc0460",
+        "doc0461",
+        "doc0462",
+        "doc0463",
+        "doc0464",
+        "doc0465",
+        "doc0466",
+        "doc0467",
+        "doc0468",
+        "doc0469",
+        "doc0470"
+      ],
+      "Answer": {
+        "Value": "Pittsburgh compound B (PIB) was the first radiotracer capable of highlighting deposits of beta-amyloid—one pathological hallmark of Alzheimer's disease—in living individuals during a PET scan. The Alzheimer's Association helped fund early PIB development. The Association in 2006 also awarded a $2.1 million grant to the Alzheimer's Disease Neuroimaging Initiative (ADNI) to expand this long-term, nationwide study to include PIB-PET imaging.\n\n18F flutemetamol (flute), another radiotracer that highlights beta-amyloid in a PET scan, is structurally identical to PIB except for one fluorine atom in place of a carbon atom. That small chemical change enables flutemetamol to remain stable significantly longer than does PIB, potentially increasing its usefulness outside research settings. In phase II study results reported in the Annals of Neurology, flutemetamol performed similarly to PIB. Additional testing is under way.\n\nFlorbetapir F 18 (18F-AV-45) is also a radiotracer that highlights brain beta-amyloid during a PET scan. At the 2010 Alzheimer's Association International Conference on Alzheimer's Disease (AAICAD), florbetapir's developer first reported data, later published in the JAMA, showing nearly perfect correlation between brain amyloid levels detected by florbetapir PET scans in study volunteers and levels found in autopsies of the same individuals a few months later. The developer has sought Food and Drug Administration (FDA) approval to market florbetapir under the brand name Amyvid. The FDA has said it will withhold approval until the developer establishes a professional training program to ensure accuracy and consistency in reading and interpreting Amyvid scans.\n\nFlorbetaben (BAY 94-9172) is another radiotracer designed to detect beta-amyloid during a PET scan. Phase II study results and other florbetaben data were reported at the 2010 Alzheimer's Association International Conference on Alzheimer's Disease (AAICAD). Phase II data were also later published in Lancet Neurology. Further studies are now under way.",
+        "NormalizedValue": "pittsburgh compound b pib was first radiotracer capable of highlighting deposits of beta amyloid—one pathological hallmark of alzheimer s disease—in living individuals during pet scan alzheimer s association helped fund early pib development association in 2006 also awarded 2 1 million grant to alzheimer s disease neuroimaging initiative adni to expand this long term nationwide study to include pib pet imaging 18f flutemetamol flute another radiotracer that highlights beta amyloid in pet scan is structurally identical to pib except for one fluorine atom in place of carbon atom that small chemical change enables flutemetamol to remain stable significantly longer than does pib potentially increasing its usefulness outside research settings in phase ii study results reported in annals of neurology flutemetamol performed similarly to pib additional testing is under way florbetapir f 18 18f av 45 is also radiotracer that highlights brain beta amyloid during pet scan at 2010 alzheimer s association international conference on alzheimer s disease aaicad florbetapir s developer first reported data later published in jama showing nearly perfect correlation between brain amyloid levels detected by florbetapir pet scans in study volunteers and levels found in autopsies of same individuals few months later developer has sought food and drug administration fda approval to market florbetapir under brand name amyvid fda has said it will withhold approval until developer establishes professional training program to ensure accuracy and consistency in reading and interpreting amyvid scans florbetaben bay 94 9172 is another radiotracer designed to detect beta amyloid during pet scan phase ii study results and other florbetaben data were reported at 2010 alzheimer s association international conference on alzheimer s disease aaicad phase ii data were also later published in lancet neurology further studies are now under way",
+        "Aliases": [
+          "Pittsburgh compound B (PIB) was the first radiotracer capable of highlighting deposits of beta-amyloid—one pathological hallmark of Alzheimer's disease—in living individuals during a PET scan. The Alzheimer's Association helped fund early PIB development. The Association in 2006 also awarded a $2.1 million grant to the Alzheimer's Disease Neuroimaging Initiative (ADNI) to expand this long-term, nationwide study to include PIB-PET imaging.\n\n18F flutemetamol (flute), another radiotracer that highlights beta-amyloid in a PET scan, is structurally identical to PIB except for one fluorine atom in place of a carbon atom. That small chemical change enables flutemetamol to remain stable significantly longer than does PIB, potentially increasing its usefulness outside research settings. In phase II study results reported in the Annals of Neurology, flutemetamol performed similarly to PIB. Additional testing is under way.\n\nFlorbetapir F 18 (18F-AV-45) is also a radiotracer that highlights brain beta-amyloid during a PET scan. At the 2010 Alzheimer's Association International Conference on Alzheimer's Disease (AAICAD), florbetapir's developer first reported data, later published in the JAMA, showing nearly perfect correlation between brain amyloid levels detected by florbetapir PET scans in study volunteers and levels found in autopsies of the same individuals a few months later. The developer has sought Food and Drug Administration (FDA) approval to market florbetapir under the brand name Amyvid. The FDA has said it will withhold approval until the developer establishes a professional training program to ensure accuracy and consistency in reading and interpreting Amyvid scans.\n\nFlorbetaben (BAY 94-9172) is another radiotracer designed to detect beta-amyloid during a PET scan. Phase II study results and other florbetaben data were reported at the 2010 Alzheimer's Association International Conference on Alzheimer's Disease (AAICAD). Phase II data were also later published in Lancet Neurology. Further studies are now under way."
+        ],
+        "NormalizedAliases": [
+          "pittsburgh compound b pib was first radiotracer capable of highlighting deposits of beta amyloid—one pathological hallmark of alzheimer s disease—in living individuals during pet scan alzheimer s association helped fund early pib development association in 2006 also awarded 2 1 million grant to alzheimer s disease neuroimaging initiative adni to expand this long term nationwide study to include pib pet imaging 18f flutemetamol flute another radiotracer that highlights beta amyloid in pet scan is structurally identical to pib except for one fluorine atom in place of carbon atom that small chemical change enables flutemetamol to remain stable significantly longer than does pib potentially increasing its usefulness outside research settings in phase ii study results reported in annals of neurology flutemetamol performed similarly to pib additional testing is under way florbetapir f 18 18f av 45 is also radiotracer that highlights brain beta amyloid during pet scan at 2010 alzheimer s association international conference on alzheimer s disease aaicad florbetapir s developer first reported data later published in jama showing nearly perfect correlation between brain amyloid levels detected by florbetapir pet scans in study volunteers and levels found in autopsies of same individuals few months later developer has sought food and drug administration fda approval to market florbetapir under brand name amyvid fda has said it will withhold approval until developer establishes professional training program to ensure accuracy and consistency in reading and interpreting amyvid scans florbetaben bay 94 9172 is another radiotracer designed to detect beta amyloid during pet scan phase ii study results and other florbetaben data were reported at 2010 alzheimer s association international conference on alzheimer s disease aaicad phase ii data were also later published in lancet neurology further studies are now under way"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0459",
+        "doc0455",
+        "doc0457",
+        "doc0454",
+        "doc0458",
+        "doc0460",
+        "doc0453",
+        "doc0456",
+        "doc0451",
+        "doc0452"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_4208",
+      "Question": "What is the mode of action of Thiazovivin?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0471"
+      ],
+      "Answer": {
+        "Value": "Thiazovivin is a selective small molecule that directly targets Rho-associated kinase (ROCK) and increases expression of pluripotency factors.",
+        "NormalizedValue": "thiazovivin is selective small molecule that directly targets rho associated kinase rock and increases expression of pluripotency factors",
+        "Aliases": [
+          "Thiazovivin is a selective small molecule that directly targets Rho-associated kinase (ROCK) and increases expression of pluripotency factors."
+        ],
+        "NormalizedAliases": [
+          "thiazovivin is selective small molecule that directly targets rho associated kinase rock and increases expression of pluripotency factors"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0547",
+        "doc0124",
+        "doc0145",
+        "doc0079",
+        "doc0309",
+        "doc0119",
+        "doc0497",
+        "doc0488",
+        "doc0471",
+        "doc0125"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2205",
+      "Question": "Does the Abelson-related gene (ARG) gene encode for a serine kinase?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0472",
+        "doc0473",
+        "doc0474",
+        "doc0475",
+        "doc0476",
+        "doc0477",
+        "doc0478",
+        "doc0479"
+      ],
+      "Answer": {
+        "Value": "No, the ARG gene encodes for a nonreceptor tyrosine kinase.",
+        "NormalizedValue": "no arg gene encodes for nonreceptor tyrosine kinase",
+        "Aliases": [
+          "No, the ARG gene encodes for a nonreceptor tyrosine kinase."
+        ],
+        "NormalizedAliases": [
+          "no arg gene encodes for nonreceptor tyrosine kinase"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0475",
+        "doc0477",
+        "doc0478",
+        "doc0476",
+        "doc0474",
+        "doc0483",
+        "doc0472",
+        "doc0090",
+        "doc0473",
+        "doc0479"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_3813",
+      "Question": "Is aggrephagy a variant of autophagy?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0480",
+        "doc0481",
+        "doc0482"
+      ],
+      "Answer": {
+        "Value": "Yes,\nthe selective branch of autophagy that deals with identification, capture and degradation of protein aggregates is called aggrephagy.",
+        "NormalizedValue": "yes selective branch of autophagy that deals with identification capture and degradation of protein aggregates is called aggrephagy",
+        "Aliases": [
+          "Yes,\nthe selective branch of autophagy that deals with identification, capture and degradation of protein aggregates is called aggrephagy."
+        ],
+        "NormalizedAliases": [
+          "yes selective branch of autophagy that deals with identification capture and degradation of protein aggregates is called aggrephagy"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0228",
+        "doc0611",
+        "doc0480",
+        "doc0659",
+        "doc0482",
+        "doc0113",
+        "doc0481",
+        "doc0367",
+        "doc0468",
+        "doc0598"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_900",
+      "Question": "Are there plasma membrane receptors for thyroid hormones?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0483",
+        "doc0484",
+        "doc0485",
+        "doc0486",
+        "doc0487",
+        "doc0488",
+        "doc0489",
+        "doc0490",
+        "doc0491",
+        "doc0492",
+        "doc0493",
+        "doc0494",
+        "doc0495",
+        "doc0496",
+        "doc0497",
+        "doc0498",
+        "doc0499"
+      ],
+      "Answer": {
+        "Value": "Receptors for thyroid hormones are present on plasma membrane of cells; in particular thyroid hormones bind integrin that is a heterodimeric component of plasma membrane",
+        "NormalizedValue": "receptors for thyroid hormones are present on plasma membrane of cells in particular thyroid hormones bind integrin that is heterodimeric component of plasma membrane",
+        "Aliases": [
+          "Receptors for thyroid hormones are present on plasma membrane of cells; in particular thyroid hormones bind integrin that is a heterodimeric component of plasma membrane"
+        ],
+        "NormalizedAliases": [
+          "receptors for thyroid hormones are present on plasma membrane of cells in particular thyroid hormones bind integrin that is heterodimeric component of plasma membrane"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0492",
+        "doc0484",
+        "doc0490",
+        "doc0489",
+        "doc0488",
+        "doc0483",
+        "doc0486",
+        "doc0491",
+        "doc0487",
+        "doc0485"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_3997",
+      "Question": "What are the 4 types of holoprosencephaly?",
+      "TargetDocIds": [
+        "doc0501"
+      ],
+      "DistractorDocIds": [
+        "doc0500"
+      ],
+      "Answer": {
+        "Value": "Holoprosencephaly is a rare congenital disorder which results from failure of cleavage or incomplete differentiation of the forebrain structures at various levels or to various degrees . Depending on the degree of involvement, it is classified into 4 types: Alobar, Semilobar, Lobar, and Middle interhemispheric fusion variant .",
+        "NormalizedValue": "holoprosencephaly is rare congenital disorder which results from failure of cleavage or incomplete differentiation of forebrain structures at various levels or to various degrees depending on degree of involvement it is classified into 4 types alobar semilobar lobar and middle interhemispheric fusion variant",
+        "Aliases": [
+          "Holoprosencephaly is a rare congenital disorder which results from failure of cleavage or incomplete differentiation of the forebrain structures at various levels or to various degrees . Depending on the degree of involvement, it is classified into 4 types: Alobar, Semilobar, Lobar, and Middle interhemispheric fusion variant ."
+        ],
+        "NormalizedAliases": [
+          "holoprosencephaly is rare congenital disorder which results from failure of cleavage or incomplete differentiation of forebrain structures at various levels or to various degrees depending on degree of involvement it is classified into 4 types alobar semilobar lobar and middle interhemispheric fusion variant"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0500",
+        "doc0566",
+        "doc0020",
+        "doc0664",
+        "doc0324",
+        "doc0501",
+        "doc0272",
+        "doc0702",
+        "doc0417",
+        "doc0479"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bioasq_4486",
+      "Question": "What is known about FANK1?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0502",
+        "doc0503",
+        "doc0504"
+      ],
+      "Answer": {
+        "Value": "Fank1 encodes a protein containing a fibronectin type III domain in the amino terminus and five ankyrin repeats in its carboxyl terminus. FANK1 displays a high degree of sequence conservation in 11 vertebrate species during evolution. Bioinformatic and experimental analyses revealed that Fank1 was exclusively expressed in the testis in both mice and humans.\nConsistent with its nuclear localization, a gene ontology analysis suggests that FANK1 has a DNA binding activity and thus may function as a transcription factor.",
+        "NormalizedValue": "fank1 encodes protein containing fibronectin type iii domain in amino terminus and five ankyrin repeats in its carboxyl terminus fank1 displays high degree of sequence conservation in 11 vertebrate species during evolution bioinformatic and experimental analyses revealed that fank1 was exclusively expressed in testis in both mice and humans consistent with its nuclear localization gene ontology analysis suggests that fank1 has dna binding activity and thus may function as transcription factor",
+        "Aliases": [
+          "Fank1 encodes a protein containing a fibronectin type III domain in the amino terminus and five ankyrin repeats in its carboxyl terminus. FANK1 displays a high degree of sequence conservation in 11 vertebrate species during evolution. Bioinformatic and experimental analyses revealed that Fank1 was exclusively expressed in the testis in both mice and humans.\nConsistent with its nuclear localization, a gene ontology analysis suggests that FANK1 has a DNA binding activity and thus may function as a transcription factor."
+        ],
+        "NormalizedAliases": [
+          "fank1 encodes protein containing fibronectin type iii domain in amino terminus and five ankyrin repeats in its carboxyl terminus fank1 displays high degree of sequence conservation in 11 vertebrate species during evolution bioinformatic and experimental analyses revealed that fank1 was exclusively expressed in testis in both mice and humans consistent with its nuclear localization gene ontology analysis suggests that fank1 has dna binding activity and thus may function as transcription factor"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0449",
+        "doc0012",
+        "doc0261",
+        "doc0372",
+        "doc0502",
+        "doc0325",
+        "doc0272",
+        "doc0504",
+        "doc0503",
+        "doc0520"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2481",
+      "Question": "Silent Allosteric Modulation of mGluR5 is a form of treatment for what disease?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "silent allosteric modulation of mGluR5 has promise as a disease-modifying AD intervention with a broad therapeutic window.",
+        "NormalizedValue": "silent allosteric modulation of mglur5 has promise as disease modifying ad intervention with broad therapeutic window",
+        "Aliases": [
+          "silent allosteric modulation of mGluR5 has promise as a disease-modifying AD intervention with a broad therapeutic window."
+        ],
+        "NormalizedAliases": [
+          "silent allosteric modulation of mglur5 has promise as disease modifying ad intervention with broad therapeutic window"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0295",
+        "doc0023",
+        "doc0233",
+        "doc0321",
+        "doc0291",
+        "doc0293",
+        "doc0242",
+        "doc0711",
+        "doc0294",
+        "doc0292"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2115",
+      "Question": "What do nerve-associated peripheral glial progenitors give rise to?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Nerve-associated peripheral glial progenitors give rise to parasympathetic neurons. The parasympathetic system in mice--including trunk ganglia and the cranial ciliary, pterygopalatine, lingual, submandibular, and otic ganglia--arise from glial cells in nerves, not neural crest cells. The parasympathetic fate is induced in nerve-associated Schwann cell precursors at distal peripheral sites.",
+        "NormalizedValue": "nerve associated peripheral glial progenitors give rise to parasympathetic neurons parasympathetic system in mice including trunk ganglia and cranial ciliary pterygopalatine lingual submandibular and otic ganglia arise from glial cells in nerves not neural crest cells parasympathetic fate is induced in nerve associated schwann cell precursors at distal peripheral sites",
+        "Aliases": [
+          "Nerve-associated peripheral glial progenitors give rise to parasympathetic neurons. The parasympathetic system in mice--including trunk ganglia and the cranial ciliary, pterygopalatine, lingual, submandibular, and otic ganglia--arise from glial cells in nerves, not neural crest cells. The parasympathetic fate is induced in nerve-associated Schwann cell precursors at distal peripheral sites."
+        ],
+        "NormalizedAliases": [
+          "nerve associated peripheral glial progenitors give rise to parasympathetic neurons parasympathetic system in mice including trunk ganglia and cranial ciliary pterygopalatine lingual submandibular and otic ganglia arise from glial cells in nerves not neural crest cells parasympathetic fate is induced in nerve associated schwann cell precursors at distal peripheral sites"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0131",
+        "doc0010",
+        "doc0468",
+        "doc0275",
+        "doc0281",
+        "doc0526",
+        "doc0519",
+        "doc0373",
+        "doc0567",
+        "doc0054"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2642",
+      "Question": "What is calciphylaxis",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0505",
+        "doc0506",
+        "doc0507",
+        "doc0508",
+        "doc0509",
+        "doc0510",
+        "doc0511",
+        "doc0512",
+        "doc0513",
+        "doc0514",
+        "doc0515",
+        "doc0516",
+        "doc0517",
+        "doc0518",
+        "doc0519",
+        "doc0520",
+        "doc0521"
+      ],
+      "Answer": {
+        "Value": "Calcific uraemic arteriolopathy also known as calciphylaxis is an unusual and potentially fatal condition characterised by small-vessel calcification and ischaemic skin necrosis.",
+        "NormalizedValue": "calcific uraemic arteriolopathy also known as calciphylaxis is unusual and potentially fatal condition characterised by small vessel calcification and ischaemic skin necrosis",
+        "Aliases": [
+          "Calcific uraemic arteriolopathy also known as calciphylaxis is an unusual and potentially fatal condition characterised by small-vessel calcification and ischaemic skin necrosis."
+        ],
+        "NormalizedAliases": [
+          "calcific uraemic arteriolopathy also known as calciphylaxis is unusual and potentially fatal condition characterised by small vessel calcification and ischaemic skin necrosis"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0512",
+        "doc0505",
+        "doc0508",
+        "doc0514",
+        "doc0511",
+        "doc0510",
+        "doc0509",
+        "doc0513",
+        "doc0506",
+        "doc0507"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2208",
+      "Question": "List 3 features of IRVAN syndrome.",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0522",
+        "doc0523",
+        "doc0524",
+        "doc0525",
+        "doc0526",
+        "doc0527",
+        "doc0528"
+      ],
+      "Answer": {
+        "Value": "Idiopathic retinal vasculitis, aneurysms, and neuroretinitis is coined as IRVAN syndrome.",
+        "NormalizedValue": "idiopathic retinal vasculitis aneurysms and neuroretinitis is coined as irvan syndrome",
+        "Aliases": [
+          "Idiopathic retinal vasculitis, aneurysms, and neuroretinitis is coined as IRVAN syndrome."
+        ],
+        "NormalizedAliases": [
+          "idiopathic retinal vasculitis aneurysms and neuroretinitis is coined as irvan syndrome"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0521",
+        "doc0285",
+        "doc0526",
+        "doc0524",
+        "doc0522",
+        "doc0523",
+        "doc0527",
+        "doc0004",
+        "doc0525",
+        "doc0528"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2688",
+      "Question": "What is the function of LOX proteins in the ECM?",
+      "TargetDocIds": [
+        "doc0530"
+      ],
+      "DistractorDocIds": [
+        "doc0529"
+      ],
+      "Answer": {
+        "Value": "Lysyl oxidases (LOX) are copper-dependent enzymes that oxidize primary amine substrates to reactive aldehydes. The best-studied role of LOX enzymes is the remodeling of the extracellular matrix (ECM) in animals by cross-linking collagens and elastin",
+        "NormalizedValue": "lysyl oxidases lox are copper dependent enzymes that oxidize primary amine substrates to reactive aldehydes best studied role of lox enzymes is remodeling of extracellular matrix ecm in animals by cross linking collagens and elastin",
+        "Aliases": [
+          "Lysyl oxidases (LOX) are copper-dependent enzymes that oxidize primary amine substrates to reactive aldehydes. The best-studied role of LOX enzymes is the remodeling of the extracellular matrix (ECM) in animals by cross-linking collagens and elastin"
+        ],
+        "NormalizedAliases": [
+          "lysyl oxidases lox are copper dependent enzymes that oxidize primary amine substrates to reactive aldehydes best studied role of lox enzymes is remodeling of extracellular matrix ecm in animals by cross linking collagens and elastin"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0684",
+        "doc0530",
+        "doc0699",
+        "doc0601",
+        "doc0529",
+        "doc0292",
+        "doc0498",
+        "doc0704",
+        "doc0301",
+        "doc0633"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bioasq_2298",
+      "Question": "Which gene is the paralog of yeast UPC2?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0531",
+        "doc0532",
+        "doc0533",
+        "doc0534",
+        "doc0535",
+        "doc0536",
+        "doc0537",
+        "doc0538",
+        "doc0539"
+      ],
+      "Answer": {
+        "Value": "the related transcription factors Ecm22 and Upc2 play a crucial role in Saccharomyces cerevisiae filamentation.",
+        "NormalizedValue": "related transcription factors ecm22 and upc2 play crucial role in saccharomyces cerevisiae filamentation",
+        "Aliases": [
+          "the related transcription factors Ecm22 and Upc2 play a crucial role in Saccharomyces cerevisiae filamentation."
+        ],
+        "NormalizedAliases": [
+          "related transcription factors ecm22 and upc2 play crucial role in saccharomyces cerevisiae filamentation"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0537",
+        "doc0536",
+        "doc0533",
+        "doc0532",
+        "doc0534",
+        "doc0531",
+        "doc0535",
+        "doc0130",
+        "doc0538",
+        "doc0539"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_1079",
+      "Question": "What is the function of the enzymes known as dual specificity phoshpatases (DUSPs)?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0540",
+        "doc0541",
+        "doc0542",
+        "doc0543",
+        "doc0544",
+        "doc0545",
+        "doc0546",
+        "doc0547",
+        "doc0548",
+        "doc0549"
+      ],
+      "Answer": {
+        "Value": "DUSPs (dual-specificity phosphatases) are a heterogeneous group of protein phosphatases that can dephosphorylate both phosphotyrosine and phosphoserine/phosphothreonine residues within the one substrate. DUSPs have been implicated as major modulators of critical signalling pathways that are dysregulated in various diseases. DUSPs can be divided into six subgroups on the basis of sequence similarity that include slingshots, PRLs (phosphatases of regenerating liver), Cdc14 phosphatases (Cdc is cell division cycle), PTENs (phosphatase and tensin homologues deleted on chromosome 10), myotubularins, MKPs (mitogen-activated protein kinase phosphatases) and atypical DUSPs.",
+        "NormalizedValue": "dusps dual specificity phosphatases are heterogeneous group of protein phosphatases that can dephosphorylate both phosphotyrosine and phosphoserine phosphothreonine residues within one substrate dusps have been implicated as major modulators of critical signalling pathways that are dysregulated in various diseases dusps can be divided into six subgroups on basis of sequence similarity that include slingshots prls phosphatases of regenerating liver cdc14 phosphatases cdc is cell division cycle ptens phosphatase and tensin homologues deleted on chromosome 10 myotubularins mkps mitogen activated protein kinase phosphatases and atypical dusps",
+        "Aliases": [
+          "DUSPs (dual-specificity phosphatases) are a heterogeneous group of protein phosphatases that can dephosphorylate both phosphotyrosine and phosphoserine/phosphothreonine residues within the one substrate. DUSPs have been implicated as major modulators of critical signalling pathways that are dysregulated in various diseases. DUSPs can be divided into six subgroups on the basis of sequence similarity that include slingshots, PRLs (phosphatases of regenerating liver), Cdc14 phosphatases (Cdc is cell division cycle), PTENs (phosphatase and tensin homologues deleted on chromosome 10), myotubularins, MKPs (mitogen-activated protein kinase phosphatases) and atypical DUSPs."
+        ],
+        "NormalizedAliases": [
+          "dusps dual specificity phosphatases are heterogeneous group of protein phosphatases that can dephosphorylate both phosphotyrosine and phosphoserine phosphothreonine residues within one substrate dusps have been implicated as major modulators of critical signalling pathways that are dysregulated in various diseases dusps can be divided into six subgroups on basis of sequence similarity that include slingshots prls phosphatases of regenerating liver cdc14 phosphatases cdc is cell division cycle ptens phosphatase and tensin homologues deleted on chromosome 10 myotubularins mkps mitogen activated protein kinase phosphatases and atypical dusps"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0545",
+        "doc0543",
+        "doc0541",
+        "doc0549",
+        "doc0546",
+        "doc0542",
+        "doc0540",
+        "doc0548",
+        "doc0547",
+        "doc0544"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_1491",
+      "Question": "Is there any research that relates the function of Notch Signaling with Alzheimer Disease?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0550",
+        "doc0551"
+      ],
+      "Answer": {
+        "Value": "Notch signaling is an evolutionarily conserved pathway, which is fundamental for neuronal development and specification. In the last decade, increasing evidence has pointed out an important role of this pathway beyond embryonic development, indicating that Notch also displays a critical function in the mature brain of vertebrates and invertebrates. This pathway appears to be involved in neural progenitor regulation, neuronal connectivity, synaptic plasticity and learning/memory. In addition, Notch appears to be aberrantly regulated in neurodegenerative diseases, including Alzheimer's disease and ischemic injury",
+        "NormalizedValue": "notch signaling is evolutionarily conserved pathway which is fundamental for neuronal development and specification in last decade increasing evidence has pointed out important role of this pathway beyond embryonic development indicating that notch also displays critical function in mature brain of vertebrates and invertebrates this pathway appears to be involved in neural progenitor regulation neuronal connectivity synaptic plasticity and learning memory in addition notch appears to be aberrantly regulated in neurodegenerative diseases including alzheimer s disease and ischemic injury",
+        "Aliases": [
+          "Notch signaling is an evolutionarily conserved pathway, which is fundamental for neuronal development and specification. In the last decade, increasing evidence has pointed out an important role of this pathway beyond embryonic development, indicating that Notch also displays a critical function in the mature brain of vertebrates and invertebrates. This pathway appears to be involved in neural progenitor regulation, neuronal connectivity, synaptic plasticity and learning/memory. In addition, Notch appears to be aberrantly regulated in neurodegenerative diseases, including Alzheimer's disease and ischemic injury"
+        ],
+        "NormalizedAliases": [
+          "notch signaling is evolutionarily conserved pathway which is fundamental for neuronal development and specification in last decade increasing evidence has pointed out important role of this pathway beyond embryonic development indicating that notch also displays critical function in mature brain of vertebrates and invertebrates this pathway appears to be involved in neural progenitor regulation neuronal connectivity synaptic plasticity and learning memory in addition notch appears to be aberrantly regulated in neurodegenerative diseases including alzheimer s disease and ischemic injury"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0268",
+        "doc0266",
+        "doc0465",
+        "doc0551",
+        "doc0550",
+        "doc0462",
+        "doc0271",
+        "doc0170",
+        "doc0460",
+        "doc0305"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2303",
+      "Question": "What is inhibited by a drug rilotumumab?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0552",
+        "doc0553",
+        "doc0554",
+        "doc0555",
+        "doc0556",
+        "doc0557",
+        "doc0558"
+      ],
+      "Answer": {
+        "Value": "Rilotumumab is a fully human monoclonal antibody that selectively targets the hepatocyte growth factor (HGF). It is used for treatment of cancer.",
+        "NormalizedValue": "rilotumumab is fully human monoclonal antibody that selectively targets hepatocyte growth factor hgf it is used for treatment of cancer",
+        "Aliases": [
+          "Rilotumumab is a fully human monoclonal antibody that selectively targets the hepatocyte growth factor (HGF). It is used for treatment of cancer."
+        ],
+        "NormalizedAliases": [
+          "rilotumumab is fully human monoclonal antibody that selectively targets hepatocyte growth factor hgf it is used for treatment of cancer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0051",
+        "doc0360",
+        "doc0558",
+        "doc0554",
+        "doc0555",
+        "doc0552",
+        "doc0097",
+        "doc0556",
+        "doc0557",
+        "doc0553"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_2371",
+      "Question": "What does the human IVIG treatment for Alzheimer's disease contain?",
+      "TargetDocIds": [
+        "doc0559"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Human intravenous immunoglobulin (IVIG) is a mixture of polyclonal IgG antibodies isolated and pooled from thousands of healthy human donors.",
+        "NormalizedValue": "human intravenous immunoglobulin ivig is mixture of polyclonal igg antibodies isolated and pooled from thousands of healthy human donors",
+        "Aliases": [
+          "Human intravenous immunoglobulin (IVIG) is a mixture of polyclonal IgG antibodies isolated and pooled from thousands of healthy human donors."
+        ],
+        "NormalizedAliases": [
+          "human intravenous immunoglobulin ivig is mixture of polyclonal igg antibodies isolated and pooled from thousands of healthy human donors"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0551",
+        "doc0559",
+        "doc0453",
+        "doc0459",
+        "doc0167",
+        "doc0422",
+        "doc0423",
+        "doc0458",
+        "doc0460",
+        "doc0470"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bioasq_2819",
+      "Question": "Which metabolic pathways have been associated with Systemic Lupus Erythematosus?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0560",
+        "doc0561",
+        "doc0562",
+        "doc0563",
+        "doc0564",
+        "doc0565"
+      ],
+      "Answer": {
+        "Value": "Genetic polymorphisms of the xenobiotic metabolic pathway involved in estrogen metabolism might contribute towards pathophysiology of systemic lupus erythematosus (SLE). According to the analysis on metabolic pathway, SLE could cause significant changes in unsaturated fatty acid and amino acid metabolism pathway. Results suggest reducing FLI1 in lupus decreases the pathogenicity of T cells by decreasing TCR-specific activation and IL-4 production in part through the modulation of glycosphingolipid metabolism",
+        "NormalizedValue": "genetic polymorphisms of xenobiotic metabolic pathway involved in estrogen metabolism might contribute towards pathophysiology of systemic lupus erythematosus sle according to analysis on metabolic pathway sle could cause significant changes in unsaturated fatty acid and amino acid metabolism pathway results suggest reducing fli1 in lupus decreases pathogenicity of t cells by decreasing tcr specific activation and il 4 production in part through modulation of glycosphingolipid metabolism",
+        "Aliases": [
+          "Genetic polymorphisms of the xenobiotic metabolic pathway involved in estrogen metabolism might contribute towards pathophysiology of systemic lupus erythematosus (SLE). According to the analysis on metabolic pathway, SLE could cause significant changes in unsaturated fatty acid and amino acid metabolism pathway. Results suggest reducing FLI1 in lupus decreases the pathogenicity of T cells by decreasing TCR-specific activation and IL-4 production in part through the modulation of glycosphingolipid metabolism"
+        ],
+        "NormalizedAliases": [
+          "genetic polymorphisms of xenobiotic metabolic pathway involved in estrogen metabolism might contribute towards pathophysiology of systemic lupus erythematosus sle according to analysis on metabolic pathway sle could cause significant changes in unsaturated fatty acid and amino acid metabolism pathway results suggest reducing fli1 in lupus decreases pathogenicity of t cells by decreasing tcr specific activation and il 4 production in part through modulation of glycosphingolipid metabolism"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0565",
+        "doc0112",
+        "doc0562",
+        "doc0669",
+        "doc0563",
+        "doc0560",
+        "doc0561",
+        "doc0350",
+        "doc0318",
+        "doc0564"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_3142",
+      "Question": "What is the difference between COG133 and COG112?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "COG112 results from the fusion of COG133 to a protein transduction domain.",
+        "NormalizedValue": "cog112 results from fusion of cog133 to protein transduction domain",
+        "Aliases": [
+          "COG112 results from the fusion of COG133 to a protein transduction domain."
+        ],
+        "NormalizedAliases": [
+          "cog112 results from fusion of cog133 to protein transduction domain"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0083",
+        "doc0450",
+        "doc0257",
+        "doc0442",
+        "doc0593",
+        "doc0067",
+        "doc0615",
+        "doc0490",
+        "doc0625",
+        "doc0218"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_3833",
+      "Question": "Approximately how many genes are contained in the X chromosome's non-pseudoautosomal region (non-PAR)?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0566"
+      ],
+      "Answer": {
+        "Value": "The total number of genes contained in the X chromosome's non- pseudoautosomal region (PAR) is 783.",
+        "NormalizedValue": "total number of genes contained in x chromosome s non pseudoautosomal region par is 783",
+        "Aliases": [
+          "The total number of genes contained in the X chromosome's non- pseudoautosomal region (PAR) is 783."
+        ],
+        "NormalizedAliases": [
+          "total number of genes contained in x chromosome s non pseudoautosomal region par is 783"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0690",
+        "doc0127",
+        "doc0019",
+        "doc0536",
+        "doc0566",
+        "doc0216",
+        "doc0688",
+        "doc0586",
+        "doc0190",
+        "doc0024"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_430",
+      "Question": "Which translocation is the hallmark of Ewing sarcoma?",
+      "TargetDocIds": [
+        "doc0570"
+      ],
+      "DistractorDocIds": [
+        "doc0567",
+        "doc0568",
+        "doc0569",
+        "doc0571",
+        "doc0572",
+        "doc0573",
+        "doc0574",
+        "doc0575",
+        "doc0576",
+        "doc0577",
+        "doc0578"
+      ],
+      "Answer": {
+        "Value": "Tumours defined as Ewing sarcoma (ES) constitute a group of highly malignant neoplasms that most often affect children and young adults in the first 2 decades of life. The EWS/Fli-1 fusion gene, a product of the translocation t(11;22) (q24; 12), is detected in 95% of ES patients",
+        "NormalizedValue": "tumours defined as ewing sarcoma es constitute group of highly malignant neoplasms that most often affect children and young adults in first 2 decades of life ews fli 1 fusion gene product of translocation t 11 22 q24 12 is detected in 95 of es patients",
+        "Aliases": [
+          "Tumours defined as Ewing sarcoma (ES) constitute a group of highly malignant neoplasms that most often affect children and young adults in the first 2 decades of life. The EWS/Fli-1 fusion gene, a product of the translocation t(11;22) (q24; 12), is detected in 95% of ES patients"
+        ],
+        "NormalizedAliases": [
+          "tumours defined as ewing sarcoma es constitute group of highly malignant neoplasms that most often affect children and young adults in first 2 decades of life ews fli 1 fusion gene product of translocation t 11 22 q24 12 is detected in 95 of es patients"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0568",
+        "doc0576",
+        "doc0570",
+        "doc0575",
+        "doc0571",
+        "doc0567",
+        "doc0572",
+        "doc0574",
+        "doc0573",
+        "doc0569"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bioasq_939",
+      "Question": "Which histone modifications are associated with constitutive heterochromatin?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0579",
+        "doc0580",
+        "doc0581",
+        "doc0582",
+        "doc0583",
+        "doc0584",
+        "doc0585",
+        "doc0586",
+        "doc0587",
+        "doc0588",
+        "doc0589"
+      ],
+      "Answer": {
+        "Value": "Strong methylation at H3 lysine 9 occurred preferentially in heterochromatic chromocenters of Arabidopsis nuclei. In general, heterochromatin has been linked to trimethylation of H3 at lysine 9 and parsimony analysis reveal that histone H3K9 methylation is, next to histone deacetylation, the evolutionary most stable heterochromatic mark. Classical histone modifications associated with heterochromatin also include H3K27me1 and H3K27me2. H3K36me3 function is not restricted to actively transcribed regions only and may contribute to the composition of heterochromatin. Other histone methylation marks usually found in constitutive heterochromatin are H4K20me3, H3K9me3, and H3K79me3. H3S10P is a good marker of pericentromeric heterochromatin.",
+        "NormalizedValue": "strong methylation at h3 lysine 9 occurred preferentially in heterochromatic chromocenters of arabidopsis nuclei in general heterochromatin has been linked to trimethylation of h3 at lysine 9 and parsimony analysis reveal that histone h3k9 methylation is next to histone deacetylation evolutionary most stable heterochromatic mark classical histone modifications associated with heterochromatin also include h3k27me1 and h3k27me2 h3k36me3 function is not restricted to actively transcribed regions only and may contribute to composition of heterochromatin other histone methylation marks usually found in constitutive heterochromatin are h4k20me3 h3k9me3 and h3k79me3 h3s10p is good marker of pericentromeric heterochromatin",
+        "Aliases": [
+          "Strong methylation at H3 lysine 9 occurred preferentially in heterochromatic chromocenters of Arabidopsis nuclei. In general, heterochromatin has been linked to trimethylation of H3 at lysine 9 and parsimony analysis reveal that histone H3K9 methylation is, next to histone deacetylation, the evolutionary most stable heterochromatic mark. Classical histone modifications associated with heterochromatin also include H3K27me1 and H3K27me2. H3K36me3 function is not restricted to actively transcribed regions only and may contribute to the composition of heterochromatin. Other histone methylation marks usually found in constitutive heterochromatin are H4K20me3, H3K9me3, and H3K79me3. H3S10P is a good marker of pericentromeric heterochromatin."
+        ],
+        "NormalizedAliases": [
+          "strong methylation at h3 lysine 9 occurred preferentially in heterochromatic chromocenters of arabidopsis nuclei in general heterochromatin has been linked to trimethylation of h3 at lysine 9 and parsimony analysis reveal that histone h3k9 methylation is next to histone deacetylation evolutionary most stable heterochromatic mark classical histone modifications associated with heterochromatin also include h3k27me1 and h3k27me2 h3k36me3 function is not restricted to actively transcribed regions only and may contribute to composition of heterochromatin other histone methylation marks usually found in constitutive heterochromatin are h4k20me3 h3k9me3 and h3k79me3 h3s10p is good marker of pericentromeric heterochromatin"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0587",
+        "doc0582",
+        "doc0583",
+        "doc0586",
+        "doc0585",
+        "doc0584",
+        "doc0579",
+        "doc0580",
+        "doc0581",
+        "doc0588"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_247",
+      "Question": "What is the effect of ivabradine in heart failure with preserved ejection fraction?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0590",
+        "doc0591",
+        "doc0592",
+        "doc0593"
+      ],
+      "Answer": {
+        "Value": "I(f)-channel inhibition potentially exhibits beneficial effects in diastolic heart failure.  In patients with heart failure with preserved ejection fraction (HFpEF), short-term treatment with ivabradine increased exercise capacity, with a contribution from improved left ventricular filling pressure response to exercise as reflected by the ratio of peak early diastolic mitral flow velocity to peak early diastolic mitral annular velocity.  Ivabradine has demonstrated benefits in HFpEF without improving mortality.\tIn db/db, a model of HFpEF, ivabradine improved vascular stiffness, left ventricular contractility, and diastolic function. Furthermore, ivabradine reduces cardiac fibrosis in hypercholesterolemic rabbits.",
+        "NormalizedValue": "i f channel inhibition potentially exhibits beneficial effects in diastolic heart failure in patients with heart failure with preserved ejection fraction hfpef short term treatment with ivabradine increased exercise capacity with contribution from improved left ventricular filling pressure response to exercise as reflected by ratio of peak early diastolic mitral flow velocity to peak early diastolic mitral annular velocity ivabradine has demonstrated benefits in hfpef without improving mortality in db db model of hfpef ivabradine improved vascular stiffness left ventricular contractility and diastolic function furthermore ivabradine reduces cardiac fibrosis in hypercholesterolemic rabbits",
+        "Aliases": [
+          "I(f)-channel inhibition potentially exhibits beneficial effects in diastolic heart failure.  In patients with heart failure with preserved ejection fraction (HFpEF), short-term treatment with ivabradine increased exercise capacity, with a contribution from improved left ventricular filling pressure response to exercise as reflected by the ratio of peak early diastolic mitral flow velocity to peak early diastolic mitral annular velocity.  Ivabradine has demonstrated benefits in HFpEF without improving mortality.\tIn db/db, a model of HFpEF, ivabradine improved vascular stiffness, left ventricular contractility, and diastolic function. Furthermore, ivabradine reduces cardiac fibrosis in hypercholesterolemic rabbits."
+        ],
+        "NormalizedAliases": [
+          "i f channel inhibition potentially exhibits beneficial effects in diastolic heart failure in patients with heart failure with preserved ejection fraction hfpef short term treatment with ivabradine increased exercise capacity with contribution from improved left ventricular filling pressure response to exercise as reflected by ratio of peak early diastolic mitral flow velocity to peak early diastolic mitral annular velocity ivabradine has demonstrated benefits in hfpef without improving mortality in db db model of hfpef ivabradine improved vascular stiffness left ventricular contractility and diastolic function furthermore ivabradine reduces cardiac fibrosis in hypercholesterolemic rabbits"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0146",
+        "doc0621",
+        "doc0592",
+        "doc0591",
+        "doc0624",
+        "doc0082",
+        "doc0086",
+        "doc0590",
+        "doc0643",
+        "doc0593"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bioasq_968",
+      "Question": "What is the application of the ASSET algorithm in C.elegans?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "ASSET (Algorithm for the Segmentation and the Standardization of C. elegans Time-lapse recordings) is a robust algorithm for the automated segmentation and standardization of early Caenorhabditis elegans embryos. It gathers quantitative information with subcellular precision in the early Caenorhabditis elegans embryo, which is an attractive model to investigate evolutionarily conserved cellular mechanisms. ASSET automatically detects the eggshell and the cell cortex from DIC time-lapse recordings of live one-cell-stage embryos and can also track subcellular structures using fluorescent time-lapse microscopy. Importantly, ASSET standardizes the data into an absolute coordinate system to allow robust quantitative comparisons between embryos.",
+        "NormalizedValue": "asset algorithm for segmentation and standardization of c elegans time lapse recordings is robust algorithm for automated segmentation and standardization of early caenorhabditis elegans embryos it gathers quantitative information with subcellular precision in early caenorhabditis elegans embryo which is attractive model to investigate evolutionarily conserved cellular mechanisms asset automatically detects eggshell and cell cortex from dic time lapse recordings of live one cell stage embryos and can also track subcellular structures using fluorescent time lapse microscopy importantly asset standardizes data into absolute coordinate system to allow robust quantitative comparisons between embryos",
+        "Aliases": [
+          "ASSET (Algorithm for the Segmentation and the Standardization of C. elegans Time-lapse recordings) is a robust algorithm for the automated segmentation and standardization of early Caenorhabditis elegans embryos. It gathers quantitative information with subcellular precision in the early Caenorhabditis elegans embryo, which is an attractive model to investigate evolutionarily conserved cellular mechanisms. ASSET automatically detects the eggshell and the cell cortex from DIC time-lapse recordings of live one-cell-stage embryos and can also track subcellular structures using fluorescent time-lapse microscopy. Importantly, ASSET standardizes the data into an absolute coordinate system to allow robust quantitative comparisons between embryos."
+        ],
+        "NormalizedAliases": [
+          "asset algorithm for segmentation and standardization of c elegans time lapse recordings is robust algorithm for automated segmentation and standardization of early caenorhabditis elegans embryos it gathers quantitative information with subcellular precision in early caenorhabditis elegans embryo which is attractive model to investigate evolutionarily conserved cellular mechanisms asset automatically detects eggshell and cell cortex from dic time lapse recordings of live one cell stage embryos and can also track subcellular structures using fluorescent time lapse microscopy importantly asset standardizes data into absolute coordinate system to allow robust quantitative comparisons between embryos"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0247",
+        "doc0315",
+        "doc0427",
+        "doc0578",
+        "doc0407",
+        "doc0456",
+        "doc0657",
+        "doc0096",
+        "doc0081",
+        "doc0614"
+      ],
+      "RetrievalPrecision": 0.0
+    }
+  ],
+  "Seed": 42,
+  "NumSamples": 100,
+  "CorpusStats": {
+    "TotalCorpusDocs": 713,
+    "UniqueTargetDocs": 9,
+    "NonTargetNoiseDocs": 704,
+    "ExtraUnreferencedDocIds": [
+      "doc0594",
+      "doc0595",
+      "doc0596",
+      "doc0597",
+      "doc0598",
+      "doc0599",
+      "doc0600",
+      "doc0601",
+      "doc0602",
+      "doc0603",
+      "doc0604",
+      "doc0605",
+      "doc0606",
+      "doc0607",
+      "doc0608",
+      "doc0609",
+      "doc0610",
+      "doc0611",
+      "doc0612",
+      "doc0613",
+      "doc0614",
+      "doc0615",
+      "doc0616",
+      "doc0617",
+      "doc0618",
+      "doc0619",
+      "doc0620",
+      "doc0621",
+      "doc0622",
+      "doc0623",
+      "doc0624",
+      "doc0625",
+      "doc0626",
+      "doc0627",
+      "doc0628",
+      "doc0629",
+      "doc0630",
+      "doc0631",
+      "doc0632",
+      "doc0633",
+      "doc0634",
+      "doc0635",
+      "doc0636",
+      "doc0637",
+      "doc0638",
+      "doc0639",
+      "doc0640",
+      "doc0641",
+      "doc0642",
+      "doc0643",
+      "doc0644",
+      "doc0645",
+      "doc0646",
+      "doc0647",
+      "doc0648",
+      "doc0649",
+      "doc0650",
+      "doc0651",
+      "doc0652",
+      "doc0653",
+      "doc0654",
+      "doc0655",
+      "doc0656",
+      "doc0657",
+      "doc0658",
+      "doc0659",
+      "doc0660",
+      "doc0661",
+      "doc0662",
+      "doc0663",
+      "doc0664",
+      "doc0665",
+      "doc0666",
+      "doc0667",
+      "doc0668",
+      "doc0669",
+      "doc0670",
+      "doc0671",
+      "doc0672",
+      "doc0673",
+      "doc0674",
+      "doc0675",
+      "doc0676",
+      "doc0677",
+      "doc0678",
+      "doc0679",
+      "doc0680",
+      "doc0681",
+      "doc0682",
+      "doc0683",
+      "doc0684",
+      "doc0685",
+      "doc0686",
+      "doc0687",
+      "doc0688",
+      "doc0689",
+      "doc0690",
+      "doc0691",
+      "doc0692",
+      "doc0693",
+      "doc0694",
+      "doc0695",
+      "doc0696",
+      "doc0697",
+      "doc0698",
+      "doc0699",
+      "doc0700",
+      "doc0701",
+      "doc0702",
+      "doc0703",
+      "doc0704",
+      "doc0705",
+      "doc0706",
+      "doc0707",
+      "doc0708",
+      "doc0709",
+      "doc0710",
+      "doc0711",
+      "doc0712",
+      "doc0713"
+    ]
+  }
+}

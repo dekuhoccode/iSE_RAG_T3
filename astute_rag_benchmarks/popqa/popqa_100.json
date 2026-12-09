@@ -1,0 +1,3739 @@
+{
+  "Data": [
+    {
+      "QuestionId": "popqa_922670",
+      "Question": "What is Rick Wilson's occupation?",
+      "TargetDocIds": [
+        "doc0001"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "farmer",
+        "NormalizedValue": "farmer",
+        "Aliases": [
+          "farmer",
+          "agriculturist",
+          "grower",
+          "raiser",
+          "cultivator",
+          "agriculturer",
+          "farmer (occupation)",
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "farmer",
+          "agriculturist",
+          "grower",
+          "raiser",
+          "cultivator",
+          "agriculturer",
+          "farmer occupation",
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0006",
+        "doc0129",
+        "doc0080",
+        "doc0083",
+        "doc0024",
+        "doc0138",
+        "doc0047",
+        "doc0097",
+        "doc0048",
+        "doc0096"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3151249",
+      "Question": "What is Nancy Landon Kassebaum's occupation?",
+      "TargetDocIds": [
+        "doc0002"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0132",
+        "doc0089",
+        "doc0123",
+        "doc0129",
+        "doc0032",
+        "doc0102",
+        "doc0105",
+        "doc0046",
+        "doc0029",
+        "doc0124"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_394628",
+      "Question": "What is Đurđa Ivezić's occupation?",
+      "TargetDocIds": [
+        "doc0003"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0034",
+        "doc0107",
+        "doc0087",
+        "doc0052",
+        "doc0069",
+        "doc0003",
+        "doc0043",
+        "doc0108",
+        "doc0008",
+        "doc0044"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_2218017",
+      "Question": "What is Michael Arad's occupation?",
+      "TargetDocIds": [
+        "doc0004"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "architect",
+        "NormalizedValue": "architect",
+        "Aliases": [
+          "architect"
+        ],
+        "NormalizedAliases": [
+          "architect"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0004",
+        "doc0130",
+        "doc0136",
+        "doc0119",
+        "doc0029",
+        "doc0062",
+        "doc0043",
+        "doc0086",
+        "doc0105",
+        "doc0106"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_5120341",
+      "Question": "What is Matthew McKay's occupation?",
+      "TargetDocIds": [
+        "doc0005"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "dentist",
+        "NormalizedValue": "dentist",
+        "Aliases": [
+          "dentist",
+          "dentists",
+          "dental surgeon"
+        ],
+        "NormalizedAliases": [
+          "dentist",
+          "dentists",
+          "dental surgeon"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0108",
+        "doc0112",
+        "doc0074",
+        "doc0084",
+        "doc0138",
+        "doc0125",
+        "doc0105",
+        "doc0046",
+        "doc0137",
+        "doc0119"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2083847",
+      "Question": "What is Kristina Lugn's occupation?",
+      "TargetDocIds": [
+        "doc0006"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "playwright",
+        "NormalizedValue": "playwright",
+        "Aliases": [
+          "playwright",
+          "dramatist",
+          "playwrite",
+          "scriptwriter"
+        ],
+        "NormalizedAliases": [
+          "playwright",
+          "dramatist",
+          "playwrite",
+          "scriptwriter"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0128",
+        "doc0061",
+        "doc0006",
+        "doc0105",
+        "doc0085",
+        "doc0030",
+        "doc0039",
+        "doc0091",
+        "doc0056",
+        "doc0065"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_1536600",
+      "Question": "What is María Elena Marqués's occupation?",
+      "TargetDocIds": [
+        "doc0007"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0048",
+        "doc0041",
+        "doc0018",
+        "doc0071",
+        "doc0033",
+        "doc0057",
+        "doc0042",
+        "doc0133",
+        "doc0007",
+        "doc0063"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_4208555",
+      "Question": "What is George Birnie Esslemont's occupation?",
+      "TargetDocIds": [
+        "doc0008"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0135",
+        "doc0107",
+        "doc0075",
+        "doc0111",
+        "doc0096",
+        "doc0082",
+        "doc0055",
+        "doc0094",
+        "doc0033",
+        "doc0101"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2492953",
+      "Question": "What is Mami Matsui's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "seiyū",
+        "NormalizedValue": "seiyū",
+        "Aliases": [
+          "seiyū",
+          "Japanese voice actress",
+          "seiyuu",
+          "seiyu",
+          "Japanese voice actor"
+        ],
+        "NormalizedAliases": [
+          "seiyū",
+          "japanese voice actress",
+          "seiyuu",
+          "seiyu",
+          "japanese voice actor"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0065",
+        "doc0023",
+        "doc0116",
+        "doc0044",
+        "doc0049",
+        "doc0133",
+        "doc0001",
+        "doc0131",
+        "doc0112",
+        "doc0031"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1371300",
+      "Question": "What is Dash's occupation?",
+      "TargetDocIds": [
+        "doc0009"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "record producer",
+        "NormalizedValue": "record producer",
+        "Aliases": [
+          "record producer",
+          "music producer"
+        ],
+        "NormalizedAliases": [
+          "record producer",
+          "music producer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0136",
+        "doc0037",
+        "doc0027",
+        "doc0127",
+        "doc0061",
+        "doc0036",
+        "doc0103",
+        "doc0130",
+        "doc0009",
+        "doc0120"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_5134878",
+      "Question": "What is Meg McCall's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0094",
+        "doc0060",
+        "doc0050",
+        "doc0062",
+        "doc0067",
+        "doc0046",
+        "doc0055",
+        "doc0131",
+        "doc0030",
+        "doc0077"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1614694",
+      "Question": "What is Beth Hart's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "singer-songwriter",
+        "NormalizedValue": "singer songwriter",
+        "Aliases": [
+          "singer-songwriter",
+          "singer songwriter",
+          "singer/songwriter",
+          "singersongwriter"
+        ],
+        "NormalizedAliases": [
+          "singer songwriter",
+          "singersongwriter"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0040",
+        "doc0096",
+        "doc0111",
+        "doc0063",
+        "doc0079",
+        "doc0025",
+        "doc0003",
+        "doc0054",
+        "doc0057",
+        "doc0114"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_326188",
+      "Question": "What is Johann Heinrich Lambert's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "astronomer",
+        "NormalizedValue": "astronomer",
+        "Aliases": [
+          "astronomer",
+          "physicist",
+          "mathematician"
+        ],
+        "NormalizedAliases": [
+          "astronomer",
+          "physicist",
+          "mathematician"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0075",
+        "doc0025",
+        "doc0016",
+        "doc0123",
+        "doc0087",
+        "doc0060",
+        "doc0049",
+        "doc0009",
+        "doc0055",
+        "doc0117"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3930846",
+      "Question": "What is Domingo Eyzaguirre's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0106",
+        "doc0124",
+        "doc0026",
+        "doc0062",
+        "doc0107",
+        "doc0098",
+        "doc0069",
+        "doc0080",
+        "doc0033",
+        "doc0083"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1585914",
+      "Question": "What is Dorothy Hewett's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "playwright",
+        "NormalizedValue": "playwright",
+        "Aliases": [
+          "playwright",
+          "dramatist",
+          "playwrite",
+          "scriptwriter",
+          "poet",
+          "poetess",
+          "bard",
+          "novelist"
+        ],
+        "NormalizedAliases": [
+          "playwright",
+          "dramatist",
+          "playwrite",
+          "scriptwriter",
+          "poet",
+          "poetess",
+          "bard",
+          "novelist"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0108",
+        "doc0036",
+        "doc0060",
+        "doc0039",
+        "doc0080",
+        "doc0043",
+        "doc0035",
+        "doc0137",
+        "doc0066",
+        "doc0074"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3689415",
+      "Question": "What is Charles Harrison's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0064",
+        "doc0107",
+        "doc0117",
+        "doc0091",
+        "doc0075",
+        "doc0047",
+        "doc0131",
+        "doc0060",
+        "doc0040",
+        "doc0082"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_610662",
+      "Question": "What is Fritz Goos's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "astronomer",
+        "NormalizedValue": "astronomer",
+        "Aliases": [
+          "astronomer",
+          "physicist"
+        ],
+        "NormalizedAliases": [
+          "astronomer",
+          "physicist"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0013",
+        "doc0101",
+        "doc0059",
+        "doc0113",
+        "doc0108",
+        "doc0004",
+        "doc0038",
+        "doc0008",
+        "doc0048",
+        "doc0041"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4027096",
+      "Question": "What is Elvin Penner's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0093",
+        "doc0121",
+        "doc0031",
+        "doc0073",
+        "doc0070",
+        "doc0120",
+        "doc0136",
+        "doc0113",
+        "doc0006",
+        "doc0106"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2873463",
+      "Question": "What is Mariana Vicente's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0114",
+        "doc0107",
+        "doc0005",
+        "doc0135",
+        "doc0116",
+        "doc0022",
+        "doc0067",
+        "doc0075",
+        "doc0093",
+        "doc0002"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2499057",
+      "Question": "What is Marie-France Mignal's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0011",
+        "doc0076",
+        "doc0080",
+        "doc0083",
+        "doc0027",
+        "doc0053",
+        "doc0063",
+        "doc0020",
+        "doc0018",
+        "doc0139"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2360504",
+      "Question": "What is Robby Krieger's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "guitarist",
+        "NormalizedValue": "guitarist",
+        "Aliases": [
+          "guitarist",
+          "guitar player",
+          "guitarists"
+        ],
+        "NormalizedAliases": [
+          "guitarist",
+          "guitar player",
+          "guitarists"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0119",
+        "doc0025",
+        "doc0056",
+        "doc0117",
+        "doc0121",
+        "doc0087",
+        "doc0075",
+        "doc0018",
+        "doc0049",
+        "doc0083"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_914998",
+      "Question": "What is Ann Friedman's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "journalist",
+        "NormalizedValue": "journalist",
+        "Aliases": [
+          "journalist",
+          "journo",
+          "journalists"
+        ],
+        "NormalizedAliases": [
+          "journalist",
+          "journo",
+          "journalists"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0102",
+        "doc0109",
+        "doc0116",
+        "doc0047",
+        "doc0072",
+        "doc0062",
+        "doc0028",
+        "doc0099",
+        "doc0078",
+        "doc0122"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2263587",
+      "Question": "What is Ali Hillis's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0070",
+        "doc0025",
+        "doc0125",
+        "doc0067",
+        "doc0068",
+        "doc0088",
+        "doc0001",
+        "doc0044",
+        "doc0015",
+        "doc0020"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_970059",
+      "Question": "What is Robert Viharo's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0014",
+        "doc0116",
+        "doc0004",
+        "doc0024",
+        "doc0051",
+        "doc0077",
+        "doc0063",
+        "doc0080",
+        "doc0083",
+        "doc0102"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1542205",
+      "Question": "What is Alan Mauritz Swanson's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "composer",
+        "NormalizedValue": "composer",
+        "Aliases": [
+          "composer"
+        ],
+        "NormalizedAliases": [
+          "composer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0104",
+        "doc0111",
+        "doc0052",
+        "doc0130",
+        "doc0084",
+        "doc0048",
+        "doc0072",
+        "doc0020",
+        "doc0106",
+        "doc0115"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5254909",
+      "Question": "What is Nathan Purdee's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0068",
+        "doc0027",
+        "doc0011",
+        "doc0089",
+        "doc0017",
+        "doc0138",
+        "doc0088",
+        "doc0118",
+        "doc0120",
+        "doc0116"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3820915",
+      "Question": "What is DM Sevilla's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0047",
+        "doc0089",
+        "doc0130",
+        "doc0019",
+        "doc0053",
+        "doc0075",
+        "doc0041",
+        "doc0014",
+        "doc0119",
+        "doc0127"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3407518",
+      "Question": "What is Augustine Steward's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0139",
+        "doc0023",
+        "doc0120",
+        "doc0064",
+        "doc0026",
+        "doc0095",
+        "doc0130",
+        "doc0031",
+        "doc0097",
+        "doc0011"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_262900",
+      "Question": "What is Christopher Butson's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "priest",
+        "NormalizedValue": "priest",
+        "Aliases": [
+          "priest",
+          "reverend",
+          "priestess"
+        ],
+        "NormalizedAliases": [
+          "priest",
+          "reverend",
+          "priestess"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0084",
+        "doc0135",
+        "doc0071",
+        "doc0074",
+        "doc0093",
+        "doc0086",
+        "doc0066",
+        "doc0047",
+        "doc0014",
+        "doc0046"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3255483",
+      "Question": "What is Michael Radford's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "film director",
+        "NormalizedValue": "film director",
+        "Aliases": [
+          "film director",
+          "movie director",
+          "director",
+          "motion picture director",
+          "screenwriter",
+          "scenarist",
+          "writer",
+          "screen writer",
+          "script writer",
+          "scriptwriter"
+        ],
+        "NormalizedAliases": [
+          "film director",
+          "movie director",
+          "director",
+          "motion picture director",
+          "screenwriter",
+          "scenarist",
+          "writer",
+          "screen writer",
+          "script writer",
+          "scriptwriter"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0082",
+        "doc0086",
+        "doc0136",
+        "doc0004",
+        "doc0130",
+        "doc0091",
+        "doc0062",
+        "doc0076",
+        "doc0119",
+        "doc0078"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4707538",
+      "Question": "What is John D. Maurice's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "journalist",
+        "NormalizedValue": "journalist",
+        "Aliases": [
+          "journalist",
+          "journo",
+          "journalists"
+        ],
+        "NormalizedAliases": [
+          "journalist",
+          "journo",
+          "journalists"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0099",
+        "doc0037",
+        "doc0086",
+        "doc0079",
+        "doc0007",
+        "doc0035",
+        "doc0015",
+        "doc0019",
+        "doc0040",
+        "doc0139"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4222362",
+      "Question": "What is George Rankin's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0050",
+        "doc0139",
+        "doc0111",
+        "doc0102",
+        "doc0006",
+        "doc0086",
+        "doc0116",
+        "doc0062",
+        "doc0091",
+        "doc0054"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4355272",
+      "Question": "What is Brian Eno's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "record producer",
+        "NormalizedValue": "record producer",
+        "Aliases": [
+          "record producer",
+          "music producer",
+          "composer"
+        ],
+        "NormalizedAliases": [
+          "record producer",
+          "music producer",
+          "composer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0099",
+        "doc0056",
+        "doc0082",
+        "doc0116",
+        "doc0095",
+        "doc0052",
+        "doc0040",
+        "doc0113",
+        "doc0065",
+        "doc0085"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5741933",
+      "Question": "What is Shelley Wark-Martyn's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0098",
+        "doc0019",
+        "doc0011",
+        "doc0086",
+        "doc0048",
+        "doc0091",
+        "doc0099",
+        "doc0094",
+        "doc0077",
+        "doc0029"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2604063",
+      "Question": "What is Bala's occupation?",
+      "TargetDocIds": [
+        "doc0010"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "film director",
+        "NormalizedValue": "film director",
+        "Aliases": [
+          "film director",
+          "movie director",
+          "director",
+          "motion picture director",
+          "screenwriter",
+          "scenarist",
+          "writer",
+          "screen writer",
+          "script writer",
+          "scriptwriter"
+        ],
+        "NormalizedAliases": [
+          "film director",
+          "movie director",
+          "director",
+          "motion picture director",
+          "screenwriter",
+          "scenarist",
+          "writer",
+          "screen writer",
+          "script writer",
+          "scriptwriter"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0023",
+        "doc0095",
+        "doc0070",
+        "doc0086",
+        "doc0013",
+        "doc0035",
+        "doc0090",
+        "doc0083",
+        "doc0010",
+        "doc0076"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_3900281",
+      "Question": "What is Derek Ingram Hill's occupation?",
+      "TargetDocIds": [
+        "doc0011"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "priest",
+        "NormalizedValue": "priest",
+        "Aliases": [
+          "priest",
+          "reverend",
+          "priestess"
+        ],
+        "NormalizedAliases": [
+          "priest",
+          "reverend",
+          "priestess"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0044",
+        "doc0074",
+        "doc0027",
+        "doc0122",
+        "doc0096",
+        "doc0135",
+        "doc0086",
+        "doc0083",
+        "doc0012",
+        "doc0067"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6042978",
+      "Question": "What is Anthony Sharp's occupation?",
+      "TargetDocIds": [
+        "doc0012"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0055",
+        "doc0037",
+        "doc0125",
+        "doc0128",
+        "doc0138",
+        "doc0121",
+        "doc0012",
+        "doc0111",
+        "doc0091",
+        "doc0009"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_6113213",
+      "Question": "What is Vishwanath Rao Ringe's occupation?",
+      "TargetDocIds": [
+        "doc0013"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "composer",
+        "NormalizedValue": "composer",
+        "Aliases": [
+          "composer"
+        ],
+        "NormalizedAliases": [
+          "composer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0127",
+        "doc0009",
+        "doc0061",
+        "doc0109",
+        "doc0067",
+        "doc0077",
+        "doc0013",
+        "doc0117",
+        "doc0015",
+        "doc0102"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_130213",
+      "Question": "What is Shozaburo Nakamura's occupation?",
+      "TargetDocIds": [
+        "doc0014"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0092",
+        "doc0102",
+        "doc0062",
+        "doc0013",
+        "doc0104",
+        "doc0131",
+        "doc0032",
+        "doc0006",
+        "doc0011",
+        "doc0040"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3538090",
+      "Question": "What is Bobby Henon's occupation?",
+      "TargetDocIds": [
+        "doc0015"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0104",
+        "doc0030",
+        "doc0079",
+        "doc0023",
+        "doc0057",
+        "doc0120",
+        "doc0091",
+        "doc0109",
+        "doc0124",
+        "doc0136"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5716400",
+      "Question": "What is Seif Sharif Hamad's occupation?",
+      "TargetDocIds": [
+        "doc0016"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0100",
+        "doc0109",
+        "doc0119",
+        "doc0042",
+        "doc0137",
+        "doc0057",
+        "doc0060",
+        "doc0055",
+        "doc0088",
+        "doc0128"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1761978",
+      "Question": "What is Jaclyn Stapp's occupation?",
+      "TargetDocIds": [
+        "doc0017"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "model",
+        "NormalizedValue": "model",
+        "Aliases": [
+          "model",
+          "fashion model",
+          "sitter",
+          "poser"
+        ],
+        "NormalizedAliases": [
+          "model",
+          "fashion model",
+          "sitter",
+          "poser"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0108",
+        "doc0005",
+        "doc0036",
+        "doc0042",
+        "doc0112",
+        "doc0102",
+        "doc0083",
+        "doc0063",
+        "doc0020",
+        "doc0105"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4516560",
+      "Question": "What is Guillaume du Tillot's occupation?",
+      "TargetDocIds": [
+        "doc0018"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0117",
+        "doc0104",
+        "doc0073",
+        "doc0075",
+        "doc0011",
+        "doc0118",
+        "doc0093",
+        "doc0049",
+        "doc0138",
+        "doc0124"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_707302",
+      "Question": "What is Graham Collier's occupation?",
+      "TargetDocIds": [
+        "doc0019"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "composer",
+        "NormalizedValue": "composer",
+        "Aliases": [
+          "composer",
+          "bandleader",
+          "Wind band conductor",
+          "Harmony orchestra leader"
+        ],
+        "NormalizedAliases": [
+          "composer",
+          "bandleader",
+          "wind band conductor",
+          "harmony orchestra leader"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0010",
+        "doc0091",
+        "doc0113",
+        "doc0138",
+        "doc0119",
+        "doc0082",
+        "doc0039",
+        "doc0074",
+        "doc0137",
+        "doc0083"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4419938",
+      "Question": "What is Rudolf Hilferding's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "economist",
+        "NormalizedValue": "economist",
+        "Aliases": [
+          "economist",
+          "economists",
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "economist",
+          "economists",
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0114",
+        "doc0032",
+        "doc0082",
+        "doc0040",
+        "doc0095",
+        "doc0067",
+        "doc0055",
+        "doc0017",
+        "doc0094",
+        "doc0033"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5713334",
+      "Question": "What is Sebaki Devi Das Tatma's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0127",
+        "doc0121",
+        "doc0019",
+        "doc0053",
+        "doc0013",
+        "doc0099",
+        "doc0096",
+        "doc0100",
+        "doc0033",
+        "doc0007"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5417853",
+      "Question": "What is Per Risvik's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0066",
+        "doc0080",
+        "doc0131",
+        "doc0030",
+        "doc0118",
+        "doc0126",
+        "doc0087",
+        "doc0139",
+        "doc0026",
+        "doc0009"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1762839",
+      "Question": "What is Donald Trump's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses",
+          "socialite",
+          "prominent person",
+          "real estate development",
+          "property development",
+          "Real estate development",
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol",
+          "business magnate",
+          "businessperson",
+          "tycoon",
+          "magnate"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses",
+          "socialite",
+          "prominent person",
+          "real estate development",
+          "property development",
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol",
+          "business magnate",
+          "businessperson",
+          "tycoon",
+          "magnate"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0116",
+        "doc0135",
+        "doc0089",
+        "doc0047",
+        "doc0127",
+        "doc0107",
+        "doc0125",
+        "doc0130",
+        "doc0075",
+        "doc0134"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1424448",
+      "Question": "What is Şefik Birkiye's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "architect",
+        "NormalizedValue": "architect",
+        "Aliases": [
+          "architect"
+        ],
+        "NormalizedAliases": [
+          "architect"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0063",
+        "doc0107",
+        "doc0126",
+        "doc0130",
+        "doc0072",
+        "doc0081",
+        "doc0009",
+        "doc0134",
+        "doc0112",
+        "doc0125"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4700304",
+      "Question": "What is John Barnes's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "monk",
+        "NormalizedValue": "monk",
+        "Aliases": [
+          "monk",
+          "monks"
+        ],
+        "NormalizedAliases": [
+          "monk",
+          "monks"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0099",
+        "doc0139",
+        "doc0040",
+        "doc0037",
+        "doc0086",
+        "doc0019",
+        "doc0015",
+        "doc0035",
+        "doc0007",
+        "doc0079"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6088731",
+      "Question": "What is Val McLane's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0043",
+        "doc0100",
+        "doc0082",
+        "doc0056",
+        "doc0019",
+        "doc0048",
+        "doc0096",
+        "doc0027",
+        "doc0120",
+        "doc0114"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_980948",
+      "Question": "What is Robert Jonckheere's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "astronomer",
+        "NormalizedValue": "astronomer",
+        "Aliases": [
+          "astronomer"
+        ],
+        "NormalizedAliases": [
+          "astronomer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0063",
+        "doc0074",
+        "doc0077",
+        "doc0027",
+        "doc0024",
+        "doc0064",
+        "doc0095",
+        "doc0006",
+        "doc0116",
+        "doc0038"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3884509",
+      "Question": "What is Debbie Johnson's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0094",
+        "doc0057",
+        "doc0104",
+        "doc0075",
+        "doc0118",
+        "doc0013",
+        "doc0053",
+        "doc0040",
+        "doc0130",
+        "doc0051"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4032681",
+      "Question": "What is Tina Sloan's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0024",
+        "doc0077",
+        "doc0073",
+        "doc0016",
+        "doc0076",
+        "doc0139",
+        "doc0123",
+        "doc0103",
+        "doc0101",
+        "doc0070"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2260298",
+      "Question": "What is Edward Drinker Cope's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "geologist",
+        "NormalizedValue": "geologist",
+        "Aliases": [
+          "geologist"
+        ],
+        "NormalizedAliases": [
+          "geologist"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0099",
+        "doc0034",
+        "doc0033",
+        "doc0017",
+        "doc0005",
+        "doc0085",
+        "doc0064",
+        "doc0025",
+        "doc0128",
+        "doc0016"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4076650",
+      "Question": "What is Everley Gregg's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0119",
+        "doc0086",
+        "doc0136",
+        "doc0052",
+        "doc0027",
+        "doc0102",
+        "doc0019",
+        "doc0112",
+        "doc0011",
+        "doc0015"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5138925",
+      "Question": "What is Melinda Mullins's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0087",
+        "doc0090",
+        "doc0122",
+        "doc0115",
+        "doc0019",
+        "doc0062",
+        "doc0134",
+        "doc0096",
+        "doc0057",
+        "doc0055"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3835721",
+      "Question": "What is Yoshiki Tonogai's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "mangaka",
+        "NormalizedValue": "mangaka",
+        "Aliases": [
+          "mangaka",
+          "manga artist"
+        ],
+        "NormalizedAliases": [
+          "mangaka",
+          "manga artist"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0081",
+        "doc0037",
+        "doc0006",
+        "doc0086",
+        "doc0025",
+        "doc0017",
+        "doc0098",
+        "doc0010",
+        "doc0134",
+        "doc0011"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_381474",
+      "Question": "What is Gerard Kennedy's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0014",
+        "doc0137",
+        "doc0134",
+        "doc0022",
+        "doc0041",
+        "doc0101",
+        "doc0086",
+        "doc0045",
+        "doc0008",
+        "doc0043"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2376692",
+      "Question": "What is Tachibana no Moroe's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "poet",
+        "NormalizedValue": "poet",
+        "Aliases": [
+          "poet",
+          "poetess",
+          "bard"
+        ],
+        "NormalizedAliases": [
+          "poet",
+          "poetess",
+          "bard"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0026",
+        "doc0101",
+        "doc0057",
+        "doc0022",
+        "doc0017",
+        "doc0113",
+        "doc0007",
+        "doc0086",
+        "doc0081",
+        "doc0001"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1046826",
+      "Question": "What is T Power's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "record producer",
+        "NormalizedValue": "record producer",
+        "Aliases": [
+          "record producer",
+          "music producer"
+        ],
+        "NormalizedAliases": [
+          "record producer",
+          "music producer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0086",
+        "doc0112",
+        "doc0102",
+        "doc0092",
+        "doc0131",
+        "doc0137",
+        "doc0002",
+        "doc0041",
+        "doc0089",
+        "doc0060"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_584816",
+      "Question": "What is Francis Howard, 5th Baron Howard of Effingham's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0116",
+        "doc0053",
+        "doc0131",
+        "doc0113",
+        "doc0024",
+        "doc0079",
+        "doc0019",
+        "doc0080",
+        "doc0135",
+        "doc0010"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3465542",
+      "Question": "What is Bedřich Feigl's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "graphic designer",
+        "NormalizedValue": "graphic designer",
+        "Aliases": [
+          "graphic designer"
+        ],
+        "NormalizedAliases": [
+          "graphic designer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0011",
+        "doc0134",
+        "doc0016",
+        "doc0087",
+        "doc0102",
+        "doc0002",
+        "doc0070",
+        "doc0028",
+        "doc0039",
+        "doc0068"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1976296",
+      "Question": "What is Veronica Franco's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "poet",
+        "NormalizedValue": "poet",
+        "Aliases": [
+          "poet",
+          "poetess",
+          "bard"
+        ],
+        "NormalizedAliases": [
+          "poet",
+          "poetess",
+          "bard"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0081",
+        "doc0072",
+        "doc0127",
+        "doc0012",
+        "doc0001",
+        "doc0054",
+        "doc0070",
+        "doc0059",
+        "doc0028",
+        "doc0034"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6388150",
+      "Question": "What is Marina Baker's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Playboy Playmate",
+        "NormalizedValue": "playboy playmate",
+        "Aliases": [
+          "Playboy Playmate",
+          "Playmate"
+        ],
+        "NormalizedAliases": [
+          "playboy playmate",
+          "playmate"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0002",
+        "doc0114",
+        "doc0017",
+        "doc0096",
+        "doc0119",
+        "doc0031",
+        "doc0023",
+        "doc0071",
+        "doc0087",
+        "doc0039"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1348390",
+      "Question": "What is Leonida Tonelli's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "mathematician",
+        "NormalizedValue": "mathematician",
+        "Aliases": [
+          "mathematician"
+        ],
+        "NormalizedAliases": [
+          "mathematician"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0035",
+        "doc0030",
+        "doc0009",
+        "doc0076",
+        "doc0128",
+        "doc0019",
+        "doc0077",
+        "doc0048",
+        "doc0028",
+        "doc0006"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3954287",
+      "Question": "What is James Alex Msekela's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "diplomat",
+        "NormalizedValue": "diplomat",
+        "Aliases": [
+          "diplomat",
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "diplomat",
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0091",
+        "doc0131",
+        "doc0073",
+        "doc0019",
+        "doc0093",
+        "doc0096",
+        "doc0046",
+        "doc0111",
+        "doc0082",
+        "doc0095"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5365158",
+      "Question": "What is P. Palaniappan's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0057",
+        "doc0086",
+        "doc0111",
+        "doc0114",
+        "doc0009",
+        "doc0067",
+        "doc0118",
+        "doc0033",
+        "doc0106",
+        "doc0025"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4503284",
+      "Question": "What is Howard Fowles's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0011",
+        "doc0106",
+        "doc0105",
+        "doc0007",
+        "doc0026",
+        "doc0064",
+        "doc0102",
+        "doc0095",
+        "doc0132",
+        "doc0055"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5275031",
+      "Question": "What is Klaus Rainer Röhl's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "journalist",
+        "NormalizedValue": "journalist",
+        "Aliases": [
+          "journalist",
+          "journo",
+          "journalists"
+        ],
+        "NormalizedAliases": [
+          "journalist",
+          "journo",
+          "journalists"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0119",
+        "doc0054",
+        "doc0127",
+        "doc0089",
+        "doc0061",
+        "doc0124",
+        "doc0083",
+        "doc0123",
+        "doc0138",
+        "doc0088"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3727391",
+      "Question": "What is Marjorie Margolies-Mezvinsky's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "journalist",
+        "NormalizedValue": "journalist",
+        "Aliases": [
+          "journalist",
+          "journo",
+          "journalists",
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "journalist",
+          "journo",
+          "journalists",
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0105",
+        "doc0041",
+        "doc0003",
+        "doc0053",
+        "doc0012",
+        "doc0132",
+        "doc0129",
+        "doc0139",
+        "doc0102",
+        "doc0024"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_332566",
+      "Question": "What is Pierre Pansu's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "mathematician",
+        "NormalizedValue": "mathematician",
+        "Aliases": [
+          "mathematician"
+        ],
+        "NormalizedAliases": [
+          "mathematician"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0077",
+        "doc0027",
+        "doc0096",
+        "doc0002",
+        "doc0043",
+        "doc0108",
+        "doc0121",
+        "doc0086",
+        "doc0060",
+        "doc0020"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_303478",
+      "Question": "What is Rusty Willoughby's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "songwriter",
+        "NormalizedValue": "songwriter",
+        "Aliases": [
+          "songwriter",
+          "song writer"
+        ],
+        "NormalizedAliases": [
+          "songwriter",
+          "song writer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0102",
+        "doc0111",
+        "doc0047",
+        "doc0109",
+        "doc0080",
+        "doc0122",
+        "doc0065",
+        "doc0035",
+        "doc0030",
+        "doc0090"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2547392",
+      "Question": "What is Alexander Bogdanov's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "economist",
+        "NormalizedValue": "economist",
+        "Aliases": [
+          "economist",
+          "economists",
+          "journalist",
+          "journo",
+          "journalists",
+          "physician",
+          "physicians",
+          "medical doctor",
+          "medical practitioner",
+          "doctor",
+          "medical doctors",
+          "philosopher"
+        ],
+        "NormalizedAliases": [
+          "economist",
+          "economists",
+          "journalist",
+          "journo",
+          "journalists",
+          "physician",
+          "physicians",
+          "medical doctor",
+          "medical practitioner",
+          "doctor",
+          "medical doctors",
+          "philosopher"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0111",
+        "doc0042",
+        "doc0137",
+        "doc0085",
+        "doc0063",
+        "doc0106",
+        "doc0053",
+        "doc0023",
+        "doc0070",
+        "doc0131"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5835166",
+      "Question": "What is George Washington Owen's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0054",
+        "doc0019",
+        "doc0133",
+        "doc0098",
+        "doc0090",
+        "doc0111",
+        "doc0121",
+        "doc0130",
+        "doc0129",
+        "doc0023"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4411817",
+      "Question": "What is Hiroyuki Arai's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0079",
+        "doc0040",
+        "doc0032",
+        "doc0132",
+        "doc0137",
+        "doc0054",
+        "doc0101",
+        "doc0097",
+        "doc0024",
+        "doc0010"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6422375",
+      "Question": "What is Max Fechner's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0054",
+        "doc0096",
+        "doc0038",
+        "doc0105",
+        "doc0033",
+        "doc0055",
+        "doc0104",
+        "doc0030",
+        "doc0011",
+        "doc0118"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_177542",
+      "Question": "What is Claire Berlinski's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "journalist",
+        "NormalizedValue": "journalist",
+        "Aliases": [
+          "journalist",
+          "journo",
+          "journalists"
+        ],
+        "NormalizedAliases": [
+          "journalist",
+          "journo",
+          "journalists"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0128",
+        "doc0007",
+        "doc0080",
+        "doc0092",
+        "doc0123",
+        "doc0102",
+        "doc0087",
+        "doc0027",
+        "doc0019",
+        "doc0045"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2765775",
+      "Question": "What is Chitra Bahadur K.C.'s occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0096",
+        "doc0095",
+        "doc0117",
+        "doc0124",
+        "doc0131",
+        "doc0135",
+        "doc0051",
+        "doc0136",
+        "doc0030",
+        "doc0046"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5761278",
+      "Question": "What is Sudarshan Faakir's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "lyricist",
+        "NormalizedValue": "lyricist",
+        "Aliases": [
+          "lyricist",
+          "singer-lyricist"
+        ],
+        "NormalizedAliases": [
+          "lyricist",
+          "singer lyricist"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0065",
+        "doc0092",
+        "doc0111",
+        "doc0033",
+        "doc0005",
+        "doc0096",
+        "doc0083",
+        "doc0112",
+        "doc0054",
+        "doc0029"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6269132",
+      "Question": "What is Firaq Gorakhpuri's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "poet",
+        "NormalizedValue": "poet",
+        "Aliases": [
+          "poet",
+          "poetess",
+          "bard"
+        ],
+        "NormalizedAliases": [
+          "poet",
+          "poetess",
+          "bard"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0025",
+        "doc0101",
+        "doc0076",
+        "doc0093",
+        "doc0036",
+        "doc0048",
+        "doc0015",
+        "doc0034",
+        "doc0019",
+        "doc0070"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_836769",
+      "Question": "What is Jean Gabriel Marie's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "composer",
+        "NormalizedValue": "composer",
+        "Aliases": [
+          "composer"
+        ],
+        "NormalizedAliases": [
+          "composer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0099",
+        "doc0076",
+        "doc0080",
+        "doc0074",
+        "doc0030",
+        "doc0029",
+        "doc0043",
+        "doc0139",
+        "doc0020",
+        "doc0028"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3885333",
+      "Question": "What is Debra Weeks's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "journalist",
+        "NormalizedValue": "journalist",
+        "Aliases": [
+          "journalist",
+          "journo",
+          "journalists",
+          "television producer",
+          "TV producer",
+          "producer",
+          "Tv producer",
+          "Series Producer",
+          "Producer (television)",
+          "Television executive producer"
+        ],
+        "NormalizedAliases": [
+          "journalist",
+          "journo",
+          "journalists",
+          "television producer",
+          "tv producer",
+          "producer",
+          "series producer",
+          "producer television",
+          "television executive producer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0062",
+        "doc0053",
+        "doc0080",
+        "doc0133",
+        "doc0107",
+        "doc0032",
+        "doc0050",
+        "doc0131",
+        "doc0093",
+        "doc0068"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5573629",
+      "Question": "What is Richard Faith's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "composer",
+        "NormalizedValue": "composer",
+        "Aliases": [
+          "composer",
+          "pianist"
+        ],
+        "NormalizedAliases": [
+          "composer",
+          "pianist"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0055",
+        "doc0109",
+        "doc0002",
+        "doc0136",
+        "doc0001",
+        "doc0054",
+        "doc0020",
+        "doc0036",
+        "doc0064",
+        "doc0106"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6269853",
+      "Question": "What is Jean-Baptiste de Lamarck's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "biologist",
+        "NormalizedValue": "biologist",
+        "Aliases": [
+          "biologist",
+          "biologists"
+        ],
+        "NormalizedAliases": [
+          "biologist",
+          "biologists"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0043",
+        "doc0020",
+        "doc0076",
+        "doc0074",
+        "doc0119",
+        "doc0029",
+        "doc0025",
+        "doc0121",
+        "doc0135",
+        "doc0030"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5576709",
+      "Question": "What is Richard Lui's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "journalist",
+        "NormalizedValue": "journalist",
+        "Aliases": [
+          "journalist",
+          "journo",
+          "journalists"
+        ],
+        "NormalizedAliases": [
+          "journalist",
+          "journo",
+          "journalists"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0136",
+        "doc0109",
+        "doc0002",
+        "doc0001",
+        "doc0054",
+        "doc0106",
+        "doc0033",
+        "doc0084",
+        "doc0025",
+        "doc0079"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3073609",
+      "Question": "What is Andreas Rüdiger's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "philosopher",
+        "NormalizedValue": "philosopher",
+        "Aliases": [
+          "philosopher"
+        ],
+        "NormalizedAliases": [
+          "philosopher"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0136",
+        "doc0126",
+        "doc0013",
+        "doc0055",
+        "doc0065",
+        "doc0030",
+        "doc0079",
+        "doc0110",
+        "doc0081",
+        "doc0034"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4018853",
+      "Question": "What is Eliza Lawrence's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0023",
+        "doc0102",
+        "doc0011",
+        "doc0137",
+        "doc0131",
+        "doc0055",
+        "doc0113",
+        "doc0003",
+        "doc0118",
+        "doc0010"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3882000",
+      "Question": "What is Dean Alfange's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0077",
+        "doc0131",
+        "doc0133",
+        "doc0139",
+        "doc0024",
+        "doc0064",
+        "doc0117",
+        "doc0107",
+        "doc0032",
+        "doc0128"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2712125",
+      "Question": "What is Władysław Sławny's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "photographer",
+        "NormalizedValue": "photographer",
+        "Aliases": [
+          "photographer",
+          "photog",
+          "photographers"
+        ],
+        "NormalizedAliases": [
+          "photographer",
+          "photog",
+          "photographers"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0044",
+        "doc0075",
+        "doc0037",
+        "doc0095",
+        "doc0003",
+        "doc0103",
+        "doc0069",
+        "doc0015",
+        "doc0102",
+        "doc0112"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6016753",
+      "Question": "What is Toni Jennings's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0134",
+        "doc0003",
+        "doc0117",
+        "doc0026",
+        "doc0099",
+        "doc0025",
+        "doc0107",
+        "doc0118",
+        "doc0133",
+        "doc0062"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_164717",
+      "Question": "What is Giovanni Grasso's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0024",
+        "doc0042",
+        "doc0048",
+        "doc0121",
+        "doc0034",
+        "doc0112",
+        "doc0125",
+        "doc0135",
+        "doc0081",
+        "doc0057"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2224150",
+      "Question": "What is Brendan Canty's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "composer",
+        "NormalizedValue": "composer",
+        "Aliases": [
+          "composer",
+          "musician",
+          "musical artist"
+        ],
+        "NormalizedAliases": [
+          "composer",
+          "musician",
+          "musical artist"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0005",
+        "doc0114",
+        "doc0066",
+        "doc0063",
+        "doc0028",
+        "doc0104",
+        "doc0040",
+        "doc0135",
+        "doc0128",
+        "doc0065"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5571000",
+      "Question": "What is James Cook's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "sailor",
+        "NormalizedValue": "sailor",
+        "Aliases": [
+          "sailor",
+          "seaman",
+          "mariner",
+          "seafarer",
+          "merchant sailor",
+          "merchant seaman",
+          "merchant mariner"
+        ],
+        "NormalizedAliases": [
+          "sailor",
+          "seaman",
+          "mariner",
+          "seafarer",
+          "merchant sailor",
+          "merchant seaman",
+          "merchant mariner"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0019",
+        "doc0096",
+        "doc0001",
+        "doc0095",
+        "doc0003",
+        "doc0073",
+        "doc0091",
+        "doc0021",
+        "doc0089",
+        "doc0103"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4817052",
+      "Question": "What is Karol Życzkowski's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "physicist",
+        "NormalizedValue": "physicist",
+        "Aliases": [
+          "physicist",
+          "mathematician"
+        ],
+        "NormalizedAliases": [
+          "physicist",
+          "mathematician"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0025",
+        "doc0124",
+        "doc0123",
+        "doc0035",
+        "doc0053",
+        "doc0076",
+        "doc0036",
+        "doc0098",
+        "doc0003",
+        "doc0056"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_873819",
+      "Question": "What is Thomas Challis's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0079",
+        "doc0023",
+        "doc0012",
+        "doc0040",
+        "doc0046",
+        "doc0043",
+        "doc0073",
+        "doc0111",
+        "doc0101",
+        "doc0097"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1805806",
+      "Question": "What is Tolis Voskopoulos's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "composer",
+        "NormalizedValue": "composer",
+        "Aliases": [
+          "composer"
+        ],
+        "NormalizedAliases": [
+          "composer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0059",
+        "doc0066",
+        "doc0138",
+        "doc0134",
+        "doc0028",
+        "doc0121",
+        "doc0009",
+        "doc0124",
+        "doc0082",
+        "doc0056"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1044970",
+      "Question": "What is Mohd Sharkar Shamsudin's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0066",
+        "doc0019",
+        "doc0131",
+        "doc0023",
+        "doc0089",
+        "doc0046",
+        "doc0087",
+        "doc0092",
+        "doc0007",
+        "doc0055"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_149790",
+      "Question": "What is Ilja Rosendahl's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "record producer",
+        "NormalizedValue": "record producer",
+        "Aliases": [
+          "record producer",
+          "music producer",
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "NormalizedAliases": [
+          "record producer",
+          "music producer",
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0068",
+        "doc0109",
+        "doc0043",
+        "doc0020",
+        "doc0082",
+        "doc0067",
+        "doc0004",
+        "doc0073",
+        "doc0108",
+        "doc0047"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6541952",
+      "Question": "What is Sırrı Süreyya Önder's occupation?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "film director",
+        "NormalizedValue": "film director",
+        "Aliases": [
+          "film director",
+          "movie director",
+          "director",
+          "motion picture director",
+          "screenwriter",
+          "scenarist",
+          "writer",
+          "screen writer",
+          "script writer",
+          "scriptwriter",
+          "actor",
+          "actress",
+          "actors",
+          "actresses",
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "film director",
+          "movie director",
+          "director",
+          "motion picture director",
+          "screenwriter",
+          "scenarist",
+          "writer",
+          "screen writer",
+          "script writer",
+          "scriptwriter",
+          "actor",
+          "actress",
+          "actors",
+          "actresses",
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0119",
+        "doc0107",
+        "doc0093",
+        "doc0082",
+        "doc0062",
+        "doc0080",
+        "doc0040",
+        "doc0024",
+        "doc0128",
+        "doc0100"
+      ],
+      "RetrievalPrecision": 0.0
+    }
+  ],
+  "Seed": 42,
+  "NumSamples": 100,
+  "CorpusStats": {
+    "TotalCorpusDocs": 139,
+    "UniqueTargetDocs": 19,
+    "NonTargetNoiseDocs": 120,
+    "ExtraUnreferencedDocIds": [
+      "doc0020",
+      "doc0021",
+      "doc0022",
+      "doc0023",
+      "doc0024",
+      "doc0025",
+      "doc0026",
+      "doc0027",
+      "doc0028",
+      "doc0029",
+      "doc0030",
+      "doc0031",
+      "doc0032",
+      "doc0033",
+      "doc0034",
+      "doc0035",
+      "doc0036",
+      "doc0037",
+      "doc0038",
+      "doc0039",
+      "doc0040",
+      "doc0041",
+      "doc0042",
+      "doc0043",
+      "doc0044",
+      "doc0045",
+      "doc0046",
+      "doc0047",
+      "doc0048",
+      "doc0049",
+      "doc0050",
+      "doc0051",
+      "doc0052",
+      "doc0053",
+      "doc0054",
+      "doc0055",
+      "doc0056",
+      "doc0057",
+      "doc0058",
+      "doc0059",
+      "doc0060",
+      "doc0061",
+      "doc0062",
+      "doc0063",
+      "doc0064",
+      "doc0065",
+      "doc0066",
+      "doc0067",
+      "doc0068",
+      "doc0069",
+      "doc0070",
+      "doc0071",
+      "doc0072",
+      "doc0073",
+      "doc0074",
+      "doc0075",
+      "doc0076",
+      "doc0077",
+      "doc0078",
+      "doc0079",
+      "doc0080",
+      "doc0081",
+      "doc0082",
+      "doc0083",
+      "doc0084",
+      "doc0085",
+      "doc0086",
+      "doc0087",
+      "doc0088",
+      "doc0089",
+      "doc0090",
+      "doc0091",
+      "doc0092",
+      "doc0093",
+      "doc0094",
+      "doc0095",
+      "doc0096",
+      "doc0097",
+      "doc0098",
+      "doc0099",
+      "doc0100",
+      "doc0101",
+      "doc0102",
+      "doc0103",
+      "doc0104",
+      "doc0105",
+      "doc0106",
+      "doc0107",
+      "doc0108",
+      "doc0109",
+      "doc0110",
+      "doc0111",
+      "doc0112",
+      "doc0113",
+      "doc0114",
+      "doc0115",
+      "doc0116",
+      "doc0117",
+      "doc0118",
+      "doc0119",
+      "doc0120",
+      "doc0121",
+      "doc0122",
+      "doc0123",
+      "doc0124",
+      "doc0125",
+      "doc0126",
+      "doc0127",
+      "doc0128",
+      "doc0129",
+      "doc0130",
+      "doc0131",
+      "doc0132",
+      "doc0133",
+      "doc0134",
+      "doc0135",
+      "doc0136",
+      "doc0137",
+      "doc0138",
+      "doc0139"
+    ]
+  }
+}

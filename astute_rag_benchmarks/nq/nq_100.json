@@ -1,0 +1,3344 @@
+{
+  "Data": [
+    {
+      "QuestionId": "nq_test2840",
+      "Question": "when did the red guards start and end",
+      "TargetDocIds": [
+        "doc0001"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "1966 and 1967",
+        "NormalizedValue": "1966 and 1967",
+        "Aliases": [
+          "1966 and 1967",
+          "in 1966 and 1967"
+        ],
+        "NormalizedAliases": [
+          "1966 and 1967",
+          "in 1966 and 1967"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0022",
+        "doc0010",
+        "doc0142",
+        "doc0074",
+        "doc0158",
+        "doc0217",
+        "doc0018",
+        "doc0209",
+        "doc0001",
+        "doc0047"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test697",
+      "Question": "how long is one full rotation of the earth",
+      "TargetDocIds": [
+        "doc0002"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "about 24 hours",
+        "NormalizedValue": "about 24 hours",
+        "Aliases": [
+          "about 24 hours"
+        ],
+        "NormalizedAliases": [
+          "about 24 hours"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0166",
+        "doc0123",
+        "doc0009",
+        "doc0150",
+        "doc0141",
+        "doc0002",
+        "doc0197",
+        "doc0116",
+        "doc0121",
+        "doc0190"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2174",
+      "Question": "what is a dropped pin on google maps for",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0003"
+      ],
+      "Answer": {
+        "Value": "marks locations in Google Maps",
+        "NormalizedValue": "marks locations in google maps",
+        "Aliases": [
+          "marks locations in Google Maps",
+          "marks locations"
+        ],
+        "NormalizedAliases": [
+          "marks locations in google maps",
+          "marks locations"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0146",
+        "doc0200",
+        "doc0115",
+        "doc0162",
+        "doc0219",
+        "doc0028",
+        "doc0106",
+        "doc0003",
+        "doc0168",
+        "doc0170"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test1406",
+      "Question": "who does the voice of nala in the lion king",
+      "TargetDocIds": [
+        "doc0004"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Niketa Calame",
+        "NormalizedValue": "niketa calame",
+        "Aliases": [
+          "Niketa Calame",
+          "Sally Dworsky",
+          "Moira Kelly",
+          "Laura Williams"
+        ],
+        "NormalizedAliases": [
+          "niketa calame",
+          "sally dworsky",
+          "moira kelly",
+          "laura williams"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0065",
+        "doc0197",
+        "doc0081",
+        "doc0139",
+        "doc0158",
+        "doc0066",
+        "doc0179",
+        "doc0004",
+        "doc0082",
+        "doc0023"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test1624",
+      "Question": "who did the astros play last time they were in the world series",
+      "TargetDocIds": [
+        "doc0005",
+        "doc0006"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "White Sox",
+        "NormalizedValue": "white sox",
+        "Aliases": [
+          "White Sox",
+          "Los Angeles Dodgers"
+        ],
+        "NormalizedAliases": [
+          "white sox",
+          "los angeles dodgers"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0006",
+        "doc0144",
+        "doc0152",
+        "doc0025",
+        "doc0151",
+        "doc0219",
+        "doc0005",
+        "doc0058",
+        "doc0040",
+        "doc0024"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "nq_test385",
+      "Question": "who defeated the last remaining roman army in europe",
+      "TargetDocIds": [
+        "doc0007"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Goths",
+        "NormalizedValue": "goths",
+        "Aliases": [
+          "Goths"
+        ],
+        "NormalizedAliases": [
+          "goths"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0007",
+        "doc0099",
+        "doc0129",
+        "doc0179",
+        "doc0132",
+        "doc0194",
+        "doc0202",
+        "doc0070",
+        "doc0119",
+        "doc0151"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2622",
+      "Question": "what is the third book in the lunar chronicles",
+      "TargetDocIds": [
+        "doc0008"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Cress",
+        "NormalizedValue": "cress",
+        "Aliases": [
+          "Cress"
+        ],
+        "NormalizedAliases": [
+          "cress"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0199",
+        "doc0052",
+        "doc0032",
+        "doc0095",
+        "doc0019",
+        "doc0213",
+        "doc0008",
+        "doc0043",
+        "doc0102",
+        "doc0028"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2279",
+      "Question": "who took part in the american civil war",
+      "TargetDocIds": [
+        "doc0009"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "nationalists of the Union",
+        "NormalizedValue": "nationalists of union",
+        "Aliases": [
+          "nationalists of the Union"
+        ],
+        "NormalizedAliases": [
+          "nationalists of union"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0130",
+        "doc0155",
+        "doc0184",
+        "doc0009",
+        "doc0219",
+        "doc0123",
+        "doc0100",
+        "doc0029",
+        "doc0003",
+        "doc0052"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test211",
+      "Question": "when did the eagles last play in a superbowl",
+      "TargetDocIds": [
+        "doc0010"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "2017 season",
+        "NormalizedValue": "2017 season",
+        "Aliases": [
+          "2017 season"
+        ],
+        "NormalizedAliases": [
+          "2017 season"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0151",
+        "doc0014",
+        "doc0010",
+        "doc0209",
+        "doc0137",
+        "doc0119",
+        "doc0025",
+        "doc0197",
+        "doc0024",
+        "doc0172"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test1065",
+      "Question": "what is the female lion called in lion king",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Nala",
+        "NormalizedValue": "nala",
+        "Aliases": [
+          "Nala"
+        ],
+        "NormalizedAliases": [
+          "nala"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0197",
+        "doc0096",
+        "doc0142",
+        "doc0207",
+        "doc0123",
+        "doc0081",
+        "doc0162",
+        "doc0150",
+        "doc0160",
+        "doc0158"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test3434",
+      "Question": "where is the university of wisconsin madison located",
+      "TargetDocIds": [
+        "doc0011"
+      ],
+      "DistractorDocIds": [
+        "doc0012"
+      ],
+      "Answer": {
+        "Value": "Madison, Wisconsin",
+        "NormalizedValue": "madison wisconsin",
+        "Aliases": [
+          "Madison, Wisconsin"
+        ],
+        "NormalizedAliases": [
+          "madison wisconsin"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0115",
+        "doc0117",
+        "doc0017",
+        "doc0011",
+        "doc0118",
+        "doc0153",
+        "doc0189",
+        "doc0035",
+        "doc0012",
+        "doc0068"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2579",
+      "Question": "where does the river irk start and finish",
+      "TargetDocIds": [
+        "doc0013"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "east of Royton",
+        "NormalizedValue": "east of royton",
+        "Aliases": [
+          "east of Royton",
+          "the east of Royton"
+        ],
+        "NormalizedAliases": [
+          "east of royton"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0013",
+        "doc0139",
+        "doc0206",
+        "doc0158",
+        "doc0126",
+        "doc0182",
+        "doc0010",
+        "doc0074",
+        "doc0082",
+        "doc0117"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2",
+      "Question": "who sings love will keep us alive by the eagles",
+      "TargetDocIds": [
+        "doc0014"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Timothy B. Schmit",
+        "NormalizedValue": "timothy b schmit",
+        "Aliases": [
+          "Timothy B. Schmit"
+        ],
+        "NormalizedAliases": [
+          "timothy b schmit"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0192",
+        "doc0071",
+        "doc0014",
+        "doc0119",
+        "doc0010",
+        "doc0215",
+        "doc0172",
+        "doc0137",
+        "doc0016",
+        "doc0021"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test22",
+      "Question": "latest season on keeping up with the kardashians",
+      "TargetDocIds": [
+        "doc0015"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "fourteen",
+        "NormalizedValue": "fourteen",
+        "Aliases": [
+          "fourteen",
+          "14"
+        ],
+        "NormalizedAliases": [
+          "fourteen",
+          "14"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0080",
+        "doc0191",
+        "doc0089",
+        "doc0015",
+        "doc0156",
+        "doc0010",
+        "doc0005",
+        "doc0135",
+        "doc0064",
+        "doc0188"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test1908",
+      "Question": "where is the hero golf challenge being played",
+      "TargetDocIds": [
+        "doc0016"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "The Bahamas",
+        "NormalizedValue": "bahamas",
+        "Aliases": [
+          "The Bahamas",
+          "Albany development in the Bahamas"
+        ],
+        "NormalizedAliases": [
+          "bahamas",
+          "albany development in bahamas"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0152",
+        "doc0157",
+        "doc0047",
+        "doc0160",
+        "doc0058",
+        "doc0188",
+        "doc0073",
+        "doc0172",
+        "doc0057",
+        "doc0016"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test1920",
+      "Question": "when did billy don't be a hero come out",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "1974",
+        "NormalizedValue": "1974",
+        "Aliases": [
+          "1974"
+        ],
+        "NormalizedAliases": [
+          "1974"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0150",
+        "doc0022",
+        "doc0177",
+        "doc0109",
+        "doc0137",
+        "doc0016",
+        "doc0209",
+        "doc0023",
+        "doc0071",
+        "doc0017"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test2100",
+      "Question": "who is the king and queen of the netherlands",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Queen Máxima of the Netherlands",
+        "NormalizedValue": "queen máxima of netherlands",
+        "Aliases": [
+          "Queen Máxima of the Netherlands",
+          "King Willem-Alexander"
+        ],
+        "NormalizedAliases": [
+          "queen máxima of netherlands",
+          "king willem alexander"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0081",
+        "doc0131",
+        "doc0019",
+        "doc0004",
+        "doc0198",
+        "doc0158",
+        "doc0197",
+        "doc0085",
+        "doc0199",
+        "doc0215"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test1225",
+      "Question": "when did the ncaa tournament became more important than the nit",
+      "TargetDocIds": [
+        "doc0017"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "By the mid-1980s",
+        "NormalizedValue": "by mid 1980s",
+        "Aliases": [
+          "By the mid-1980s"
+        ],
+        "NormalizedAliases": [
+          "by mid 1980s"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0114",
+        "doc0086",
+        "doc0209",
+        "doc0126",
+        "doc0217",
+        "doc0197",
+        "doc0085",
+        "doc0210",
+        "doc0109",
+        "doc0120"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test145",
+      "Question": "who played big enos in smokey and the bandit",
+      "TargetDocIds": [
+        "doc0018"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Pat McCormick",
+        "NormalizedValue": "pat mccormick",
+        "Aliases": [
+          "Pat McCormick"
+        ],
+        "NormalizedAliases": [
+          "pat mccormick"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0210",
+        "doc0047",
+        "doc0018",
+        "doc0058",
+        "doc0073",
+        "doc0217",
+        "doc0183",
+        "doc0070",
+        "doc0016",
+        "doc0103"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test3153",
+      "Question": "where do the events in the story take place geographically",
+      "TargetDocIds": [
+        "doc0019"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Persia",
+        "NormalizedValue": "persia",
+        "Aliases": [
+          "Persia"
+        ],
+        "NormalizedAliases": [
+          "persia"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0055",
+        "doc0035",
+        "doc0090",
+        "doc0211",
+        "doc0205",
+        "doc0215",
+        "doc0019",
+        "doc0031",
+        "doc0043",
+        "doc0025"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test1631",
+      "Question": "who wrote lord have mercy on the working man",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Kostas",
+        "NormalizedValue": "kostas",
+        "Aliases": [
+          "Kostas"
+        ],
+        "NormalizedAliases": [
+          "kostas"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0018",
+        "doc0090",
+        "doc0135",
+        "doc0167",
+        "doc0060",
+        "doc0025",
+        "doc0137",
+        "doc0187",
+        "doc0081",
+        "doc0158"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test1864",
+      "Question": "how many times have real madrid won the champions league in a row",
+      "TargetDocIds": [
+        "doc0020"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "five times",
+        "NormalizedValue": "five times",
+        "Aliases": [
+          "five times",
+          "five"
+        ],
+        "NormalizedAliases": [
+          "five times",
+          "five"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0200",
+        "doc0217",
+        "doc0026",
+        "doc0218",
+        "doc0174",
+        "doc0006",
+        "doc0086",
+        "doc0020",
+        "doc0151",
+        "doc0196"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2020",
+      "Question": "who wrote he ain't heavy he's my brother lyrics",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Bobby Scott",
+        "NormalizedValue": "bobby scott",
+        "Aliases": [
+          "Bobby Scott",
+          "Bob Russell"
+        ],
+        "NormalizedAliases": [
+          "bobby scott",
+          "bob russell"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0217",
+        "doc0105",
+        "doc0031",
+        "doc0037",
+        "doc0146",
+        "doc0112",
+        "doc0052",
+        "doc0211",
+        "doc0018",
+        "doc0131"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test717",
+      "Question": "who sings in everybody dies in their nightmares",
+      "TargetDocIds": [
+        "doc0021"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "XXXTentacion",
+        "NormalizedValue": "xxxtentacion",
+        "Aliases": [
+          "XXXTentacion"
+        ],
+        "NormalizedAliases": [
+          "xxxtentacion"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0136",
+        "doc0046",
+        "doc0010",
+        "doc0053",
+        "doc0132",
+        "doc0192",
+        "doc0005",
+        "doc0174",
+        "doc0026",
+        "doc0014"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test2969",
+      "Question": "when did lynyrd skynyrd's plane crash happen",
+      "TargetDocIds": [
+        "doc0022"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "October 20, 1977",
+        "NormalizedValue": "october 20 1977",
+        "Aliases": [
+          "October 20, 1977"
+        ],
+        "NormalizedAliases": [
+          "october 20 1977"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0109",
+        "doc0022",
+        "doc0114",
+        "doc0217",
+        "doc0037",
+        "doc0219",
+        "doc0209",
+        "doc0186",
+        "doc0112",
+        "doc0197"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2881",
+      "Question": "who plays the voice of john smith in pocahontas",
+      "TargetDocIds": [
+        "doc0023"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Mel Gibson",
+        "NormalizedValue": "mel gibson",
+        "Aliases": [
+          "Mel Gibson"
+        ],
+        "NormalizedAliases": [
+          "mel gibson"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0081",
+        "doc0173",
+        "doc0065",
+        "doc0208",
+        "doc0110",
+        "doc0024",
+        "doc0046",
+        "doc0084",
+        "doc0025",
+        "doc0004"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test766",
+      "Question": "what is the movie about six degrees of separation",
+      "TargetDocIds": [
+        "doc0024",
+        "doc0025",
+        "doc0026"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Six Degrees of Separation",
+        "NormalizedValue": "six degrees of separation",
+        "Aliases": [
+          "Six Degrees of Separation"
+        ],
+        "NormalizedAliases": [
+          "six degrees of separation"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0130",
+        "doc0079",
+        "doc0136",
+        "doc0206",
+        "doc0026",
+        "doc0164",
+        "doc0024",
+        "doc0025",
+        "doc0163",
+        "doc0128"
+      ],
+      "RetrievalPrecision": 0.3
+    },
+    {
+      "QuestionId": "nq_test1747",
+      "Question": "who is the presiding officer of legislative council in india",
+      "TargetDocIds": [
+        "doc0027"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Chairman",
+        "NormalizedValue": "chairman",
+        "Aliases": [
+          "Chairman"
+        ],
+        "NormalizedAliases": [
+          "chairman"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0042",
+        "doc0166",
+        "doc0111",
+        "doc0126",
+        "doc0068",
+        "doc0134",
+        "doc0034",
+        "doc0069",
+        "doc0116",
+        "doc0027"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test1730",
+      "Question": "how much energy does coal produce in the us",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0028"
+      ],
+      "Answer": {
+        "Value": "16.5 quadrillion BTUs",
+        "NormalizedValue": "16 5 quadrillion btus",
+        "Aliases": [
+          "16.5 quadrillion BTUs",
+          "30.4%"
+        ],
+        "NormalizedAliases": [
+          "16 5 quadrillion btus",
+          "30 4"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0207",
+        "doc0053",
+        "doc0202",
+        "doc0026",
+        "doc0110",
+        "doc0105",
+        "doc0139",
+        "doc0124",
+        "doc0082",
+        "doc0028"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test1669",
+      "Question": "who plays sheila carter on the bold and the beautiful",
+      "TargetDocIds": [
+        "doc0029",
+        "doc0030"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Kimberlin Brown",
+        "NormalizedValue": "kimberlin brown",
+        "Aliases": [
+          "Kimberlin Brown",
+          "Michelle Stafford"
+        ],
+        "NormalizedAliases": [
+          "kimberlin brown",
+          "michelle stafford"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0193",
+        "doc0188",
+        "doc0122",
+        "doc0120",
+        "doc0004",
+        "doc0163",
+        "doc0209",
+        "doc0012",
+        "doc0094",
+        "doc0144"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test1536",
+      "Question": "who is the girl in green day 21 guns",
+      "TargetDocIds": [
+        "doc0031"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Lisa Stelly",
+        "NormalizedValue": "lisa stelly",
+        "Aliases": [
+          "Lisa Stelly"
+        ],
+        "NormalizedAliases": [
+          "lisa stelly"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0026",
+        "doc0130",
+        "doc0055",
+        "doc0078",
+        "doc0165",
+        "doc0213",
+        "doc0153",
+        "doc0072",
+        "doc0002",
+        "doc0084"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test1972",
+      "Question": "what state did they film daddy's home 2",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Great Barrington, Massachusetts",
+        "NormalizedValue": "great barrington massachusetts",
+        "Aliases": [
+          "Great Barrington, Massachusetts",
+          "Framingham, Massachusetts",
+          "Massachusetts",
+          "Concord, Massachusetts"
+        ],
+        "NormalizedAliases": [
+          "great barrington massachusetts",
+          "framingham massachusetts",
+          "massachusetts",
+          "concord massachusetts"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0209",
+        "doc0218",
+        "doc0140",
+        "doc0023",
+        "doc0025",
+        "doc0147",
+        "doc0004",
+        "doc0026",
+        "doc0024",
+        "doc0053"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test2151",
+      "Question": "who heads the executive department of west virginia government",
+      "TargetDocIds": [
+        "doc0032"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "the Governor of West Virginia",
+        "NormalizedValue": "governor of west virginia",
+        "Aliases": [
+          "the Governor of West Virginia",
+          "the governor of West Virginia",
+          "Jim Justice"
+        ],
+        "NormalizedAliases": [
+          "governor of west virginia",
+          "jim justice"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0013",
+        "doc0118",
+        "doc0191",
+        "doc0087",
+        "doc0076",
+        "doc0067",
+        "doc0135",
+        "doc0012",
+        "doc0068",
+        "doc0148"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test2316",
+      "Question": "who won season 8 of america's next top model",
+      "TargetDocIds": [
+        "doc0033"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Jaslene Gonzalez",
+        "NormalizedValue": "jaslene gonzalez",
+        "Aliases": [
+          "Jaslene Gonzalez"
+        ],
+        "NormalizedAliases": [
+          "jaslene gonzalez"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0191",
+        "doc0080",
+        "doc0110",
+        "doc0211",
+        "doc0006",
+        "doc0089",
+        "doc0218",
+        "doc0033",
+        "doc0156",
+        "doc0005"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test184",
+      "Question": "sri lanka belongs to which part of asia",
+      "TargetDocIds": [
+        "doc0034"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "South Asia",
+        "NormalizedValue": "south asia",
+        "Aliases": [
+          "South Asia"
+        ],
+        "NormalizedAliases": [
+          "south asia"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0043",
+        "doc0036",
+        "doc0132",
+        "doc0202",
+        "doc0100",
+        "doc0034",
+        "doc0070",
+        "doc0003",
+        "doc0088",
+        "doc0121"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test138",
+      "Question": "what is the name of season 6 of american horror story",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Roanoke",
+        "NormalizedValue": "roanoke",
+        "Aliases": [
+          "Roanoke",
+          "American Horror Story: Roanoke"
+        ],
+        "NormalizedAliases": [
+          "roanoke",
+          "american horror story roanoke"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0080",
+        "doc0024",
+        "doc0094",
+        "doc0005",
+        "doc0043",
+        "doc0010",
+        "doc0090",
+        "doc0089",
+        "doc0075",
+        "doc0191"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test3098",
+      "Question": "when did the first episode of that 70s show air",
+      "TargetDocIds": [
+        "doc0035"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "August 23, 1998",
+        "NormalizedValue": "august 23 1998",
+        "Aliases": [
+          "August 23, 1998",
+          "August 23, 1998"
+        ],
+        "NormalizedAliases": [
+          "august 23 1998"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0135",
+        "doc0114",
+        "doc0065",
+        "doc0030",
+        "doc0209",
+        "doc0219",
+        "doc0035",
+        "doc0163",
+        "doc0217",
+        "doc0165"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2692",
+      "Question": "when did gaurdians of the galaxy 2 come out",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "2017",
+        "NormalizedValue": "2017",
+        "Aliases": [
+          "2017",
+          "May 5, 2017"
+        ],
+        "NormalizedAliases": [
+          "2017",
+          "may 5 2017"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0209",
+        "doc0109",
+        "doc0017",
+        "doc0071",
+        "doc0159",
+        "doc0022",
+        "doc0211",
+        "doc0150",
+        "doc0009",
+        "doc0197"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test2106",
+      "Question": "what type of novel is goodbye mr chips",
+      "TargetDocIds": [
+        "doc0036"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Psychological fiction",
+        "NormalizedValue": "psychological fiction",
+        "Aliases": [
+          "Psychological fiction",
+          "novella"
+        ],
+        "NormalizedAliases": [
+          "psychological fiction",
+          "novella"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0095",
+        "doc0036",
+        "doc0168",
+        "doc0077",
+        "doc0122",
+        "doc0210",
+        "doc0075",
+        "doc0173",
+        "doc0094",
+        "doc0193"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2200",
+      "Question": "how old was sasuke when his clan died",
+      "TargetDocIds": [
+        "doc0037"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "seven",
+        "NormalizedValue": "seven",
+        "Aliases": [
+          "seven"
+        ],
+        "NormalizedAliases": [
+          "seven"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0045",
+        "doc0084",
+        "doc0200",
+        "doc0007",
+        "doc0037",
+        "doc0054",
+        "doc0042",
+        "doc0211",
+        "doc0112",
+        "doc0154"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test77",
+      "Question": "who stepped out of the dithyrambic chorus to become the first actor",
+      "TargetDocIds": [
+        "doc0038"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Thespis",
+        "NormalizedValue": "thespis",
+        "Aliases": [
+          "Thespis"
+        ],
+        "NormalizedAliases": [
+          "thespis"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0022",
+        "doc0026",
+        "doc0017",
+        "doc0079",
+        "doc0059",
+        "doc0065",
+        "doc0157",
+        "doc0038",
+        "doc0071",
+        "doc0018"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test688",
+      "Question": "when does the eclipse end in the us",
+      "TargetDocIds": [
+        "doc0039"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "2:44 p.m. EDT",
+        "NormalizedValue": "2 44 p m edt",
+        "Aliases": [
+          "2:44 p.m. EDT"
+        ],
+        "NormalizedAliases": [
+          "2 44 p m edt"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0155",
+        "doc0026",
+        "doc0024",
+        "doc0039",
+        "doc0192",
+        "doc0112",
+        "doc0139",
+        "doc0082",
+        "doc0047",
+        "doc0022"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2894",
+      "Question": "who was the greatest pool player of all time",
+      "TargetDocIds": [
+        "doc0040"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Efren Manalang Reyes",
+        "NormalizedValue": "efren manalang reyes",
+        "Aliases": [
+          "Efren Manalang Reyes"
+        ],
+        "NormalizedAliases": [
+          "efren manalang reyes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0040",
+        "doc0069",
+        "doc0058",
+        "doc0153",
+        "doc0197",
+        "doc0215",
+        "doc0201",
+        "doc0006",
+        "doc0137",
+        "doc0054"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test547",
+      "Question": "what type of car is a g wagon",
+      "TargetDocIds": [
+        "doc0041"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Mercedes-Benz",
+        "NormalizedValue": "mercedes benz",
+        "Aliases": [
+          "Mercedes-Benz"
+        ],
+        "NormalizedAliases": [
+          "mercedes benz"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0007",
+        "doc0027",
+        "doc0041",
+        "doc0079",
+        "doc0127",
+        "doc0124",
+        "doc0012",
+        "doc0168",
+        "doc0173",
+        "doc0161"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2849",
+      "Question": "when did muhammad ali win an olympic gold medal",
+      "TargetDocIds": [
+        "doc0042"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "1960",
+        "NormalizedValue": "1960",
+        "Aliases": [
+          "1960"
+        ],
+        "NormalizedAliases": [
+          "1960"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0005",
+        "doc0042",
+        "doc0209",
+        "doc0109",
+        "doc0040",
+        "doc0197",
+        "doc0194",
+        "doc0217",
+        "doc0086",
+        "doc0006"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test429",
+      "Question": "when does the turn of the screw take place",
+      "TargetDocIds": [
+        "doc0043"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "1898",
+        "NormalizedValue": "1898",
+        "Aliases": [
+          "1898"
+        ],
+        "NormalizedAliases": [
+          "1898"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0139",
+        "doc0043",
+        "doc0060",
+        "doc0035",
+        "doc0031",
+        "doc0082",
+        "doc0099",
+        "doc0188",
+        "doc0090",
+        "doc0211"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test1905",
+      "Question": "when was the movie cool hand luke made",
+      "TargetDocIds": [
+        "doc0044"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "1967",
+        "NormalizedValue": "1967",
+        "Aliases": [
+          "1967"
+        ],
+        "NormalizedAliases": [
+          "1967"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0163",
+        "doc0202",
+        "doc0203",
+        "doc0044",
+        "doc0164",
+        "doc0136",
+        "doc0033",
+        "doc0125",
+        "doc0062",
+        "doc0079"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test3424",
+      "Question": "what is the latest edition of the intelligent investor",
+      "TargetDocIds": [
+        "doc0045"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Fourth Revised Edition",
+        "NormalizedValue": "fourth revised edition",
+        "Aliases": [
+          "Fourth Revised Edition",
+          "2003"
+        ],
+        "NormalizedAliases": [
+          "fourth revised edition",
+          "2003"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0136",
+        "doc0096",
+        "doc0208",
+        "doc0068",
+        "doc0134",
+        "doc0059",
+        "doc0045",
+        "doc0163",
+        "doc0061",
+        "doc0105"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2842",
+      "Question": "who sang the theme song from russia with love",
+      "TargetDocIds": [
+        "doc0046",
+        "doc0047"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Matt Monro",
+        "NormalizedValue": "matt monro",
+        "Aliases": [
+          "Matt Monro"
+        ],
+        "NormalizedAliases": [
+          "matt monro"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0046",
+        "doc0021",
+        "doc0145",
+        "doc0071",
+        "doc0172",
+        "doc0047",
+        "doc0119",
+        "doc0215",
+        "doc0014",
+        "doc0131"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "nq_test514",
+      "Question": "how many grams of alcohol in one beer",
+      "TargetDocIds": [
+        "doc0048"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "14",
+        "NormalizedValue": "14",
+        "Aliases": [
+          "14",
+          "about 14 grams of alcohol",
+          "14 grams"
+        ],
+        "NormalizedAliases": [
+          "14",
+          "about 14 grams of alcohol",
+          "14 grams"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0187",
+        "doc0095",
+        "doc0026",
+        "doc0012",
+        "doc0048",
+        "doc0217",
+        "doc0093",
+        "doc0203",
+        "doc0196",
+        "doc0124"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test3198",
+      "Question": "when did the sat become out of 1600",
+      "TargetDocIds": [
+        "doc0049"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "March 2016",
+        "NormalizedValue": "march 2016",
+        "Aliases": [
+          "March 2016",
+          "2014",
+          "2016"
+        ],
+        "NormalizedAliases": [
+          "march 2016",
+          "2014",
+          "2016"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0209",
+        "doc0157",
+        "doc0159",
+        "doc0174",
+        "doc0037",
+        "doc0026",
+        "doc0022",
+        "doc0009",
+        "doc0049",
+        "doc0017"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2531",
+      "Question": "distinctive characteristics of animals classified as vertebrates include",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "backbones",
+        "NormalizedValue": "backbones",
+        "Aliases": [
+          "backbones",
+          "have a vertebral column"
+        ],
+        "NormalizedAliases": [
+          "backbones",
+          "have vertebral column"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0175",
+        "doc0122",
+        "doc0213",
+        "doc0210",
+        "doc0178",
+        "doc0169",
+        "doc0018",
+        "doc0007",
+        "doc0203",
+        "doc0113"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test1108",
+      "Question": "when did television come out in the us",
+      "TargetDocIds": [
+        "doc0050"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "928,",
+        "NormalizedValue": "928",
+        "Aliases": [
+          "928,",
+          "uly 2, 1928,"
+        ],
+        "NormalizedAliases": [
+          "928",
+          "uly 2 1928"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0184",
+        "doc0017",
+        "doc0136",
+        "doc0075",
+        "doc0109",
+        "doc0209",
+        "doc0150",
+        "doc0193",
+        "doc0144",
+        "doc0022"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test2284",
+      "Question": "who is the most played artist on spotify",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Justin Bieber",
+        "NormalizedValue": "justin bieber",
+        "Aliases": [
+          "Justin Bieber",
+          "Ed Sheeran"
+        ],
+        "NormalizedAliases": [
+          "justin bieber",
+          "ed sheeran"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0058",
+        "doc0045",
+        "doc0047",
+        "doc0153",
+        "doc0020",
+        "doc0073",
+        "doc0026",
+        "doc0016",
+        "doc0170",
+        "doc0196"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test430",
+      "Question": "which term is used to identify having official power to act",
+      "TargetDocIds": [
+        "doc0051"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "authority",
+        "NormalizedValue": "authority",
+        "Aliases": [
+          "authority",
+          "Authority"
+        ],
+        "NormalizedAliases": [
+          "authority"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0028",
+        "doc0159",
+        "doc0011",
+        "doc0056",
+        "doc0205",
+        "doc0139",
+        "doc0197",
+        "doc0032",
+        "doc0087",
+        "doc0148"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test2439",
+      "Question": "where is thank you for your service based",
+      "TargetDocIds": [
+        "doc0052",
+        "doc0053"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Kansas",
+        "NormalizedValue": "kansas",
+        "Aliases": [
+          "Kansas",
+          "Fort Riley, Kansas"
+        ],
+        "NormalizedAliases": [
+          "kansas",
+          "fort riley kansas"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0157",
+        "doc0071",
+        "doc0192",
+        "doc0156",
+        "doc0053",
+        "doc0052",
+        "doc0050",
+        "doc0165",
+        "doc0098",
+        "doc0160"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "nq_test2720",
+      "Question": "at what age are you no longer a toddler",
+      "TargetDocIds": [
+        "doc0054"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "36 months",
+        "NormalizedValue": "36 months",
+        "Aliases": [
+          "36 months"
+        ],
+        "NormalizedAliases": [
+          "36 months"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0079",
+        "doc0150",
+        "doc0160",
+        "doc0071",
+        "doc0054",
+        "doc0042",
+        "doc0192",
+        "doc0052",
+        "doc0084",
+        "doc0154"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test511",
+      "Question": "what type of boundary was the mexico earthquake",
+      "TargetDocIds": [
+        "doc0055"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "a subduction zone",
+        "NormalizedValue": "subduction zone",
+        "Aliases": [
+          "a subduction zone"
+        ],
+        "NormalizedAliases": [
+          "subduction zone"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0168",
+        "doc0125",
+        "doc0001",
+        "doc0173",
+        "doc0003",
+        "doc0063",
+        "doc0114",
+        "doc0072",
+        "doc0122",
+        "doc0030"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test492",
+      "Question": "when was the immigration act passed in canada",
+      "TargetDocIds": [
+        "doc0056"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "1923",
+        "NormalizedValue": "1923",
+        "Aliases": [
+          "1923"
+        ],
+        "NormalizedAliases": [
+          "1923"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0126",
+        "doc0148",
+        "doc0180",
+        "doc0102",
+        "doc0122",
+        "doc0132",
+        "doc0179",
+        "doc0056",
+        "doc0205",
+        "doc0087"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test65",
+      "Question": "when was the seat moved to the capitol",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "November 17, 1800",
+        "NormalizedValue": "november 17 1800",
+        "Aliases": [
+          "November 17, 1800",
+          "1800",
+          "December 1800"
+        ],
+        "NormalizedAliases": [
+          "november 17 1800",
+          "1800",
+          "december 1800"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0102",
+        "doc0017",
+        "doc0144",
+        "doc0012",
+        "doc0014",
+        "doc0161",
+        "doc0137",
+        "doc0206",
+        "doc0069",
+        "doc0101"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test731",
+      "Question": "why wasnt agent matthews in miss congeniality 2",
+      "TargetDocIds": [
+        "doc0057"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "relocated to Miami",
+        "NormalizedValue": "relocated to miami",
+        "Aliases": [
+          "relocated to Miami",
+          "gets relocated to Miami"
+        ],
+        "NormalizedAliases": [
+          "relocated to miami",
+          "gets relocated to miami"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0203",
+        "doc0106",
+        "doc0047",
+        "doc0057",
+        "doc0113",
+        "doc0108",
+        "doc0071",
+        "doc0174",
+        "doc0130",
+        "doc0193"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test824",
+      "Question": "what mlb teams did deion sanders play for",
+      "TargetDocIds": [
+        "doc0058"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "San Francisco Giants",
+        "NormalizedValue": "san francisco giants",
+        "Aliases": [
+          "San Francisco Giants",
+          "New York Yankees",
+          "Atlanta Braves",
+          "Cincinnati Reds"
+        ],
+        "NormalizedAliases": [
+          "san francisco giants",
+          "new york yankees",
+          "atlanta braves",
+          "cincinnati reds"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0025",
+        "doc0006",
+        "doc0197",
+        "doc0058",
+        "doc0024",
+        "doc0037",
+        "doc0209",
+        "doc0217",
+        "doc0017",
+        "doc0109"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test3043",
+      "Question": "when does sloan come into grey's anatomy",
+      "TargetDocIds": [
+        "doc0059"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "season two",
+        "NormalizedValue": "season two",
+        "Aliases": [
+          "season two"
+        ],
+        "NormalizedAliases": [
+          "season two"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0087",
+        "doc0109",
+        "doc0073",
+        "doc0056",
+        "doc0207",
+        "doc0150",
+        "doc0139",
+        "doc0059",
+        "doc0082",
+        "doc0036"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2381",
+      "Question": "how long did it take to build the great pyramid of egypt",
+      "TargetDocIds": [
+        "doc0060",
+        "doc0061"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "20-year period",
+        "NormalizedValue": "20 year period",
+        "Aliases": [
+          "20-year period"
+        ],
+        "NormalizedAliases": [
+          "20 year period"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0186",
+        "doc0094",
+        "doc0141",
+        "doc0054",
+        "doc0209",
+        "doc0095",
+        "doc0090",
+        "doc0211",
+        "doc0142",
+        "doc0078"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test862",
+      "Question": "gabbar is back is a remake of which telugu movie",
+      "TargetDocIds": [
+        "doc0062"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Tagore",
+        "NormalizedValue": "tagore",
+        "Aliases": [
+          "Tagore"
+        ],
+        "NormalizedAliases": [
+          "tagore"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0112",
+        "doc0079",
+        "doc0163",
+        "doc0008",
+        "doc0083",
+        "doc0059",
+        "doc0136",
+        "doc0006",
+        "doc0047",
+        "doc0164"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test1746",
+      "Question": "what type of plate boundary is associated with iceland and its volcanic eruptions",
+      "TargetDocIds": [
+        "doc0063"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "divergent tectonic plate boundary",
+        "NormalizedValue": "divergent tectonic plate boundary",
+        "Aliases": [
+          "divergent tectonic plate boundary",
+          "a divergent tectonic plate boundary",
+          "the mid-Atlantic Ridge"
+        ],
+        "NormalizedAliases": [
+          "divergent tectonic plate boundary",
+          "mid atlantic ridge"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0055",
+        "doc0022",
+        "doc0089",
+        "doc0168",
+        "doc0174",
+        "doc0017",
+        "doc0173",
+        "doc0007",
+        "doc0061",
+        "doc0122"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test384",
+      "Question": "where is creatine phosphate found in the body",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "brain",
+        "NormalizedValue": "brain",
+        "Aliases": [
+          "brain",
+          "pancreas",
+          "skeletal muscle and the brain",
+          "muscle cells",
+          "heart"
+        ],
+        "NormalizedAliases": [
+          "brain",
+          "pancreas",
+          "skeletal muscle and brain",
+          "muscle cells",
+          "heart"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0113",
+        "doc0041",
+        "doc0144",
+        "doc0192",
+        "doc0025",
+        "doc0193",
+        "doc0103",
+        "doc0115",
+        "doc0189",
+        "doc0151"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test3362",
+      "Question": "where was the tv show high chaparral filmed",
+      "TargetDocIds": [
+        "doc0064"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "California",
+        "NormalizedValue": "california",
+        "Aliases": [
+          "California",
+          "Saguaro National Park",
+          "Old Tucson Studios in Arizona"
+        ],
+        "NormalizedAliases": [
+          "california",
+          "saguaro national park",
+          "old tucson studios in arizona"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0065",
+        "doc0035",
+        "doc0010",
+        "doc0049",
+        "doc0119",
+        "doc0135",
+        "doc0158",
+        "doc0144",
+        "doc0063",
+        "doc0002"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test220",
+      "Question": "who was the grandfather on the cosby show",
+      "TargetDocIds": [
+        "doc0065"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Earle Hyman",
+        "NormalizedValue": "earle hyman",
+        "Aliases": [
+          "Earle Hyman"
+        ],
+        "NormalizedAliases": [
+          "earle hyman"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0017",
+        "doc0119",
+        "doc0135",
+        "doc0217",
+        "doc0065",
+        "doc0002",
+        "doc0144",
+        "doc0208",
+        "doc0035",
+        "doc0064"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test235",
+      "Question": "when was how deep is your love released",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "1977",
+        "NormalizedValue": "1977",
+        "Aliases": [
+          "1977",
+          "September 1977"
+        ],
+        "NormalizedAliases": [
+          "1977",
+          "september 1977"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0071",
+        "doc0021",
+        "doc0052",
+        "doc0215",
+        "doc0076",
+        "doc0145",
+        "doc0014",
+        "doc0047",
+        "doc0157",
+        "doc0131"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test3096",
+      "Question": "when does season 8 of hawaii five o premiere",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "September 29, 2017",
+        "NormalizedValue": "september 29 2017",
+        "Aliases": [
+          "September 29, 2017"
+        ],
+        "NormalizedAliases": [
+          "september 29 2017"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0135",
+        "doc0005",
+        "doc0082",
+        "doc0182",
+        "doc0089",
+        "doc0191",
+        "doc0020",
+        "doc0080",
+        "doc0139",
+        "doc0010"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test1173",
+      "Question": "china in chinese is called zhongguo which means",
+      "TargetDocIds": [
+        "doc0066"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Central States",
+        "NormalizedValue": "central states",
+        "Aliases": [
+          "Central States"
+        ],
+        "NormalizedAliases": [
+          "central states"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0056",
+        "doc0107",
+        "doc0054",
+        "doc0142",
+        "doc0173",
+        "doc0218",
+        "doc0140",
+        "doc0147",
+        "doc0001",
+        "doc0023"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test246",
+      "Question": "where does the lincoln highway begin and end",
+      "TargetDocIds": [
+        "doc0067"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Lincoln Park in San Francisco",
+        "NormalizedValue": "lincoln park in san francisco",
+        "Aliases": [
+          "Lincoln Park in San Francisco"
+        ],
+        "NormalizedAliases": [
+          "lincoln park in san francisco"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0047",
+        "doc0194",
+        "doc0082",
+        "doc0204",
+        "doc0089",
+        "doc0155",
+        "doc0009",
+        "doc0022",
+        "doc0067",
+        "doc0139"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2508",
+      "Question": "jawaharlal nehru centre for advanced scientific research jakkur campus",
+      "TargetDocIds": [
+        "doc0068"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Jakkur, Bangalore, India",
+        "NormalizedValue": "jakkur bangalore india",
+        "Aliases": [
+          "Jakkur, Bangalore, India"
+        ],
+        "NormalizedAliases": [
+          "jakkur bangalore india"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0012",
+        "doc0109",
+        "doc0011",
+        "doc0155",
+        "doc0116",
+        "doc0107",
+        "doc0068",
+        "doc0005",
+        "doc0134",
+        "doc0013"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test1717",
+      "Question": "where was held the first session of muslim league",
+      "TargetDocIds": [
+        "doc0069"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Dhaka, Bangladesh",
+        "NormalizedValue": "dhaka bangladesh",
+        "Aliases": [
+          "Dhaka, Bangladesh",
+          "Lucknow"
+        ],
+        "NormalizedAliases": [
+          "dhaka bangladesh",
+          "lucknow"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0076",
+        "doc0020",
+        "doc0205",
+        "doc0069",
+        "doc0040",
+        "doc0126",
+        "doc0219",
+        "doc0182",
+        "doc0005",
+        "doc0151"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2350",
+      "Question": "to whom do the powers not given to the federal government by the constitution go",
+      "TargetDocIds": [
+        "doc0070"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "the states or the people",
+        "NormalizedValue": "states or people",
+        "Aliases": [
+          "the states or the people"
+        ],
+        "NormalizedAliases": [
+          "states or people"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0196",
+        "doc0216",
+        "doc0219",
+        "doc0056",
+        "doc0051",
+        "doc0009",
+        "doc0148",
+        "doc0147",
+        "doc0101",
+        "doc0139"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test369",
+      "Question": "who wrote the song to make you feel my love",
+      "TargetDocIds": [
+        "doc0071"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Bob Dylan",
+        "NormalizedValue": "bob dylan",
+        "Aliases": [
+          "Bob Dylan"
+        ],
+        "NormalizedAliases": [
+          "bob dylan"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0138",
+        "doc0021",
+        "doc0172",
+        "doc0145",
+        "doc0119",
+        "doc0071",
+        "doc0131",
+        "doc0014",
+        "doc0215",
+        "doc0052"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test256",
+      "Question": "when is the world consumer right day celebrated",
+      "TargetDocIds": [
+        "doc0072"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "15 March every year",
+        "NormalizedValue": "15 march every year",
+        "Aliases": [
+          "15 March every year",
+          "15 March"
+        ],
+        "NormalizedAliases": [
+          "15 march every year",
+          "15 march"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0002",
+        "doc0072",
+        "doc0016",
+        "doc0207",
+        "doc0130",
+        "doc0213",
+        "doc0040",
+        "doc0055",
+        "doc0005",
+        "doc0088"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test366",
+      "Question": "who plays addison shepherd on grey's anatomy",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0073"
+      ],
+      "Answer": {
+        "Value": "Kathleen Erin Walsh",
+        "NormalizedValue": "kathleen erin walsh",
+        "Aliases": [
+          "Kathleen Erin Walsh"
+        ],
+        "NormalizedAliases": [
+          "kathleen erin walsh"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0145",
+        "doc0073",
+        "doc0215",
+        "doc0059",
+        "doc0100",
+        "doc0022",
+        "doc0158",
+        "doc0082",
+        "doc0016",
+        "doc0062"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test1298",
+      "Question": "how did leo dalton die in silent witness",
+      "TargetDocIds": [
+        "doc0074"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "in an explosion",
+        "NormalizedValue": "in explosion",
+        "Aliases": [
+          "in an explosion"
+        ],
+        "NormalizedAliases": [
+          "in explosion"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0037",
+        "doc0114",
+        "doc0197",
+        "doc0074",
+        "doc0176",
+        "doc0219",
+        "doc0047",
+        "doc0109",
+        "doc0168",
+        "doc0209"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test54",
+      "Question": "when does the new season of lost in space come out",
+      "TargetDocIds": [
+        "doc0075",
+        "doc0076"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "April 13, 2018",
+        "NormalizedValue": "april 13 2018",
+        "Aliases": [
+          "April 13, 2018"
+        ],
+        "NormalizedAliases": [
+          "april 13 2018"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0211",
+        "doc0082",
+        "doc0076",
+        "doc0150",
+        "doc0059",
+        "doc0075",
+        "doc0080",
+        "doc0089",
+        "doc0191",
+        "doc0010"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "nq_test2600",
+      "Question": "who wrote the country song i can only imagine",
+      "TargetDocIds": [
+        "doc0077"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Bart Millard",
+        "NormalizedValue": "bart millard",
+        "Aliases": [
+          "Bart Millard"
+        ],
+        "NormalizedAliases": [
+          "bart millard"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0131",
+        "doc0085",
+        "doc0102",
+        "doc0120",
+        "doc0119",
+        "doc0138",
+        "doc0052",
+        "doc0018",
+        "doc0077",
+        "doc0086"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2962",
+      "Question": "the fertile crescent is located between what two bodies of water",
+      "TargetDocIds": [
+        "doc0078"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Tigris and Euphrates rivers",
+        "NormalizedValue": "tigris and euphrates rivers",
+        "Aliases": [
+          "Tigris and Euphrates rivers",
+          "Tigris",
+          "Euphrates"
+        ],
+        "NormalizedAliases": [
+          "tigris and euphrates rivers",
+          "tigris",
+          "euphrates"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0012",
+        "doc0190",
+        "doc0007",
+        "doc0078",
+        "doc0153",
+        "doc0183",
+        "doc0068",
+        "doc0117",
+        "doc0189",
+        "doc0197"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test1300",
+      "Question": "who played young clark kent in 1978 superman",
+      "TargetDocIds": [
+        "doc0079"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Jeff East",
+        "NormalizedValue": "jeff east",
+        "Aliases": [
+          "Jeff East"
+        ],
+        "NormalizedAliases": [
+          "jeff east"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0058",
+        "doc0187",
+        "doc0136",
+        "doc0016",
+        "doc0086",
+        "doc0030",
+        "doc0029",
+        "doc0073",
+        "doc0004",
+        "doc0047"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test1642",
+      "Question": "when does the new season of law and order svu come on",
+      "TargetDocIds": [
+        "doc0080"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "September 27, 2017",
+        "NormalizedValue": "september 27 2017",
+        "Aliases": [
+          "September 27, 2017"
+        ],
+        "NormalizedAliases": [
+          "september 27 2017"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0049",
+        "doc0185",
+        "doc0082",
+        "doc0089",
+        "doc0125",
+        "doc0080",
+        "doc0051",
+        "doc0191",
+        "doc0150",
+        "doc0010"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test2766",
+      "Question": "who played king theoden in lord of the rings",
+      "TargetDocIds": [
+        "doc0081"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Bernard Hill",
+        "NormalizedValue": "bernard hill",
+        "Aliases": [
+          "Bernard Hill"
+        ],
+        "NormalizedAliases": [
+          "bernard hill"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0016",
+        "doc0058",
+        "doc0090",
+        "doc0073",
+        "doc0142",
+        "doc0197",
+        "doc0004",
+        "doc0158",
+        "doc0047",
+        "doc0081"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test1925",
+      "Question": "what information is displayed in clear text from the ftp header",
+      "TargetDocIds": [
+        "doc0082"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "all transmissions",
+        "NormalizedValue": "all transmissions",
+        "Aliases": [
+          "all transmissions"
+        ],
+        "NormalizedAliases": [
+          "all transmissions"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0003",
+        "doc0091",
+        "doc0201",
+        "doc0213",
+        "doc0125",
+        "doc0111",
+        "doc0203",
+        "doc0216",
+        "doc0082",
+        "doc0028"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test1026",
+      "Question": "anastomosis between the epididymis and the vas deferens",
+      "TargetDocIds": [
+        "doc0083"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Vasoepididymostomy",
+        "NormalizedValue": "vasoepididymostomy",
+        "Aliases": [
+          "Vasoepididymostomy"
+        ],
+        "NormalizedAliases": [
+          "vasoepididymostomy"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0201",
+        "doc0108",
+        "doc0055",
+        "doc0211",
+        "doc0038",
+        "doc0190",
+        "doc0121",
+        "doc0028",
+        "doc0093",
+        "doc0189"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test294",
+      "Question": "who was the oldest man elected president of usa",
+      "TargetDocIds": [
+        "doc0084"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Ronald Reagan",
+        "NormalizedValue": "ronald reagan",
+        "Aliases": [
+          "Ronald Reagan",
+          "Donald Trump"
+        ],
+        "NormalizedAliases": [
+          "ronald reagan",
+          "donald trump"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0032",
+        "doc0027",
+        "doc0098",
+        "doc0011",
+        "doc0099",
+        "doc0084",
+        "doc0025",
+        "doc0081",
+        "doc0187",
+        "doc0009"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test664",
+      "Question": "who has won the eurovision song contest the most times",
+      "TargetDocIds": [
+        "doc0085",
+        "doc0086"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Ireland's Johnny Logan",
+        "NormalizedValue": "ireland s johnny logan",
+        "Aliases": [
+          "Ireland's Johnny Logan",
+          "Ireland"
+        ],
+        "NormalizedAliases": [
+          "ireland s johnny logan",
+          "ireland"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0119",
+        "doc0045",
+        "doc0020",
+        "doc0199",
+        "doc0077",
+        "doc0046",
+        "doc0196",
+        "doc0083",
+        "doc0182",
+        "doc0071"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test516",
+      "Question": "when was the us department of homeland security created",
+      "TargetDocIds": [
+        "doc0087"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "November 25, 2002",
+        "NormalizedValue": "november 25 2002",
+        "Aliases": [
+          "November 25, 2002",
+          "November 25, 2002"
+        ],
+        "NormalizedAliases": [
+          "november 25 2002"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0148",
+        "doc0192",
+        "doc0125",
+        "doc0029",
+        "doc0068",
+        "doc0135",
+        "doc0136",
+        "doc0175",
+        "doc0087",
+        "doc0118"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test3169",
+      "Question": "what does the msc in msc cruises stand for",
+      "TargetDocIds": [
+        "doc0088"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Mediterranean Shipping Company S.A.",
+        "NormalizedValue": "mediterranean shipping company s",
+        "Aliases": [
+          "Mediterranean Shipping Company S.A.",
+          "Mediterranean Shipping Company"
+        ],
+        "NormalizedAliases": [
+          "mediterranean shipping company s",
+          "mediterranean shipping company"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0182",
+        "doc0180",
+        "doc0059",
+        "doc0139",
+        "doc0132",
+        "doc0098",
+        "doc0019",
+        "doc0101",
+        "doc0088",
+        "doc0082"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test3027",
+      "Question": "when does agents of shield season five start",
+      "TargetDocIds": [
+        "doc0089"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "December 1, 2017",
+        "NormalizedValue": "december 1 2017",
+        "Aliases": [
+          "December 1, 2017"
+        ],
+        "NormalizedAliases": [
+          "december 1 2017"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0082",
+        "doc0010",
+        "doc0139",
+        "doc0135",
+        "doc0080",
+        "doc0020",
+        "doc0158",
+        "doc0191",
+        "doc0074",
+        "doc0005"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test2458",
+      "Question": "bible verse taking the lord's name in vain",
+      "TargetDocIds": [
+        "doc0090"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Exodus 20:7",
+        "NormalizedValue": "exodus 20 7",
+        "Aliases": [
+          "Exodus 20:7"
+        ],
+        "NormalizedAliases": [
+          "exodus 20 7"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0066",
+        "doc0166",
+        "doc0024",
+        "doc0151",
+        "doc0019",
+        "doc0042",
+        "doc0081",
+        "doc0142",
+        "doc0090",
+        "doc0158"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test1175",
+      "Question": "when did the black death end in england",
+      "TargetDocIds": [
+        "doc0092"
+      ],
+      "DistractorDocIds": [
+        "doc0091"
+      ],
+      "Answer": {
+        "Value": "December 1349",
+        "NormalizedValue": "december 1349",
+        "Aliases": [
+          "December 1349"
+        ],
+        "NormalizedAliases": [
+          "december 1349"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0209",
+        "doc0158",
+        "doc0179",
+        "doc0155",
+        "doc0047",
+        "doc0100",
+        "doc0091",
+        "doc0022",
+        "doc0077",
+        "doc0111"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test3380",
+      "Question": "who made the nuclear model of an atom",
+      "TargetDocIds": [],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Ernest Rutherford",
+        "NormalizedValue": "ernest rutherford",
+        "Aliases": [
+          "Ernest Rutherford"
+        ],
+        "NormalizedAliases": [
+          "ernest rutherford"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0106",
+        "doc0218",
+        "doc0128",
+        "doc0033",
+        "doc0156",
+        "doc0169",
+        "doc0140",
+        "doc0202",
+        "doc0110",
+        "doc0113"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test2093",
+      "Question": "epidemiologists attempt to explain the link between health and variables such as",
+      "TargetDocIds": [
+        "doc0093"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "biological agents",
+        "NormalizedValue": "biological agents",
+        "Aliases": [
+          "biological agents",
+          "disease conditions in defined populations",
+          "smoking",
+          "stress",
+          "chemicals",
+          "alcohol"
+        ],
+        "NormalizedAliases": [
+          "biological agents",
+          "disease conditions in defined populations",
+          "smoking",
+          "stress",
+          "chemicals",
+          "alcohol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0201",
+        "doc0103",
+        "doc0180",
+        "doc0082",
+        "doc0152",
+        "doc0038",
+        "doc0093",
+        "doc0049",
+        "doc0143",
+        "doc0140"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_test1524",
+      "Question": "where does the story the great gatsby take place",
+      "TargetDocIds": [
+        "doc0095"
+      ],
+      "DistractorDocIds": [
+        "doc0094"
+      ],
+      "Answer": {
+        "Value": "Long Island of 1922",
+        "NormalizedValue": "long island of 1922",
+        "Aliases": [
+          "Long Island of 1922"
+        ],
+        "NormalizedAliases": [
+          "long island of 1922"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0060",
+        "doc0094",
+        "doc0043",
+        "doc0090",
+        "doc0031",
+        "doc0025",
+        "doc0082",
+        "doc0215",
+        "doc0139",
+        "doc0035"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_test863",
+      "Question": "who was running as vice president in 1984",
+      "TargetDocIds": [
+        "doc0096",
+        "doc0097",
+        "doc0098"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "George H. W. Bush",
+        "NormalizedValue": "george h w bush",
+        "Aliases": [
+          "George H. W. Bush",
+          "Ferraro",
+          "Vice President George H. W. Bush",
+          "Congresswoman Ferraro"
+        ],
+        "NormalizedAliases": [
+          "george h w bush",
+          "ferraro",
+          "vice president george h w bush",
+          "congresswoman ferraro"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0217",
+        "doc0084",
+        "doc0148",
+        "doc0088",
+        "doc0112",
+        "doc0150",
+        "doc0154",
+        "doc0097",
+        "doc0098",
+        "doc0009"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "nq_test2395",
+      "Question": "when was the dome of the rock completed",
+      "TargetDocIds": [
+        "doc0099"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "691 CE",
+        "NormalizedValue": "691 ce",
+        "Aliases": [
+          "691 CE",
+          "in 691 CE"
+        ],
+        "NormalizedAliases": [
+          "691 ce",
+          "in 691 ce"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0042",
+        "doc0204",
+        "doc0022",
+        "doc0100",
+        "doc0211",
+        "doc0024",
+        "doc0077",
+        "doc0047",
+        "doc0114",
+        "doc0141"
+      ],
+      "RetrievalPrecision": 0.0
+    }
+  ],
+  "Seed": 42,
+  "NumSamples": 100,
+  "CorpusStats": {
+    "TotalCorpusDocs": 219,
+    "UniqueTargetDocs": 93,
+    "NonTargetNoiseDocs": 126,
+    "ExtraUnreferencedDocIds": [
+      "doc0100",
+      "doc0101",
+      "doc0102",
+      "doc0103",
+      "doc0104",
+      "doc0105",
+      "doc0106",
+      "doc0107",
+      "doc0108",
+      "doc0109",
+      "doc0110",
+      "doc0111",
+      "doc0112",
+      "doc0113",
+      "doc0114",
+      "doc0115",
+      "doc0116",
+      "doc0117",
+      "doc0118",
+      "doc0119",
+      "doc0120",
+      "doc0121",
+      "doc0122",
+      "doc0123",
+      "doc0124",
+      "doc0125",
+      "doc0126",
+      "doc0127",
+      "doc0128",
+      "doc0129",
+      "doc0130",
+      "doc0131",
+      "doc0132",
+      "doc0133",
+      "doc0134",
+      "doc0135",
+      "doc0136",
+      "doc0137",
+      "doc0138",
+      "doc0139",
+      "doc0140",
+      "doc0141",
+      "doc0142",
+      "doc0143",
+      "doc0144",
+      "doc0145",
+      "doc0146",
+      "doc0147",
+      "doc0148",
+      "doc0149",
+      "doc0150",
+      "doc0151",
+      "doc0152",
+      "doc0153",
+      "doc0154",
+      "doc0155",
+      "doc0156",
+      "doc0157",
+      "doc0158",
+      "doc0159",
+      "doc0160",
+      "doc0161",
+      "doc0162",
+      "doc0163",
+      "doc0164",
+      "doc0165",
+      "doc0166",
+      "doc0167",
+      "doc0168",
+      "doc0169",
+      "doc0170",
+      "doc0171",
+      "doc0172",
+      "doc0173",
+      "doc0174",
+      "doc0175",
+      "doc0176",
+      "doc0177",
+      "doc0178",
+      "doc0179",
+      "doc0180",
+      "doc0181",
+      "doc0182",
+      "doc0183",
+      "doc0184",
+      "doc0185",
+      "doc0186",
+      "doc0187",
+      "doc0188",
+      "doc0189",
+      "doc0190",
+      "doc0191",
+      "doc0192",
+      "doc0193",
+      "doc0194",
+      "doc0195",
+      "doc0196",
+      "doc0197",
+      "doc0198",
+      "doc0199",
+      "doc0200",
+      "doc0201",
+      "doc0202",
+      "doc0203",
+      "doc0204",
+      "doc0205",
+      "doc0206",
+      "doc0207",
+      "doc0208",
+      "doc0209",
+      "doc0210",
+      "doc0211",
+      "doc0212",
+      "doc0213",
+      "doc0214",
+      "doc0215",
+      "doc0216",
+      "doc0217",
+      "doc0218",
+      "doc0219"
+    ]
+  }
+}

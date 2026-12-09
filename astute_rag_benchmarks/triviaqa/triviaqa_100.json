@@ -1,0 +1,6129 @@
+{
+  "Data": [
+    {
+      "QuestionId": "qw_13673",
+      "Question": "According to Greek legend, who was the muse of Music?",
+      "TargetDocIds": [
+        "doc0001"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Euterpe",
+        "NormalizedValue": "euterpe",
+        "Aliases": [
+          "Plectis",
+          "Euterpe (mythology)",
+          "Euterpe (muse)",
+          "Euterpean",
+          "Euterpe",
+          "Eutere",
+          "Eὐτέρπη",
+          "Euterpe (mythical)"
+        ],
+        "NormalizedAliases": [
+          "euterpean",
+          "eutere",
+          "euterpe",
+          "euterpe mythology",
+          "euterpe muse",
+          "euterpe mythical",
+          "plectis",
+          "eὐτέρπη"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0065",
+        "doc0160",
+        "doc0034",
+        "doc0243",
+        "doc0218",
+        "doc0259",
+        "doc0264",
+        "doc0233",
+        "doc0001",
+        "doc0263"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_13951",
+      "Question": "Which figure from Scottish history was played by Mel Gibson in a 1995 film?",
+      "TargetDocIds": [
+        "doc0002"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "William Wallace",
+        "NormalizedValue": "william wallace",
+        "Aliases": [
+          "Wallace's Larder",
+          "Battle of Loudoun Hill (1297)",
+          "Loudoun Hill Skirmish",
+          "Uilleam Uallas",
+          "Guillelmum le Walois",
+          "Sir William Wallace",
+          "Battle of elcho park",
+          "William Wallace",
+          "W. Wallace",
+          "Guillelmum le Walois de Scotia militem",
+          "William walles",
+          "Guillelmum le Walois de Scotia",
+          "Willliam wallace"
+        ],
+        "NormalizedAliases": [
+          "battle of loudoun hill 1297",
+          "sir william wallace",
+          "guillelmum le walois",
+          "william wallace",
+          "guillelmum le walois de scotia",
+          "uilleam uallas",
+          "wallace s larder",
+          "battle of elcho park",
+          "loudoun hill skirmish",
+          "w wallace",
+          "guillelmum le walois de scotia militem",
+          "william walles",
+          "willliam wallace"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0016",
+        "doc0296",
+        "doc0186",
+        "doc0228",
+        "doc0280",
+        "doc0002",
+        "doc0237",
+        "doc0075",
+        "doc0031",
+        "doc0140"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_13399",
+      "Question": "What would be most useful in playing a game of backgammon?",
+      "TargetDocIds": [
+        "doc0003",
+        "doc0004"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Dice",
+        "NormalizedValue": "dice",
+        "Aliases": [
+          "⚁",
+          "⚀",
+          "⚃",
+          "⚂",
+          "⚅",
+          "Dice",
+          "Game dice",
+          "Fullams",
+          "20-Sided Die",
+          "Roll of the dice",
+          "Fair die",
+          "Gaming dice",
+          "Twenty-sided polyhedral die",
+          "Normal dice",
+          "Polyhedral dice",
+          "⚄",
+          "Seven-sided die",
+          "Crystal dice",
+          "Fulhams",
+          "20-sided die",
+          "🎲",
+          "Loaded dice",
+          "Chance cube",
+          "Loaded die",
+          "Game die",
+          "Six-sided die",
+          "12-sided die",
+          "8-sided die",
+          "Dice tray",
+          "Six-sided dice",
+          "Crystal die",
+          "Fair dice",
+          "Gaming die",
+          "Polyhedral die",
+          "Dice cup",
+          "Dice and dice games"
+        ],
+        "NormalizedAliases": [
+          "roll of dice",
+          "twenty sided polyhedral die",
+          "loaded dice",
+          "⚁",
+          "game dice",
+          "polyhedral dice",
+          "fullams",
+          "normal dice",
+          "fair dice",
+          "polyhedral die",
+          "⚂",
+          "🎲",
+          "⚀",
+          "⚃",
+          "gaming dice",
+          "fulhams",
+          "dice and dice games",
+          "12 sided die",
+          "dice",
+          "⚅",
+          "dice tray",
+          "loaded die",
+          "fair die",
+          "six sided dice",
+          "8 sided die",
+          "20 sided die",
+          "chance cube",
+          "six sided die",
+          "seven sided die",
+          "crystal dice",
+          "game die",
+          "dice cup",
+          "gaming die",
+          "crystal die",
+          "⚄"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0004",
+        "doc0003",
+        "doc0251",
+        "doc0074",
+        "doc0176",
+        "doc0016",
+        "doc0055",
+        "doc0067",
+        "doc0048",
+        "doc0129"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "bt_2087",
+      "Question": "In children's TV by what name is Sir Topham Hatt better known",
+      "TargetDocIds": [
+        "doc0005"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "The Fat Controller",
+        "NormalizedValue": "fat controller",
+        "Aliases": [
+          "Sir Topham Hatt's Car",
+          "Sir Topham Hatt",
+          "Mrs Hatt",
+          "Lady Hatt",
+          "Sir topham hatt",
+          "Sir Topham Hatt's Butler",
+          "Bridget Hatt",
+          "Sir Topham's butler",
+          "The Fat Controller",
+          "Mrs. Dowager Hatt",
+          "Mrs. Hatt",
+          "Stephen Hatt",
+          "Fat Controller",
+          "Sir Topham Hat",
+          "Topham Hatt"
+        ],
+        "NormalizedAliases": [
+          "lady hatt",
+          "bridget hatt",
+          "stephen hatt",
+          "sir topham hatt",
+          "fat controller",
+          "topham hatt",
+          "mrs hatt",
+          "mrs dowager hatt",
+          "sir topham s butler",
+          "sir topham hatt s butler",
+          "sir topham hatt s car",
+          "sir topham hat"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0237",
+        "doc0114",
+        "doc0246",
+        "doc0078",
+        "doc0271",
+        "doc0257",
+        "doc0004",
+        "doc0083",
+        "doc0005",
+        "doc0287"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_12470",
+      "Question": "What is the ninth month of the Muslim year, a period of fasting during which there is strict abstinence during daylight from food, drink and perfume?",
+      "TargetDocIds": [
+        "doc0006",
+        "doc0007",
+        "doc0008",
+        "doc0009"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Ramadan",
+        "NormalizedValue": "ramadan",
+        "Aliases": [
+          "Ramazaan",
+          "Ramadân",
+          "Ramadan ul Mubarak",
+          "Ramadhaan",
+          "Ramadan Mubarak",
+          "Ramadaan",
+          "Radaman",
+          "Ramadhan",
+          "Ramadan",
+          "Ramadam",
+          "Ramaḍan",
+          "Ramadar",
+          "رمضان",
+          "Ramadan (religious observances)",
+          "Ramzaan",
+          "Ramadan in islam",
+          "Ramadan Kareem",
+          "Ramadan calendar",
+          "Rouzi Festival",
+          "Ramazan Dynasty"
+        ],
+        "NormalizedAliases": [
+          "ramazan dynasty",
+          "ramadan calendar",
+          "ramadhaan",
+          "ramadan",
+          "ramadar",
+          "ramadan in islam",
+          "ramaḍan",
+          "ramadam",
+          "ramadaan",
+          "ramadhan",
+          "ramadan religious observances",
+          "ramzaan",
+          "ramadan mubarak",
+          "ramadan kareem",
+          "rouzi festival",
+          "ramadan ul mubarak",
+          "ramazaan",
+          "radaman",
+          "رمضان",
+          "ramadân"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0008",
+        "doc0007",
+        "doc0060",
+        "doc0221",
+        "doc0009",
+        "doc0006",
+        "doc0310",
+        "doc0230",
+        "doc0042",
+        "doc0227"
+      ],
+      "RetrievalPrecision": 0.4
+    },
+    {
+      "QuestionId": "qw_12722",
+      "Question": "Where are New Zealand's parliament buildings?",
+      "TargetDocIds": [
+        "doc0010",
+        "doc0011"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Wellington",
+        "NormalizedValue": "wellington",
+        "Aliases": [
+          "UN/LOCODE:NZWLG",
+          "Wellington NZ",
+          "UN/LOCODE:NZTRG",
+          "Te Whanga-nui-a-Tara",
+          "Welington",
+          "Wellington",
+          "Wellington, New Zealand",
+          "Wellington (New Zealand)",
+          "Wellington buildings",
+          "Wellington, new zealand",
+          "Wellinton",
+          "Wellington, NZ",
+          "Wellington New Zealand",
+          "Wellingotn"
+        ],
+        "NormalizedAliases": [
+          "te whanga nui tara",
+          "un locode nztrg",
+          "wellington buildings",
+          "wellingotn",
+          "wellington new zealand",
+          "wellinton",
+          "wellington",
+          "wellington nz",
+          "un locode nzwlg",
+          "welington"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0085",
+        "doc0051",
+        "doc0053",
+        "doc0173",
+        "doc0158",
+        "doc0011",
+        "doc0010",
+        "doc0030",
+        "doc0227",
+        "doc0105"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "qw_12331",
+      "Question": "Which semi-aquatic carnivorous mammal of the weasel family has only two living species: the American and the European?",
+      "TargetDocIds": [
+        "doc0012",
+        "doc0013",
+        "doc0014"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Mink",
+        "NormalizedValue": "mink",
+        "Aliases": [
+          "Mustela vison evergladensis",
+          "Minks",
+          "Mink (mammal)",
+          "Mink"
+        ],
+        "NormalizedAliases": [
+          "minks",
+          "mustela vison evergladensis",
+          "mink mammal",
+          "mink"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0014",
+        "doc0013",
+        "doc0302",
+        "doc0113",
+        "doc0313",
+        "doc0193",
+        "doc0326",
+        "doc0140",
+        "doc0012",
+        "doc0021"
+      ],
+      "RetrievalPrecision": 0.3
+    },
+    {
+      "QuestionId": "qw_14543",
+      "Question": "\"Which police station is at the centre of the long-running UK TV series \"\"The Bill\"\"?\"",
+      "TargetDocIds": [
+        "doc0015"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Sun Hill",
+        "NormalizedValue": "sun hill",
+        "Aliases": [
+          "Sun Hill (disambiguation)",
+          "Sun hill",
+          "Sun Hill"
+        ],
+        "NormalizedAliases": [
+          "sun hill disambiguation",
+          "sun hill"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0236",
+        "doc0117",
+        "doc0015",
+        "doc0048",
+        "doc0167",
+        "doc0103",
+        "doc0223",
+        "doc0317",
+        "doc0192",
+        "doc0084"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bt_2428",
+      "Question": "At which British golf course could you find yourself in Hell Bunker",
+      "TargetDocIds": [
+        "doc0016",
+        "doc0017"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Saint Andrews",
+        "NormalizedValue": "saint andrews",
+        "Aliases": [
+          "Standrews",
+          "Kilrymont",
+          "Saint Andrews, United Kingdom",
+          "Saunt Aundraes",
+          "S. Andreas",
+          "Cill Rìmhinn",
+          "History of St Andrews",
+          "St andrews",
+          "Saint Andrews",
+          "St Andrews Burgh Council",
+          "St Andrews, Fife",
+          "St. Andrews",
+          "S. Andrea",
+          "West Sands",
+          "Royal Burgh of St Andrews",
+          "St Andrews"
+        ],
+        "NormalizedAliases": [
+          "saint andrews united kingdom",
+          "saunt aundraes",
+          "s andreas",
+          "kilrymont",
+          "history of st andrews",
+          "royal burgh of st andrews",
+          "cill rìmhinn",
+          "standrews",
+          "st andrews burgh council",
+          "st andrews",
+          "saint andrews",
+          "st andrews fife",
+          "west sands",
+          "s andrea"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0032",
+        "doc0016",
+        "doc0059",
+        "doc0017",
+        "doc0088",
+        "doc0266",
+        "doc0064",
+        "doc0276",
+        "doc0219",
+        "doc0217"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "bt_1760",
+      "Question": "Which American gang of outlaws from the old west had the christian names Robert, Grattan and Emett",
+      "TargetDocIds": [
+        "doc0018",
+        "doc0019"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Dalton Brothers",
+        "NormalizedValue": "dalton brothers",
+        "Aliases": [
+          "Dalton gang",
+          "Dalton Brothers",
+          "Dalton Gang",
+          "Bill Power (outlaw)",
+          "The Dalton Brothers"
+        ],
+        "NormalizedAliases": [
+          "dalton brothers",
+          "bill power outlaw",
+          "dalton gang"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0019",
+        "doc0300",
+        "doc0172",
+        "doc0018",
+        "doc0261",
+        "doc0139",
+        "doc0318",
+        "doc0144",
+        "doc0050",
+        "doc0236"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "bt_2493",
+      "Question": "From which language do we get the word yacht",
+      "TargetDocIds": [
+        "doc0020",
+        "doc0023"
+      ],
+      "DistractorDocIds": [
+        "doc0021",
+        "doc0022"
+      ],
+      "Answer": {
+        "Value": "Dutch",
+        "NormalizedValue": "dutch",
+        "Aliases": [
+          "Dtuch",
+          "Dutc",
+          "Dutch",
+          "Dutch (disambiguation)"
+        ],
+        "NormalizedAliases": [
+          "dutc",
+          "dutch",
+          "dutch disambiguation",
+          "dtuch"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0319",
+        "doc0114",
+        "doc0020",
+        "doc0023",
+        "doc0294",
+        "doc0175",
+        "doc0022",
+        "doc0148",
+        "doc0021",
+        "doc0092"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "qw_14551",
+      "Question": "What shape are honeycomb cells?",
+      "TargetDocIds": [
+        "doc0024"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Hexagons",
+        "NormalizedValue": "hexagons",
+        "Aliases": [
+          "⬢",
+          "Equilateral hexagon",
+          "Truncated triangle",
+          "Sexagon",
+          "Regular hexagon",
+          "6-gon",
+          "Hexagone",
+          "Hexagons",
+          "Hexagonal figure",
+          "Hexagonal",
+          "Hexgon",
+          "Triambus",
+          "Hexagon"
+        ],
+        "NormalizedAliases": [
+          "6 gon",
+          "hexgon",
+          "regular hexagon",
+          "sexagon",
+          "hexagonal",
+          "hexagonal figure",
+          "hexagone",
+          "truncated triangle",
+          "hexagons",
+          "triambus",
+          "hexagon",
+          "⬢",
+          "equilateral hexagon"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0281",
+        "doc0120",
+        "doc0099",
+        "doc0250",
+        "doc0231",
+        "doc0267",
+        "doc0223",
+        "doc0322",
+        "doc0284",
+        "doc0262"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "qw_14177",
+      "Question": "The writer Tolstoy fundraised for, and donated the proceeds from some of his writing towards, helping the practitioners of what religious movement?",
+      "TargetDocIds": [
+        "doc0025"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Doukhobors",
+        "NormalizedValue": "doukhobors",
+        "Aliases": [
+          "Doukhobours",
+          "Doukhobour",
+          "Dukhobory",
+          "Spirit Wrestlers",
+          "Духоборцы",
+          "Dukhobortsy",
+          "Doukabour",
+          "Dukhobors",
+          "Doukhobor",
+          "Doukhobors",
+          "Dukhobor",
+          "Duchobortzi",
+          "Duchobors",
+          "Dukabors",
+          "Doukobour",
+          "The Dukhabors",
+          "Doukobours",
+          "Духоборы",
+          "Duhobory"
+        ],
+        "NormalizedAliases": [
+          "doukhobour",
+          "duhobory",
+          "duchobortzi",
+          "dukhobory",
+          "dukhobortsy",
+          "dukhobor",
+          "doukobour",
+          "doukhobor",
+          "dukhobors",
+          "духоборы",
+          "doukhobours",
+          "doukabour",
+          "doukhobors",
+          "duchobors",
+          "spirit wrestlers",
+          "dukabors",
+          "духоборцы",
+          "dukhabors",
+          "doukobours"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0034",
+        "doc0136",
+        "doc0124",
+        "doc0127",
+        "doc0163",
+        "doc0001",
+        "doc0191",
+        "doc0025",
+        "doc0093",
+        "doc0276"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bt_1814",
+      "Question": "What does the musical term con fuoco mean",
+      "TargetDocIds": [
+        "doc0027"
+      ],
+      "DistractorDocIds": [
+        "doc0026"
+      ],
+      "Answer": {
+        "Value": "With fire",
+        "NormalizedValue": "with fire",
+        "Aliases": [
+          "With fire"
+        ],
+        "NormalizedAliases": [
+          "with fire"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0027",
+        "doc0266",
+        "doc0023",
+        "doc0255",
+        "doc0161",
+        "doc0087",
+        "doc0244",
+        "doc0176",
+        "doc0276",
+        "doc0026"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "tc_133",
+      "Question": "What is the Japanese share index called?",
+      "TargetDocIds": [
+        "doc0028"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Nikkei",
+        "NormalizedValue": "nikkei",
+        "Aliases": [
+          "Nikkei",
+          "Nikkei (disambiguation)"
+        ],
+        "NormalizedAliases": [
+          "nikkei disambiguation",
+          "nikkei"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0251",
+        "doc0119",
+        "doc0076",
+        "doc0322",
+        "doc0025",
+        "doc0017",
+        "doc0323",
+        "doc0137",
+        "doc0030",
+        "doc0206"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "tc_704",
+      "Question": "Which country does the airline TAAG come from?",
+      "TargetDocIds": [
+        "doc0029"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Angola",
+        "NormalizedValue": "angola",
+        "Aliases": [
+          "Angola",
+          "Angloa",
+          "Etymology of Angola",
+          "Republic of Angola",
+          "Sport in Angola",
+          "The Republic of Angola",
+          "ISO 3166-1:AO"
+        ],
+        "NormalizedAliases": [
+          "angola",
+          "etymology of angola",
+          "republic of angola",
+          "sport in angola",
+          "angloa",
+          "iso 3166 1 ao"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0147",
+        "doc0125",
+        "doc0264",
+        "doc0276",
+        "doc0203",
+        "doc0244",
+        "doc0087",
+        "doc0201",
+        "doc0175",
+        "doc0200"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bt_2497",
+      "Question": "Burnside was a spin off from which Australia series",
+      "TargetDocIds": [
+        "doc0030",
+        "doc0031"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "The Bill",
+        "NormalizedValue": "bill",
+        "Aliases": [
+          "The Bill",
+          "Sun Hill Police Station",
+          "Sunhill Seige (2007)",
+          "Mbarnes",
+          "Chief Inspector Paul Stritch",
+          "Episode1.11 (The Bill)",
+          "The Bill: Previous Episode",
+          "The bill",
+          "The Bill on ITV",
+          "Eddie Olosunde",
+          "The Chief Superintendent's Party",
+          "Sun Hill police station",
+          "Sun Hill (The Bill)",
+          "Jane Kendall",
+          "PC Samuel Harker",
+          "Sun Hill Station",
+          "Episode2.12 (The Bill)",
+          "THE BILL",
+          "Recurring and minor cast of The Bill",
+          "Recurring and Minor Cast of The Bill",
+          "The Bill (TV series)",
+          "The Sweet Smell of Failure",
+          "Sunhill Siege (2007)",
+          "The Bill Present Cast",
+          "Doug Wright (The Bill)",
+          "Douglas Wright the bill"
+        ],
+        "NormalizedAliases": [
+          "bill previous episode",
+          "bill tv series",
+          "sunhill siege 2007",
+          "pc samuel harker",
+          "douglas wright bill",
+          "bill on itv",
+          "sun hill police station",
+          "chief superintendent s party",
+          "eddie olosunde",
+          "episode1 11 bill",
+          "doug wright bill",
+          "chief inspector paul stritch",
+          "mbarnes",
+          "sun hill station",
+          "sunhill seige 2007",
+          "jane kendall",
+          "recurring and minor cast of bill",
+          "sun hill bill",
+          "bill present cast",
+          "episode2 12 bill",
+          "sweet smell of failure",
+          "bill"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0237",
+        "doc0031",
+        "doc0116",
+        "doc0005",
+        "doc0047",
+        "doc0030",
+        "doc0223",
+        "doc0183",
+        "doc0062",
+        "doc0128"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "tc_691",
+      "Question": "Who is the most successful UK solo artist in the USA?",
+      "TargetDocIds": [
+        "doc0032"
+      ],
+      "DistractorDocIds": [
+        "doc0033",
+        "doc0034",
+        "doc0035"
+      ],
+      "Answer": {
+        "Value": "Elton John",
+        "NormalizedValue": "elton john",
+        "Aliases": [
+          "Sir Elton",
+          "Rockaday Johnny",
+          "Elthon John",
+          "Eltonjohn",
+          "List of Elton John awards",
+          "John, Elton",
+          "Reggie Dwight",
+          "Lord Choc Ice",
+          "Redget Buntovan",
+          "Elton John's discography",
+          "Elton john discography",
+          "Reginald K. Dwight",
+          "Elton John",
+          "Mrs. Elton John",
+          "Lady Choc Ice",
+          "Reg Kenneth Dwight",
+          "Renate Blauel",
+          "Reginald Kenneth Dwight",
+          "Ann Orson",
+          "Reg Dwight",
+          "Elton John Band",
+          "Reginald Dwight",
+          "Sir John Elton",
+          "Elton john",
+          "Elton John Discography",
+          "Reginald Kenneth",
+          "Elton Hercules John",
+          "Sir Elton Hercules John CBE",
+          "Elton H. John",
+          "Nancy Treadlight",
+          "Reginald kenneth dwight",
+          "Reginald dwight",
+          "Sir Elton John",
+          "Kenneth Dwight"
+        ],
+        "NormalizedAliases": [
+          "lady choc ice",
+          "sir elton",
+          "kenneth dwight",
+          "john elton",
+          "list of elton john awards",
+          "reginald k dwight",
+          "nancy treadlight",
+          "sir john elton",
+          "ann orson",
+          "rockaday johnny",
+          "redget buntovan",
+          "reginald dwight",
+          "elton john band",
+          "reginald kenneth",
+          "renate blauel",
+          "reg dwight",
+          "reggie dwight",
+          "elthon john",
+          "reginald kenneth dwight",
+          "elton hercules john",
+          "lord choc ice",
+          "mrs elton john",
+          "elton john",
+          "elton john discography",
+          "reg kenneth dwight",
+          "elton h john",
+          "sir elton hercules john cbe",
+          "sir elton john",
+          "eltonjohn",
+          "elton john s discography"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0170",
+        "doc0320",
+        "doc0222",
+        "doc0264",
+        "doc0034",
+        "doc0038",
+        "doc0259",
+        "doc0032",
+        "doc0035",
+        "doc0033"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bt_2247",
+      "Question": "What do Boy Scouts call the anniversary of their founder's birth",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0036"
+      ],
+      "Answer": {
+        "Value": "Thinking Day",
+        "NormalizedValue": "thinking day",
+        "Aliases": [
+          "World Thinking Day",
+          "Thinking Day",
+          "B.-P. Day"
+        ],
+        "NormalizedAliases": [
+          "thinking day",
+          "world thinking day",
+          "b p day"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0014",
+        "doc0091",
+        "doc0315",
+        "doc0046",
+        "doc0246",
+        "doc0121",
+        "doc0306",
+        "doc0036",
+        "doc0106",
+        "doc0221"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bt_2325",
+      "Question": "On which river is the city of Ely",
+      "TargetDocIds": [
+        "doc0037"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "The Ouse",
+        "NormalizedValue": "ouse",
+        "Aliases": [
+          "The Ouse"
+        ],
+        "NormalizedAliases": [
+          "ouse"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0247",
+        "doc0240",
+        "doc0201",
+        "doc0109",
+        "doc0309",
+        "doc0117",
+        "doc0286",
+        "doc0037",
+        "doc0169",
+        "doc0208"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_14659",
+      "Question": "\"Which British singer, born Sandra Ann Goodrich, was known as \"\"the barefoot pop princess of the 1960s\"\"?\"",
+      "TargetDocIds": [
+        "doc0038"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Sandie Shaw",
+        "NormalizedValue": "sandie shaw",
+        "Aliases": [
+          "Just A Disillusion",
+          "Just a Disillusion",
+          "Tonight in Tokyo",
+          "Tonight In Tokyo",
+          "Today (Chris Andrews song)",
+          "Run (Sandie Shaw song)",
+          "Tomorrow (Sandie Shaw song)",
+          "Sandie Shaw",
+          "Don't Run Away (Sandie Shaw song)",
+          "I Don't Need Anything",
+          "I'll Stop at Nothing",
+          "How Can You Tell",
+          "As Long as You're Happy Baby",
+          "Sandi Shaw",
+          "Nothing Comes Easy (song)",
+          "I'll Stop At Nothing",
+          "Sandra Goodrich",
+          "Today (Sandie Shaw song)",
+          "As Long As You're Happy Baby",
+          "Show Me (Sandie Shaw song)"
+        ],
+        "NormalizedAliases": [
+          "sandie shaw",
+          "nothing comes easy song",
+          "show me sandie shaw song",
+          "tomorrow sandie shaw song",
+          "today chris andrews song",
+          "i don t need anything",
+          "sandi shaw",
+          "sandra goodrich",
+          "today sandie shaw song",
+          "how can you tell",
+          "don t run away sandie shaw song",
+          "tonight in tokyo",
+          "run sandie shaw song",
+          "just disillusion",
+          "as long as you re happy baby",
+          "i ll stop at nothing"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0032",
+        "doc0219",
+        "doc0038",
+        "doc0297",
+        "doc0225",
+        "doc0099",
+        "doc0299",
+        "doc0259",
+        "doc0140",
+        "doc0034"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "tc_40",
+      "Question": "Who was the next British Prime Minister after Arthur Balfour?",
+      "TargetDocIds": [
+        "doc0039",
+        "doc0040"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Campbell-Bannerman",
+        "NormalizedValue": "campbell bannerman",
+        "Aliases": [
+          "Sir Henry Campbell-Bannerman",
+          "Campbell-Bannerman",
+          "Campbell Bannerman",
+          "Sir Henry Campbell Bannerman",
+          "Henry Campbell Bannerman",
+          "Henry Campbell-Bannerman"
+        ],
+        "NormalizedAliases": [
+          "henry campbell bannerman",
+          "sir henry campbell bannerman",
+          "campbell bannerman"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0084",
+        "doc0311",
+        "doc0079",
+        "doc0257",
+        "doc0082",
+        "doc0081",
+        "doc0078",
+        "doc0080",
+        "doc0083",
+        "doc0282"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "qw_13108",
+      "Question": "What, according to Greek legend, was built at Cnossos, Crete, by Daedalus?",
+      "TargetDocIds": [
+        "doc0041",
+        "doc0042",
+        "doc0043"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Labyrinth",
+        "NormalizedValue": "labyrinth",
+        "Aliases": [
+          "Labrynth",
+          "Labryinths",
+          "Meditation labyrinth",
+          "Davide Tonato",
+          "Labyrinth",
+          "Christian labyrinth",
+          "Egyptian Labyrinth",
+          "Cretan Labyrinth",
+          "The labyrinth",
+          "Labyrinth walk",
+          "Prayer labyrinth",
+          "The Labyrinth",
+          "Labyrinthine",
+          "Prayer Labyrinth"
+        ],
+        "NormalizedAliases": [
+          "prayer labyrinth",
+          "labrynth",
+          "labyrinth",
+          "christian labyrinth",
+          "labyrinth walk",
+          "labyrinthine",
+          "cretan labyrinth",
+          "davide tonato",
+          "meditation labyrinth",
+          "egyptian labyrinth",
+          "labryinths"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0243",
+        "doc0191",
+        "doc0160",
+        "doc0233",
+        "doc0042",
+        "doc0218",
+        "doc0043",
+        "doc0311",
+        "doc0206",
+        "doc0041"
+      ],
+      "RetrievalPrecision": 0.3
+    },
+    {
+      "QuestionId": "qw_12689",
+      "Question": "Areas on the Canadian eastern coast share their name with two breeds of dog, Newfoundland and which other?",
+      "TargetDocIds": [
+        "doc0044"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Labrador",
+        "NormalizedValue": "labrador",
+        "Aliases": [
+          "Labrador boundary dispute",
+          "Labradorian",
+          "Labradour",
+          "Labradoreans",
+          "Labradorean",
+          "Labradorians",
+          "Labrador, Canada",
+          "Coast of Labrador",
+          "Labrador"
+        ],
+        "NormalizedAliases": [
+          "labradour",
+          "labrador boundary dispute",
+          "labradorean",
+          "labrador canada",
+          "coast of labrador",
+          "labrador",
+          "labradorians",
+          "labradoreans",
+          "labradorian"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0232",
+        "doc0114",
+        "doc0199",
+        "doc0155",
+        "doc0326",
+        "doc0044",
+        "doc0222",
+        "doc0294",
+        "doc0207",
+        "doc0017"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bt_1811",
+      "Question": "Who was Don McLean singing about in Vincent",
+      "TargetDocIds": [
+        "doc0045",
+        "doc0046"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Vincent Van Gogh",
+        "NormalizedValue": "vincent van gogh",
+        "Aliases": [
+          "Vincent Willem Van Gogh",
+          "Vincent van Gogh",
+          "Vincent VanGogh",
+          "Vangogh",
+          "Van Gogh's ear",
+          "Van go",
+          "Vincent Van Gogh",
+          "Vincent Willem van Gogh",
+          "Vincent van Gogh's ear",
+          "Van Goth",
+          "Van Gough",
+          "Vince Van Gogh",
+          "Van Gogh",
+          "Vince van Gogh",
+          "Vincent Van Goth",
+          "Vincent van gogh",
+          "Van goh",
+          "Vincent Van Gough",
+          "Van Goh",
+          "Vincent Van gough"
+        ],
+        "NormalizedAliases": [
+          "van gough",
+          "vangogh",
+          "van gogh",
+          "vincent van gogh",
+          "van gogh s ear",
+          "van goth",
+          "vincent van gogh s ear",
+          "vincent van goth",
+          "vince van gogh",
+          "vincent vangogh",
+          "van goh",
+          "vincent van gough",
+          "van go",
+          "vincent willem van gogh"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0319",
+        "doc0110",
+        "doc0248",
+        "doc0034",
+        "doc0193",
+        "doc0111",
+        "doc0062",
+        "doc0055",
+        "doc0276",
+        "doc0087"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "qw_13550",
+      "Question": "In October 2003, which cricketer, playing in a Test series against Zimbabwe, scored a record 380 not out?",
+      "TargetDocIds": [
+        "doc0047",
+        "doc0048"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Matthew Hayden",
+        "NormalizedValue": "matthew hayden",
+        "Aliases": [
+          "Mathew Hayden",
+          "Matthew Hayden",
+          "Matt Hayden",
+          "Matty hayden",
+          "Haydos",
+          "ML Hayden"
+        ],
+        "NormalizedAliases": [
+          "matty hayden",
+          "matthew hayden",
+          "ml hayden",
+          "mathew hayden",
+          "haydos",
+          "matt hayden"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0295",
+        "doc0074",
+        "doc0103",
+        "doc0113",
+        "doc0047",
+        "doc0048",
+        "doc0128",
+        "doc0004",
+        "doc0221",
+        "doc0066"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "tc_672",
+      "Question": "Brandon Lee died during the making of which movie?",
+      "TargetDocIds": [
+        "doc0049",
+        "doc0050"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "The Crow",
+        "NormalizedValue": "crow",
+        "Aliases": [
+          "The Crow: Dead Time",
+          "The Crow (2016 film)",
+          "The Crow"
+        ],
+        "NormalizedAliases": [
+          "crow",
+          "crow dead time",
+          "crow 2016 film"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0189",
+        "doc0288",
+        "doc0241",
+        "doc0050",
+        "doc0254",
+        "doc0069",
+        "doc0247",
+        "doc0168",
+        "doc0314",
+        "doc0049"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "qw_13616",
+      "Question": "The oldest still operating national parliament in Europe governs which country?",
+      "TargetDocIds": [
+        "doc0051",
+        "doc0052",
+        "doc0053"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Iceland",
+        "NormalizedValue": "iceland",
+        "Aliases": [
+          "IJsland",
+          "Icedland",
+          "The land of ice and snow",
+          "Icelandic isles",
+          "Lýðveldið ísland",
+          "Iceland",
+          "ISO 3166-1:IS",
+          "The Republic of Iceland",
+          "Ice-land",
+          "Hyui",
+          "Republic of Iceland",
+          "Ísland",
+          "ICELAND",
+          "Lydveldid island",
+          "Icealnd",
+          "Ice land",
+          "Mainland Iceland",
+          "Island of Iceland"
+        ],
+        "NormalizedAliases": [
+          "iceland",
+          "iso 3166 1 is",
+          "ice land",
+          "land of ice and snow",
+          "icelandic isles",
+          "ísland",
+          "mainland iceland",
+          "icedland",
+          "island of iceland",
+          "lýðveldið ísland",
+          "republic of iceland",
+          "hyui",
+          "icealnd",
+          "ijsland",
+          "lydveldid island"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0053",
+        "doc0158",
+        "doc0011",
+        "doc0226",
+        "doc0051",
+        "doc0227",
+        "doc0052",
+        "doc0199",
+        "doc0212",
+        "doc0289"
+      ],
+      "RetrievalPrecision": 0.3
+    },
+    {
+      "QuestionId": "qw_14606",
+      "Question": "What is the name of a device, consisting essentially of two wires of different metals, whereby heat energy may be changed to electrical energy?",
+      "TargetDocIds": [
+        "doc0058"
+      ],
+      "DistractorDocIds": [
+        "doc0054",
+        "doc0055",
+        "doc0056",
+        "doc0057",
+        "doc0059"
+      ],
+      "Answer": {
+        "Value": "Thermocouple",
+        "NormalizedValue": "thermocouple",
+        "Aliases": [
+          "Thermocouples",
+          "Pilot Generator",
+          "Cold junction compensation",
+          "Type k thermocouple",
+          "Thermocouple",
+          "Thermopair",
+          "Hot junction (thermocouple)",
+          "Thermal couple",
+          "Thermocouples applied",
+          "Hot junction",
+          "Cold junction (thermocouple)",
+          "Thermal junction",
+          "Type K thermocouple",
+          "Thermel",
+          "Heat thermocouple",
+          "Thermal Couple",
+          "Thermoelectric thermometer",
+          "Thermo electric thermometer",
+          "Pilot generator"
+        ],
+        "NormalizedAliases": [
+          "cold junction thermocouple",
+          "heat thermocouple",
+          "thermoelectric thermometer",
+          "type k thermocouple",
+          "hot junction",
+          "thermocouples applied",
+          "thermel",
+          "thermocouple",
+          "pilot generator",
+          "thermopair",
+          "thermocouples",
+          "cold junction compensation",
+          "hot junction thermocouple",
+          "thermal couple",
+          "thermal junction",
+          "thermo electric thermometer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0015",
+        "doc0176",
+        "doc0056",
+        "doc0057",
+        "doc0055",
+        "doc0054",
+        "doc0222",
+        "doc0059",
+        "doc0067",
+        "doc0294"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "qw_12534",
+      "Question": "\"\"\"Cassata Siciliana\"\" is a type of what?\"",
+      "TargetDocIds": [
+        "doc0060"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Cake",
+        "NormalizedValue": "cake",
+        "Aliases": [
+          "Cakes",
+          "Cake",
+          "Orange cake",
+          "Caramel cake",
+          "Cake bread",
+          "Slice of cake",
+          "Good cake",
+          "Gateau",
+          "Queen Elizabeth cake",
+          "Milk cake",
+          "Queen Elisabeth cake",
+          "Cake slice",
+          "Gâteau",
+          "White cake",
+          "Milk Cake",
+          "Cake mix",
+          "Orange Cake"
+        ],
+        "NormalizedAliases": [
+          "white cake",
+          "milk cake",
+          "cake",
+          "orange cake",
+          "gateau",
+          "cakes",
+          "queen elizabeth cake",
+          "caramel cake",
+          "cake slice",
+          "cake mix",
+          "slice of cake",
+          "queen elisabeth cake",
+          "cake bread",
+          "gâteau",
+          "good cake"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0237",
+        "doc0129",
+        "doc0088",
+        "doc0060",
+        "doc0176",
+        "doc0277",
+        "doc0168",
+        "doc0059",
+        "doc0057",
+        "doc0018"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bt_2352",
+      "Question": "Cape Verde was formerly a dependency of which European country",
+      "TargetDocIds": [
+        "doc0061"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Portugal",
+        "NormalizedValue": "portugal",
+        "Aliases": [
+          "Portogało",
+          "Republic of Portugal",
+          "PORTUGAL",
+          "Portekiz",
+          "Portugallu",
+          "O Papagaio",
+          "ISO 3166-1:PT",
+          "Portunga",
+          "Phu-to-ga",
+          "Potigal",
+          "Portûnga",
+          "Portugul",
+          "An Phortaingéil",
+          "Portugāle",
+          "Portugale",
+          "Portingale",
+          "Potiti",
+          "Portugali",
+          "Portugall",
+          "Portekîz",
+          "Bo Dao Nha",
+          "Portuguese Republic",
+          "Portogallo",
+          "Portugaul",
+          "Portogalo",
+          "Portyngal",
+          "Yn Phortiugal",
+          "Portugalio",
+          "Portugál",
+          "Portugual",
+          "Portuga",
+          "Portgual",
+          "Portugalsko",
+          "Portugaleje",
+          "Phû-tô-gâ",
+          "Portugalujo",
+          "Portugalija",
+          "Pertual",
+          "Pòtigal",
+          "Portugal",
+          "Bồ Đào Nha",
+          "Portugalska",
+          "República Portuguesa",
+          "Portiwgal",
+          "Portugalėjė",
+          "Portúgal",
+          "Portegal",
+          "An Phortaingeil",
+          "Republica Portuguesa"
+        ],
+        "NormalizedAliases": [
+          "portugul",
+          "portugallu",
+          "portugalska",
+          "pòtigal",
+          "portugaul",
+          "portugalujo",
+          "portuguese republic",
+          "iso 3166 1 pt",
+          "republic of portugal",
+          "portugalsko",
+          "portugual",
+          "bồ đào nha",
+          "portugall",
+          "portûnga",
+          "bo dao nha",
+          "phortaingeil",
+          "portugale",
+          "portugal",
+          "portugál",
+          "portugalėjė",
+          "portiwgal",
+          "phu to ga",
+          "portugalija",
+          "portugalio",
+          "portogallo",
+          "phû tô gâ",
+          "portegal",
+          "república portuguesa",
+          "portugāle",
+          "phortaingéil",
+          "yn phortiugal",
+          "portogało",
+          "portuga",
+          "portugaleje",
+          "portekiz",
+          "o papagaio",
+          "portunga",
+          "potigal",
+          "portekîz",
+          "pertual",
+          "portogalo",
+          "portugali",
+          "portyngal",
+          "republica portuguesa",
+          "portingale",
+          "portúgal",
+          "portgual",
+          "potiti"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0262",
+        "doc0061",
+        "doc0199",
+        "doc0207",
+        "doc0102",
+        "doc0226",
+        "doc0157",
+        "doc0216",
+        "doc0175",
+        "doc0044"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_12159",
+      "Question": "The UK TV series, All Ceatures Great and Small, concerned what area of activity?",
+      "TargetDocIds": [
+        "doc0062"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Veterinary practice",
+        "NormalizedValue": "veterinary practice",
+        "Aliases": [
+          "Veterinary Medical Doctor",
+          "Vet's office",
+          "Equine veterinarian",
+          "Veterinary practioners",
+          "Doctor of Veterinary Medicine",
+          "D.V.M.",
+          "Veterinary opthamologist",
+          "Vet (profession)",
+          "Veterinarians",
+          "Horse veterinarian",
+          "Veterinarian",
+          "Veternarian",
+          "Veterinary physicians",
+          "Veterinary physician",
+          "Doctor of Veterinary Science",
+          "Doctor of veterinary medicine",
+          "Veterinary practice"
+        ],
+        "NormalizedAliases": [
+          "doctor of veterinary medicine",
+          "veterinary practioners",
+          "veterinary physician",
+          "d v m",
+          "veterinarians",
+          "veterinary medical doctor",
+          "vet s office",
+          "doctor of veterinary science",
+          "veterinarian",
+          "veternarian",
+          "veterinary physicians",
+          "equine veterinarian",
+          "horse veterinarian",
+          "veterinary practice",
+          "vet profession",
+          "veterinary opthamologist"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0044",
+        "doc0004",
+        "doc0133",
+        "doc0317",
+        "doc0232",
+        "doc0062",
+        "doc0119",
+        "doc0207",
+        "doc0103",
+        "doc0166"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_12068",
+      "Question": "Which Soviet leader was awarded the Nobel Peace Prize in 1990?",
+      "TargetDocIds": [
+        "doc0063"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Mikhail Gorbachev",
+        "NormalizedValue": "mikhail gorbachev",
+        "Aliases": [
+          "M. Gorbachev",
+          "Gorbacheu",
+          "Gorbachev",
+          "Gorbačëv",
+          "Gorbachoff",
+          "Mihail Gorbacev",
+          "Mikhail S. Gorbachev",
+          "New thinking",
+          "Michail Gorbatschow",
+          "Gorbachav",
+          "Mihail Sergeevic Gorbacev",
+          "Gorbachevian",
+          "M Gorbachev",
+          "Mihail Gorbachev",
+          "Gorbacev",
+          "Mihail Gorbačëv",
+          "Mikhael Gorbachev",
+          "Mikael Gorbachev",
+          "Mikhail Gorbachev",
+          "January Proposal",
+          "Irina Mihailovna Virganskaya",
+          "Gorbatsiov",
+          "Mihail Gorbaciov",
+          "Mihail Gorbachyov",
+          "Michail Gorbatsjov",
+          "Михаил Сергеевич Горбачёв",
+          "Mikhail Sergeyevich Gorbachev",
+          "Mikhail Gorbačëv",
+          "Irina Virganskaya",
+          "Gorbatsof",
+          "Mikhail Sergeyevich Gorbachov",
+          "Gorbatschow",
+          "Michael Gorbachev",
+          "Mihail Sergeevič Gorbačëv",
+          "Mihail Sergejevic Gorbacev",
+          "Mikhail Gorbechev",
+          "Gorbachyov",
+          "Gorbachof",
+          "Mihail Sergejevič Gorbačëv",
+          "Михаил Горбачёв",
+          "New Thinking",
+          "Mikhail Gorbachyov",
+          "Mikhail Gorbachov",
+          "Gorbachov",
+          "Mikhail Sergeyevich Gorbachyov"
+        ],
+        "NormalizedAliases": [
+          "michail gorbatschow",
+          "mikhail gorbachov",
+          "gorbachov",
+          "gorbachev",
+          "gorbachof",
+          "mihail gorbaciov",
+          "mihail gorbachyov",
+          "михаил сергеевич горбачёв",
+          "gorbachyov",
+          "mihail sergejevič gorbačëv",
+          "mihail gorbachev",
+          "mihail sergeevic gorbacev",
+          "new thinking",
+          "mikhail gorbachyov",
+          "gorbachav",
+          "mikhail sergeyevich gorbachev",
+          "mihail sergejevic gorbacev",
+          "gorbatsof",
+          "m gorbachev",
+          "mikhail s gorbachev",
+          "mihail gorbačëv",
+          "michail gorbatsjov",
+          "gorbacev",
+          "mihail sergeevič gorbačëv",
+          "mikhail gorbachev",
+          "mikhail gorbechev",
+          "mikhail sergeyevich gorbachyov",
+          "gorbatsiov",
+          "january proposal",
+          "gorbačëv",
+          "gorbatschow",
+          "mikhael gorbachev",
+          "mihail gorbacev",
+          "irina mihailovna virganskaya",
+          "mikhail gorbačëv",
+          "michael gorbachev",
+          "gorbachevian",
+          "gorbacheu",
+          "gorbachoff",
+          "irina virganskaya",
+          "mikhail sergeyevich gorbachov",
+          "михаил горбачёв",
+          "mikael gorbachev"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0194",
+        "doc0212",
+        "doc0303",
+        "doc0134",
+        "doc0327",
+        "doc0254",
+        "doc0080",
+        "doc0147",
+        "doc0082",
+        "doc0253"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "tc_149",
+      "Question": "In which decade did stereo records first go on sale?",
+      "TargetDocIds": [
+        "doc0066"
+      ],
+      "DistractorDocIds": [
+        "doc0064",
+        "doc0065",
+        "doc0067"
+      ],
+      "Answer": {
+        "Value": "1930s",
+        "NormalizedValue": "1930s",
+        "Aliases": [
+          "1930’s",
+          "Thirties",
+          "1930s literature",
+          "Nineteen-thirties",
+          "1930–1939",
+          "1930-1939",
+          "'30s",
+          "1930s",
+          "1930's",
+          "%6030s",
+          "1930s (decade)",
+          "The Thirties"
+        ],
+        "NormalizedAliases": [
+          "1930–1939",
+          "30s",
+          "nineteen thirties",
+          "1930 1939",
+          "thirties",
+          "1930s literature",
+          "1930s decade",
+          "1930s",
+          "1930 s",
+          "6030s"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0038",
+        "doc0142",
+        "doc0069",
+        "doc0065",
+        "doc0064",
+        "doc0067",
+        "doc0166",
+        "doc0094",
+        "doc0033",
+        "doc0016"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "qw_14012",
+      "Question": "Which US river ends up at the Chesapeake Bay?",
+      "TargetDocIds": [
+        "doc0068"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Potomac River",
+        "NormalizedValue": "potomac river",
+        "Aliases": [
+          "Headwaters of the potomac river",
+          "Headwaters of the Potomac river",
+          "Cohongarooton",
+          "South Branch Potomac River",
+          "South Fork South Branch Potomac River",
+          "North Fork South Branch Potomac River",
+          "North Fork South Branch",
+          "Elevation of the potomac river",
+          "North Branch Potomac River",
+          "The Potomac",
+          "River Potomac",
+          "South Branch Potomac",
+          "Potomac river",
+          "Headwaters for the potomac river",
+          "Rio Potomac",
+          "Río Potomac",
+          "South Branch of the Potomac River",
+          "Potomac River",
+          "Potomac (river)"
+        ],
+        "NormalizedAliases": [
+          "headwaters of potomac river",
+          "south branch potomac",
+          "river potomac",
+          "cohongarooton",
+          "south branch of potomac river",
+          "potomac",
+          "headwaters for potomac river",
+          "north branch potomac river",
+          "north fork south branch potomac river",
+          "south branch potomac river",
+          "south fork south branch potomac river",
+          "elevation of potomac river",
+          "rio potomac",
+          "north fork south branch",
+          "río potomac",
+          "potomac river"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0175",
+        "doc0251",
+        "doc0068",
+        "doc0247",
+        "doc0309",
+        "doc0240",
+        "doc0286",
+        "doc0094",
+        "doc0258",
+        "doc0249"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_12046",
+      "Question": "The world's first publicly subscribed passenger railway, the Stockton and Darlington, opened in England with steam engines when?",
+      "TargetDocIds": [
+        "doc0069",
+        "doc0070",
+        "doc0071",
+        "doc0072"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "1825",
+        "NormalizedValue": "1825",
+        "Aliases": [
+          "1825",
+          "one thousand, eight hundred and twenty-five"
+        ],
+        "NormalizedAliases": [
+          "one thousand eight hundred and twenty five",
+          "1825"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0295",
+        "doc0070",
+        "doc0005",
+        "doc0181",
+        "doc0069",
+        "doc0166",
+        "doc0082",
+        "doc0224",
+        "doc0167",
+        "doc0071"
+      ],
+      "RetrievalPrecision": 0.3
+    },
+    {
+      "QuestionId": "qw_12986",
+      "Question": "The 2009 season of the Indian Premier League, a Twenty20 cricket competition initiated by the Board of Control for Cricket in India, was held where?",
+      "TargetDocIds": [
+        "doc0073",
+        "doc0074"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "South Africa",
+        "NormalizedValue": "south africa",
+        "Aliases": [
+          "South africa",
+          "South Africa's",
+          "Southafrica",
+          "Third Republic (South Africa)",
+          "Republiek van Suid-Afrika",
+          "Sou'frica",
+          "Zuid Afrika",
+          "Zuid-Afrika",
+          "ISO 3166-1:ZA",
+          "South-African",
+          "S Africa",
+          "Zuid Africa",
+          "Mzansi",
+          "Afrique du sud",
+          "Zuidafrika",
+          "Ningizimu Afrika",
+          "Capital of South Africa",
+          "Suid-Afrika",
+          "South-Africa",
+          "Rep. of SOUTH AFRICA",
+          "The Republic of South Africa",
+          "Suid Africa",
+          "Azania/South Africa",
+          "S Afr",
+          "Saffa",
+          "South African",
+          "Seth efrika",
+          "South Africa",
+          "Soufrica",
+          "Republic of south africa",
+          "South Africaà",
+          "The Beloved Country",
+          "S. Africa",
+          "Rep. of South Africa",
+          "South Africans",
+          "Republic of South Africa"
+        ],
+        "NormalizedAliases": [
+          "zuidafrika",
+          "azania south africa",
+          "south africans",
+          "zuid africa",
+          "suid africa",
+          "afrique du sud",
+          "saffa",
+          "south africa s",
+          "third republic south africa",
+          "ningizimu afrika",
+          "sou frica",
+          "iso 3166 1 za",
+          "soufrica",
+          "capital of south africa",
+          "s afr",
+          "seth efrika",
+          "zuid afrika",
+          "suid afrika",
+          "south africaà",
+          "s africa",
+          "republic of south africa",
+          "rep of south africa",
+          "south african",
+          "beloved country",
+          "south africa",
+          "southafrica",
+          "mzansi",
+          "republiek van suid afrika"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0221",
+        "doc0235",
+        "doc0260",
+        "doc0074",
+        "doc0047",
+        "doc0227",
+        "doc0116",
+        "doc0073",
+        "doc0048",
+        "doc0113"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "qw_13811",
+      "Question": "\"Judi Dench won an Oscar for Best Supporting Actressfor playing which character in the 1998 film \"\"Shakespeare in Love\"\"?\"",
+      "TargetDocIds": [
+        "doc0075",
+        "doc0076"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Queen Elizabeth I",
+        "NormalizedValue": "queen elizabeth i",
+        "Aliases": [
+          "The Gloriana",
+          "Queen Elisabeth of england",
+          "Elizabeth the First",
+          "Queene Elisabeth of England",
+          "Bess of England",
+          "Elizabeth I of Ireland",
+          "Queen Elizabeth 1",
+          "Queen Elisabeth I",
+          "Elizabeth I (England)",
+          "Elizabeth I of Great Britain",
+          "Queen of England Elizabeth",
+          "Queen Elizabeth the first",
+          "Queen Elizabeth I of England",
+          "Elizabeth the first",
+          "Elizabeth I of the United Kingdom",
+          "Queen of England Elizabeth I",
+          "QEI",
+          "Elizabeth I",
+          "Queen Elizabeth of England",
+          "Elisabeth 1st",
+          "La Vita della Regina Elizabetta",
+          "Elisabeth I of England",
+          "Elisabeth of England",
+          "Queen Elizabeth the First",
+          "Elizabeth I of England",
+          "Good Queen Bess",
+          "Liz 1",
+          "Virgin Queen",
+          "Elizabeth 1",
+          "Queen Elizabeth l",
+          "Elizabeth of England",
+          "Elizabeth I Tudor",
+          "Elizabeth Tudor",
+          "Elizabeth I, Queen of England",
+          "Elizabeth the 1st",
+          "Queen Elizabeth I",
+          "Elizabeth i of england",
+          "Elisabeth I"
+        ],
+        "NormalizedAliases": [
+          "elizabeth first",
+          "elizabeth i of ireland",
+          "elizabeth tudor",
+          "queen elizabeth 1",
+          "elizabeth i",
+          "queen of england elizabeth i",
+          "queen elizabeth i of england",
+          "la vita della regina elizabetta",
+          "good queen bess",
+          "queen elisabeth of england",
+          "elisabeth i",
+          "elisabeth i of england",
+          "elizabeth i england",
+          "elizabeth i of england",
+          "bess of england",
+          "elizabeth of england",
+          "queen elizabeth l",
+          "elisabeth 1st",
+          "elizabeth 1st",
+          "qei",
+          "queen elizabeth of england",
+          "elizabeth 1",
+          "elizabeth i of great britain",
+          "queen of england elizabeth",
+          "queene elisabeth of england",
+          "queen elizabeth i",
+          "elisabeth of england",
+          "gloriana",
+          "elizabeth i of united kingdom",
+          "queen elisabeth i",
+          "queen elizabeth first",
+          "elizabeth i tudor",
+          "virgin queen",
+          "elizabeth i queen of england",
+          "liz 1"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0297",
+        "doc0239",
+        "doc0002",
+        "doc0249",
+        "doc0223",
+        "doc0075",
+        "doc0321",
+        "doc0076",
+        "doc0252",
+        "doc0280"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "qw_13216",
+      "Question": "What is a name for the abstract study of topics such as quantity, structure, space, and change?",
+      "TargetDocIds": [
+        "doc0077"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Mathematics",
+        "NormalizedValue": "mathematics",
+        "Aliases": [
+          "Mathematic",
+          "Mathmetics",
+          "Mathematik",
+          "MathematicsAndStatistics",
+          "Mathematically",
+          "Mathematics",
+          "Mathematical research",
+          "Matemathics",
+          "Mathematics and Statistics",
+          "Math",
+          "Math facts",
+          "Maths",
+          "Mathematical discipline",
+          "Mathematics research",
+          "Mathemetics",
+          "Mathemathics",
+          "Mathmatics",
+          "Mathématiques",
+          "Change (mathematics)",
+          "Methematics",
+          "Mathematical",
+          "Mathamatics",
+          "Matheamtics",
+          "MATH"
+        ],
+        "NormalizedAliases": [
+          "matemathics",
+          "mathematics",
+          "mathematics and statistics",
+          "mathematics research",
+          "change mathematics",
+          "mathemetics",
+          "mathamatics",
+          "mathmetics",
+          "mathematical discipline",
+          "mathematically",
+          "math facts",
+          "mathemathics",
+          "math",
+          "matheamtics",
+          "mathematical",
+          "mathematical research",
+          "mathematic",
+          "mathematik",
+          "mathematicsandstatistics",
+          "mathématiques",
+          "methematics",
+          "mathmatics",
+          "maths"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0077",
+        "doc0292",
+        "doc0022",
+        "doc0158",
+        "doc0217",
+        "doc0145",
+        "doc0278",
+        "doc0213",
+        "doc0024",
+        "doc0238"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_12459",
+      "Question": "Between 1987 and 2006, Ratu Sir Kamisese Mara, Commodore Frank Bainimarama, Mahendra Chaudhry, Laisenia Qarase, Lieutenant Colonel Sitiveni Rabuka, George Speight and Ratu Josefa Iloilo were involved in the politics of which country?",
+      "TargetDocIds": [
+        "doc0078",
+        "doc0079",
+        "doc0080",
+        "doc0081",
+        "doc0082",
+        "doc0083",
+        "doc0084",
+        "doc0085"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Fiji",
+        "NormalizedValue": "fiji",
+        "Aliases": [
+          "Fiji Islands",
+          "Pacific/Fiji",
+          "Fidji",
+          "Matanitu Ko Viti",
+          "Fijis",
+          "Fijian Islands",
+          "Feejee",
+          "Ripablik ăph Phījī",
+          "Cannibal Isles",
+          "Sovereign Democratic Republic of Fiji",
+          "ISO 3166-1:FJ",
+          "Name of Fiji",
+          "Etymology of Fiji",
+          "Fiji Islander",
+          "Holidays in fiji",
+          "Fiji's",
+          "Republic of the Fiji Islands",
+          "Matanitu Tugalala o Viti",
+          "Fiji Archipelago",
+          "Fiji Island",
+          "Fidji Islands",
+          "Chikoba",
+          "Holidays in Fiji",
+          "Tourism in Fiji",
+          "Fiji",
+          "Republic of Fiji"
+        ],
+        "NormalizedAliases": [
+          "fidji",
+          "feejee",
+          "etymology of fiji",
+          "fijis",
+          "tourism in fiji",
+          "fidji islands",
+          "chikoba",
+          "pacific fiji",
+          "fiji islander",
+          "republic of fiji islands",
+          "cannibal isles",
+          "matanitu tugalala o viti",
+          "fiji",
+          "name of fiji",
+          "holidays in fiji",
+          "ripablik ăph phījī",
+          "fiji island",
+          "sovereign democratic republic of fiji",
+          "matanitu ko viti",
+          "fiji islands",
+          "fiji archipelago",
+          "iso 3166 1 fj",
+          "fiji s",
+          "republic of fiji",
+          "fijian islands"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0171",
+        "doc0257",
+        "doc0072",
+        "doc0105",
+        "doc0091",
+        "doc0278",
+        "doc0202",
+        "doc0109",
+        "doc0050",
+        "doc0005"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "qw_14240",
+      "Question": "\"Which author famously upset her publisher by beginning a book with \"\"I am quite tired of making goody goody books about nice people\"\"?\"",
+      "TargetDocIds": [
+        "doc0086"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Beatrix Potter",
+        "NormalizedValue": "beatrix potter",
+        "Aliases": [
+          "Beatrix Potter bibliography",
+          "Beatrix Potter Society",
+          "Beatrix pottrer",
+          "Helen Beatrix Potter",
+          "Beatrix Potter",
+          "Mrs william heelis",
+          "Beatix potter"
+        ],
+        "NormalizedAliases": [
+          "beatix potter",
+          "mrs william heelis",
+          "beatrix potter society",
+          "beatrix pottrer",
+          "helen beatrix potter",
+          "beatrix potter",
+          "beatrix potter bibliography"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0257",
+        "doc0139",
+        "doc0164",
+        "doc0162",
+        "doc0319",
+        "doc0086",
+        "doc0124",
+        "doc0005",
+        "doc0303",
+        "doc0304"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "tc_585",
+      "Question": "Otis Barton was a pioneer in exploring where?",
+      "TargetDocIds": [
+        "doc0087",
+        "doc0088",
+        "doc0090",
+        "doc0091"
+      ],
+      "DistractorDocIds": [
+        "doc0089"
+      ],
+      "Answer": {
+        "Value": "Underwater",
+        "NormalizedValue": "underwater",
+        "Aliases": [
+          "Underwater",
+          "Under water",
+          "Underwater life",
+          "Undersea"
+        ],
+        "NormalizedAliases": [
+          "under water",
+          "undersea",
+          "underwater life",
+          "underwater"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0325",
+        "doc0087",
+        "doc0237",
+        "doc0089",
+        "doc0149",
+        "doc0090",
+        "doc0094",
+        "doc0070",
+        "doc0088",
+        "doc0091"
+      ],
+      "RetrievalPrecision": 0.4
+    },
+    {
+      "QuestionId": "bt_1706",
+      "Question": "I n dressmaking what are featherweight, skirt weight and open ended",
+      "TargetDocIds": [
+        "doc0092"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Zips",
+        "NormalizedValue": "zips",
+        "Aliases": [
+          "Zips",
+          "Siggies",
+          "Baldo Amato"
+        ],
+        "NormalizedAliases": [
+          "zips",
+          "baldo amato",
+          "siggies"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0167",
+        "doc0097",
+        "doc0035",
+        "doc0092",
+        "doc0116",
+        "doc0055",
+        "doc0120",
+        "doc0176",
+        "doc0013",
+        "doc0177"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "tc_79",
+      "Question": "What was the last US state to reintroduce alcohol after prohibition?",
+      "TargetDocIds": [
+        "doc0094"
+      ],
+      "DistractorDocIds": [
+        "doc0093",
+        "doc0095",
+        "doc0096"
+      ],
+      "Answer": {
+        "Value": "Utah",
+        "NormalizedValue": "utah",
+        "Aliases": [
+          "Utah (State)",
+          "Forty-Fifth State",
+          "Sports in Utah",
+          "Climate of Utah",
+          "Education in Utah",
+          "UT (state)",
+          "Utahn",
+          "Yutas",
+          "Geography of Utah",
+          "Utah",
+          "Utah, United States",
+          "Utah state nickname",
+          "History of mining in Utah",
+          "State of Utah",
+          "Religion in Utah",
+          "Utah (U.S. state)",
+          "Transportation in Utah",
+          "Beehive State",
+          "US-UT",
+          "Utah (state)",
+          "Forty-fifth State",
+          "Utahan",
+          "Politics of Utah",
+          "Salt Lake Seagulls",
+          "45th State",
+          "History of Utah (to 1847)",
+          "The Beehive State",
+          "Youtah",
+          "Transport in Utah"
+        ],
+        "NormalizedAliases": [
+          "history of mining in utah",
+          "geography of utah",
+          "45th state",
+          "utah united states",
+          "youtah",
+          "us ut",
+          "transportation in utah",
+          "utahn",
+          "state of utah",
+          "beehive state",
+          "salt lake seagulls",
+          "transport in utah",
+          "utah state",
+          "politics of utah",
+          "utah state nickname",
+          "forty fifth state",
+          "religion in utah",
+          "ut state",
+          "sports in utah",
+          "climate of utah",
+          "education in utah",
+          "utah",
+          "utahan",
+          "yutas",
+          "history of utah to 1847",
+          "utah u s state"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0094",
+        "doc0241",
+        "doc0323",
+        "doc0281",
+        "doc0256",
+        "doc0095",
+        "doc0093",
+        "doc0306",
+        "doc0134",
+        "doc0096"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bt_1847",
+      "Question": "Who won an Oscar for his part in The Deer Hunter",
+      "TargetDocIds": [
+        "doc0097"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Christopher Walken",
+        "NormalizedValue": "christopher walken",
+        "Aliases": [
+          "Popcorn Shrimp",
+          "Christopher Wlaken",
+          "Christopher walkin",
+          "Ronald Walken",
+          "Ronnie Walken",
+          "Chris Walken",
+          "Christopher Walken",
+          "Chris walken",
+          "Christopher Walken for President"
+        ],
+        "NormalizedAliases": [
+          "christopher wlaken",
+          "ronald walken",
+          "christopher walken for president",
+          "christopher walkin",
+          "chris walken",
+          "ronnie walken",
+          "popcorn shrimp",
+          "christopher walken"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0252",
+        "doc0038",
+        "doc0253",
+        "doc0107",
+        "doc0321",
+        "doc0187",
+        "doc0097",
+        "doc0101",
+        "doc0312",
+        "doc0184"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_12439",
+      "Question": "The region of Catalonia is part of which country?",
+      "TargetDocIds": [
+        "doc0098"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Spain",
+        "NormalizedValue": "spain",
+        "Aliases": [
+          "Islands of Spain",
+          "España",
+          "Reino de España",
+          "Name of Spain",
+          "Espagna",
+          "Espańa",
+          "Reino de Espana",
+          "Espana",
+          "Kingdom of the Spains",
+          "The Spanish Society",
+          "Espainia",
+          "Mountains of Spain",
+          "Regne d'Espanya",
+          "The kingdom of Spain",
+          "SPAIN",
+          "Regne d'Espanha",
+          "Espanya",
+          "Espainiako Erresuma",
+          "Etymology of Spain",
+          "Spane",
+          "ISO 3166-1:ES",
+          "Spain",
+          "Spanish Kingdom",
+          "Kingdom of Spain",
+          "El Reino de España",
+          "El Reino de Espana"
+        ],
+        "NormalizedAliases": [
+          "el reino de españa",
+          "iso 3166 1 es",
+          "kingdom of spains",
+          "reino de espana",
+          "regne d espanha",
+          "espagna",
+          "mountains of spain",
+          "kingdom of spain",
+          "name of spain",
+          "etymology of spain",
+          "regne d espanya",
+          "spanish kingdom",
+          "espainiako erresuma",
+          "reino de españa",
+          "espanya",
+          "espańa",
+          "spanish society",
+          "islands of spain",
+          "spain",
+          "spane",
+          "espainia",
+          "españa",
+          "espana",
+          "el reino de espana"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0098",
+        "doc0198",
+        "doc0200",
+        "doc0175",
+        "doc0202",
+        "doc0203",
+        "doc0134",
+        "doc0130",
+        "doc0289",
+        "doc0109"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "tc_723",
+      "Question": "Which artist David was born in Bradford UK?",
+      "TargetDocIds": [
+        "doc0099"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Hockney",
+        "NormalizedValue": "hockney",
+        "Aliases": [
+          "Hockney",
+          "David Hockney"
+        ],
+        "NormalizedAliases": [
+          "hockney",
+          "david hockney"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0034",
+        "doc0170",
+        "doc0271",
+        "doc0225",
+        "doc0253",
+        "doc0049",
+        "doc0099",
+        "doc0046",
+        "doc0102",
+        "doc0264"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bt_1712",
+      "Question": "Who was Cassius Clay's manager",
+      "TargetDocIds": [
+        "doc0100"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Dundee",
+        "NormalizedValue": "dundee",
+        "Aliases": [
+          "Dun Deagh",
+          "City of discovery",
+          "Dundee",
+          "Climate of Dundee, Scotland",
+          "Murroes primary school",
+          "City of Discovery",
+          "Dundee Central Library",
+          "Dundee City council area",
+          "Dundonian",
+          "Ancrum Road Primary School",
+          "Dùn Dèagh",
+          "Dùn Dè",
+          "The city of discovery",
+          "City of Dundee (local government district, Tayside region)",
+          "City of Dundee council area",
+          "Dùn Deagh",
+          "Dundee City (council area)",
+          "Climate of Dundee",
+          "City of Dundee (council area)",
+          "City of Dundee, Scotland",
+          "Dun De",
+          "City of Dundee",
+          "DUNDEE",
+          "Dundee, Scotland",
+          "Dundee City",
+          "Dundee art",
+          "Dundee (district)",
+          "Dundee Port"
+        ],
+        "NormalizedAliases": [
+          "dundee art",
+          "city of dundee",
+          "dùn deagh",
+          "murroes primary school",
+          "dundee central library",
+          "dùn dè",
+          "dundee port",
+          "dùn dèagh",
+          "dun deagh",
+          "city of discovery",
+          "city of dundee council area",
+          "climate of dundee scotland",
+          "dundee scotland",
+          "ancrum road primary school",
+          "dundee city",
+          "dun de",
+          "city of dundee local government district tayside region",
+          "dundee city council area",
+          "climate of dundee",
+          "dundee district",
+          "dundonian",
+          "dundee",
+          "city of dundee scotland"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0110",
+        "doc0037",
+        "doc0038",
+        "doc0074",
+        "doc0100",
+        "doc0108",
+        "doc0176",
+        "doc0295",
+        "doc0177",
+        "doc0260"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "tc_586",
+      "Question": "Where in England was actor Nigel Hawthorne born?",
+      "TargetDocIds": [
+        "doc0101",
+        "doc0102"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Coventry",
+        "NormalizedValue": "coventry",
+        "Aliases": [
+          "Cofantre",
+          "Coventry (city)",
+          "Coventry, Warwickshire",
+          "Coventry",
+          "Coventry, UK",
+          "Coventry, England",
+          "City of Coventry",
+          "COVENTRY",
+          "County Borough of Coventry",
+          "Coventry (borough)",
+          "Coventry City council",
+          "Coventry, United Kingdom",
+          "Metropolitan Borough of Coventry"
+        ],
+        "NormalizedAliases": [
+          "coventry uk",
+          "cofantre",
+          "coventry united kingdom",
+          "coventry borough",
+          "coventry city",
+          "coventry england",
+          "metropolitan borough of coventry",
+          "coventry city council",
+          "coventry",
+          "county borough of coventry",
+          "coventry warwickshire",
+          "city of coventry"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0316",
+        "doc0038",
+        "doc0141",
+        "doc0248",
+        "doc0237",
+        "doc0263",
+        "doc0049",
+        "doc0295",
+        "doc0002",
+        "doc0211"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bt_2132",
+      "Question": "Who played the title role in the TV western series Bronco",
+      "TargetDocIds": [
+        "doc0103",
+        "doc0104"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Ty Hardin",
+        "NormalizedValue": "ty hardin",
+        "Aliases": [
+          "Ty Hardin",
+          "Orison Whipple Hungerford, Jr.",
+          "Orison Hungerford, Jr.",
+          "Orison Whipple Hungerford"
+        ],
+        "NormalizedAliases": [
+          "orison whipple hungerford",
+          "ty hardin",
+          "orison whipple hungerford jr",
+          "orison hungerford jr"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0128",
+        "doc0062",
+        "doc0228",
+        "doc0239",
+        "doc0223",
+        "doc0075",
+        "doc0247",
+        "doc0015",
+        "doc0031",
+        "doc0164"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bt_2321",
+      "Question": "How was Monday October 19, 1987 known in the world of finance",
+      "TargetDocIds": [
+        "doc0105"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Black Monday",
+        "NormalizedValue": "black monday",
+        "Aliases": [
+          "List of Black Mondays",
+          "Black Monday",
+          "Black Monday (2008)"
+        ],
+        "NormalizedAliases": [
+          "list of black mondays",
+          "black monday",
+          "black monday 2008"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0082",
+        "doc0327",
+        "doc0293",
+        "doc0105",
+        "doc0028",
+        "doc0079",
+        "doc0016",
+        "doc0004",
+        "doc0080",
+        "doc0115"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_14287",
+      "Question": "Which 19th century American poet wrote over 1,000 poems which were published between 1890 and 1945, after her death?",
+      "TargetDocIds": [
+        "doc0106"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Emily Dickinson",
+        "NormalizedValue": "emily dickinson",
+        "Aliases": [
+          "Ample Make This Bed",
+          "Emily Elizabeth Dickinson",
+          "Poem 301",
+          "Dickinsonian",
+          "Cherry bureau",
+          "Emliy dickenson",
+          "Box (locked)",
+          "Emily Dickenson",
+          "Style of Emily Dickinson",
+          "Emily dickinson",
+          "Emily dickonson",
+          "Emily Dickinson"
+        ],
+        "NormalizedAliases": [
+          "dickinsonian",
+          "emily elizabeth dickinson",
+          "emily dickenson",
+          "style of emily dickinson",
+          "emily dickonson",
+          "cherry bureau",
+          "poem 301",
+          "emliy dickenson",
+          "box locked",
+          "ample make this bed",
+          "emily dickinson"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0141",
+        "doc0137",
+        "doc0304",
+        "doc0231",
+        "doc0246",
+        "doc0124",
+        "doc0086",
+        "doc0204",
+        "doc0255",
+        "doc0303"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bt_1942",
+      "Question": "What was bandleader Joe Loss's signature tune",
+      "TargetDocIds": [
+        "doc0107"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "In The Mood",
+        "NormalizedValue": "in mood",
+        "Aliases": [
+          "In The Mood",
+          "In the Mood",
+          "In the Mood (song)",
+          "In the mood"
+        ],
+        "NormalizedAliases": [
+          "in mood",
+          "in mood song"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0251",
+        "doc0219",
+        "doc0248",
+        "doc0027",
+        "doc0319",
+        "doc0297",
+        "doc0168",
+        "doc0184",
+        "doc0110",
+        "doc0107"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_14570",
+      "Question": "What novel was published by Bob Dylan in 1971?",
+      "TargetDocIds": [
+        "doc0108"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Tarantula",
+        "NormalizedValue": "tarantula",
+        "Aliases": [
+          "Tarantel",
+          "Theraphosidae",
+          "Tarantulas",
+          "Tarantula spider",
+          "Taranchula",
+          "Tarantula",
+          "Theraphosid"
+        ],
+        "NormalizedAliases": [
+          "tarantel",
+          "theraphosid",
+          "taranchula",
+          "tarantulas",
+          "tarantula spider",
+          "tarantula",
+          "theraphosidae"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0299",
+        "doc0165",
+        "doc0164",
+        "doc0172",
+        "doc0108",
+        "doc0034",
+        "doc0190",
+        "doc0171",
+        "doc0019",
+        "doc0285"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "tc_241",
+      "Question": "Of which African country is Niamey the capital?",
+      "TargetDocIds": [
+        "doc0109"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Niger",
+        "NormalizedValue": "niger",
+        "Aliases": [
+          "Niger Republic",
+          "Nigerois",
+          "Republic Of Niger",
+          "Republic of Niger",
+          "The Republic of Niger",
+          "Nigerien",
+          "Niger (country)",
+          "République du Niger",
+          "Republique du Niger",
+          "ISO 3166-1:NE",
+          "Niger",
+          "NG-NI"
+        ],
+        "NormalizedAliases": [
+          "niger",
+          "iso 3166 1 ne",
+          "nigerien",
+          "republic of niger",
+          "niger country",
+          "ng ni",
+          "republique du niger",
+          "niger republic",
+          "nigerois",
+          "république du niger"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0010",
+        "doc0053",
+        "doc0198",
+        "doc0085",
+        "doc0203",
+        "doc0199",
+        "doc0109",
+        "doc0289",
+        "doc0175",
+        "doc0189"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "tc_687",
+      "Question": "Who had a Too Legit To Quit Tour?",
+      "TargetDocIds": [
+        "doc0110",
+        "doc0111"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "MC Hammer",
+        "NormalizedValue": "mc hammer",
+        "Aliases": [
+          "M. C. Hammer",
+          "Hammer (rapper)",
+          "Family Affair(MC Hammer album)",
+          "Mc Hammer",
+          "Too Tight(MC Hammer album)",
+          "Stanley Burrell",
+          "Stanley Kirk Burrell",
+          "M c hammer",
+          "Mchammer",
+          "You Shouldn't Touch This",
+          "Mc hammer",
+          "M.C. Hammer",
+          "Family Affair (MC Hammer album)",
+          "McHammer",
+          "MC Hammer",
+          "Stanley K. Burrell",
+          "Wiredoo",
+          "WireDoo",
+          "The hammer crew",
+          "Too Tight (MC Hammer album)"
+        ],
+        "NormalizedAliases": [
+          "too tight mc hammer album",
+          "family affair mc hammer album",
+          "stanley burrell",
+          "hammer rapper",
+          "stanley kirk burrell",
+          "stanley k burrell",
+          "wiredoo",
+          "mchammer",
+          "hammer crew",
+          "m c hammer",
+          "you shouldn t touch this",
+          "mc hammer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0111",
+        "doc0110",
+        "doc0262",
+        "doc0108",
+        "doc0150",
+        "doc0312",
+        "doc0128",
+        "doc0275",
+        "doc0244",
+        "doc0124"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "qw_13197",
+      "Question": "What was the maiden name of Billie Jean King before she married Lawrence King in Long Beach, California on 17 September 1965?",
+      "TargetDocIds": [
+        "doc0112"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Moffit",
+        "NormalizedValue": "moffit",
+        "Aliases": [
+          "Moffitt",
+          "Moffit",
+          "Moffitt (disambiguation)"
+        ],
+        "NormalizedAliases": [
+          "moffit",
+          "moffitt disambiguation",
+          "moffitt"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0259",
+        "doc0112",
+        "doc0144",
+        "doc0038",
+        "doc0208",
+        "doc0213",
+        "doc0141",
+        "doc0262",
+        "doc0172",
+        "doc0275"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_13597",
+      "Question": "The name of the city of Firenze in Italy is usually anglicised to what?",
+      "TargetDocIds": [
+        "doc0113",
+        "doc0114",
+        "doc0115"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Florence",
+        "NormalizedValue": "florence",
+        "Aliases": [
+          "UN/LOCODE:ITFLR",
+          "Folrenz",
+          "Firenze, Italy",
+          "פירנצה",
+          "Montughi",
+          "Firenze",
+          "Gualfonda",
+          "Florentine",
+          "Frorence",
+          "Florence (Italy)",
+          "Florence",
+          "Florence, Italy"
+        ],
+        "NormalizedAliases": [
+          "firenze italy",
+          "firenze",
+          "florentine",
+          "folrenz",
+          "un locode itflr",
+          "gualfonda",
+          "florence italy",
+          "florence",
+          "פירנצה",
+          "montughi",
+          "frorence"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0113",
+        "doc0320",
+        "doc0114",
+        "doc0288",
+        "doc0005",
+        "doc0053",
+        "doc0206",
+        "doc0115",
+        "doc0052",
+        "doc0185"
+      ],
+      "RetrievalPrecision": 0.3
+    },
+    {
+      "QuestionId": "qw_12852",
+      "Question": "The Australian Tennis Open is played in what city?",
+      "TargetDocIds": [
+        "doc0116",
+        "doc0117"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Melbourne",
+        "NormalizedValue": "melbourne",
+        "Aliases": [
+          "Melbourne, AU-VIC",
+          "Melbourne australia",
+          "Melb",
+          "UN/LOCODE:AUMEL",
+          "Melbourne City",
+          "Melbourne, Australia.",
+          "Greater Melbourne",
+          "Melben",
+          "Melbourne city",
+          "Melbourne (Vic.)",
+          "Melbourne (Victoria)",
+          "Economy of Melbourne",
+          "Melbourne",
+          "Melbourne, Australia",
+          "Menbourne",
+          "Melborne",
+          "Melbourne, VIC",
+          "Mlebourne",
+          "Melbourne (Vic.), Australia",
+          "Melbourne, Victoria",
+          "Melbourne, Victoria, Australia",
+          "Melbourne Australia",
+          "Melbourne (Australia)",
+          "Melbouren",
+          "Melbournian",
+          "Mlbourne",
+          "Marvellous melbourne"
+        ],
+        "NormalizedAliases": [
+          "marvellous melbourne",
+          "melbourne vic australia",
+          "mlbourne",
+          "melbourne victoria australia",
+          "melbourne",
+          "menbourne",
+          "melbourne victoria",
+          "melben",
+          "melborne",
+          "un locode aumel",
+          "melbourne vic",
+          "melbouren",
+          "melbourne australia",
+          "melbourne au vic",
+          "mlebourne",
+          "melbourne city",
+          "melb",
+          "economy of melbourne",
+          "greater melbourne",
+          "melbournian"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0295",
+        "doc0177",
+        "doc0167",
+        "doc0016",
+        "doc0176",
+        "doc0244",
+        "doc0112",
+        "doc0031",
+        "doc0030",
+        "doc0092"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bt_2504",
+      "Question": "In yachting how many crew are there in the Flying Dutchman class",
+      "TargetDocIds": [
+        "doc0118",
+        "doc0119",
+        "doc0120"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Two",
+        "NormalizedValue": "two",
+        "Aliases": [
+          "2",
+          "Two",
+          "two"
+        ],
+        "NormalizedAliases": [
+          "2",
+          "two"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0101",
+        "doc0319",
+        "doc0324",
+        "doc0196",
+        "doc0088",
+        "doc0097",
+        "doc0051",
+        "doc0018",
+        "doc0296",
+        "doc0197"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "qw_14417",
+      "Question": "\"\"\"Wuthering Heights\"\" by Emily Bront tells the story of which two lovers?\"",
+      "TargetDocIds": [
+        "doc0121"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Catherine and Heathcliff",
+        "NormalizedValue": "catherine and heathcliff",
+        "Aliases": [
+          "Catherine and Heathcliff"
+        ],
+        "NormalizedAliases": [
+          "catherine and heathcliff"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0121",
+        "doc0301",
+        "doc0298",
+        "doc0150",
+        "doc0162",
+        "doc0246",
+        "doc0032",
+        "doc0106",
+        "doc0259",
+        "doc0086"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_14050",
+      "Question": "Which city is generally accepted as the birthplace of Grunge, a subgenre of alternative rock that emerged during the mid-1980s?",
+      "TargetDocIds": [
+        "doc0122",
+        "doc0123"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Seattle",
+        "NormalizedValue": "seattle",
+        "Aliases": [
+          "Seattle, Washington.",
+          "Seattle Weekly news",
+          "Jet City",
+          "Seattle, Washington, USA",
+          "Seattle WA",
+          "Seattle, United States of America",
+          "舍路",
+          "City of Seattle",
+          "Seattle Washington",
+          "Seattle, US-WA",
+          "Seattle (WA)",
+          "Seattle, Wa",
+          "Seattle, WA",
+          "Seattle, Washington",
+          "St. Anne Seattle",
+          "Seattle (Wash.)",
+          "The weather in Seattle",
+          "Seattle, Washington (State)",
+          "Emerald City, Washington",
+          "Seattleans",
+          "Seattle's",
+          "Seattle, Wash.",
+          "Duwamps",
+          "St. Anne School, Seattle, Washington",
+          "Seattle, wa",
+          "Seattleites",
+          "Seattle, Washington Territory",
+          "Seattle, United States",
+          "Seatle",
+          "Seattle, USA",
+          "UN/LOCODE:USSEA",
+          "St. Anne School (Seattle, Washington)",
+          "Seattle",
+          "Seattle, WA, USA"
+        ],
+        "NormalizedAliases": [
+          "seattleites",
+          "seatle",
+          "jet city",
+          "seattle wash",
+          "seattle washington usa",
+          "seattle us wa",
+          "weather in seattle",
+          "emerald city washington",
+          "seattleans",
+          "seattle united states",
+          "city of seattle",
+          "舍路",
+          "st anne seattle",
+          "seattle weekly news",
+          "seattle",
+          "seattle s",
+          "seattle wa usa",
+          "seattle wa",
+          "seattle usa",
+          "seattle washington state",
+          "seattle washington",
+          "un locode ussea",
+          "duwamps",
+          "st anne school seattle washington",
+          "seattle united states of america",
+          "seattle washington territory"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0274",
+        "doc0319",
+        "doc0115",
+        "doc0006",
+        "doc0166",
+        "doc0123",
+        "doc0265",
+        "doc0189",
+        "doc0122",
+        "doc0105"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "qw_14720",
+      "Question": "What was the name of the 1976 film that told the story of Woody Guthrie?",
+      "TargetDocIds": [
+        "doc0124"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Bound for Glory",
+        "NormalizedValue": "bound for glory",
+        "Aliases": [
+          "Bound For Glory",
+          "Bound for Glory",
+          "Bound for Glory (disambiguation)"
+        ],
+        "NormalizedAliases": [
+          "bound for glory disambiguation",
+          "bound for glory"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0171",
+        "doc0172",
+        "doc0097",
+        "doc0288",
+        "doc0043",
+        "doc0193",
+        "doc0254",
+        "doc0296",
+        "doc0213",
+        "doc0239"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "qw_14501",
+      "Question": "What country lies to north of the Republic of Chad?",
+      "TargetDocIds": [
+        "doc0125"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "The State of Libya",
+        "NormalizedValue": "state of libya",
+        "Aliases": [
+          "Republic of Libya",
+          "LIBYA",
+          "The State of Libya",
+          "ليبيا",
+          "Al-Jamahiriya al-%60Arabiyah al-Libiyah ash-Sha%60biyah al-Ishtirakiyah al-Uzma",
+          "Free Libya",
+          "Libiya",
+          "LBY",
+          "Libyan Republic",
+          "Free Democratic Libya",
+          "Islamic Republic of Libya",
+          "Libya (National Transitional Council)",
+          "Libya",
+          "ⵍⵉⴱⵢⴰ",
+          "Lybya",
+          "Largest cities in Libya",
+          "Lībiyā",
+          "Etymology of Libya",
+          "ISO 3166-1:LY",
+          "Libyan Republic (2011)",
+          "Libiyah",
+          "State of Libya"
+        ],
+        "NormalizedAliases": [
+          "iso 3166 1 ly",
+          "free libya",
+          "lby",
+          "libyan republic 2011",
+          "etymology of libya",
+          "lybya",
+          "state of libya",
+          "libiya",
+          "islamic republic of libya",
+          "ليبيا",
+          "libya national transitional council",
+          "free democratic libya",
+          "largest cities in libya",
+          "republic of libya",
+          "libyan republic",
+          "ⵍⵉⴱⵢⴰ",
+          "lībiyā",
+          "al jamahiriya al 60arabiyah al libiyah ash sha 60biyah al ishtirakiyah al uzma",
+          "libiyah",
+          "libya"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0268",
+        "doc0203",
+        "doc0109",
+        "doc0289",
+        "doc0175",
+        "doc0125",
+        "doc0202",
+        "doc0085",
+        "doc0286",
+        "doc0193"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bt_1836",
+      "Question": "Who was Humphrey Bogart's female co-star in Casablanca",
+      "TargetDocIds": [
+        "doc0126",
+        "doc0127"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Ingrid Bergman",
+        "NormalizedValue": "ingrid bergman",
+        "Aliases": [
+          "Ingrid Bergmann",
+          "Isotta Ingrid Rossellini",
+          "Ingrid Rossellini",
+          "Ingrid Bergman",
+          "Ingrid Berman"
+        ],
+        "NormalizedAliases": [
+          "isotta ingrid rossellini",
+          "ingrid rossellini",
+          "ingrid berman",
+          "ingrid bergmann",
+          "ingrid bergman"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0170",
+        "doc0283",
+        "doc0248",
+        "doc0076",
+        "doc0038",
+        "doc0319",
+        "doc0264",
+        "doc0186",
+        "doc0006",
+        "doc0160"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "bt_2502",
+      "Question": "Where are the headquarters of the Australia Rugby Football Union",
+      "TargetDocIds": [
+        "doc0128",
+        "doc0129"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Twickenham",
+        "NormalizedValue": "twickenham",
+        "Aliases": [
+          "Chase Bridge Primary School",
+          "Twickenham, Middlesex",
+          "Orleans Primary School",
+          "Twittenham",
+          "Twickenham",
+          "Twickenham, London, England",
+          "Orleans Infants",
+          "Orleans Infants School",
+          "Tuiccanham",
+          "Chase bridge"
+        ],
+        "NormalizedAliases": [
+          "tuiccanham",
+          "orleans primary school",
+          "twickenham london england",
+          "orleans infants",
+          "chase bridge primary school",
+          "chase bridge",
+          "twickenham",
+          "orleans infants school",
+          "twickenham middlesex",
+          "twittenham"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0256",
+        "doc0030",
+        "doc0260",
+        "doc0116",
+        "doc0129",
+        "doc0216",
+        "doc0181",
+        "doc0113",
+        "doc0128",
+        "doc0140"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "qw_13959",
+      "Question": "The Malagasy people form the main ethnic group of which country?",
+      "TargetDocIds": [
+        "doc0130",
+        "doc0131"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Republic of Madagascar",
+        "NormalizedValue": "republic of madagascar",
+        "Aliases": [
+          "Island of the moon",
+          "Health in Madagascar",
+          "Madagascar",
+          "Health care in Madagascar",
+          "Island of the Moon",
+          "ISO 3166-1:MG",
+          "Madegasgar",
+          "Madagasgar",
+          "Madgascar",
+          "Etymology of Madagascar",
+          "Sport in Madagascar",
+          "Republic of Madagascar",
+          "Island of Madagascar",
+          "The Republic of Madagascar",
+          "Administrative divisions of madagascar",
+          "Madigascar",
+          "First Republic of Madagascar",
+          "Madagaskar",
+          "Madegascar"
+        ],
+        "NormalizedAliases": [
+          "island of moon",
+          "health care in madagascar",
+          "etymology of madagascar",
+          "island of madagascar",
+          "madagasgar",
+          "madagascar",
+          "sport in madagascar",
+          "administrative divisions of madagascar",
+          "madigascar",
+          "first republic of madagascar",
+          "madgascar",
+          "republic of madagascar",
+          "madagaskar",
+          "madegascar",
+          "madegasgar",
+          "health in madagascar",
+          "iso 3166 1 mg"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0079",
+        "doc0268",
+        "doc0168",
+        "doc0010",
+        "doc0175",
+        "doc0197",
+        "doc0289",
+        "doc0200",
+        "doc0125",
+        "doc0056"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "qw_12905",
+      "Question": "Where are St. Peter's Basilica and the Sistine Chapel?",
+      "TargetDocIds": [
+        "doc0132",
+        "doc0133"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Vatican City",
+        "NormalizedValue": "vatican city",
+        "Aliases": [
+          "Geology of the Vatican City",
+          "Christianity in Vatican City",
+          "ISO 3166-1:VA",
+          "People of Vatican City",
+          "State of Vatican City",
+          "Ecclesiastical governnment",
+          "Vaticana City",
+          "The Vatican City State",
+          "Communications in the Vatican City",
+          "Roman Catholicism in the Vatican City",
+          "Vatican City/Communications",
+          "History of Vatican",
+          "Vatican City-State",
+          "State of the City of the Vatican",
+          "Demographics of the Vatican City",
+          "State of Vatican",
+          "Roman Catholicism in Rome",
+          "State of the Vatican City",
+          "Holy See (The Vatican)",
+          "Catholic City",
+          "Europe/Vatican",
+          "The Vatican City",
+          "Vatican City State",
+          "Vatican city",
+          "CittA del vaticano",
+          "Demographics of Vatican City",
+          "Population of Vatican City",
+          "Città del vaticano",
+          "History of Vatican City",
+          "Religion in the Vatican City",
+          "Vatikan",
+          "Capital of Vatican City",
+          "Vatican City/People",
+          "Sovereign of the State of the Vatican City",
+          "Sport in the Vatican City",
+          "Stato della Città del Vaticano",
+          "Holy See (Vatican)",
+          "Status Civitatis Vaticanae",
+          "Vatican City",
+          "Vatican City/History",
+          "Citta del Vaticano",
+          "Città del Vaticano",
+          "History of the Vatican City",
+          "Vatican State",
+          "Vatican citizenship",
+          "CittÃ del vaticano",
+          "Roman Catholicism in Vatican City",
+          "List of companies of Vatican City",
+          "Vatican City (Holy See)",
+          "Apostolic Palace & St. Peter's Basilica, Vatican City",
+          "Citta del vaticano"
+        ],
+        "NormalizedAliases": [
+          "geology of vatican city",
+          "vatican city state",
+          "europe vatican",
+          "città del vaticano",
+          "vatican city",
+          "status civitatis vaticanae",
+          "catholic city",
+          "population of vatican city",
+          "demographics of vatican city",
+          "iso 3166 1 va",
+          "vatican city holy see",
+          "vaticana city",
+          "history of vatican",
+          "religion in vatican city",
+          "communications in vatican city",
+          "state of city of vatican",
+          "people of vatican city",
+          "ecclesiastical governnment",
+          "apostolic palace st peter s basilica vatican city",
+          "cittã del vaticano",
+          "vatican citizenship",
+          "citta del vaticano",
+          "vatican state",
+          "holy see vatican",
+          "sovereign of state of vatican city",
+          "stato della città del vaticano",
+          "vatican city communications",
+          "roman catholicism in rome",
+          "list of companies of vatican city",
+          "capital of vatican city",
+          "christianity in vatican city",
+          "roman catholicism in vatican city",
+          "state of vatican city",
+          "vatikan",
+          "vatican city people",
+          "vatican city history",
+          "sport in vatican city",
+          "state of vatican",
+          "history of vatican city"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0086",
+        "doc0126",
+        "doc0228",
+        "doc0062",
+        "doc0253",
+        "doc0133",
+        "doc0271",
+        "doc0127",
+        "doc0182",
+        "doc0223"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_13369",
+      "Question": "What country, after having governed it for 155 years, transferred its sovereignty of Hong Kong to China in 1997?",
+      "TargetDocIds": [
+        "doc0135",
+        "doc0136",
+        "doc0137",
+        "doc0138"
+      ],
+      "DistractorDocIds": [
+        "doc0134"
+      ],
+      "Answer": {
+        "Value": "UK",
+        "NormalizedValue": "uk",
+        "Aliases": [
+          "Regno Unito",
+          "United Kingsom",
+          "British United Kingdom",
+          "Great britain and northern ireland",
+          "U.-K.",
+          "United Kingdom of Great Britain and North Ireland",
+          "UKoGBaNI",
+          "UKia",
+          "The U–K",
+          "UnitedKingdom",
+          "Great Britain and Ulster",
+          "United Kingdom (state)",
+          "UN/LOCODE:TRANK",
+          "UKOGBANI",
+          "UNITED KINGDOM",
+          "U.K",
+          "Great Britain (1801–present)",
+          "The United Kingdom of Great Britain & Ulster",
+          "Britain (country)",
+          "The United Kingdom of Great Britain and Northern Ireland",
+          "UKGBR",
+          "U-K",
+          "The U-K",
+          "URESWNI",
+          "United Kingdoom",
+          "UK (state)",
+          "British state",
+          "U.–K.",
+          "Great Britain & Ulster",
+          "The U. K.",
+          "Royaume Uni",
+          "United Kingdom of Great Britain & Ulster",
+          "Uk",
+          "UK of GB and NI",
+          "United Kingdom (U.K.)",
+          "UNited Kingdom",
+          "U.k.",
+          "Royaume-Uni",
+          "Y Deyrnas Unedig",
+          "Verenigd Koninkrijk",
+          "The United-Kingdom",
+          "United Kingdom of Great Britain and Northern Island",
+          "ISO 3166-1:GB",
+          "U.K.",
+          "United-Kingdom",
+          "U. K. G. B. N. I.",
+          "United kingdom",
+          "UK of GB & NI",
+          "Untied Kingdom",
+          "United Kindom",
+          "The UK",
+          "United Kingdom's",
+          "Great Britain and Northern Ireland",
+          "United kingom",
+          "The U.–K.",
+          "U–K",
+          "United Kingdom of Great Britain & Northern Ireland",
+          "Uk.",
+          "Vereinigtes Königreich",
+          "The U K",
+          "United Kingdom,",
+          "United Kingdom of Great Britain and Ulster",
+          "The U.-K.",
+          "UKGBNI",
+          "UK (country)",
+          "The United Kingdom",
+          "United Kindgom",
+          "United Kingdom of Britain",
+          "United Kingdom of Great Britain and Northern Ireland",
+          "TUKOGBANI",
+          "U.K.G.B.N.I.",
+          "The uk",
+          "United kingdom of great britain and northern ireland",
+          "Etymology of the United Kingdom",
+          "United Kingdom (country)",
+          "British State",
+          "United Kingdom (UK)",
+          "UK",
+          "The United–Kingdom",
+          "The U.K.",
+          "United Kingom",
+          "U K",
+          "Great Britain (country)",
+          "UKGB",
+          "Kingdom of Great Britain and Northern Ireland",
+          "United–Kingdom",
+          "United Kingdom",
+          "United Kingdon",
+          "Britain (state)",
+          "U. K."
+        ],
+        "NormalizedAliases": [
+          "u –k",
+          "u–k",
+          "ureswni",
+          "united kindgom",
+          "un locode trank",
+          "britain state",
+          "united kingdom s",
+          "ukia",
+          "great britain ulster",
+          "uk of gb and ni",
+          "ukgb",
+          "royaume uni",
+          "uk of gb ni",
+          "great britain 1801–present",
+          "united kingdom of great britain ulster",
+          "u k g b n i",
+          "uk state",
+          "united kingdom state",
+          "british state",
+          "great britain and northern ireland",
+          "tukogbani",
+          "united kingdoom",
+          "united kingdom",
+          "united kingsom",
+          "ukgbr",
+          "united–kingdom",
+          "regno unito",
+          "united kingdom of great britain and northern ireland",
+          "united kingom",
+          "great britain country",
+          "united kingdom of great britain and northern island",
+          "uk country",
+          "united kingdom of britain",
+          "united kingdom uk",
+          "great britain and ulster",
+          "untied kingdom",
+          "iso 3166 1 gb",
+          "united kingdom of great britain and ulster",
+          "ukogbani",
+          "vereinigtes königreich",
+          "verenigd koninkrijk",
+          "y deyrnas unedig",
+          "unitedkingdom",
+          "united kingdom of great britain and north ireland",
+          "uk",
+          "kingdom of great britain and northern ireland",
+          "united kindom",
+          "britain country",
+          "etymology of united kingdom",
+          "united kingdom u k",
+          "united kingdon",
+          "ukgbni",
+          "british united kingdom",
+          "u k",
+          "united kingdom of great britain northern ireland",
+          "united kingdom country"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0286",
+        "doc0050",
+        "doc0105",
+        "doc0049",
+        "doc0173",
+        "doc0137",
+        "doc0136",
+        "doc0134",
+        "doc0138",
+        "doc0135"
+      ],
+      "RetrievalPrecision": 0.4
+    },
+    {
+      "QuestionId": "bt_2403",
+      "Question": "What was the name of the driver of the mail train robbed by the great train robbers",
+      "TargetDocIds": [
+        "doc0139"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Jack Mills",
+        "NormalizedValue": "jack mills",
+        "Aliases": [
+          "Jack Mills (train driver)",
+          "Jack Mills"
+        ],
+        "NormalizedAliases": [
+          "jack mills",
+          "jack mills train driver"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0180",
+        "doc0253",
+        "doc0317",
+        "doc0114",
+        "doc0173",
+        "doc0139",
+        "doc0261",
+        "doc0015",
+        "doc0019",
+        "doc0223"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bt_1896",
+      "Question": "Which Scottish League football team is nicknamed the Pars",
+      "TargetDocIds": [
+        "doc0140"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Dunfermline Athletic",
+        "NormalizedValue": "dunfermline athletic",
+        "Aliases": [
+          "Dunfermline AFC",
+          "Dunfermline F.C.",
+          "Dunfermline Athletic FC",
+          "Dunfermline athletic fc",
+          "Dunfermline Athletic Football Club",
+          "Dunfermline A.F.C.",
+          "Dunfermline Athletic F.C.",
+          "Dunfermline Athletic F C",
+          "The Pars",
+          "Dunfermline Athletic F. C.",
+          "Dunfermline Athletic",
+          "Dunfermline FC"
+        ],
+        "NormalizedAliases": [
+          "pars",
+          "dunfermline athletic football club",
+          "dunfermline f c",
+          "dunfermline athletic f c",
+          "dunfermline athletic",
+          "dunfermline athletic fc",
+          "dunfermline fc",
+          "dunfermline afc"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0113",
+        "doc0224",
+        "doc0114",
+        "doc0140",
+        "doc0295",
+        "doc0187",
+        "doc0186",
+        "doc0104",
+        "doc0260",
+        "doc0073"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_13767",
+      "Question": "Which college was founded by Henry VI in 1440?",
+      "TargetDocIds": [
+        "doc0141"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Eton",
+        "NormalizedValue": "eton",
+        "Aliases": [
+          "Eton",
+          "Eton (disambiguation)"
+        ],
+        "NormalizedAliases": [
+          "eton",
+          "eton disambiguation"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0121",
+        "doc0039",
+        "doc0107",
+        "doc0180",
+        "doc0187",
+        "doc0063",
+        "doc0275",
+        "doc0053",
+        "doc0104",
+        "doc0263"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "tc_453",
+      "Question": "In the Bible, who did the sun and moon stand still before?",
+      "TargetDocIds": [
+        "doc0142",
+        "doc0143",
+        "doc0144",
+        "doc0146",
+        "doc0147",
+        "doc0148"
+      ],
+      "DistractorDocIds": [
+        "doc0145"
+      ],
+      "Answer": {
+        "Value": "Joshua",
+        "NormalizedValue": "joshua",
+        "Aliases": [
+          "Joshua of ephraim",
+          "Y'hosheya",
+          "Yehoshea",
+          "Yahushua",
+          "Yoshea",
+          "Yehoshua%60",
+          "Yūsha",
+          "Yhoshoa",
+          "Joshua bin Nun",
+          "Joshua Ben Nun",
+          "Yehosha",
+          "Jehoshua",
+          "Yahusha",
+          "Yhoshua",
+          "Joshua Bin-Nun",
+          "Yhoshua Ben Nun",
+          "Yoshia",
+          "Yehoshua Ben Nun",
+          "Y'hoshiya",
+          "Yhoshea",
+          "Y'hoshea",
+          "Yhosheya",
+          "Yoshoa",
+          "Joshua ben Nun",
+          "Josue",
+          "Yhoshia",
+          "Y'hoshua",
+          "Yhosha",
+          "Yusha'",
+          "Yhoshiya",
+          "Y'hoshia",
+          "Joshua's Prayer",
+          "Ieshua",
+          "Y'hoshoa",
+          "Yoshua",
+          "Y'hosha",
+          "Joshuah",
+          "يوشع",
+          "Joshua",
+          "Yehoshia",
+          "Jesus Navin",
+          "Joshua in Islam",
+          "Joshua's conquests",
+          "Yosheya",
+          "Joshua son of Nun",
+          "Yehoshoa",
+          "Yehoshiya",
+          "Yĕhōshūa‘",
+          "Yehosheya",
+          "Yosha",
+          "Jehoshuah",
+          "יְהוֹשֻׁעַ"
+        ],
+        "NormalizedAliases": [
+          "jehoshua",
+          "yehoshiya",
+          "jesus navin",
+          "joshua in islam",
+          "yehosheya",
+          "yehoshua 60",
+          "yusha",
+          "yhoshoa",
+          "yoshia",
+          "joshua",
+          "y hoshea",
+          "yahusha",
+          "joshua son of nun",
+          "yoshea",
+          "yhoshua",
+          "joshua s prayer",
+          "jehoshuah",
+          "y hoshua",
+          "y hoshoa",
+          "joshua ben nun",
+          "yĕhōshūa",
+          "y hosheya",
+          "yhosheya",
+          "yhoshea",
+          "joshua s conquests",
+          "yehoshoa",
+          "yoshoa",
+          "yehoshua ben nun",
+          "yhoshua ben nun",
+          "y hoshiya",
+          "y hoshia",
+          "yehoshia",
+          "yehosha",
+          "joshua of ephraim",
+          "yūsha",
+          "yhoshia",
+          "yoshua",
+          "yahushua",
+          "yehoshea",
+          "yosha",
+          "joshua bin nun",
+          "yhosha",
+          "يوشع",
+          "yhoshiya",
+          "ieshua",
+          "yosheya",
+          "joshuah",
+          "josue",
+          "יְהוֹשֻׁעַ",
+          "y hosha"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0106",
+        "doc0283",
+        "doc0148",
+        "doc0192",
+        "doc0147",
+        "doc0143",
+        "doc0144",
+        "doc0142",
+        "doc0146",
+        "doc0145"
+      ],
+      "RetrievalPrecision": 0.6
+    },
+    {
+      "QuestionId": "bt_1644",
+      "Question": "Who is the subject of London's first nude statue which stands in Hyde Park",
+      "TargetDocIds": [
+        "doc0150",
+        "doc0151"
+      ],
+      "DistractorDocIds": [
+        "doc0149",
+        "doc0152"
+      ],
+      "Answer": {
+        "Value": "Achilles",
+        "NormalizedValue": "achilles",
+        "Aliases": [
+          "Αχιλλέας",
+          "Akhilleus Aiakides",
+          "Achilleus",
+          "Peleion",
+          "Achle",
+          "Ἀχιλλεύς",
+          "Akhilleus",
+          "Achillean",
+          "Akhilles",
+          "Achillis",
+          "Akilles",
+          "Akhilleus Aiákidês",
+          "Achilles",
+          "Achillies",
+          "Akkilles",
+          "Pelides"
+        ],
+        "NormalizedAliases": [
+          "achillean",
+          "achle",
+          "akilles",
+          "akhilleus aiákidês",
+          "akkilles",
+          "pelides",
+          "akhilles",
+          "achilles",
+          "ἀχιλλεύς",
+          "achillies",
+          "akhilleus aiakides",
+          "peleion",
+          "akhilleus",
+          "αχιλλέας",
+          "achilleus",
+          "achillis"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0166",
+        "doc0248",
+        "doc0151",
+        "doc0150",
+        "doc0152",
+        "doc0167",
+        "doc0134",
+        "doc0224",
+        "doc0149",
+        "doc0140"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "bt_1773",
+      "Question": "On which river is Kings Lynn",
+      "TargetDocIds": [
+        "doc0153"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "The Great Ouse",
+        "NormalizedValue": "great ouse",
+        "Aliases": [
+          "The Great Ouse",
+          "The River Great Ouse",
+          "Great Ouse",
+          "Bedfordshire Ouse",
+          "River Great Ouse"
+        ],
+        "NormalizedAliases": [
+          "bedfordshire ouse",
+          "great ouse",
+          "river great ouse"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0101",
+        "doc0264",
+        "doc0286",
+        "doc0247",
+        "doc0309",
+        "doc0153",
+        "doc0249",
+        "doc0068",
+        "doc0147",
+        "doc0240"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_14545",
+      "Question": "A tropical plant that grows several feet high, with a large fleshy root that contains an acrid milk juice, poisonous in its natural form, produces from the juice, extracted under pressure and purified, a staple foodstuff called what?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0154"
+      ],
+      "Answer": {
+        "Value": "Tapioca",
+        "NormalizedValue": "tapioca",
+        "Aliases": [
+          "Casave",
+          "Tapoica",
+          "Tapioca recipes",
+          "Cassava bread",
+          "Tapioca",
+          "Budare",
+          "Pearl tapioca",
+          "Tapioca pearls",
+          "Goma de mandioca",
+          "Tapiaco",
+          "Tapioca flour",
+          "Casabe"
+        ],
+        "NormalizedAliases": [
+          "tapioca",
+          "tapoica",
+          "tapioca recipes",
+          "cassava bread",
+          "budare",
+          "goma de mandioca",
+          "casabe",
+          "tapiaco",
+          "pearl tapioca",
+          "tapioca pearls",
+          "tapioca flour",
+          "casave"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0199",
+        "doc0054",
+        "doc0120",
+        "doc0089",
+        "doc0154",
+        "doc0006",
+        "doc0302",
+        "doc0149",
+        "doc0293",
+        "doc0087"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "qw_13019",
+      "Question": "When did the Canadian Charter of Rights and Freedoms, the bill of rights entrenched in Canadian law as part of the Constitution Act, come into force?",
+      "TargetDocIds": [
+        "doc0155",
+        "doc0156",
+        "doc0157",
+        "doc0158"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "1982",
+        "NormalizedValue": "1982",
+        "Aliases": [
+          "one thousand, nine hundred and eighty-two",
+          "1982"
+        ],
+        "NormalizedAliases": [
+          "one thousand nine hundred and eighty two",
+          "1982"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0226",
+        "doc0094",
+        "doc0174",
+        "doc0155",
+        "doc0044",
+        "doc0195",
+        "doc0156",
+        "doc0157",
+        "doc0188",
+        "doc0158"
+      ],
+      "RetrievalPrecision": 0.4
+    },
+    {
+      "QuestionId": "qw_12124",
+      "Question": "\"Which car company, in 1986, comissioned \"\"Cars\"\", a series of artworks to track the evolution of its designs, from Andy Warhol?\"",
+      "TargetDocIds": [
+        "doc0159"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Mercedes-Benz",
+        "NormalizedValue": "mercedes benz",
+        "Aliases": [
+          "Mercedes benz",
+          "Mercedez-Benz",
+          "Mercedes-Benz CLT-Class",
+          "Mercedes-Benz GT AMG",
+          "Mercedes-benz",
+          "Mercedes Car Group",
+          "Teleaid",
+          "Mercedes-Benz Corporation",
+          "Mercedes Benz",
+          "Mercedes-Benz CLE-Class",
+          "Mercedes-Benz GLS-Class",
+          "BlueHybrid",
+          "Mercedes-Benz",
+          "Mercedes Group",
+          "Mercedes-Benz MLC-Class",
+          "Mercades Benz",
+          "M-B"
+        ],
+        "NormalizedAliases": [
+          "m b",
+          "mercedes group",
+          "mercedes benz",
+          "bluehybrid",
+          "mercedes benz mlc class",
+          "mercedez benz",
+          "mercedes benz clt class",
+          "teleaid",
+          "mercedes benz corporation",
+          "mercedes benz cle class",
+          "mercedes benz gls class",
+          "mercades benz",
+          "mercedes car group",
+          "mercedes benz gt amg"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0015",
+        "doc0047",
+        "doc0065",
+        "doc0105",
+        "doc0159",
+        "doc0060",
+        "doc0062",
+        "doc0118",
+        "doc0247",
+        "doc0312"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_12472",
+      "Question": "\"Who (although he claims that the author was an entity named Aiwass, his personal Holy Guardian Angel or \"\"Higher Self\"\") is credited with writing \"\"Liber AL vel Legis\"\", the central sacred text of Thelema, commonly referred to as The Book of the Law, in 1904?\"",
+      "TargetDocIds": [
+        "doc0160",
+        "doc0161",
+        "doc0162",
+        "doc0163"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Aleister Crowley",
+        "NormalizedValue": "aleister crowley",
+        "Aliases": [
+          "Aleister Crowly",
+          "Alesteir Crowley",
+          "Alistair crowley",
+          "Alastair Crowley",
+          "Alestair crowley",
+          "Aliestter crowley",
+          "The Great Beast",
+          "Aha !",
+          "Frater Perdurabo",
+          "Crowley, Aleister",
+          "Aleister Crowley (biography)",
+          "Alistair Crowley",
+          "Alister Crowley",
+          "Great Beast 666",
+          "Maria Ferrari de Miramar",
+          "Aliester Crowley",
+          "Aleister Crowley (Biography)",
+          "Alick Crowley",
+          "Alexander Crowley",
+          "Aleister Crowley",
+          "Crowleyan",
+          "Edward Alexander Crowley"
+        ],
+        "NormalizedAliases": [
+          "alesteir crowley",
+          "edward alexander crowley",
+          "aleister crowley biography",
+          "crowleyan",
+          "maria ferrari de miramar",
+          "alister crowley",
+          "alexander crowley",
+          "aliestter crowley",
+          "aleister crowly",
+          "aha",
+          "aliester crowley",
+          "great beast",
+          "alick crowley",
+          "alistair crowley",
+          "frater perdurabo",
+          "great beast 666",
+          "crowley aleister",
+          "aleister crowley",
+          "alastair crowley",
+          "alestair crowley"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0318",
+        "doc0191",
+        "doc0160",
+        "doc0156",
+        "doc0178",
+        "doc0180",
+        "doc0056",
+        "doc0161",
+        "doc0163",
+        "doc0162"
+      ],
+      "RetrievalPrecision": 0.4
+    },
+    {
+      "QuestionId": "qw_13520",
+      "Question": "\"Which German was deprived of his nationality in 1938 mainly for writing \"\"All Quiet On The Western Front\"\" and \"\"The Road Back\"\"?\"",
+      "TargetDocIds": [
+        "doc0164",
+        "doc0165"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Erich Maria Remarque",
+        "NormalizedValue": "erich maria remarque",
+        "Aliases": [
+          "Remarque",
+          "EM Remarque",
+          "Erich-Maria Remarque",
+          "E.M. Remarque",
+          "Elfriede Scholz",
+          "Erich Paul Remark",
+          "Full Circle (Remarque play)",
+          "Erich Remarque",
+          "Erich M. Remarque",
+          "Erich Maria Remarque"
+        ],
+        "NormalizedAliases": [
+          "full circle remarque play",
+          "remarque",
+          "erich maria remarque",
+          "erich m remarque",
+          "e m remarque",
+          "elfriede scholz",
+          "erich paul remark",
+          "erich remarque",
+          "em remarque"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0166",
+        "doc0017",
+        "doc0229",
+        "doc0165",
+        "doc0285",
+        "doc0161",
+        "doc0194",
+        "doc0191",
+        "doc0164",
+        "doc0204"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "bt_1955",
+      "Question": "What colour on the London underground map is the District Line",
+      "TargetDocIds": [
+        "doc0166",
+        "doc0167",
+        "doc0168",
+        "doc0169"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Green",
+        "NormalizedValue": "green",
+        "Aliases": [
+          "Greenishly",
+          "Avacado (color)",
+          "Green (color)",
+          "Rgb(0, 255, 0)",
+          "Greenishness",
+          "The colour green",
+          "Greenest",
+          "List of terms associated with the color green",
+          "The color green",
+          "Green",
+          "Pastel green",
+          "(0, 255, 0)",
+          "Green (colour)",
+          "Greenness"
+        ],
+        "NormalizedAliases": [
+          "greenishness",
+          "color green",
+          "0 255 0",
+          "green color",
+          "green",
+          "rgb 0 255 0",
+          "avacado color",
+          "greenest",
+          "list of terms associated with color green",
+          "greenness",
+          "greenishly",
+          "colour green",
+          "pastel green",
+          "green colour"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0317",
+        "doc0293",
+        "doc0291",
+        "doc0084",
+        "doc0270",
+        "doc0197",
+        "doc0072",
+        "doc0151",
+        "doc0107",
+        "doc0316"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "qw_13933",
+      "Question": "\"In 2011 the Classic Brit Awards named who as \"\"Artist of the Decade\"\"?\"",
+      "TargetDocIds": [
+        "doc0170"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Il Divo",
+        "NormalizedValue": "il divo",
+        "Aliases": [
+          "Il DIvo",
+          "Il Divo",
+          "Il divo"
+        ],
+        "NormalizedAliases": [
+          "il divo"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0264",
+        "doc0225",
+        "doc0063",
+        "doc0285",
+        "doc0034",
+        "doc0035",
+        "doc0252",
+        "doc0182",
+        "doc0170",
+        "doc0255"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "tc_349",
+      "Question": "Men Against the Sea and Pitcairn's Island were two sequels to what famous novel?",
+      "TargetDocIds": [
+        "doc0171",
+        "doc0172"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Mutiny On The Bounty",
+        "NormalizedValue": "mutiny on bounty",
+        "Aliases": [
+          "HMS Bounty mutineers",
+          "Mutiny on the Bounty",
+          "Mutiny on Bounty",
+          "Mutiny On The Bounty",
+          "Mutiny on the Bounty (history)",
+          "Mutiny on the bounty",
+          "Bounty (vessel)",
+          "Thomas Ledward"
+        ],
+        "NormalizedAliases": [
+          "mutiny on bounty history",
+          "hms bounty mutineers",
+          "bounty vessel",
+          "mutiny on bounty",
+          "thomas ledward"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0010",
+        "doc0171",
+        "doc0021",
+        "doc0064",
+        "doc0088",
+        "doc0091",
+        "doc0048",
+        "doc0172",
+        "doc0128",
+        "doc0261"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "bt_2386",
+      "Question": "In a poll conducted in the early 1970's who was voted the most hated man in history",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0173",
+        "doc0174"
+      ],
+      "Answer": {
+        "Value": "Adolf Hitler",
+        "NormalizedValue": "adolf hitler",
+        "Aliases": [
+          "Hitlerian",
+          "Adolph Schicklgruber",
+          "HitlerAdolf",
+          "Hitler's medical health",
+          "Adolf Hitle",
+          "Hitlar",
+          "Adolph Hiedler",
+          "Adolf Hiedler",
+          "Adolph Hittler",
+          "Day of Potsdam",
+          "Adolpf Hitler",
+          "Adolf Hister",
+          "Adolf Hitlier",
+          "Adolph Hitler's health",
+          "Hitler's health",
+          "Hitlers",
+          "Aldof Hilter",
+          "HITLER",
+          "Hitler, Adolph",
+          "History of Adolf Hitler",
+          "Hitler,Adolph",
+          "Adolph Hiter",
+          "Adolf Hittler",
+          "Herr Hitler",
+          "Hitler,Adolf",
+          "Adolf Schicklegruber",
+          "Adolf hitler",
+          "Adlof hitler",
+          "Adolph Schickelgruber",
+          "Hitler Adolf",
+          "Hitlers medical health",
+          "HitlerAdolph",
+          "Adolph Schicklegruber",
+          "Adolf Hiler",
+          "Adolf Hitler's medical condition",
+          "Hittler",
+          "Adolf Schickelgruber",
+          "Adolf Hitler",
+          "Hitler's",
+          "Hitler, adolf",
+          "Nazi leader",
+          "Hitler, Adolf",
+          "Herr Wolf",
+          "Adolph Hitler's medical health",
+          "Adolph Hitler",
+          "Adolf Hitler's health",
+          "Adolf Schicklgruber",
+          "AdolphHitler",
+          "Adolf Hilter",
+          "Health of Adolf Hitler",
+          "Adolf Hitler's medical health",
+          "Hitler Adolph",
+          "AdolfHitler",
+          "Adolf HItler",
+          "Hitlet",
+          "Hitler adolf",
+          "Adoff Hitler",
+          "Adolfus Hitler",
+          "Hitler",
+          "Adolph hitler"
+        ],
+        "NormalizedAliases": [
+          "hitler s medical health",
+          "adlof hitler",
+          "adolf hiedler",
+          "hitler adolf",
+          "hitleradolf",
+          "adolpf hitler",
+          "history of adolf hitler",
+          "hitleradolph",
+          "adolphhitler",
+          "adolf hitler s health",
+          "adoff hitler",
+          "hitlar",
+          "adolf hiler",
+          "adolph hiedler",
+          "adolf hitle",
+          "aldof hilter",
+          "adolph hiter",
+          "hitler s",
+          "hitler",
+          "adolf hister",
+          "adolf hittler",
+          "nazi leader",
+          "adolfhitler",
+          "adolf hitler s medical health",
+          "hitler adolph",
+          "hitler s health",
+          "herr hitler",
+          "adolfus hitler",
+          "adolph hitler",
+          "adolph schicklegruber",
+          "adolf hilter",
+          "adolf hitler s medical condition",
+          "health of adolf hitler",
+          "hitlerian",
+          "adolph schicklgruber",
+          "adolph hitler s medical health",
+          "adolph hitler s health",
+          "adolph schickelgruber",
+          "adolf schicklgruber",
+          "day of potsdam",
+          "adolf hitlier",
+          "adolf hitler",
+          "hitlers medical health",
+          "hittler",
+          "hitlers",
+          "herr wolf",
+          "hitlet",
+          "adolf schickelgruber",
+          "adolf schicklegruber",
+          "adolph hittler"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0109",
+        "doc0065",
+        "doc0066",
+        "doc0303",
+        "doc0173",
+        "doc0241",
+        "doc0118",
+        "doc0218",
+        "doc0210",
+        "doc0174"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "qw_14685",
+      "Question": "What is the official language of the People's Republic of Bangladesh?",
+      "TargetDocIds": [
+        "doc0175"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Bengali",
+        "NormalizedValue": "bengali",
+        "Aliases": [
+          "Bengaltsy",
+          "Bengali (disambiguation)",
+          "Bengalee",
+          "Bengali",
+          "Bengalese"
+        ],
+        "NormalizedAliases": [
+          "bengaltsy",
+          "bengalese",
+          "bengali disambiguation",
+          "bengalee",
+          "bengali"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0033",
+        "doc0114",
+        "doc0125",
+        "doc0289",
+        "doc0022",
+        "doc0021",
+        "doc0101",
+        "doc0023",
+        "doc0175",
+        "doc0310"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_12817",
+      "Question": "What is the last Grand Slam tennis tournament played in a calendar year?",
+      "TargetDocIds": [
+        "doc0176",
+        "doc0177"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "The US Open",
+        "NormalizedValue": "us open",
+        "Aliases": [
+          "United States Open Championship",
+          "U S Open",
+          "U.s. open",
+          "U. S. Open",
+          "U.S. Open (disambiguation)",
+          "United States Open",
+          "The US Open",
+          "Us open",
+          "US Open",
+          "U.S. Open"
+        ],
+        "NormalizedAliases": [
+          "us open",
+          "united states open championship",
+          "u s open",
+          "u s open disambiguation",
+          "united states open"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0007",
+        "doc0074",
+        "doc0228",
+        "doc0113",
+        "doc0016",
+        "doc0073",
+        "doc0244",
+        "doc0188",
+        "doc0128",
+        "doc0112"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "qw_12886",
+      "Question": "Saint Therese is associated with which town?",
+      "TargetDocIds": [
+        "doc0178"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Lisieux",
+        "NormalizedValue": "lisieux",
+        "Aliases": [
+          "Lisieux, France",
+          "Noviomagus Lexoviorum",
+          "Lisieux"
+        ],
+        "NormalizedAliases": [
+          "noviomagus lexoviorum",
+          "lisieux",
+          "lisieux france"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0153",
+        "doc0178",
+        "doc0237",
+        "doc0044",
+        "doc0102",
+        "doc0041",
+        "doc0070",
+        "doc0101",
+        "doc0240",
+        "doc0147"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bt_2125",
+      "Question": "In which American state is Yale University",
+      "TargetDocIds": [
+        "doc0179",
+        "doc0180"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Connecticut",
+        "NormalizedValue": "connecticut",
+        "Aliases": [
+          "Economy of Connecticut",
+          "Regions In connecticut",
+          "Connecticut locations by per capita income",
+          "Connecticut, United States",
+          "State of Connecticut",
+          "Climate of Connecticut",
+          "Nutmeg State",
+          "Connecticutt",
+          "Connecticuit",
+          "Government of Connecticut",
+          "Connectecut",
+          "Connecticut",
+          "Conecticut",
+          "Geography of Connecticut",
+          "Shorelands Neighborhood",
+          "Connnecticut",
+          "Connetecuit",
+          "Conn.",
+          "Connecticut (state)",
+          "Fifth State",
+          "Sports in Connecticut",
+          "Demographics of Connecticut",
+          "Connectecuit",
+          "Religion in Connecticut",
+          "Education in Connecticut",
+          "Connecticuter",
+          "Conetticut",
+          "Law of Connecticut",
+          "The Constitution State",
+          "Inland Connecticut",
+          "5th State",
+          "Constitution State",
+          "CT, USA",
+          "Connetecut",
+          "Richest Places in Connecticut",
+          "Politics of Connecticut",
+          "The Nutmeg State",
+          "US-CT",
+          "Conneticut",
+          "Connecticut (U.S. state)",
+          "Conneticuit"
+        ],
+        "NormalizedAliases": [
+          "government of connecticut",
+          "conn",
+          "education in connecticut",
+          "richest places in connecticut",
+          "connectecuit",
+          "connetecuit",
+          "geography of connecticut",
+          "connecticuit",
+          "conneticuit",
+          "conneticut",
+          "regions in connecticut",
+          "religion in connecticut",
+          "climate of connecticut",
+          "politics of connecticut",
+          "us ct",
+          "5th state",
+          "nutmeg state",
+          "state of connecticut",
+          "sports in connecticut",
+          "shorelands neighborhood",
+          "connecticut u s state",
+          "connecticut state",
+          "constitution state",
+          "connecticuter",
+          "economy of connecticut",
+          "conetticut",
+          "connetecut",
+          "connecticut locations by per capita income",
+          "connnecticut",
+          "connecticut",
+          "conecticut",
+          "connecticut united states",
+          "inland connecticut",
+          "law of connecticut",
+          "connectecut",
+          "fifth state",
+          "ct usa",
+          "connecticutt",
+          "demographics of connecticut"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0294",
+        "doc0122",
+        "doc0220",
+        "doc0179",
+        "doc0104",
+        "doc0325",
+        "doc0256",
+        "doc0241",
+        "doc0180",
+        "doc0224"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "bt_1690",
+      "Question": "In the year 2000 Charity Shield match which player was sent off",
+      "TargetDocIds": [
+        "doc0181",
+        "doc0183"
+      ],
+      "DistractorDocIds": [
+        "doc0182"
+      ],
+      "Answer": {
+        "Value": "Roy Keane",
+        "NormalizedValue": "roy keane",
+        "Aliases": [
+          "Roy Keane",
+          "Alf-Inge Håland incident",
+          "Roy keane",
+          "Triggs",
+          "Keane affair (The Saipan Incident)",
+          "Roy keanne"
+        ],
+        "NormalizedAliases": [
+          "triggs",
+          "alf inge håland incident",
+          "roy keane",
+          "keane affair saipan incident",
+          "roy keanne"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0228",
+        "doc0048",
+        "doc0152",
+        "doc0295",
+        "doc0182",
+        "doc0184",
+        "doc0112",
+        "doc0015",
+        "doc0080",
+        "doc0221"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "tc_559",
+      "Question": "Kim Carnes' nine weeks at No 1 with Bette Davis Eyes was interrupted for one week by which song?",
+      "TargetDocIds": [
+        "doc0184"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Stars on 45 medley",
+        "NormalizedValue": "stars on 45 medley",
+        "Aliases": [
+          "Stars on 45 (Single)",
+          "Stars On 45 Medley",
+          "Stars on 45 medley",
+          "Stars on 45 (song)",
+          "Stars on 45 Medley",
+          "Medley: Intro Venus / Sugar Sugar / No Reply / I'll Be Back / Drive My Car / Do You Want to Know a Secret / We Can Work It Out / I Should Have Known Better / Nowhere Man / You're Going to Lose That Girl / Stars on 45"
+        ],
+        "NormalizedAliases": [
+          "stars on 45 song",
+          "stars on 45 single",
+          "stars on 45 medley",
+          "medley intro venus sugar sugar no reply i ll be back drive my car do you want to know secret we can work it out i should have known better nowhere man you re going to lose that girl stars on 45"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0015",
+        "doc0001",
+        "doc0197",
+        "doc0248",
+        "doc0217",
+        "doc0046",
+        "doc0215",
+        "doc0267",
+        "doc0254",
+        "doc0141"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "qw_13803",
+      "Question": "In the books by A A Milne, what was Eeyore?",
+      "TargetDocIds": [
+        "doc0185"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Donkey",
+        "NormalizedValue": "donkey",
+        "Aliases": [
+          "Donkey",
+          "Jenny (donkey)",
+          "Wild donkeys",
+          "Equus africanus asinus",
+          "She ass",
+          "She asses",
+          "Feral donkey",
+          "Equus asinus",
+          "Male donkey",
+          "Domestic ass",
+          "Donkey meat",
+          "She-asses",
+          "She-ass",
+          "Braying",
+          "Mating donkeys",
+          "Donkeys",
+          "Female donkey",
+          "Ass (animal)",
+          "Domestic donkey"
+        ],
+        "NormalizedAliases": [
+          "braying",
+          "ass animal",
+          "male donkey",
+          "mating donkeys",
+          "donkey",
+          "she ass",
+          "female donkey",
+          "donkeys",
+          "wild donkeys",
+          "jenny donkey",
+          "domestic donkey",
+          "equus asinus",
+          "she asses",
+          "equus africanus asinus",
+          "feral donkey",
+          "domestic ass",
+          "donkey meat"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0063",
+        "doc0164",
+        "doc0253",
+        "doc0102",
+        "doc0185",
+        "doc0316",
+        "doc0089",
+        "doc0005",
+        "doc0090",
+        "doc0031"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "tc_543",
+      "Question": "In which sport could the Pacers take on the Pistons?",
+      "TargetDocIds": [
+        "doc0186",
+        "doc0187"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "A: Basketball",
+        "NormalizedValue": "basketball",
+        "Aliases": [
+          "Basketball",
+          "Basketball gear",
+          "Bball",
+          "Boy's Basketball",
+          "B Ball",
+          "Shoot hoops",
+          "Basketball parity worldwide",
+          "Men's Basketball",
+          "High school basketball",
+          "Basketball Worldwide",
+          "Basketball club",
+          "B-ball",
+          "Basket-ball",
+          "Basketball team",
+          "🏀",
+          "Basketball rim",
+          "Basketballer",
+          "Rim (basketball)",
+          "Basket ball",
+          "Basketball net",
+          "Baksetball",
+          "Basketball player",
+          "Basket-Ball",
+          "A: Basketball",
+          "Women's hoops",
+          "Men's basketball",
+          "BasketBall",
+          "Basketball Parity Worldwide",
+          "Basket Ball",
+          "Baketball",
+          "Basketball Player",
+          "B ball",
+          "Unicycle basketball"
+        ],
+        "NormalizedAliases": [
+          "men s basketball",
+          "baksetball",
+          "baketball",
+          "boy s basketball",
+          "basketball club",
+          "high school basketball",
+          "rim basketball",
+          "basketball team",
+          "bball",
+          "unicycle basketball",
+          "basketball worldwide",
+          "shoot hoops",
+          "b ball",
+          "basketball",
+          "basketball net",
+          "women s hoops",
+          "basketball gear",
+          "basketballer",
+          "basket ball",
+          "basketball rim",
+          "🏀",
+          "basketball parity worldwide",
+          "basketball player"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0039",
+        "doc0051",
+        "doc0317",
+        "doc0119",
+        "doc0035",
+        "doc0235",
+        "doc0088",
+        "doc0187",
+        "doc0177",
+        "doc0023"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "bt_2207",
+      "Question": "If you had two eight enders in one bonspiel what are you playing",
+      "TargetDocIds": [
+        "doc0188"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Curling",
+        "NormalizedValue": "curling",
+        "Aliases": [
+          "Curling sheet",
+          "Curling",
+          "Chess on ice",
+          "Curling (sport)",
+          "Button (curling)",
+          "Curling rock",
+          "Curling rink",
+          "Curling shoes",
+          "Roaring game",
+          "The roaring game",
+          "Curling stone",
+          "Hammer (curling)",
+          "Sweeping (sport)",
+          "Curling broom",
+          "Free guard zone",
+          "History of curling"
+        ],
+        "NormalizedAliases": [
+          "curling sheet",
+          "curling rink",
+          "curling shoes",
+          "button curling",
+          "hammer curling",
+          "curling stone",
+          "roaring game",
+          "curling sport",
+          "curling",
+          "sweeping sport",
+          "curling broom",
+          "chess on ice",
+          "curling rock",
+          "history of curling",
+          "free guard zone"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0317",
+        "doc0034",
+        "doc0032",
+        "doc0242",
+        "doc0023",
+        "doc0290",
+        "doc0281",
+        "doc0188",
+        "doc0217",
+        "doc0247"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "tc_518",
+      "Question": "What was Eddie Murphy's first movie?",
+      "TargetDocIds": [
+        "doc0189"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "48 Hours",
+        "NormalizedValue": "48 hours",
+        "Aliases": [
+          "48 time",
+          "48 Hours",
+          "forty-eight  time"
+        ],
+        "NormalizedAliases": [
+          "48 hours",
+          "48 time",
+          "forty eight time"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0249",
+        "doc0296",
+        "doc0252",
+        "doc0280",
+        "doc0189",
+        "doc0288",
+        "doc0254",
+        "doc0049",
+        "doc0111",
+        "doc0247"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_12369",
+      "Question": "\"What year did Jean-Francois Champollion publish the first correct translation of Egyptian hieroglyphs from the Rosetta Stone, the Roman Catholic Church take Galileo Galilei's \"\"Dialogue\"\" off their list of banned books, and Britain repeal the death penalty for over 100 crimes?\"",
+      "TargetDocIds": [
+        "doc0190",
+        "doc0191",
+        "doc0192"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "1822",
+        "NormalizedValue": "1822",
+        "Aliases": [
+          "one thousand, eight hundred and twenty-two",
+          "1822"
+        ],
+        "NormalizedAliases": [
+          "one thousand eight hundred and twenty two",
+          "1822"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0293",
+        "doc0273",
+        "doc0132",
+        "doc0164",
+        "doc0159",
+        "doc0178",
+        "doc0144",
+        "doc0182",
+        "doc0174",
+        "doc0236"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "qw_13701",
+      "Question": "The London production of which play by acclaimed Australian playwright, David Williamson, won him the George Devine Award, the first time for a non-UK writer?",
+      "TargetDocIds": [
+        "doc0193"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "The Removalists",
+        "NormalizedValue": "removalists",
+        "Aliases": [
+          "The Removalists"
+        ],
+        "NormalizedAliases": [
+          "removalists"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0252",
+        "doc0075",
+        "doc0102",
+        "doc0116",
+        "doc0193",
+        "doc0239",
+        "doc0260",
+        "doc0253",
+        "doc0140",
+        "doc0076"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "tc_267",
+      "Question": "\"Who was the target of the failed \"\"Bomb Plot\"\" of 1944?\"",
+      "TargetDocIds": [
+        "doc0194"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Hitler",
+        "NormalizedValue": "hitler",
+        "Aliases": [
+          "Hitlerian",
+          "Adolph Schicklgruber",
+          "HitlerAdolf",
+          "Hitler's medical health",
+          "Adolf Hitle",
+          "Hitlar",
+          "Adolph Hiedler",
+          "Adolf Hiedler",
+          "Adolph Hittler",
+          "Day of Potsdam",
+          "Adolpf Hitler",
+          "Adolf Hister",
+          "Adolf Hitlier",
+          "Adolph Hitler's health",
+          "Hitler's health",
+          "Hitlers",
+          "Aldof Hilter",
+          "HITLER",
+          "Hitler, Adolph",
+          "History of Adolf Hitler",
+          "Hitler,Adolph",
+          "Adolph Hiter",
+          "Adolf Hittler",
+          "Herr Hitler",
+          "Hitler,Adolf",
+          "Adolf Schicklegruber",
+          "Adolf hitler",
+          "Adlof hitler",
+          "Adolph Schickelgruber",
+          "Hitler Adolf",
+          "Hitlers medical health",
+          "HitlerAdolph",
+          "Adolph Schicklegruber",
+          "Adolf Hiler",
+          "Adolf Hitler's medical condition",
+          "Hittler",
+          "Adolf Schickelgruber",
+          "Adolf Hitler",
+          "Hitler's",
+          "Hitler, adolf",
+          "Nazi leader",
+          "Hitler, Adolf",
+          "Herr Wolf",
+          "Adolph Hitler's medical health",
+          "Adolph Hitler",
+          "Adolf Hitler's health",
+          "Adolf Schicklgruber",
+          "AdolphHitler",
+          "Adolf Hilter",
+          "Health of Adolf Hitler",
+          "Adolf Hitler's medical health",
+          "Hitler Adolph",
+          "AdolfHitler",
+          "Adolf HItler",
+          "Hitlet",
+          "Hitler adolf",
+          "Adoff Hitler",
+          "Adolfus Hitler",
+          "Hitler",
+          "Adolph hitler"
+        ],
+        "NormalizedAliases": [
+          "hitler s medical health",
+          "adlof hitler",
+          "adolf hiedler",
+          "hitler adolf",
+          "hitleradolf",
+          "adolpf hitler",
+          "history of adolf hitler",
+          "hitleradolph",
+          "adolphhitler",
+          "adolf hitler s health",
+          "adoff hitler",
+          "hitlar",
+          "adolf hiler",
+          "adolph hiedler",
+          "adolf hitle",
+          "aldof hilter",
+          "adolph hiter",
+          "hitler s",
+          "hitler",
+          "adolf hister",
+          "adolf hittler",
+          "nazi leader",
+          "adolfhitler",
+          "adolf hitler s medical health",
+          "hitler adolph",
+          "hitler s health",
+          "herr hitler",
+          "adolfus hitler",
+          "adolph hitler",
+          "adolph schicklegruber",
+          "adolf hilter",
+          "adolf hitler s medical condition",
+          "health of adolf hitler",
+          "hitlerian",
+          "adolph schicklgruber",
+          "adolph hitler s medical health",
+          "adolph hitler s health",
+          "adolph schickelgruber",
+          "adolf schicklgruber",
+          "day of potsdam",
+          "adolf hitlier",
+          "adolf hitler",
+          "hitlers medical health",
+          "hittler",
+          "hitlers",
+          "herr wolf",
+          "hitlet",
+          "adolf schickelgruber",
+          "adolf schicklegruber",
+          "adolph hittler"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0171",
+        "doc0310",
+        "doc0101",
+        "doc0194",
+        "doc0003",
+        "doc0025",
+        "doc0324",
+        "doc0295",
+        "doc0273",
+        "doc0291"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_13276",
+      "Question": "\"Which US president was behind \"\"The Indian Removal Act\"\" of 1830, which paved the way for the reluctant and often forcible emigration of tens of thousands of American Indians to the West?\"",
+      "TargetDocIds": [
+        "doc0195",
+        "doc0196"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Andrew Jackson",
+        "NormalizedValue": "andrew jackson",
+        "Aliases": [
+          "Seventh President of the United States",
+          "Andrew Jackson presidency",
+          "Andrew Jackson/Second Inaugural Address",
+          "Andrew Jacksons presidency",
+          "Sharp Knife",
+          "President Andrew Jackson",
+          "Andrew Jackson assassination attempts",
+          "Jacksoninan Party (United States)",
+          "Jackson administration",
+          "Elizabeth Hutchinson Jackson",
+          "7th President of the United States",
+          "Andrew Jackson/First Inaugural Address",
+          "Andrew Jackson, Sr.",
+          "Age of Jackson",
+          "Hero of New Orleans",
+          "President Jackson",
+          "Jackson Administration",
+          "Robert B. Randolph",
+          "Jacksons bank veto",
+          "Andrew jackson",
+          "President Andrew Jackson’s",
+          "Andrew Jackson"
+        ],
+        "NormalizedAliases": [
+          "andrew jackson sr",
+          "president andrew jackson",
+          "andrew jackson first inaugural address",
+          "andrew jackson presidency",
+          "robert b randolph",
+          "7th president of united states",
+          "andrew jacksons presidency",
+          "hero of new orleans",
+          "sharp knife",
+          "president jackson",
+          "jackson administration",
+          "jacksons bank veto",
+          "andrew jackson",
+          "seventh president of united states",
+          "elizabeth hutchinson jackson",
+          "andrew jackson second inaugural address",
+          "president andrew jackson s",
+          "andrew jackson assassination attempts",
+          "age of jackson",
+          "jacksoninan party united states"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0083",
+        "doc0195",
+        "doc0155",
+        "doc0248",
+        "doc0196",
+        "doc0018",
+        "doc0202",
+        "doc0241",
+        "doc0289",
+        "doc0071"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "bt_1659",
+      "Question": "Who had a No 1 in the 80's with Karma Chameleon",
+      "TargetDocIds": [
+        "doc0197"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Culture Club",
+        "NormalizedValue": "culture club",
+        "Aliases": [
+          "Culture Club",
+          "Culture club"
+        ],
+        "NormalizedAliases": [
+          "culture club"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0173",
+        "doc0262",
+        "doc0247",
+        "doc0147",
+        "doc0190",
+        "doc0122",
+        "doc0126",
+        "doc0197",
+        "doc0242",
+        "doc0108"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "qw_12131",
+      "Question": "What country in North Africa, bordered by Tunisia, Libya, Niger, Mali, Mauritania, Western Sahara, Morocco and the Mediterranean Sea, is the largest country on the Mediterranean, and the second largest on the African continent and in the Arab world?",
+      "TargetDocIds": [
+        "doc0198",
+        "doc0199",
+        "doc0200",
+        "doc0201",
+        "doc0202",
+        "doc0203",
+        "doc0204",
+        "doc0205",
+        "doc0206",
+        "doc0207"
+      ],
+      "DistractorDocIds": [],
+      "Answer": {
+        "Value": "Algeria",
+        "NormalizedValue": "algeria",
+        "Aliases": [
+          "Popular Democratic Republic of Algeria",
+          "AlgeriA",
+          "Name of Algeria",
+          "Algerian People's Democratic Republic",
+          "Al-Jumhūrīyah al-Jazā’irīyah",
+          "الجزائر",
+          "Algeria country",
+          "Algerie",
+          "ISO 3166-1:DZ",
+          "Algeria",
+          "Algerian Peoples Democratic Republic",
+          "Dzayer",
+          "Administrative divisions of Algeria",
+          "People’s Democratic Republic of Algeria",
+          "People's Democratic Algerian Republic",
+          "Ad-Dīmuqrāṭīyah ash-Sha’bīyah",
+          "Subdivision of Algeria",
+          "Al Jumhuriyah al Jaza'iriyah ad Dimuqratiyah ash Shabiyah",
+          "Subdivisions of Algeria",
+          "Algérie",
+          "Etymology of Algeria",
+          "Algerian State",
+          "République algérienne démocratique et populaire",
+          "Republic of Algeria",
+          "People's Republic of Algeria",
+          "Algery",
+          "Al-Jumhuriyah al-Jaza'iriyah",
+          "People's Democratic Republic of Algeria",
+          "الجمهورية الجزائرية الديمقراطية الشعبية",
+          "Ad-Dimuqratiyah ash-Sha'biyah"
+        ],
+        "NormalizedAliases": [
+          "al jumhuriyah al jaza iriyah ad dimuqratiyah ash shabiyah",
+          "algeria",
+          "algerian peoples democratic republic",
+          "republic of algeria",
+          "algery",
+          "al jumhūrīyah al jazā irīyah",
+          "الجزائر",
+          "people s republic of algeria",
+          "الجمهورية الجزائرية الديمقراطية الشعبية",
+          "etymology of algeria",
+          "iso 3166 1 dz",
+          "algerie",
+          "popular democratic republic of algeria",
+          "algeria country",
+          "ad dīmuqrāṭīyah ash sha bīyah",
+          "name of algeria",
+          "people s democratic algerian republic",
+          "subdivisions of algeria",
+          "algérie",
+          "people s democratic republic of algeria",
+          "algerian state",
+          "algerian people s democratic republic",
+          "subdivision of algeria",
+          "administrative divisions of algeria",
+          "république algérienne démocratique et populaire",
+          "al jumhuriyah al jaza iriyah",
+          "dzayer",
+          "ad dimuqratiyah ash sha biyah"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0204",
+        "doc0200",
+        "doc0206",
+        "doc0125",
+        "doc0205",
+        "doc0199",
+        "doc0201",
+        "doc0207",
+        "doc0203",
+        "doc0098"
+      ],
+      "RetrievalPrecision": 0.8
+    }
+  ],
+  "Seed": 42,
+  "NumSamples": 100,
+  "CorpusStats": {
+    "TotalCorpusDocs": 327,
+    "UniqueTargetDocs": 180,
+    "NonTargetNoiseDocs": 147,
+    "ExtraUnreferencedDocIds": [
+      "doc0208",
+      "doc0209",
+      "doc0210",
+      "doc0211",
+      "doc0212",
+      "doc0213",
+      "doc0214",
+      "doc0215",
+      "doc0216",
+      "doc0217",
+      "doc0218",
+      "doc0219",
+      "doc0220",
+      "doc0221",
+      "doc0222",
+      "doc0223",
+      "doc0224",
+      "doc0225",
+      "doc0226",
+      "doc0227",
+      "doc0228",
+      "doc0229",
+      "doc0230",
+      "doc0231",
+      "doc0232",
+      "doc0233",
+      "doc0234",
+      "doc0235",
+      "doc0236",
+      "doc0237",
+      "doc0238",
+      "doc0239",
+      "doc0240",
+      "doc0241",
+      "doc0242",
+      "doc0243",
+      "doc0244",
+      "doc0245",
+      "doc0246",
+      "doc0247",
+      "doc0248",
+      "doc0249",
+      "doc0250",
+      "doc0251",
+      "doc0252",
+      "doc0253",
+      "doc0254",
+      "doc0255",
+      "doc0256",
+      "doc0257",
+      "doc0258",
+      "doc0259",
+      "doc0260",
+      "doc0261",
+      "doc0262",
+      "doc0263",
+      "doc0264",
+      "doc0265",
+      "doc0266",
+      "doc0267",
+      "doc0268",
+      "doc0269",
+      "doc0270",
+      "doc0271",
+      "doc0272",
+      "doc0273",
+      "doc0274",
+      "doc0275",
+      "doc0276",
+      "doc0277",
+      "doc0278",
+      "doc0279",
+      "doc0280",
+      "doc0281",
+      "doc0282",
+      "doc0283",
+      "doc0284",
+      "doc0285",
+      "doc0286",
+      "doc0287",
+      "doc0288",
+      "doc0289",
+      "doc0290",
+      "doc0291",
+      "doc0292",
+      "doc0293",
+      "doc0294",
+      "doc0295",
+      "doc0296",
+      "doc0297",
+      "doc0298",
+      "doc0299",
+      "doc0300",
+      "doc0301",
+      "doc0302",
+      "doc0303",
+      "doc0304",
+      "doc0305",
+      "doc0306",
+      "doc0307",
+      "doc0308",
+      "doc0309",
+      "doc0310",
+      "doc0311",
+      "doc0312",
+      "doc0313",
+      "doc0314",
+      "doc0315",
+      "doc0316",
+      "doc0317",
+      "doc0318",
+      "doc0319",
+      "doc0320",
+      "doc0321",
+      "doc0322",
+      "doc0323",
+      "doc0324",
+      "doc0325",
+      "doc0326",
+      "doc0327"
+    ]
+  }
+}
