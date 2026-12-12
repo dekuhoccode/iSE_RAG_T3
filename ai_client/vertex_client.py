@@ -1,6 +1,7 @@
 from pathlib import Path
 
 from google import genai
+from google.genai import types
 
 from .base import BaseAIClient
 
@@ -34,7 +35,19 @@ class VertexAIClient(BaseAIClient):
     def generate(
         self,
         prompt: str,
-        model: str = "gemini-3-flash-preview",
+        model: str = "gemini-3.1-flash-lite",
+        temperature: float | None = None,
+        max_output_tokens: int | None = None,
     ) -> str:
-        response = self.client.models.generate_content(model=model, contents=prompt)
-        return response.text
+        config_kwargs: dict[str, float | int] = {}
+        if temperature is not None:
+            config_kwargs["temperature"] = temperature
+        if max_output_tokens is not None:
+            config_kwargs["max_output_tokens"] = max_output_tokens
+        config = types.GenerateContentConfig(**config_kwargs) if config_kwargs else None
+        response = self.client.models.generate_content(
+            model=model,
+            contents=prompt,
+            config=config,
+        )
+        return response.text or ""

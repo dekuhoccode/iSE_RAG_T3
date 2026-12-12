@@ -2,6 +2,71 @@ import re
 
 from ai_client import BaseAIClient, VertexAIClient
 
+# Verbatim prompt templates from Appendix A of:
+# "ASTUTE RAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts
+# for Large Language Models" (Wang et al., ACL 2025)
+ASTUTE_P_GEN = (
+    "Generate a document that provides accurate and relevant information to answer the given question.\n"
+    "If the information is unclear or uncertain, explicitly state 'I don't know' to avoid any hallucinations.\n\n"
+    "Question: {question} Document:"
+)
+
+ASTUTE_P_CON = (
+    "Task: Consolidate information from both your own memorized documents and externally retrieved documents in response to the given question.\n\n"
+    "* For documents that provide consistent information, cluster them together and summarize the key details into a single, concise document.\n"
+    "* For documents with conflicting information, separate them into distinct documents, ensuring each captures the unique perspective or data.\n"
+    "* Exclude any information irrelevant to the query.\n"
+    "For each new document created, clearly indicate:\n"
+    "* Whether the source was from memory or an external retrieval.\n"
+    "* The original document numbers for transparency.\n\n"
+    "Initial Context: {context_init}\n"
+    "Last Context: {last_context}\n"
+    "Question: {question}\n"
+    "New Context:"
+)
+
+ASTUTE_P_ANS = (
+    "Task: Answer a given question using the consolidated information from both your own memorized documents and externally retrieved documents.\n\n"
+    "Step 1: Consolidate information\n"
+    "* For documents that provide consistent information, cluster them together and summarize the key details into a single, concise document.\n"
+    "* For documents with conflicting information, separate them into distinct documents, ensuring each captures the unique perspective or data.\n"
+    "* Exclude any information irrelevant to the query.\n"
+    "For each new document created, clearly indicate:\n"
+    "* Whether the source was from memory or an external retrieval.\n"
+    "* The original document numbers for transparency.\n\n"
+    "Step 2: Propose Answers and Assign Confidence\n"
+    "For each group of documents, propose a possible answer and assign a confidence score based on the credibility and agreement of the information.\n\n"
+    "Step 3: Select the Final Answer\n"
+    "After evaluating all groups, select the most accurate and well-supported answer.\n"
+    "Highlight your exact answer within <ANSWER> your answer </ANSWER>.\n\n"
+    "Initial Context: {context_init}\n"
+    "{consolidated_context_line}"
+    "Question: {question}\n"
+    "Answer:"
+)
+
+
+def _is_unknown_internal_passage(text: str) -> bool:
+    """Return True if the LLM declined to generate an internal passage ('I don't know')."""
+    cleaned = text.strip().strip("'\"").strip()
+    if not cleaned:
+        return True
+    normalized = cleaned.lower().rstrip(".!")
+    if normalized in {"i don't know", "i don\u2019t know", "i do not know"}:
+        return True
+    return bool(
+        re.match(r"^i\s+(?:don['\u2019]t|do\s+not)\s+know(?:\s*[.,!;\n]|$)", cleaned, flags=re.IGNORECASE)
+    )
+
+
+def _format_astute_context(documents: list[str], sources: list[int]) -> str:
+    """Serialize <D_0, S_0> with sequential document numbers and paper source labels."""
+    formatted_docs: list[str] = []
+    for idx, (doc, is_external) in enumerate(zip(documents, sources), start=1):
+        source_label = "external retrieval" if is_external else "own memory"
+        formatted_docs.append(f"Document {idx} (Source: {source_label}):\n{doc}")
+    return "\n\n".join(formatted_docs)
+
 
 class GenerationClient:
     """Client tối giản cho các bước sinh câu trả lời và chấm điểm trong RAG pipeline."""
@@ -9,12 +74,12 @@ class GenerationClient:
     def __init__(
         self,
         ai_client: BaseAIClient | None = None,
-        model: str = "gemini-3-flash-preview",
-        judge_model: str | None = None,
+        model: str = "gemini-3.1-flash-lite",
+        judge_model: str = "gemini-3.8-flash",
     ) -> None:
         self.ai_client = ai_client or VertexAIClient()
         self.model = model
-        self.judge_model = judge_model or model
+        self.judge_model = judge_model
 
     def no_rag_generation(self, query: str) -> str:
         """Sinh câu trả lời trực tiếp từ LLM (đặt đáp án trong thẻ <ANSWER>)."""
@@ -43,129 +108,93 @@ class GenerationClient:
         prompt: str,
         context: list[str],
         t: int = 1,
+        m_hat: int = 1,
+        temperature: float = 0.0,
+        max_output_tokens: int = 1024,
     ) -> str:
-        """Astute RAG - Based on Algorithm 1 (ACL 2025).
+        """Astute RAG Generation (Algorithm 1 & Appendix A, Wang et al., ACL 2025).
 
         Args:
-            prompt: Question to answer.
-            context: List of retrieved passages.
-            t: Number of consolidation iterations (default: 1, total LLM calls = t + 1).
+            prompt: Query q to answer.
+            context: Retrieved passages E = [e_1, ..., e_n].
+            t: Number of consolidation iterations (default: 1, Section 5.1).
+            m_hat: Max number of generated internal passages (default: 1, Section 5.1).
+            temperature: Generation temperature (default: 0.0, Section 5.1).
+            max_output_tokens: Maximum output tokens (default: 1024, Section 5.1).
         """
         if t < 1:
             raise ValueError("t must be >= 1")
-
+        if m_hat < 1:
+            raise ValueError("m_hat must be >= 1")
+        if m_hat > 1:
+            raise ValueError(
+                "Appendix A of the Astute RAG paper only specifies the prompt template p_gen for m_hat=1."
+            )
         if isinstance(context, str):
             raise TypeError("context must be a list of passages")
 
-        # STEP 1: Adaptive Internal Knowledge Generation
-        internal_prompt = f"""
-Using only your internal knowledge, write at most one
-passage containing accurate and relevant information
-that can help answer the question.
-
-If you do not have sufficiently reliable knowledge,
-respond with "I don't know" rather than invent facts.
-
-Question: {prompt}
-
-Document:
-"""
-        internal_knowledge = self.ai_client.generate(
-            prompt=internal_prompt,
+        # Line 1 (Sec. 4.2): Adaptively generate passages: I <- M(p_gen, q, m_hat)
+        p_gen_prompt = ASTUTE_P_GEN.format(question=prompt)
+        generated_passage = self.ai_client.generate(
+            prompt=p_gen_prompt,
             model=self.model,
+            temperature=temperature,
+            max_output_tokens=max_output_tokens,
         ).strip()
 
-        # Assign source labels to original passages
-        documents = [
-            f"[E{i} | External Retrieval]\n{passage}"
-            for i, passage in enumerate(context, start=1)
-        ]
+        internal_passages: list[str] = (
+            [] if _is_unknown_internal_passage(generated_passage) else [generated_passage]
+        )
 
-        if internal_knowledge and internal_knowledge.lower().rstrip(".") != "i don't know":
-            documents.append(f"[I1 | Internal Memory]\n{internal_knowledge}")
+        # Line 2 (Sec. 4.3): Combine internal and external passages: D_0 <- E (+) I
+        d_0: list[str] = list(context) + internal_passages
+        # Line 3 (Sec. 4.3): Assign passage sources: S_0 <- [1_{d in E} for d in D_0]
+        s_0: list[int] = [1] * len(context) + [0] * len(internal_passages)
 
-        initial_context = "\n\n".join(documents)
-        last_context = initial_context
+        context_init = _format_astute_context(d_0, s_0)
 
-        consolidation_rules = """
-- Merge passages that agree into concise knowledge groups.
-- Keep contradictory claims in separate groups.
-- Remove material unrelated to the question.
-- Retain all relevant competing interpretations.
-- For every group, preserve the original document IDs
-  and distinguish internal memory from external retrieval.
-"""
+        # Lines 4-11 (Sec. 4.3 & Sec. 4.4): Iterative consolidation and answer finalization
+        if t > 1:
+            last_context = context_init
+            for _ in range(t - 1):
+                p_con_prompt = ASTUTE_P_CON.format(
+                    context_init=context_init,
+                    last_context=last_context,
+                    question=prompt,
+                )
+                last_context = self.ai_client.generate(
+                    prompt=p_con_prompt,
+                    model=self.model,
+                    temperature=temperature,
+                    max_output_tokens=max_output_tokens,
+                ).strip()
 
-        # STEP 2: Iterative Knowledge Consolidation (t - 1 rounds)
-        for _ in range(t - 1):
-            consolidate_prompt = f"""
-Organize and refine the available knowledge.
-
-Rules:
-{consolidation_rules}
-
-Original Context:
-{initial_context}
-
-Previous Consolidated Context:
-{last_context}
-
-Question:
-{prompt}
-
-Updated Knowledge Groups:
-"""
-            last_context = self.ai_client.generate(
-                prompt=consolidate_prompt,
+            p_ans_prompt = ASTUTE_P_ANS.format(
+                context_init=context_init,
+                consolidated_context_line=f"Consolidated Context: {last_context}\n",
+                question=prompt,
+            )
+            answer = self.ai_client.generate(
+                prompt=p_ans_prompt,
                 model=self.model,
+                temperature=temperature,
+                max_output_tokens=max_output_tokens,
+            )
+        else:
+            p_ans_prompt = ASTUTE_P_ANS.format(
+                context_init=context_init,
+                consolidated_context_line="",
+                question=prompt,
+            )
+            answer = self.ai_client.generate(
+                prompt=p_ans_prompt,
+                model=self.model,
+                temperature=temperature,
+                max_output_tokens=max_output_tokens,
             )
 
-        previous_context = (
-            f"Previous Consolidated Context:\n{last_context}\n" if t > 1 else ""
-        )
-
-        # STEP 3: Final Consolidation + Answer Selection
-        final_prompt = f"""
-Answer the question by evaluating both internally
-generated knowledge and externally retrieved evidence.
-
-Stage 1 - Knowledge consolidation:
-{consolidation_rules}
-
-Stage 2 - Candidate answers:
-Generate a possible answer from each relevant group.
-Assign each candidate a confidence score from 0 to 100.
-
-Evaluate reliability using:
-- Origin and credibility of the supporting information.
-- Agreement between internal and external knowledge.
-- Frequency of supporting evidence.
-- Relevance and completeness of the information.
-
-Do not automatically favor either internal knowledge
-or external retrieval.
-
-Stage 3 - Final answer:
-Compare all candidates and choose the best-supported
-answer.
-
-Place only the concise final answer between
-<ANSWER> and </ANSWER> tags.
-
-Original Context:
-{initial_context}
-
-{previous_context}
-
-Question:
-{prompt}
-
-Response:
-"""
-        return self.ai_client.generate(
-            prompt=final_prompt,
-            model=self.model,
-        )
+        # Line 12: return a
+        return answer
 
     def llm_judge(
         self,

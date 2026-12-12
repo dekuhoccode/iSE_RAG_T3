@@ -9,5 +9,11 @@ class BaseAIClient(ABC):
         """Tạo vector embedding từ văn bản."""
 
     @abstractmethod
-    def generate(self, prompt: str, model: str) -> str:
+    def generate(
+        self,
+        prompt: str,
+        model: str,
+        temperature: float | None = None,
+        max_output_tokens: int | None = None,
+    ) -> str:
         """Sinh văn bản từ tên model và prompt."""
