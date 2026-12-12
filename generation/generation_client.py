@@ -45,6 +45,30 @@ ASTUTE_P_ANS = (
     "Answer:"
 )
 
+# Prompt templates for Answer Refinement baseline
+# (Appendix C, "ASTUTE RAG", Wang et al., ACL 2025)
+ANSWER_REFINEMENT_P_INIT = (
+    "Answer the following question concisely and accurately using only your own internal knowledge.\n"
+    "If you do not know the answer, explicitly state 'I don't know'.\n"
+    "Place only the concise final answer between <ANSWER> and </ANSWER> tags.\n\n"
+    "Question: {question}\n"
+    "Answer:"
+)
+
+ANSWER_REFINEMENT_P_REFINE = (
+    "Task: Reconsider your initial answer to the given question using the externally retrieved documents below.\n\n"
+    "Instructions:\n"
+    "* Evaluate whether the retrieved documents provide relevant and reliable evidence for the question.\n"
+    "* Note that retrieved documents may be helpful and accurate, or they may be irrelevant, incomplete, or misleading.\n"
+    "* Revise your initial answer if the retrieved documents provide credible evidence that corrects or improves it.\n"
+    "* Keep your initial answer if the retrieved documents are irrelevant, unhelpful, or conflict unreliably with your knowledge.\n"
+    "* Briefly explain whether you keep or revise your initial answer, then place only the concise final answer inside a single <ANSWER> and </ANSWER> tag pair.\n\n"
+    "Question: {question}\n\n"
+    "Initial Answer (from your own knowledge): {initial_answer}\n\n"
+    "Retrieved Documents:\n{retrieved_context}\n\n"
+    "Refined Answer:"
+)
+
 
 def _is_unknown_internal_passage(text: str) -> bool:
     """Return True if the LLM declined to generate an internal passage ('I don't know')."""
@@ -66,6 +90,35 @@ def _format_astute_context(documents: list[str], sources: list[int]) -> str:
         source_label = "external retrieval" if is_external else "own memory"
         formatted_docs.append(f"Document {idx} (Source: {source_label}):\n{doc}")
     return "\n\n".join(formatted_docs)
+
+
+def _extract_answer_tag(text: str) -> str:
+    """Extract text inside <ANSWER>...</ANSWER> tags if present, ignoring <think> blocks."""
+    if not text:
+        return ""
+    cleaned = re.sub(r"<think>.*?</think>", "", text, flags=re.DOTALL | re.IGNORECASE)
+    match = re.search(r"<ANSWER>(.*?)</ANSWER>", cleaned, flags=re.DOTALL | re.IGNORECASE)
+    if match:
+        return match.group(1).strip()
+    return cleaned.strip()
+
+
+def _format_retrieved_context(context: str | list[str]) -> str:
+    """Format retrieved passages (a single string or list of passages) for refinement prompting."""
+    if isinstance(context, str):
+        return context.strip()
+    if not isinstance(context, (list, tuple)):
+        raise TypeError("context must be a string or a list of passages")
+    cleaned_docs: list[str] = []
+    for doc in context:
+        if not isinstance(doc, str):
+            raise TypeError("each item in context must be a string")
+        cleaned = doc.strip()
+        if cleaned:
+            cleaned_docs.append(cleaned)
+    return "\n\n".join(
+        f"Document {idx}:\n{doc}" for idx, doc in enumerate(cleaned_docs, start=1)
+    )
 
 
 class GenerationClient:
@@ -195,6 +248,61 @@ class GenerationClient:
 
         # Line 12: return a
         return answer
+
+    def answer_refinement_generation(
+        self,
+        prompt: str,
+        context: str | list[str],
+        temperature: float = 0.0,
+        max_output_tokens: int = 1024,
+    ) -> str:
+        """Answer Refinement: sinh đáp án ban đầu từ kiến thức nội tại, sau đó xem xét lại với tài liệu truy xuất.
+
+        Args:
+            prompt: Câu hỏi cần trả lời.
+            context: Ngữ cảnh truy xuất (chuỗi văn bản hoặc danh sách các đoạn văn bản).
+            temperature: Nhiệt độ sinh văn bản (mặc định: 0.0).
+            max_output_tokens: Số token đầu ra tối đa (mặc định: 1024).
+
+        Returns:
+            Câu trả lời sau khi xem xét/tinh chỉnh với tài liệu truy xuất (đặt đáp án trong thẻ <ANSWER>).
+        """
+        retrieved_context = _format_retrieved_context(context)
+
+        # Bước 1: Yêu cầu model tự trả lời chỉ dựa trên kiến thức nội tại
+        init_prompt = ANSWER_REFINEMENT_P_INIT.format(question=prompt)
+        initial_response = (
+            self.ai_client.generate(
+                prompt=init_prompt,
+                model=self.model,
+                temperature=temperature,
+                max_output_tokens=max_output_tokens,
+            )
+            or ""
+        )
+
+        # Nếu không có tài liệu truy xuất, trả về trực tiếp đáp án nội tại
+        if not retrieved_context:
+            return initial_response
+
+        initial_answer = _extract_answer_tag(initial_response) or "I don't know"
+
+        # Bước 2: Cung cấp tài liệu truy xuất để model quyết định giữ nguyên hay thay đổi đáp án ban đầu
+        refine_prompt = ANSWER_REFINEMENT_P_REFINE.format(
+            question=prompt,
+            initial_answer=initial_answer,
+            retrieved_context=retrieved_context,
+        )
+        refined_response = (
+            self.ai_client.generate(
+                prompt=refine_prompt,
+                model=self.model,
+                temperature=temperature,
+                max_output_tokens=max_output_tokens,
+            )
+            or ""
+        )
+        return refined_response
 
     def llm_judge(
         self,
