@@ -36,14 +36,15 @@ def extract_answer(raw_response: str) -> str:
     if not raw_response:
         return ""
 
+    cleaned = re.sub(r"<think>.*?</think>", "", raw_response, flags=re.DOTALL | re.IGNORECASE)
     match = re.search(
         r"<ANSWER>(.*?)</ANSWER>",
-        raw_response,
+        cleaned,
         flags=re.DOTALL | re.IGNORECASE,
     )
     if match:
         return match.group(1).strip()
-    return raw_response.strip()
+    return cleaned.strip()
 
 
 def normalize_text(text: str) -> str:
