@@ -1,18 +1,21 @@
+from __future__ import annotations
+
 import argparse
 import json
 import time
 from datetime import datetime, timezone
 from pathlib import Path
+from typing import TYPE_CHECKING
 
-import numpy as np
-
-from ai_client import QwenAIClient, VertexAIClient
-from eval.loader import get_dataset_config, load_chunks_and_vectors, load_test_samples
+from eval.analyze_results import run_offline_analysis
 from eval.metrics import calc_exact_match, calc_retrieval_metrics, extract_answer
-from eval.reporter import export_evaluation_outputs
-from generation import GenerationClient
-from retrieval import RetrievalClient
-from schema import Chunk, RetrievedChunk
+
+if TYPE_CHECKING:
+    import numpy as np
+
+    from generation import GenerationClient
+    from retrieval import RetrievalClient
+    from schema import Chunk, RetrievedChunk
 
 DEFAULT_DATASETS = ["nq", "triviaqa", "bioasq", "popqa"]
 SUPPORTED_DATASETS = ["nq", "triviaqa", "bioasq", "popqa", "asqa", "rgb"]
@@ -58,8 +61,11 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--output-dir",
-        default="outputs",
-        help="Thư mục lưu fullresult.json, basic_metrics.xlsx và checkpoints (mặc định: outputs).",
+        default=None,
+        help=(
+            "Thư mục lưu fullresult.json, basic_metrics.xlsx, checkpoints hoặc 3 file Excel phân tích "
+            "(mặc định: outputs; khi dùng --analyze-only mặc định là thư mục chứa --input-json)."
+        ),
     )
     parser.add_argument(
         "--index-root",
@@ -109,6 +115,33 @@ def parse_args() -> argparse.Namespace:
         "--embedding-model",
         default="gemini-embedding-001",
         help="Tên model embedding cho Dense/Hybrid retrieval (mặc định: gemini-embedding-001).",
+    )
+    parser.add_argument(
+        "--analyze-only",
+        action="store_true",
+        help="Chỉ chạy phân tích ngoại tuyến từ file fullresult.json để sinh 3 file Excel (không gọi LLM/retrieval).",
+    )
+    parser.add_argument(
+        "--input-json",
+        default=None,
+        help="Đường dẫn tới file fullresult.json khi chạy --analyze-only (mặc định: <output-dir>/fullresult.json).",
+    )
+    parser.add_argument(
+        "--correct-metric",
+        default="em",
+        choices=["em", "correctness"],
+        help="Tiêu chí xác định Đúng/Sai khi phân tích ngoại tuyến: 'em' (mặc định: em == 1) hoặc 'correctness'.",
+    )
+    parser.add_argument(
+        "--threshold",
+        type=float,
+        default=0.8,
+        help="Ngưỡng điểm correctness khi phân tích ngoại tuyến (mặc định: 0.8).",
+    )
+    parser.add_argument(
+        "--no-per-dataset-sheets",
+        action="store_true",
+        help="Không tách thêm sheet theo từng dataset trong astute_error_logs.xlsx.",
     )
     return parser.parse_args()
 
@@ -236,6 +269,10 @@ def create_clients(
     args: argparse.Namespace,
 ) -> tuple[RetrievalClient, GenerationClient, GenerationClient]:
     """Khởi tạo RetrievalClient, GenerationClient (sinh câu trả lời) và JudgeClient."""
+    from ai_client import QwenAIClient, VertexAIClient
+    from generation import GenerationClient
+    from retrieval import RetrievalClient
+
     vertex_client = VertexAIClient()
     qwen_client = QwenAIClient() if ("qwen" in (args.ai_backend, args.judge_backend)) else None
 
@@ -280,6 +317,8 @@ def evaluate_single_dataset(
     judge_client: GenerationClient,
 ) -> tuple[dict[str, dict[str, float]], dict[str, dict[str, float | None]], str, list[dict]]:
     """Chạy đánh giá độc lập cho 1 dataset (Retrieval + 3 chế độ Generation + Checkpoint)."""
+    from eval.loader import get_dataset_config, load_chunks_and_vectors, load_test_samples
+
     cfg = get_dataset_config(dataset_name)
     resume = not args.no_resume
 
@@ -577,6 +616,32 @@ def evaluate_single_dataset(
 
 def main() -> None:
     args = parse_args()
+
+    if args.analyze_only:
+        input_json = (
+            Path(args.input_json)
+            if args.input_json
+            else Path(args.output_dir or "outputs") / "fullresult.json"
+        )
+        analysis_output_dir = Path(args.output_dir) if args.output_dir else input_json.parent
+        paths, _, summary_text = run_offline_analysis(
+            input_json=input_json,
+            output_dir=analysis_output_dir,
+            correct_metric=args.correct_metric,
+            threshold=args.threshold,
+            per_dataset_sheets=not args.no_per_dataset_sheets,
+        )
+        print("\n" + summary_text)
+        print("\nĐã xuất 3 file Excel phân tích:")
+        for name, path in paths.items():
+            print(f"  - {name}: {path}")
+        return
+
+    if not args.output_dir:
+        args.output_dir = "outputs"
+
+    from eval.reporter import export_evaluation_outputs
+
     datasets = [ds.strip().lower() for ds in args.datasets]
     retrieval_client, gen_client, judge_client = create_clients(args)
 
