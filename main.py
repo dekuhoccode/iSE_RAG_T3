@@ -128,9 +128,12 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--correct-metric",
-        default="em",
-        choices=["em", "correctness"],
-        help="Tiêu chí xác định Đúng/Sai khi phân tích ngoại tuyến: 'em' (mặc định: em == 1) hoặc 'correctness'.",
+        default="em_or_correctness",
+        choices=["em", "correctness", "em_or_correctness"],
+        help=(
+            "Tiêu chí xác định Đúng/Sai khi phân tích ngoại tuyến: 'em_or_correctness' "
+            "(mặc định: em == 1 hoặc em == 0 và correctness >= threshold), 'em' hoặc 'correctness'."
+        ),
     )
     parser.add_argument(
         "--threshold",

@@ -344,15 +344,22 @@ def _resolve_has_gold_chunk(
 
 def is_prediction_correct(
     metrics: dict[str, Any],
-    correct_metric: str = "em",
+    correct_metric: str = "em_or_correctness",
     threshold: float = 0.8,
 ) -> bool:
-    """Xác định dự đoán Đúng/Sai theo EM (mặc định em == 1) hoặc ngưỡng correctness."""
+    """Xác định dự đoán Đúng/Sai theo EM, Correctness, hoặc kết hợp (em == 1 hoặc em == 0 và correctness >= threshold)."""
     if correct_metric == "em":
         return _safe_float(metrics.get("em"), 0.0) >= 1.0
     if correct_metric == "correctness":
         return _safe_float(metrics.get("correctness"), 0.0) >= threshold
-    raise ValueError(f"Tiêu chí đánh giá không hợp lệ: '{correct_metric}' (chỉ hỗ trợ 'em' hoặc 'correctness').")
+    if correct_metric == "em_or_correctness":
+        em_val = _safe_float(metrics.get("em"), 0.0)
+        corr_val = _safe_float(metrics.get("correctness"), 0.0)
+        return (em_val >= 1.0) or (em_val < 1.0 and corr_val >= threshold)
+    raise ValueError(
+        f"Tiêu chí đánh giá không hợp lệ: '{correct_metric}' "
+        "(chỉ hỗ trợ 'em', 'correctness' hoặc 'em_or_correctness')."
+    )
 
 
 def classify_conflict_group(no_rag_ok: bool, std_rag_ok: bool) -> str:
@@ -449,7 +456,7 @@ def classify_astute_error(
 
 def load_and_analyze_fullresult(
     input_json: str | Path,
-    correct_metric: str = "em",
+    correct_metric: str = "em_or_correctness",
     threshold: float = 0.8,
 ) -> tuple[list[AnalyzedQuestion], list[str], dict[str, Any]]:
     """Đọc fullresult.json và phân tích ngoại tuyến toàn bộ câu hỏi (không gọi LLM/API)."""
@@ -887,6 +894,8 @@ STYLE_TOTAL_PCT = CellStyle(
 def _format_criterion_text(correct_metric: str, threshold: float) -> str:
     if correct_metric == "em":
         return f"Exact Match (em == 1 là Đúng; ERR_05 dùng correctness >= {threshold:.2f})"
+    if correct_metric == "em_or_correctness":
+        return f"Kết hợp EM / Correctness (em == 1 hoặc em == 0 và correctness >= {threshold:.2f} là Đúng)"
     return f"LLM Judge Correctness (correctness >= {threshold:.2f} là Đúng)"
 
 
@@ -1603,7 +1612,7 @@ def build_analysis_console_summary(
 def run_offline_analysis(
     input_json: str | Path,
     output_dir: str | Path | None = None,
-    correct_metric: str = "em",
+    correct_metric: str = "em_or_correctness",
     threshold: float = 0.8,
     per_dataset_sheets: bool = True,
     excel_engine: str = "auto",
@@ -1680,9 +1689,12 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--correct-metric",
-        default="em",
-        choices=["em", "correctness"],
-        help="Tiêu chí xác định câu trả lời Đúng/Sai: 'em' (mặc định: em == 1) hoặc 'correctness'.",
+        default="em_or_correctness",
+        choices=["em", "correctness", "em_or_correctness"],
+        help=(
+            "Tiêu chí xác định câu trả lời Đúng/Sai: 'em_or_correctness' "
+            "(mặc định: em == 1 hoặc em == 0 và correctness >= threshold), 'em' hoặc 'correctness'."
+        ),
     )
     parser.add_argument(
         "--threshold",
