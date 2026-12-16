@@ -1,0 +1,6283 @@
+{
+  "Data": [
+    {
+      "QuestionId": "nq_val_2619",
+      "Question": "where does the karate kid 2010 take place",
+      "TargetDocIds": [
+        "doc0001",
+        "doc0002",
+        "doc0008",
+        "doc0009"
+      ],
+      "DistractorDocIds": [
+        "doc0003",
+        "doc0004",
+        "doc0005",
+        "doc0006",
+        "doc0007",
+        "doc0010",
+        "doc0011",
+        "doc0012",
+        "doc0013",
+        "doc0014",
+        "doc0015",
+        "doc0016",
+        "doc0017",
+        "doc0018",
+        "doc0019",
+        "doc0020"
+      ],
+      "Answer": {
+        "Value": "China",
+        "NormalizedValue": "china",
+        "Aliases": [
+          "China",
+          "Beijing",
+          "Beijing, China"
+        ],
+        "NormalizedAliases": [
+          "china",
+          "beijing",
+          "beijing china"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0001",
+        "doc0002",
+        "doc0003",
+        "doc0004",
+        "doc0005",
+        "doc0006",
+        "doc0007",
+        "doc0008",
+        "doc0009",
+        "doc0010",
+        "doc0011",
+        "doc0012",
+        "doc0013",
+        "doc0014",
+        "doc0015",
+        "doc0016",
+        "doc0017",
+        "doc0018",
+        "doc0019",
+        "doc0020"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "nq_val_456",
+      "Question": "what is the meaning of the harp in ireland",
+      "TargetDocIds": [
+        "doc0029",
+        "doc0031",
+        "doc0036",
+        "doc0040"
+      ],
+      "DistractorDocIds": [
+        "doc0021",
+        "doc0022",
+        "doc0023",
+        "doc0024",
+        "doc0025",
+        "doc0026",
+        "doc0027",
+        "doc0028",
+        "doc0030",
+        "doc0032",
+        "doc0033",
+        "doc0034",
+        "doc0035",
+        "doc0037",
+        "doc0038",
+        "doc0039"
+      ],
+      "Answer": {
+        "Value": "the arms of Ireland",
+        "NormalizedValue": "arms of ireland",
+        "Aliases": [
+          "the arms of Ireland"
+        ],
+        "NormalizedAliases": [
+          "arms of ireland"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0021",
+        "doc0022",
+        "doc0023",
+        "doc0024",
+        "doc0025",
+        "doc0026",
+        "doc0027",
+        "doc0028",
+        "doc0029",
+        "doc0030",
+        "doc0031",
+        "doc0032",
+        "doc0033",
+        "doc0034",
+        "doc0035",
+        "doc0036",
+        "doc0037",
+        "doc0038",
+        "doc0039",
+        "doc0040"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "nq_val_102",
+      "Question": "who has the most catches in nfl history",
+      "TargetDocIds": [
+        "doc0061"
+      ],
+      "DistractorDocIds": [
+        "doc0041",
+        "doc0042",
+        "doc0043",
+        "doc0044",
+        "doc0045",
+        "doc0046",
+        "doc0047",
+        "doc0048",
+        "doc0049",
+        "doc0050",
+        "doc0051",
+        "doc0052",
+        "doc0053",
+        "doc0054",
+        "doc0055",
+        "doc0056",
+        "doc0057",
+        "doc0058",
+        "doc0059",
+        "doc0060"
+      ],
+      "Answer": {
+        "Value": "Jerry Rice",
+        "NormalizedValue": "jerry rice",
+        "Aliases": [
+          "Jerry Rice"
+        ],
+        "NormalizedAliases": [
+          "jerry rice"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0041",
+        "doc0042",
+        "doc0043",
+        "doc0044",
+        "doc0045",
+        "doc0046",
+        "doc0047",
+        "doc0048",
+        "doc0049",
+        "doc0050",
+        "doc0051",
+        "doc0052",
+        "doc0053",
+        "doc0054",
+        "doc0055",
+        "doc0056",
+        "doc0057",
+        "doc0058",
+        "doc0059",
+        "doc0060"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_3037",
+      "Question": "what breed of dog is the teddy bear dog",
+      "TargetDocIds": [
+        "doc0064"
+      ],
+      "DistractorDocIds": [
+        "doc0062",
+        "doc0063",
+        "doc0065",
+        "doc0066",
+        "doc0067",
+        "doc0068",
+        "doc0069",
+        "doc0070",
+        "doc0071",
+        "doc0072",
+        "doc0073",
+        "doc0074",
+        "doc0075",
+        "doc0076",
+        "doc0077",
+        "doc0078",
+        "doc0079",
+        "doc0080",
+        "doc0081"
+      ],
+      "Answer": {
+        "Value": "Zuchon",
+        "NormalizedValue": "zuchon",
+        "Aliases": [
+          "Zuchon"
+        ],
+        "NormalizedAliases": [
+          "zuchon"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0062",
+        "doc0063",
+        "doc0064",
+        "doc0065",
+        "doc0066",
+        "doc0067",
+        "doc0068",
+        "doc0069",
+        "doc0070",
+        "doc0071",
+        "doc0072",
+        "doc0073",
+        "doc0074",
+        "doc0075",
+        "doc0076",
+        "doc0077",
+        "doc0078",
+        "doc0079",
+        "doc0080",
+        "doc0081"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_1126",
+      "Question": "what is the poorest county in the state of florida",
+      "TargetDocIds": [
+        "doc0082"
+      ],
+      "DistractorDocIds": [
+        "doc0083",
+        "doc0084",
+        "doc0085",
+        "doc0086",
+        "doc0087",
+        "doc0088",
+        "doc0089",
+        "doc0090",
+        "doc0091",
+        "doc0092",
+        "doc0093",
+        "doc0094",
+        "doc0095",
+        "doc0096",
+        "doc0097",
+        "doc0098",
+        "doc0099",
+        "doc0100",
+        "doc0101"
+      ],
+      "Answer": {
+        "Value": "Union",
+        "NormalizedValue": "union",
+        "Aliases": [
+          "Union"
+        ],
+        "NormalizedAliases": [
+          "union"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0082",
+        "doc0083",
+        "doc0084",
+        "doc0085",
+        "doc0086",
+        "doc0087",
+        "doc0088",
+        "doc0089",
+        "doc0090",
+        "doc0091",
+        "doc0092",
+        "doc0093",
+        "doc0094",
+        "doc0095",
+        "doc0096",
+        "doc0097",
+        "doc0098",
+        "doc0099",
+        "doc0100",
+        "doc0101"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_1003",
+      "Question": "when was the last amendment to the constitution passed",
+      "TargetDocIds": [
+        "doc0122"
+      ],
+      "DistractorDocIds": [
+        "doc0102",
+        "doc0103",
+        "doc0104",
+        "doc0105",
+        "doc0106",
+        "doc0107",
+        "doc0108",
+        "doc0109",
+        "doc0110",
+        "doc0111",
+        "doc0112",
+        "doc0113",
+        "doc0114",
+        "doc0115",
+        "doc0116",
+        "doc0117",
+        "doc0118",
+        "doc0119",
+        "doc0120",
+        "doc0121"
+      ],
+      "Answer": {
+        "Value": "May 5, 1992",
+        "NormalizedValue": "may 5 1992",
+        "Aliases": [
+          "May 5, 1992"
+        ],
+        "NormalizedAliases": [
+          "may 5 1992"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0102",
+        "doc0103",
+        "doc0104",
+        "doc0105",
+        "doc0106",
+        "doc0107",
+        "doc0108",
+        "doc0109",
+        "doc0110",
+        "doc0111",
+        "doc0112",
+        "doc0113",
+        "doc0114",
+        "doc0115",
+        "doc0116",
+        "doc0117",
+        "doc0118",
+        "doc0119",
+        "doc0120",
+        "doc0121"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_914",
+      "Question": "when do you declare honors in contract bridge",
+      "TargetDocIds": [
+        "doc0134"
+      ],
+      "DistractorDocIds": [
+        "doc0123",
+        "doc0124",
+        "doc0125",
+        "doc0126",
+        "doc0127",
+        "doc0128",
+        "doc0129",
+        "doc0130",
+        "doc0131",
+        "doc0132",
+        "doc0133",
+        "doc0135",
+        "doc0136",
+        "doc0137",
+        "doc0138",
+        "doc0139",
+        "doc0140",
+        "doc0141",
+        "doc0142"
+      ],
+      "Answer": {
+        "Value": "any time after the auction",
+        "NormalizedValue": "any time after auction",
+        "Aliases": [
+          "any time after the auction"
+        ],
+        "NormalizedAliases": [
+          "any time after auction"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0123",
+        "doc0124",
+        "doc0125",
+        "doc0126",
+        "doc0127",
+        "doc0128",
+        "doc0129",
+        "doc0130",
+        "doc0131",
+        "doc0132",
+        "doc0133",
+        "doc0134",
+        "doc0135",
+        "doc0136",
+        "doc0137",
+        "doc0138",
+        "doc0139",
+        "doc0140",
+        "doc0141",
+        "doc0142"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_571",
+      "Question": "who was the president of pakistan during 1971 war",
+      "TargetDocIds": [
+        "doc0145",
+        "doc0146",
+        "doc0149",
+        "doc0155"
+      ],
+      "DistractorDocIds": [
+        "doc0143",
+        "doc0144",
+        "doc0147",
+        "doc0148",
+        "doc0150",
+        "doc0151",
+        "doc0152",
+        "doc0153",
+        "doc0154",
+        "doc0156",
+        "doc0157",
+        "doc0158",
+        "doc0159",
+        "doc0160",
+        "doc0161",
+        "doc0162"
+      ],
+      "Answer": {
+        "Value": "President Yahya Khan",
+        "NormalizedValue": "president yahya khan",
+        "Aliases": [
+          "President Yahya Khan",
+          "Yahya Khan"
+        ],
+        "NormalizedAliases": [
+          "president yahya khan",
+          "yahya khan"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0143",
+        "doc0144",
+        "doc0145",
+        "doc0146",
+        "doc0147",
+        "doc0148",
+        "doc0149",
+        "doc0150",
+        "doc0151",
+        "doc0152",
+        "doc0153",
+        "doc0154",
+        "doc0155",
+        "doc0156",
+        "doc0157",
+        "doc0158",
+        "doc0159",
+        "doc0160",
+        "doc0161",
+        "doc0162"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "nq_val_3016",
+      "Question": "the grand tour season 2 episode 2 celebrity guests",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0163",
+        "doc0164",
+        "doc0165",
+        "doc0166",
+        "doc0167",
+        "doc0168",
+        "doc0169",
+        "doc0170",
+        "doc0171",
+        "doc0172",
+        "doc0173",
+        "doc0174",
+        "doc0175",
+        "doc0176",
+        "doc0177",
+        "doc0178",
+        "doc0179",
+        "doc0180",
+        "doc0181",
+        "doc0182"
+      ],
+      "Answer": {
+        "Value": "Brian Wilson",
+        "NormalizedValue": "brian wilson",
+        "Aliases": [
+          "Brian Wilson",
+          "Kevin Pietersen, Brian Wilson",
+          "Abbie Eaton",
+          "Kevin Pietersen"
+        ],
+        "NormalizedAliases": [
+          "brian wilson",
+          "kevin pietersen brian wilson",
+          "abbie eaton",
+          "kevin pietersen"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0163",
+        "doc0164",
+        "doc0165",
+        "doc0166",
+        "doc0167",
+        "doc0168",
+        "doc0169",
+        "doc0170",
+        "doc0171",
+        "doc0172",
+        "doc0173",
+        "doc0174",
+        "doc0175",
+        "doc0176",
+        "doc0177",
+        "doc0178",
+        "doc0179",
+        "doc0180",
+        "doc0181",
+        "doc0182"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_419",
+      "Question": "when was harry potter and the philosophers stone published",
+      "TargetDocIds": [
+        "doc0189",
+        "doc0191",
+        "doc0192",
+        "doc0193",
+        "doc0196",
+        "doc0197"
+      ],
+      "DistractorDocIds": [
+        "doc0184",
+        "doc0185",
+        "doc0186",
+        "doc0187",
+        "doc0188",
+        "doc0190",
+        "doc0194",
+        "doc0195",
+        "doc0198",
+        "doc0199",
+        "doc0200",
+        "doc0201",
+        "doc0202",
+        "doc0203"
+      ],
+      "Answer": {
+        "Value": "in 1997",
+        "NormalizedValue": "in 1997",
+        "Aliases": [
+          "in 1997",
+          "1997"
+        ],
+        "NormalizedAliases": [
+          "in 1997",
+          "1997"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0184",
+        "doc0185",
+        "doc0186",
+        "doc0187",
+        "doc0188",
+        "doc0189",
+        "doc0190",
+        "doc0191",
+        "doc0192",
+        "doc0193",
+        "doc0194",
+        "doc0195",
+        "doc0196",
+        "doc0197",
+        "doc0198",
+        "doc0199",
+        "doc0200",
+        "doc0201",
+        "doc0202",
+        "doc0203"
+      ],
+      "RetrievalPrecision": 0.3
+    },
+    {
+      "QuestionId": "nq_val_2771",
+      "Question": "where did the christmas tree at rockefeller center come from",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0204",
+        "doc0205",
+        "doc0206",
+        "doc0207",
+        "doc0208",
+        "doc0209",
+        "doc0210",
+        "doc0211",
+        "doc0212",
+        "doc0213",
+        "doc0214",
+        "doc0215",
+        "doc0216",
+        "doc0217",
+        "doc0218",
+        "doc0219",
+        "doc0220",
+        "doc0221",
+        "doc0222",
+        "doc0223"
+      ],
+      "Answer": {
+        "Value": "State College, PA",
+        "NormalizedValue": "state college pa",
+        "Aliases": [
+          "State College, PA"
+        ],
+        "NormalizedAliases": [
+          "state college pa"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0204",
+        "doc0205",
+        "doc0206",
+        "doc0207",
+        "doc0208",
+        "doc0209",
+        "doc0210",
+        "doc0211",
+        "doc0212",
+        "doc0213",
+        "doc0214",
+        "doc0215",
+        "doc0216",
+        "doc0217",
+        "doc0218",
+        "doc0219",
+        "doc0220",
+        "doc0221",
+        "doc0222",
+        "doc0223"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_3033",
+      "Question": "who was the sixteenth century physician who published",
+      "TargetDocIds": [
+        "doc0244"
+      ],
+      "DistractorDocIds": [
+        "doc0224",
+        "doc0225",
+        "doc0226",
+        "doc0227",
+        "doc0228",
+        "doc0229",
+        "doc0230",
+        "doc0231",
+        "doc0232",
+        "doc0233",
+        "doc0234",
+        "doc0235",
+        "doc0236",
+        "doc0237",
+        "doc0238",
+        "doc0239",
+        "doc0240",
+        "doc0241",
+        "doc0242",
+        "doc0243"
+      ],
+      "Answer": {
+        "Value": "Andreas Vesalius",
+        "NormalizedValue": "andreas vesalius",
+        "Aliases": [
+          "Andreas Vesalius"
+        ],
+        "NormalizedAliases": [
+          "andreas vesalius"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0224",
+        "doc0225",
+        "doc0226",
+        "doc0227",
+        "doc0228",
+        "doc0229",
+        "doc0230",
+        "doc0231",
+        "doc0232",
+        "doc0233",
+        "doc0234",
+        "doc0235",
+        "doc0236",
+        "doc0237",
+        "doc0238",
+        "doc0239",
+        "doc0240",
+        "doc0241",
+        "doc0242",
+        "doc0243"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_2233",
+      "Question": "how many seasons of ray donovan has there been",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0245",
+        "doc0246",
+        "doc0247",
+        "doc0248",
+        "doc0249",
+        "doc0250",
+        "doc0251",
+        "doc0252",
+        "doc0253",
+        "doc0254",
+        "doc0255",
+        "doc0256",
+        "doc0257",
+        "doc0258",
+        "doc0259",
+        "doc0260",
+        "doc0261",
+        "doc0262",
+        "doc0263",
+        "doc0264"
+      ],
+      "Answer": {
+        "Value": "5",
+        "NormalizedValue": "5",
+        "Aliases": [
+          "5"
+        ],
+        "NormalizedAliases": [
+          "5"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0245",
+        "doc0246",
+        "doc0247",
+        "doc0248",
+        "doc0249",
+        "doc0250",
+        "doc0251",
+        "doc0252",
+        "doc0253",
+        "doc0254",
+        "doc0255",
+        "doc0256",
+        "doc0257",
+        "doc0258",
+        "doc0259",
+        "doc0260",
+        "doc0261",
+        "doc0262",
+        "doc0263",
+        "doc0264"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_356",
+      "Question": "what is the ethnic background of the shib sibs",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0265",
+        "doc0266",
+        "doc0267",
+        "doc0268",
+        "doc0269",
+        "doc0270",
+        "doc0271",
+        "doc0272",
+        "doc0273",
+        "doc0274",
+        "doc0275",
+        "doc0276",
+        "doc0277",
+        "doc0278",
+        "doc0279",
+        "doc0280",
+        "doc0281",
+        "doc0282",
+        "doc0283",
+        "doc0284"
+      ],
+      "Answer": {
+        "Value": "Japanese",
+        "NormalizedValue": "japanese",
+        "Aliases": [
+          "Japanese"
+        ],
+        "NormalizedAliases": [
+          "japanese"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0265",
+        "doc0266",
+        "doc0267",
+        "doc0268",
+        "doc0269",
+        "doc0270",
+        "doc0271",
+        "doc0272",
+        "doc0273",
+        "doc0274",
+        "doc0275",
+        "doc0276",
+        "doc0277",
+        "doc0278",
+        "doc0279",
+        "doc0280",
+        "doc0281",
+        "doc0282",
+        "doc0283",
+        "doc0284"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_2418",
+      "Question": "who was the ottoman governor who led egypt in the years following the napoleonic wars",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0286",
+        "doc0287",
+        "doc0288",
+        "doc0289",
+        "doc0290",
+        "doc0291",
+        "doc0292",
+        "doc0293",
+        "doc0294",
+        "doc0295",
+        "doc0296",
+        "doc0297",
+        "doc0298",
+        "doc0299",
+        "doc0300",
+        "doc0301",
+        "doc0302",
+        "doc0303",
+        "doc0304",
+        "doc0305"
+      ],
+      "Answer": {
+        "Value": "Husrev Pasha",
+        "NormalizedValue": "husrev pasha",
+        "Aliases": [
+          "Husrev Pasha",
+          "Isma'il Pasha and Tewfik Pasha"
+        ],
+        "NormalizedAliases": [
+          "husrev pasha",
+          "isma il pasha and tewfik pasha"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0286",
+        "doc0287",
+        "doc0288",
+        "doc0289",
+        "doc0290",
+        "doc0291",
+        "doc0292",
+        "doc0293",
+        "doc0294",
+        "doc0295",
+        "doc0296",
+        "doc0297",
+        "doc0298",
+        "doc0299",
+        "doc0300",
+        "doc0301",
+        "doc0302",
+        "doc0303",
+        "doc0304",
+        "doc0305"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_1728",
+      "Question": "who's the model on let's make a deal",
+      "TargetDocIds": [
+        "doc0321"
+      ],
+      "DistractorDocIds": [
+        "doc0307",
+        "doc0308",
+        "doc0309",
+        "doc0310",
+        "doc0311",
+        "doc0312",
+        "doc0313",
+        "doc0314",
+        "doc0315",
+        "doc0316",
+        "doc0317",
+        "doc0318",
+        "doc0319",
+        "doc0320",
+        "doc0322",
+        "doc0323",
+        "doc0324",
+        "doc0325",
+        "doc0326"
+      ],
+      "Answer": {
+        "Value": "Tiffany Adams Coyne",
+        "NormalizedValue": "tiffany adams coyne",
+        "Aliases": [
+          "Tiffany Adams Coyne"
+        ],
+        "NormalizedAliases": [
+          "tiffany adams coyne"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0307",
+        "doc0308",
+        "doc0309",
+        "doc0310",
+        "doc0311",
+        "doc0312",
+        "doc0313",
+        "doc0314",
+        "doc0315",
+        "doc0316",
+        "doc0317",
+        "doc0318",
+        "doc0319",
+        "doc0320",
+        "doc0321",
+        "doc0322",
+        "doc0323",
+        "doc0324",
+        "doc0325",
+        "doc0326"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_130",
+      "Question": "what percentage of sunlight is captured by plants to convert it into food energy",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0327",
+        "doc0328",
+        "doc0329",
+        "doc0330",
+        "doc0331",
+        "doc0332",
+        "doc0333",
+        "doc0334",
+        "doc0335",
+        "doc0336",
+        "doc0337",
+        "doc0338",
+        "doc0339",
+        "doc0340",
+        "doc0341",
+        "doc0342",
+        "doc0343",
+        "doc0344",
+        "doc0345",
+        "doc0346"
+      ],
+      "Answer": {
+        "Value": "45%",
+        "NormalizedValue": "45",
+        "Aliases": [
+          "45%",
+          "3 to 6%"
+        ],
+        "NormalizedAliases": [
+          "45",
+          "3 to 6"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0327",
+        "doc0328",
+        "doc0329",
+        "doc0330",
+        "doc0331",
+        "doc0332",
+        "doc0333",
+        "doc0334",
+        "doc0335",
+        "doc0336",
+        "doc0337",
+        "doc0338",
+        "doc0339",
+        "doc0340",
+        "doc0341",
+        "doc0342",
+        "doc0343",
+        "doc0344",
+        "doc0345",
+        "doc0346"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_122",
+      "Question": "where does new york drinking water come from",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0347",
+        "doc0348",
+        "doc0349",
+        "doc0350",
+        "doc0351",
+        "doc0352",
+        "doc0353",
+        "doc0354",
+        "doc0355",
+        "doc0356",
+        "doc0357",
+        "doc0358",
+        "doc0359",
+        "doc0360",
+        "doc0361",
+        "doc0362",
+        "doc0363",
+        "doc0364",
+        "doc0365",
+        "doc0366"
+      ],
+      "Answer": {
+        "Value": "the eastern Catskill Mountains",
+        "NormalizedValue": "eastern catskill mountains",
+        "Aliases": [
+          "the eastern Catskill Mountains"
+        ],
+        "NormalizedAliases": [
+          "eastern catskill mountains"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0347",
+        "doc0348",
+        "doc0349",
+        "doc0350",
+        "doc0351",
+        "doc0352",
+        "doc0353",
+        "doc0354",
+        "doc0355",
+        "doc0356",
+        "doc0357",
+        "doc0358",
+        "doc0359",
+        "doc0360",
+        "doc0361",
+        "doc0362",
+        "doc0363",
+        "doc0364",
+        "doc0365",
+        "doc0366"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_383",
+      "Question": "who has won the eurovision song contest the most times",
+      "TargetDocIds": [
+        "doc0368",
+        "doc0374",
+        "doc0375"
+      ],
+      "DistractorDocIds": [
+        "doc0367",
+        "doc0369",
+        "doc0370",
+        "doc0371",
+        "doc0372",
+        "doc0373",
+        "doc0376",
+        "doc0377",
+        "doc0378",
+        "doc0379",
+        "doc0380",
+        "doc0381",
+        "doc0382",
+        "doc0383",
+        "doc0384",
+        "doc0385",
+        "doc0386"
+      ],
+      "Answer": {
+        "Value": "Ireland's Johnny Logan",
+        "NormalizedValue": "ireland s johnny logan",
+        "Aliases": [
+          "Ireland's Johnny Logan",
+          "Ireland"
+        ],
+        "NormalizedAliases": [
+          "ireland s johnny logan",
+          "ireland"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0367",
+        "doc0368",
+        "doc0369",
+        "doc0370",
+        "doc0371",
+        "doc0372",
+        "doc0373",
+        "doc0374",
+        "doc0375",
+        "doc0376",
+        "doc0377",
+        "doc0378",
+        "doc0379",
+        "doc0380",
+        "doc0381",
+        "doc0382",
+        "doc0383",
+        "doc0384",
+        "doc0385",
+        "doc0386"
+      ],
+      "RetrievalPrecision": 0.15
+    },
+    {
+      "QuestionId": "nq_val_895",
+      "Question": "active absorption of water from the soil by the root is mainly affected by",
+      "TargetDocIds": [
+        "doc0387",
+        "doc0388"
+      ],
+      "DistractorDocIds": [
+        "doc0389",
+        "doc0390",
+        "doc0391",
+        "doc0392",
+        "doc0393",
+        "doc0394",
+        "doc0395",
+        "doc0396",
+        "doc0397",
+        "doc0398",
+        "doc0399",
+        "doc0400",
+        "doc0401",
+        "doc0402",
+        "doc0403",
+        "doc0404",
+        "doc0405",
+        "doc0406"
+      ],
+      "Answer": {
+        "Value": "SURFACE AREA OF ROOTS",
+        "NormalizedValue": "surface area of roots",
+        "Aliases": [
+          "SURFACE AREA OF ROOTS",
+          "ATP"
+        ],
+        "NormalizedAliases": [
+          "surface area of roots",
+          "atp"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0387",
+        "doc0388",
+        "doc0389",
+        "doc0390",
+        "doc0391",
+        "doc0392",
+        "doc0393",
+        "doc0394",
+        "doc0395",
+        "doc0396",
+        "doc0397",
+        "doc0398",
+        "doc0399",
+        "doc0400",
+        "doc0401",
+        "doc0402",
+        "doc0403",
+        "doc0404",
+        "doc0405",
+        "doc0406"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_val_952",
+      "Question": "when was i don't like mondays released",
+      "TargetDocIds": [
+        "doc0409",
+        "doc0410",
+        "doc0412",
+        "doc0415"
+      ],
+      "DistractorDocIds": [
+        "doc0407",
+        "doc0408",
+        "doc0411",
+        "doc0413",
+        "doc0414",
+        "doc0416",
+        "doc0417",
+        "doc0418",
+        "doc0419",
+        "doc0420",
+        "doc0421",
+        "doc0422",
+        "doc0423",
+        "doc0424",
+        "doc0425",
+        "doc0426"
+      ],
+      "Answer": {
+        "Value": "1979",
+        "NormalizedValue": "1979",
+        "Aliases": [
+          "1979",
+          "21 July 1979"
+        ],
+        "NormalizedAliases": [
+          "1979",
+          "21 july 1979"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0407",
+        "doc0408",
+        "doc0409",
+        "doc0410",
+        "doc0411",
+        "doc0412",
+        "doc0413",
+        "doc0414",
+        "doc0415",
+        "doc0416",
+        "doc0417",
+        "doc0418",
+        "doc0419",
+        "doc0420",
+        "doc0421",
+        "doc0422",
+        "doc0423",
+        "doc0424",
+        "doc0425",
+        "doc0426"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "nq_val_2069",
+      "Question": "who sings i want to dance with you",
+      "TargetDocIds": [
+        "doc0447"
+      ],
+      "DistractorDocIds": [
+        "doc0427",
+        "doc0428",
+        "doc0429",
+        "doc0430",
+        "doc0431",
+        "doc0432",
+        "doc0433",
+        "doc0434",
+        "doc0435",
+        "doc0436",
+        "doc0437",
+        "doc0438",
+        "doc0439",
+        "doc0440",
+        "doc0441",
+        "doc0442",
+        "doc0443",
+        "doc0444",
+        "doc0445",
+        "doc0446"
+      ],
+      "Answer": {
+        "Value": "George Strait",
+        "NormalizedValue": "george strait",
+        "Aliases": [
+          "George Strait"
+        ],
+        "NormalizedAliases": [
+          "george strait"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0427",
+        "doc0428",
+        "doc0429",
+        "doc0430",
+        "doc0431",
+        "doc0432",
+        "doc0433",
+        "doc0434",
+        "doc0435",
+        "doc0436",
+        "doc0437",
+        "doc0438",
+        "doc0439",
+        "doc0440",
+        "doc0441",
+        "doc0442",
+        "doc0443",
+        "doc0444",
+        "doc0445",
+        "doc0446"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_2465",
+      "Question": "who is the winner of bigg boss kannada season",
+      "TargetDocIds": [
+        "doc0449"
+      ],
+      "DistractorDocIds": [
+        "doc0448",
+        "doc0450",
+        "doc0451",
+        "doc0452",
+        "doc0453",
+        "doc0454",
+        "doc0455",
+        "doc0456",
+        "doc0457",
+        "doc0458",
+        "doc0459",
+        "doc0460",
+        "doc0461",
+        "doc0462",
+        "doc0463",
+        "doc0464",
+        "doc0465",
+        "doc0466",
+        "doc0467"
+      ],
+      "Answer": {
+        "Value": "Chandan Shetty",
+        "NormalizedValue": "chandan shetty",
+        "Aliases": [
+          "Chandan Shetty",
+          "rapper Chandan Shetty"
+        ],
+        "NormalizedAliases": [
+          "chandan shetty",
+          "rapper chandan shetty"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0448",
+        "doc0449",
+        "doc0450",
+        "doc0451",
+        "doc0452",
+        "doc0453",
+        "doc0454",
+        "doc0455",
+        "doc0456",
+        "doc0457",
+        "doc0458",
+        "doc0459",
+        "doc0460",
+        "doc0461",
+        "doc0462",
+        "doc0463",
+        "doc0464",
+        "doc0465",
+        "doc0466",
+        "doc0467"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_108",
+      "Question": "the chinese dragons are protectors of how many seas diggy",
+      "TargetDocIds": [
+        "doc0471",
+        "doc0473",
+        "doc0479",
+        "doc0480"
+      ],
+      "DistractorDocIds": [
+        "doc0468",
+        "doc0469",
+        "doc0470",
+        "doc0472",
+        "doc0474",
+        "doc0475",
+        "doc0476",
+        "doc0477",
+        "doc0478",
+        "doc0481",
+        "doc0482",
+        "doc0483",
+        "doc0484",
+        "doc0485",
+        "doc0486",
+        "doc0487"
+      ],
+      "Answer": {
+        "Value": "Four Seas",
+        "NormalizedValue": "four seas",
+        "Aliases": [
+          "Four Seas",
+          "Four"
+        ],
+        "NormalizedAliases": [
+          "four seas",
+          "four"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0468",
+        "doc0469",
+        "doc0470",
+        "doc0471",
+        "doc0472",
+        "doc0473",
+        "doc0474",
+        "doc0475",
+        "doc0476",
+        "doc0477",
+        "doc0478",
+        "doc0479",
+        "doc0480",
+        "doc0481",
+        "doc0482",
+        "doc0483",
+        "doc0484",
+        "doc0485",
+        "doc0486",
+        "doc0487"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "nq_val_2298",
+      "Question": "when did colour tv come out in uk",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0488",
+        "doc0489",
+        "doc0490",
+        "doc0491",
+        "doc0492",
+        "doc0493",
+        "doc0494",
+        "doc0495",
+        "doc0496",
+        "doc0497",
+        "doc0498",
+        "doc0499",
+        "doc0500",
+        "doc0501",
+        "doc0502",
+        "doc0503",
+        "doc0504",
+        "doc0505",
+        "doc0506",
+        "doc0507"
+      ],
+      "Answer": {
+        "Value": "July 1, 1967",
+        "NormalizedValue": "july 1 1967",
+        "Aliases": [
+          "July 1, 1967",
+          "1967/1969/1976",
+          "1967"
+        ],
+        "NormalizedAliases": [
+          "july 1 1967",
+          "1967 1969 1976",
+          "1967"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0488",
+        "doc0489",
+        "doc0490",
+        "doc0491",
+        "doc0492",
+        "doc0493",
+        "doc0494",
+        "doc0495",
+        "doc0496",
+        "doc0497",
+        "doc0498",
+        "doc0499",
+        "doc0500",
+        "doc0501",
+        "doc0502",
+        "doc0503",
+        "doc0504",
+        "doc0505",
+        "doc0506",
+        "doc0507"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_814",
+      "Question": "what color is the cue ball in pool",
+      "TargetDocIds": [
+        "doc0523"
+      ],
+      "DistractorDocIds": [
+        "doc0508",
+        "doc0509",
+        "doc0510",
+        "doc0511",
+        "doc0512",
+        "doc0513",
+        "doc0514",
+        "doc0515",
+        "doc0516",
+        "doc0517",
+        "doc0518",
+        "doc0519",
+        "doc0520",
+        "doc0521",
+        "doc0522",
+        "doc0524",
+        "doc0525",
+        "doc0526",
+        "doc0527"
+      ],
+      "Answer": {
+        "Value": "white",
+        "NormalizedValue": "white",
+        "Aliases": [
+          "white"
+        ],
+        "NormalizedAliases": [
+          "white"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0508",
+        "doc0509",
+        "doc0510",
+        "doc0511",
+        "doc0512",
+        "doc0513",
+        "doc0514",
+        "doc0515",
+        "doc0516",
+        "doc0517",
+        "doc0518",
+        "doc0519",
+        "doc0520",
+        "doc0521",
+        "doc0522",
+        "doc0523",
+        "doc0524",
+        "doc0525",
+        "doc0526",
+        "doc0527"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_2932",
+      "Question": "when is the new tappan zee bridge going to be finished",
+      "TargetDocIds": [
+        "doc0548"
+      ],
+      "DistractorDocIds": [
+        "doc0528",
+        "doc0529",
+        "doc0530",
+        "doc0531",
+        "doc0532",
+        "doc0533",
+        "doc0534",
+        "doc0535",
+        "doc0536",
+        "doc0537",
+        "doc0538",
+        "doc0539",
+        "doc0540",
+        "doc0541",
+        "doc0542",
+        "doc0543",
+        "doc0544",
+        "doc0545",
+        "doc0546",
+        "doc0547"
+      ],
+      "Answer": {
+        "Value": "by June 15, 2018",
+        "NormalizedValue": "by june 15 2018",
+        "Aliases": [
+          "by June 15, 2018",
+          "June 15, 2018"
+        ],
+        "NormalizedAliases": [
+          "by june 15 2018",
+          "june 15 2018"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0528",
+        "doc0529",
+        "doc0530",
+        "doc0531",
+        "doc0532",
+        "doc0533",
+        "doc0534",
+        "doc0535",
+        "doc0536",
+        "doc0537",
+        "doc0538",
+        "doc0539",
+        "doc0540",
+        "doc0541",
+        "doc0542",
+        "doc0543",
+        "doc0544",
+        "doc0545",
+        "doc0546",
+        "doc0547"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_2661",
+      "Question": "tad the lost explorer and the secret of king midas english cast",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0549",
+        "doc0550",
+        "doc0551",
+        "doc0552",
+        "doc0553",
+        "doc0554",
+        "doc0555",
+        "doc0556",
+        "doc0557",
+        "doc0558",
+        "doc0559",
+        "doc0560",
+        "doc0561",
+        "doc0562",
+        "doc0563",
+        "doc0564",
+        "doc0565",
+        "doc0566",
+        "doc0567",
+        "doc0568"
+      ],
+      "Answer": {
+        "Value": "Ariel Winter as Sara Lavrof",
+        "NormalizedValue": "ariel winter as sara lavrof",
+        "Aliases": [
+          "Ariel Winter as Sara Lavrof",
+          "Cheech Marin as Freddy",
+          "Bruce Mackinnon as the mummy",
+          "Lewis MacLeod",
+          "Liza Ross as Grandma",
+          "Fiona Glascott",
+          "Adam Jones as Max Morden"
+        ],
+        "NormalizedAliases": [
+          "ariel winter as sara lavrof",
+          "cheech marin as freddy",
+          "bruce mackinnon as mummy",
+          "lewis macleod",
+          "liza ross as grandma",
+          "fiona glascott",
+          "adam jones as max morden"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0549",
+        "doc0550",
+        "doc0551",
+        "doc0552",
+        "doc0553",
+        "doc0554",
+        "doc0555",
+        "doc0556",
+        "doc0557",
+        "doc0558",
+        "doc0559",
+        "doc0560",
+        "doc0561",
+        "doc0562",
+        "doc0563",
+        "doc0564",
+        "doc0565",
+        "doc0566",
+        "doc0567",
+        "doc0568"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_2872",
+      "Question": "who has made the most premier league appearances",
+      "TargetDocIds": [
+        "doc0582"
+      ],
+      "DistractorDocIds": [
+        "doc0569",
+        "doc0570",
+        "doc0571",
+        "doc0572",
+        "doc0573",
+        "doc0574",
+        "doc0575",
+        "doc0576",
+        "doc0577",
+        "doc0578",
+        "doc0579",
+        "doc0580",
+        "doc0581",
+        "doc0583",
+        "doc0584",
+        "doc0585",
+        "doc0586",
+        "doc0587",
+        "doc0588"
+      ],
+      "Answer": {
+        "Value": "Gareth Barry",
+        "NormalizedValue": "gareth barry",
+        "Aliases": [
+          "Gareth Barry"
+        ],
+        "NormalizedAliases": [
+          "gareth barry"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0569",
+        "doc0570",
+        "doc0571",
+        "doc0572",
+        "doc0573",
+        "doc0574",
+        "doc0575",
+        "doc0576",
+        "doc0577",
+        "doc0578",
+        "doc0579",
+        "doc0580",
+        "doc0581",
+        "doc0582",
+        "doc0583",
+        "doc0584",
+        "doc0585",
+        "doc0586",
+        "doc0587",
+        "doc0588"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_2232",
+      "Question": "how many characters are present in icd-10 codes",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0589",
+        "doc0590",
+        "doc0591",
+        "doc0592",
+        "doc0593",
+        "doc0594",
+        "doc0595",
+        "doc0596",
+        "doc0597",
+        "doc0598",
+        "doc0599",
+        "doc0600",
+        "doc0601",
+        "doc0602",
+        "doc0603",
+        "doc0604",
+        "doc0605",
+        "doc0606",
+        "doc0607",
+        "doc0608"
+      ],
+      "Answer": {
+        "Value": "7",
+        "NormalizedValue": "7",
+        "Aliases": [
+          "7"
+        ],
+        "NormalizedAliases": [
+          "7"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0589",
+        "doc0590",
+        "doc0591",
+        "doc0592",
+        "doc0593",
+        "doc0594",
+        "doc0595",
+        "doc0596",
+        "doc0597",
+        "doc0598",
+        "doc0599",
+        "doc0600",
+        "doc0601",
+        "doc0602",
+        "doc0603",
+        "doc0604",
+        "doc0605",
+        "doc0606",
+        "doc0607",
+        "doc0608"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_1718",
+      "Question": "who plays lindsay denton in line of duty",
+      "TargetDocIds": [
+        "doc0629"
+      ],
+      "DistractorDocIds": [
+        "doc0609",
+        "doc0610",
+        "doc0611",
+        "doc0612",
+        "doc0613",
+        "doc0614",
+        "doc0615",
+        "doc0616",
+        "doc0617",
+        "doc0618",
+        "doc0619",
+        "doc0620",
+        "doc0621",
+        "doc0622",
+        "doc0623",
+        "doc0624",
+        "doc0625",
+        "doc0626",
+        "doc0627",
+        "doc0628"
+      ],
+      "Answer": {
+        "Value": "Keeley Clare Julia Hawes",
+        "NormalizedValue": "keeley clare julia hawes",
+        "Aliases": [
+          "Keeley Clare Julia Hawes"
+        ],
+        "NormalizedAliases": [
+          "keeley clare julia hawes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0609",
+        "doc0610",
+        "doc0611",
+        "doc0612",
+        "doc0613",
+        "doc0614",
+        "doc0615",
+        "doc0616",
+        "doc0617",
+        "doc0618",
+        "doc0619",
+        "doc0620",
+        "doc0621",
+        "doc0622",
+        "doc0623",
+        "doc0624",
+        "doc0625",
+        "doc0626",
+        "doc0627",
+        "doc0628"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_902",
+      "Question": "who wrote the poem for whom the bell tolls",
+      "TargetDocIds": [
+        "doc0630",
+        "doc0633",
+        "doc0634",
+        "doc0642",
+        "doc0643",
+        "doc0644",
+        "doc0649"
+      ],
+      "DistractorDocIds": [
+        "doc0631",
+        "doc0632",
+        "doc0635",
+        "doc0636",
+        "doc0637",
+        "doc0638",
+        "doc0639",
+        "doc0640",
+        "doc0641",
+        "doc0645",
+        "doc0646",
+        "doc0647",
+        "doc0648"
+      ],
+      "Answer": {
+        "Value": "Ernest Hemingway",
+        "NormalizedValue": "ernest hemingway",
+        "Aliases": [
+          "Ernest Hemingway",
+          "John Donne"
+        ],
+        "NormalizedAliases": [
+          "ernest hemingway",
+          "john donne"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0630",
+        "doc0631",
+        "doc0632",
+        "doc0633",
+        "doc0634",
+        "doc0635",
+        "doc0636",
+        "doc0637",
+        "doc0638",
+        "doc0639",
+        "doc0640",
+        "doc0641",
+        "doc0642",
+        "doc0643",
+        "doc0644",
+        "doc0645",
+        "doc0646",
+        "doc0647",
+        "doc0648",
+        "doc0649"
+      ],
+      "RetrievalPrecision": 0.35
+    },
+    {
+      "QuestionId": "nq_val_1839",
+      "Question": "premier league players to score 5 goals in one game",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0650",
+        "doc0651",
+        "doc0652",
+        "doc0653",
+        "doc0654",
+        "doc0655",
+        "doc0656",
+        "doc0657",
+        "doc0658",
+        "doc0659",
+        "doc0660",
+        "doc0661",
+        "doc0662",
+        "doc0663",
+        "doc0664",
+        "doc0665",
+        "doc0666",
+        "doc0667",
+        "doc0668",
+        "doc0669"
+      ],
+      "Answer": {
+        "Value": "Alan Shearer",
+        "NormalizedValue": "alan shearer",
+        "Aliases": [
+          "Alan Shearer",
+          "Andy Cole",
+          "Jermain Defoe",
+          "Sergio Agüero",
+          "Dimitar Berbatov"
+        ],
+        "NormalizedAliases": [
+          "alan shearer",
+          "andy cole",
+          "jermain defoe",
+          "sergio agüero",
+          "dimitar berbatov"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0650",
+        "doc0651",
+        "doc0652",
+        "doc0653",
+        "doc0654",
+        "doc0655",
+        "doc0656",
+        "doc0657",
+        "doc0658",
+        "doc0659",
+        "doc0660",
+        "doc0661",
+        "doc0662",
+        "doc0663",
+        "doc0664",
+        "doc0665",
+        "doc0666",
+        "doc0667",
+        "doc0668",
+        "doc0669"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_2413",
+      "Question": "when did the broncos win the super bowl",
+      "TargetDocIds": [
+        "doc0670",
+        "doc0671",
+        "doc0673",
+        "doc0680",
+        "doc0686",
+        "doc0687",
+        "doc0689"
+      ],
+      "DistractorDocIds": [
+        "doc0672",
+        "doc0674",
+        "doc0675",
+        "doc0676",
+        "doc0677",
+        "doc0678",
+        "doc0679",
+        "doc0681",
+        "doc0682",
+        "doc0683",
+        "doc0684",
+        "doc0685",
+        "doc0688"
+      ],
+      "Answer": {
+        "Value": "1998",
+        "NormalizedValue": "1998",
+        "Aliases": [
+          "1998",
+          "2015",
+          "1997"
+        ],
+        "NormalizedAliases": [
+          "1998",
+          "2015",
+          "1997"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0670",
+        "doc0671",
+        "doc0672",
+        "doc0673",
+        "doc0674",
+        "doc0675",
+        "doc0676",
+        "doc0677",
+        "doc0678",
+        "doc0679",
+        "doc0680",
+        "doc0681",
+        "doc0682",
+        "doc0683",
+        "doc0684",
+        "doc0685",
+        "doc0686",
+        "doc0687",
+        "doc0688",
+        "doc0689"
+      ],
+      "RetrievalPrecision": 0.35
+    },
+    {
+      "QuestionId": "nq_val_1139",
+      "Question": "who won the most mvp awards in the nba",
+      "TargetDocIds": [
+        "doc0707"
+      ],
+      "DistractorDocIds": [
+        "doc0690",
+        "doc0691",
+        "doc0692",
+        "doc0693",
+        "doc0694",
+        "doc0695",
+        "doc0696",
+        "doc0697",
+        "doc0698",
+        "doc0699",
+        "doc0700",
+        "doc0701",
+        "doc0702",
+        "doc0703",
+        "doc0704",
+        "doc0705",
+        "doc0706",
+        "doc0708",
+        "doc0709"
+      ],
+      "Answer": {
+        "Value": "Kareem Abdul-Jabbar",
+        "NormalizedValue": "kareem abdul jabbar",
+        "Aliases": [
+          "Kareem Abdul-Jabbar"
+        ],
+        "NormalizedAliases": [
+          "kareem abdul jabbar"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0690",
+        "doc0691",
+        "doc0692",
+        "doc0693",
+        "doc0694",
+        "doc0695",
+        "doc0696",
+        "doc0697",
+        "doc0698",
+        "doc0699",
+        "doc0700",
+        "doc0701",
+        "doc0702",
+        "doc0703",
+        "doc0704",
+        "doc0705",
+        "doc0706",
+        "doc0707",
+        "doc0708",
+        "doc0709"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_3315",
+      "Question": "what are the five compulsory prayers in islam",
+      "TargetDocIds": [
+        "doc0714",
+        "doc0715",
+        "doc0718",
+        "doc0720",
+        "doc0724"
+      ],
+      "DistractorDocIds": [
+        "doc0710",
+        "doc0711",
+        "doc0712",
+        "doc0713",
+        "doc0716",
+        "doc0717",
+        "doc0719",
+        "doc0721",
+        "doc0722",
+        "doc0723",
+        "doc0725",
+        "doc0726",
+        "doc0727",
+        "doc0728",
+        "doc0729"
+      ],
+      "Answer": {
+        "Value": "Asr",
+        "NormalizedValue": "asr",
+        "Aliases": [
+          "Asr",
+          "Maghrib",
+          "Isha",
+          "Zuhr",
+          "Fajr"
+        ],
+        "NormalizedAliases": [
+          "asr",
+          "maghrib",
+          "isha",
+          "zuhr",
+          "fajr"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0710",
+        "doc0711",
+        "doc0712",
+        "doc0713",
+        "doc0714",
+        "doc0715",
+        "doc0716",
+        "doc0717",
+        "doc0718",
+        "doc0719",
+        "doc0720",
+        "doc0721",
+        "doc0722",
+        "doc0723",
+        "doc0724",
+        "doc0725",
+        "doc0726",
+        "doc0727",
+        "doc0728",
+        "doc0729"
+      ],
+      "RetrievalPrecision": 0.25
+    },
+    {
+      "QuestionId": "nq_val_3560",
+      "Question": "where is most of the worlds gold held",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0730",
+        "doc0731",
+        "doc0732",
+        "doc0733",
+        "doc0734",
+        "doc0735",
+        "doc0736",
+        "doc0737",
+        "doc0738",
+        "doc0739",
+        "doc0740",
+        "doc0741",
+        "doc0742",
+        "doc0743",
+        "doc0744",
+        "doc0745",
+        "doc0746",
+        "doc0747",
+        "doc0748",
+        "doc0749"
+      ],
+      "Answer": {
+        "Value": "United States",
+        "NormalizedValue": "united states",
+        "Aliases": [
+          "United States"
+        ],
+        "NormalizedAliases": [
+          "united states"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0730",
+        "doc0731",
+        "doc0732",
+        "doc0733",
+        "doc0734",
+        "doc0735",
+        "doc0736",
+        "doc0737",
+        "doc0738",
+        "doc0739",
+        "doc0740",
+        "doc0741",
+        "doc0742",
+        "doc0743",
+        "doc0744",
+        "doc0745",
+        "doc0746",
+        "doc0747",
+        "doc0748",
+        "doc0749"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_26",
+      "Question": "who plays matthew on anne with an e",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0750",
+        "doc0751",
+        "doc0752",
+        "doc0753",
+        "doc0754",
+        "doc0755",
+        "doc0756",
+        "doc0757",
+        "doc0758",
+        "doc0759",
+        "doc0760",
+        "doc0761",
+        "doc0762",
+        "doc0763",
+        "doc0764",
+        "doc0765",
+        "doc0766",
+        "doc0767",
+        "doc0768",
+        "doc0769"
+      ],
+      "Answer": {
+        "Value": "R. H. Thomson",
+        "NormalizedValue": "r h thomson",
+        "Aliases": [
+          "R. H. Thomson"
+        ],
+        "NormalizedAliases": [
+          "r h thomson"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0750",
+        "doc0751",
+        "doc0752",
+        "doc0753",
+        "doc0754",
+        "doc0755",
+        "doc0756",
+        "doc0757",
+        "doc0758",
+        "doc0759",
+        "doc0760",
+        "doc0761",
+        "doc0762",
+        "doc0763",
+        "doc0764",
+        "doc0765",
+        "doc0766",
+        "doc0767",
+        "doc0768",
+        "doc0769"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_3108",
+      "Question": "communities of similar organisms found in a particular environment are called",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0771",
+        "doc0772",
+        "doc0773",
+        "doc0774",
+        "doc0775",
+        "doc0776",
+        "doc0777",
+        "doc0778",
+        "doc0779",
+        "doc0780",
+        "doc0781",
+        "doc0782",
+        "doc0783",
+        "doc0784",
+        "doc0785",
+        "doc0786",
+        "doc0787",
+        "doc0788",
+        "doc0789",
+        "doc0790"
+      ],
+      "Answer": {
+        "Value": "species",
+        "NormalizedValue": "species",
+        "Aliases": [
+          "species",
+          "habitat"
+        ],
+        "NormalizedAliases": [
+          "species",
+          "habitat"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0771",
+        "doc0772",
+        "doc0773",
+        "doc0774",
+        "doc0775",
+        "doc0776",
+        "doc0777",
+        "doc0778",
+        "doc0779",
+        "doc0780",
+        "doc0781",
+        "doc0782",
+        "doc0783",
+        "doc0784",
+        "doc0785",
+        "doc0786",
+        "doc0787",
+        "doc0788",
+        "doc0789",
+        "doc0790"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_3300",
+      "Question": "who discovered gold in the sierra nevada of california",
+      "TargetDocIds": [
+        "doc0811"
+      ],
+      "DistractorDocIds": [
+        "doc0791",
+        "doc0792",
+        "doc0793",
+        "doc0794",
+        "doc0795",
+        "doc0796",
+        "doc0797",
+        "doc0798",
+        "doc0799",
+        "doc0800",
+        "doc0801",
+        "doc0802",
+        "doc0803",
+        "doc0804",
+        "doc0805",
+        "doc0806",
+        "doc0807",
+        "doc0808",
+        "doc0809",
+        "doc0810"
+      ],
+      "Answer": {
+        "Value": "James W. Marshall",
+        "NormalizedValue": "james w marshall",
+        "Aliases": [
+          "James W. Marshall"
+        ],
+        "NormalizedAliases": [
+          "james w marshall"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0791",
+        "doc0792",
+        "doc0793",
+        "doc0794",
+        "doc0795",
+        "doc0796",
+        "doc0797",
+        "doc0798",
+        "doc0799",
+        "doc0800",
+        "doc0801",
+        "doc0802",
+        "doc0803",
+        "doc0804",
+        "doc0805",
+        "doc0806",
+        "doc0807",
+        "doc0808",
+        "doc0809",
+        "doc0810"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_653",
+      "Question": "where was the u.s.s maine when it exploded in 1898",
+      "TargetDocIds": [
+        "doc0813",
+        "doc0818",
+        "doc0819",
+        "doc0825",
+        "doc0830"
+      ],
+      "DistractorDocIds": [
+        "doc0812",
+        "doc0814",
+        "doc0815",
+        "doc0816",
+        "doc0817",
+        "doc0820",
+        "doc0821",
+        "doc0822",
+        "doc0823",
+        "doc0824",
+        "doc0826",
+        "doc0827",
+        "doc0828",
+        "doc0829",
+        "doc0831"
+      ],
+      "Answer": {
+        "Value": "Havana Harbor",
+        "NormalizedValue": "havana harbor",
+        "Aliases": [
+          "Havana Harbor"
+        ],
+        "NormalizedAliases": [
+          "havana harbor"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0812",
+        "doc0813",
+        "doc0814",
+        "doc0815",
+        "doc0816",
+        "doc0817",
+        "doc0818",
+        "doc0819",
+        "doc0820",
+        "doc0821",
+        "doc0822",
+        "doc0823",
+        "doc0824",
+        "doc0825",
+        "doc0826",
+        "doc0827",
+        "doc0828",
+        "doc0829",
+        "doc0830",
+        "doc0831"
+      ],
+      "RetrievalPrecision": 0.25
+    },
+    {
+      "QuestionId": "nq_val_2859",
+      "Question": "the vast interior rural area of australia is known as the",
+      "TargetDocIds": [
+        "doc0832",
+        "doc0848"
+      ],
+      "DistractorDocIds": [
+        "doc0833",
+        "doc0834",
+        "doc0835",
+        "doc0836",
+        "doc0837",
+        "doc0838",
+        "doc0839",
+        "doc0840",
+        "doc0841",
+        "doc0842",
+        "doc0843",
+        "doc0844",
+        "doc0845",
+        "doc0846",
+        "doc0847",
+        "doc0849",
+        "doc0850",
+        "doc0851"
+      ],
+      "Answer": {
+        "Value": "The Outback",
+        "NormalizedValue": "outback",
+        "Aliases": [
+          "The Outback",
+          "Outback"
+        ],
+        "NormalizedAliases": [
+          "outback"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0832",
+        "doc0833",
+        "doc0834",
+        "doc0835",
+        "doc0836",
+        "doc0837",
+        "doc0838",
+        "doc0839",
+        "doc0840",
+        "doc0841",
+        "doc0842",
+        "doc0843",
+        "doc0844",
+        "doc0845",
+        "doc0846",
+        "doc0847",
+        "doc0848",
+        "doc0849",
+        "doc0850",
+        "doc0851"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_val_1731",
+      "Question": "when does the second part of vikings season 4 start",
+      "TargetDocIds": [
+        "doc0852"
+      ],
+      "DistractorDocIds": [
+        "doc0853",
+        "doc0854",
+        "doc0855",
+        "doc0856",
+        "doc0857",
+        "doc0858",
+        "doc0859",
+        "doc0860",
+        "doc0861",
+        "doc0862",
+        "doc0863",
+        "doc0864",
+        "doc0865",
+        "doc0866",
+        "doc0867",
+        "doc0868",
+        "doc0869",
+        "doc0870",
+        "doc0871"
+      ],
+      "Answer": {
+        "Value": "November 30, 2016",
+        "NormalizedValue": "november 30 2016",
+        "Aliases": [
+          "November 30, 2016"
+        ],
+        "NormalizedAliases": [
+          "november 30 2016"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0852",
+        "doc0853",
+        "doc0854",
+        "doc0855",
+        "doc0856",
+        "doc0857",
+        "doc0858",
+        "doc0859",
+        "doc0860",
+        "doc0861",
+        "doc0862",
+        "doc0863",
+        "doc0864",
+        "doc0865",
+        "doc0866",
+        "doc0867",
+        "doc0868",
+        "doc0869",
+        "doc0870",
+        "doc0871"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_1393",
+      "Question": "where is a simple gear train used in real life",
+      "TargetDocIds": [
+        "doc0892"
+      ],
+      "DistractorDocIds": [
+        "doc0872",
+        "doc0873",
+        "doc0874",
+        "doc0875",
+        "doc0876",
+        "doc0877",
+        "doc0878",
+        "doc0879",
+        "doc0880",
+        "doc0881",
+        "doc0882",
+        "doc0883",
+        "doc0884",
+        "doc0885",
+        "doc0886",
+        "doc0887",
+        "doc0888",
+        "doc0889",
+        "doc0890",
+        "doc0891"
+      ],
+      "Answer": {
+        "Value": "Automobile drivetrains",
+        "NormalizedValue": "automobile drivetrains",
+        "Aliases": [
+          "Automobile drivetrains"
+        ],
+        "NormalizedAliases": [
+          "automobile drivetrains"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0872",
+        "doc0873",
+        "doc0874",
+        "doc0875",
+        "doc0876",
+        "doc0877",
+        "doc0878",
+        "doc0879",
+        "doc0880",
+        "doc0881",
+        "doc0882",
+        "doc0883",
+        "doc0884",
+        "doc0885",
+        "doc0886",
+        "doc0887",
+        "doc0888",
+        "doc0889",
+        "doc0890",
+        "doc0891"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_1138",
+      "Question": "american horror story freak show girl kidnapped by clown",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0893",
+        "doc0894",
+        "doc0895",
+        "doc0896",
+        "doc0897",
+        "doc0898",
+        "doc0899",
+        "doc0900",
+        "doc0901",
+        "doc0902",
+        "doc0903",
+        "doc0904",
+        "doc0905",
+        "doc0906",
+        "doc0907",
+        "doc0908",
+        "doc0909",
+        "doc0910",
+        "doc0911",
+        "doc0912"
+      ],
+      "Answer": {
+        "Value": "Bonnie Lipton",
+        "NormalizedValue": "bonnie lipton",
+        "Aliases": [
+          "Bonnie Lipton"
+        ],
+        "NormalizedAliases": [
+          "bonnie lipton"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0893",
+        "doc0894",
+        "doc0895",
+        "doc0896",
+        "doc0897",
+        "doc0898",
+        "doc0899",
+        "doc0900",
+        "doc0901",
+        "doc0902",
+        "doc0903",
+        "doc0904",
+        "doc0905",
+        "doc0906",
+        "doc0907",
+        "doc0908",
+        "doc0909",
+        "doc0910",
+        "doc0911",
+        "doc0912"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_636",
+      "Question": "who played desmond doss father in hacksaw ridge",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0913",
+        "doc0914",
+        "doc0915",
+        "doc0916",
+        "doc0917",
+        "doc0918",
+        "doc0919",
+        "doc0920",
+        "doc0921",
+        "doc0922",
+        "doc0923",
+        "doc0924",
+        "doc0925",
+        "doc0926",
+        "doc0927",
+        "doc0928",
+        "doc0929",
+        "doc0930",
+        "doc0931",
+        "doc0932"
+      ],
+      "Answer": {
+        "Value": "Hugo Weaving",
+        "NormalizedValue": "hugo weaving",
+        "Aliases": [
+          "Hugo Weaving"
+        ],
+        "NormalizedAliases": [
+          "hugo weaving"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0913",
+        "doc0914",
+        "doc0915",
+        "doc0916",
+        "doc0917",
+        "doc0918",
+        "doc0919",
+        "doc0920",
+        "doc0921",
+        "doc0922",
+        "doc0923",
+        "doc0924",
+        "doc0925",
+        "doc0926",
+        "doc0927",
+        "doc0928",
+        "doc0929",
+        "doc0930",
+        "doc0931",
+        "doc0932"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_881",
+      "Question": "when does flash come back on season 4 episode 17",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0933",
+        "doc0934",
+        "doc0935",
+        "doc0936",
+        "doc0937",
+        "doc0938",
+        "doc0939",
+        "doc0940",
+        "doc0941",
+        "doc0942",
+        "doc0943",
+        "doc0944",
+        "doc0945",
+        "doc0946",
+        "doc0947",
+        "doc0948",
+        "doc0949",
+        "doc0950",
+        "doc0951",
+        "doc0952"
+      ],
+      "Answer": {
+        "Value": "May 1, 2018",
+        "NormalizedValue": "may 1 2018",
+        "Aliases": [
+          "May 1, 2018",
+          "April 10, 2018"
+        ],
+        "NormalizedAliases": [
+          "may 1 2018",
+          "april 10 2018"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0933",
+        "doc0934",
+        "doc0935",
+        "doc0936",
+        "doc0937",
+        "doc0938",
+        "doc0939",
+        "doc0940",
+        "doc0941",
+        "doc0942",
+        "doc0943",
+        "doc0944",
+        "doc0945",
+        "doc0946",
+        "doc0947",
+        "doc0948",
+        "doc0949",
+        "doc0950",
+        "doc0951",
+        "doc0952"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_3127",
+      "Question": "who win road march in trinidad and tobago",
+      "TargetDocIds": [
+        "doc0973"
+      ],
+      "DistractorDocIds": [
+        "doc0953",
+        "doc0954",
+        "doc0955",
+        "doc0956",
+        "doc0957",
+        "doc0958",
+        "doc0959",
+        "doc0960",
+        "doc0961",
+        "doc0962",
+        "doc0963",
+        "doc0964",
+        "doc0965",
+        "doc0966",
+        "doc0967",
+        "doc0968",
+        "doc0969",
+        "doc0970",
+        "doc0971",
+        "doc0972"
+      ],
+      "Answer": {
+        "Value": "Superblue",
+        "NormalizedValue": "superblue",
+        "Aliases": [
+          "Superblue",
+          "Machel Montano"
+        ],
+        "NormalizedAliases": [
+          "superblue",
+          "machel montano"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0953",
+        "doc0954",
+        "doc0955",
+        "doc0956",
+        "doc0957",
+        "doc0958",
+        "doc0959",
+        "doc0960",
+        "doc0961",
+        "doc0962",
+        "doc0963",
+        "doc0964",
+        "doc0965",
+        "doc0966",
+        "doc0967",
+        "doc0968",
+        "doc0969",
+        "doc0970",
+        "doc0971",
+        "doc0972"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_1378",
+      "Question": "who made the nuclear model of an atom",
+      "TargetDocIds": [
+        "doc0994"
+      ],
+      "DistractorDocIds": [
+        "doc0974",
+        "doc0975",
+        "doc0976",
+        "doc0977",
+        "doc0978",
+        "doc0979",
+        "doc0980",
+        "doc0981",
+        "doc0982",
+        "doc0983",
+        "doc0984",
+        "doc0985",
+        "doc0986",
+        "doc0987",
+        "doc0988",
+        "doc0989",
+        "doc0990",
+        "doc0991",
+        "doc0992",
+        "doc0993"
+      ],
+      "Answer": {
+        "Value": "Ernest Rutherford",
+        "NormalizedValue": "ernest rutherford",
+        "Aliases": [
+          "Ernest Rutherford"
+        ],
+        "NormalizedAliases": [
+          "ernest rutherford"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0974",
+        "doc0975",
+        "doc0976",
+        "doc0977",
+        "doc0978",
+        "doc0979",
+        "doc0980",
+        "doc0981",
+        "doc0982",
+        "doc0983",
+        "doc0984",
+        "doc0985",
+        "doc0986",
+        "doc0987",
+        "doc0988",
+        "doc0989",
+        "doc0990",
+        "doc0991",
+        "doc0992",
+        "doc0993"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_418",
+      "Question": "criminal minds what episode does jj find out she pregnant",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0995",
+        "doc0996",
+        "doc0997",
+        "doc0998",
+        "doc0999",
+        "doc1000",
+        "doc1001",
+        "doc1002",
+        "doc1003",
+        "doc1004",
+        "doc1005",
+        "doc1006",
+        "doc1007",
+        "doc1008",
+        "doc1009",
+        "doc1010",
+        "doc1011",
+        "doc1012",
+        "doc1013",
+        "doc1014"
+      ],
+      "Answer": {
+        "Value": "in April 2011",
+        "NormalizedValue": "in april 2011",
+        "Aliases": [
+          "in April 2011",
+          "The Crossing"
+        ],
+        "NormalizedAliases": [
+          "in april 2011",
+          "crossing"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0995",
+        "doc0996",
+        "doc0997",
+        "doc0998",
+        "doc0999",
+        "doc1000",
+        "doc1001",
+        "doc1002",
+        "doc1003",
+        "doc1004",
+        "doc1005",
+        "doc1006",
+        "doc1007",
+        "doc1008",
+        "doc1009",
+        "doc1010",
+        "doc1011",
+        "doc1012",
+        "doc1013",
+        "doc1014"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_379",
+      "Question": "when is the publishers clearing house sweepstakes drawing",
+      "TargetDocIds": [
+        "doc1035"
+      ],
+      "DistractorDocIds": [
+        "doc1015",
+        "doc1016",
+        "doc1017",
+        "doc1018",
+        "doc1019",
+        "doc1020",
+        "doc1021",
+        "doc1022",
+        "doc1023",
+        "doc1024",
+        "doc1025",
+        "doc1026",
+        "doc1027",
+        "doc1028",
+        "doc1029",
+        "doc1030",
+        "doc1031",
+        "doc1032",
+        "doc1033",
+        "doc1034"
+      ],
+      "Answer": {
+        "Value": "just after the Super Bowl",
+        "NormalizedValue": "just after super bowl",
+        "Aliases": [
+          "just after the Super Bowl"
+        ],
+        "NormalizedAliases": [
+          "just after super bowl"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1015",
+        "doc1016",
+        "doc1017",
+        "doc1018",
+        "doc1019",
+        "doc1020",
+        "doc1021",
+        "doc1022",
+        "doc1023",
+        "doc1024",
+        "doc1025",
+        "doc1026",
+        "doc1027",
+        "doc1028",
+        "doc1029",
+        "doc1030",
+        "doc1031",
+        "doc1032",
+        "doc1033",
+        "doc1034"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_1556",
+      "Question": "this inventor co-created the film fred ott’s sneeze",
+      "TargetDocIds": [
+        "doc1039",
+        "doc1043",
+        "doc1044",
+        "doc1046"
+      ],
+      "DistractorDocIds": [
+        "doc1036",
+        "doc1037",
+        "doc1038",
+        "doc1040",
+        "doc1041",
+        "doc1042",
+        "doc1045",
+        "doc1047",
+        "doc1048",
+        "doc1049",
+        "doc1050",
+        "doc1051",
+        "doc1052",
+        "doc1053",
+        "doc1054",
+        "doc1055"
+      ],
+      "Answer": {
+        "Value": "Fred Ott",
+        "NormalizedValue": "fred ott",
+        "Aliases": [
+          "Fred Ott",
+          "Edison"
+        ],
+        "NormalizedAliases": [
+          "fred ott",
+          "edison"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1036",
+        "doc1037",
+        "doc1038",
+        "doc1039",
+        "doc1040",
+        "doc1041",
+        "doc1042",
+        "doc1043",
+        "doc1044",
+        "doc1045",
+        "doc1046",
+        "doc1047",
+        "doc1048",
+        "doc1049",
+        "doc1050",
+        "doc1051",
+        "doc1052",
+        "doc1053",
+        "doc1054",
+        "doc1055"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "nq_val_396",
+      "Question": "what does istj mean in a personality test",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1056",
+        "doc1057",
+        "doc1058",
+        "doc1059",
+        "doc1060",
+        "doc1061",
+        "doc1062",
+        "doc1063",
+        "doc1064",
+        "doc1065",
+        "doc1066",
+        "doc1067",
+        "doc1068",
+        "doc1069",
+        "doc1070",
+        "doc1071",
+        "doc1072",
+        "doc1073",
+        "doc1074",
+        "doc1075"
+      ],
+      "Answer": {
+        "Value": "Extroverted Thinking (Te)",
+        "NormalizedValue": "extroverted thinking te",
+        "Aliases": [
+          "Extroverted Thinking (Te)",
+          "Extroverted Intuition (Ne)",
+          "Introverted Sensing (Si)",
+          "Introverted Feeling (Fi)"
+        ],
+        "NormalizedAliases": [
+          "extroverted thinking te",
+          "extroverted intuition ne",
+          "introverted sensing si",
+          "introverted feeling fi"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1056",
+        "doc1057",
+        "doc1058",
+        "doc1059",
+        "doc1060",
+        "doc1061",
+        "doc1062",
+        "doc1063",
+        "doc1064",
+        "doc1065",
+        "doc1066",
+        "doc1067",
+        "doc1068",
+        "doc1069",
+        "doc1070",
+        "doc1071",
+        "doc1072",
+        "doc1073",
+        "doc1074",
+        "doc1075"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_1470",
+      "Question": "who was the chief guest of 2014 republic day",
+      "TargetDocIds": [
+        "doc1078"
+      ],
+      "DistractorDocIds": [
+        "doc1076",
+        "doc1077",
+        "doc1079",
+        "doc1080",
+        "doc1081",
+        "doc1082",
+        "doc1083",
+        "doc1084",
+        "doc1085",
+        "doc1086",
+        "doc1087",
+        "doc1088",
+        "doc1089",
+        "doc1090",
+        "doc1091",
+        "doc1092",
+        "doc1093",
+        "doc1094",
+        "doc1095"
+      ],
+      "Answer": {
+        "Value": "Prime Minister Shinzo Abe",
+        "NormalizedValue": "prime minister shinzo abe",
+        "Aliases": [
+          "Prime Minister Shinzo Abe"
+        ],
+        "NormalizedAliases": [
+          "prime minister shinzo abe"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1076",
+        "doc1077",
+        "doc1078",
+        "doc1079",
+        "doc1080",
+        "doc1081",
+        "doc1082",
+        "doc1083",
+        "doc1084",
+        "doc1085",
+        "doc1086",
+        "doc1087",
+        "doc1088",
+        "doc1089",
+        "doc1090",
+        "doc1091",
+        "doc1092",
+        "doc1093",
+        "doc1094",
+        "doc1095"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_3471",
+      "Question": "when was the term prime minister first used",
+      "TargetDocIds": [
+        "doc1116"
+      ],
+      "DistractorDocIds": [
+        "doc1096",
+        "doc1097",
+        "doc1098",
+        "doc1099",
+        "doc1100",
+        "doc1101",
+        "doc1102",
+        "doc1103",
+        "doc1104",
+        "doc1105",
+        "doc1106",
+        "doc1107",
+        "doc1108",
+        "doc1109",
+        "doc1110",
+        "doc1111",
+        "doc1112",
+        "doc1113",
+        "doc1114",
+        "doc1115"
+      ],
+      "Answer": {
+        "Value": "1624",
+        "NormalizedValue": "1624",
+        "Aliases": [
+          "1624",
+          "18th century"
+        ],
+        "NormalizedAliases": [
+          "1624",
+          "18th century"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1096",
+        "doc1097",
+        "doc1098",
+        "doc1099",
+        "doc1100",
+        "doc1101",
+        "doc1102",
+        "doc1103",
+        "doc1104",
+        "doc1105",
+        "doc1106",
+        "doc1107",
+        "doc1108",
+        "doc1109",
+        "doc1110",
+        "doc1111",
+        "doc1112",
+        "doc1113",
+        "doc1114",
+        "doc1115"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_1408",
+      "Question": "what is mercy mercy me by marvin gaye about",
+      "TargetDocIds": [
+        "doc1117",
+        "doc1118",
+        "doc1120"
+      ],
+      "DistractorDocIds": [
+        "doc1119",
+        "doc1121",
+        "doc1122",
+        "doc1123",
+        "doc1124",
+        "doc1125",
+        "doc1126",
+        "doc1127",
+        "doc1128",
+        "doc1129",
+        "doc1130",
+        "doc1131",
+        "doc1132",
+        "doc1133",
+        "doc1134",
+        "doc1135",
+        "doc1136"
+      ],
+      "Answer": {
+        "Value": "sorrow regarding the environment",
+        "NormalizedValue": "sorrow regarding environment",
+        "Aliases": [
+          "sorrow regarding the environment",
+          "the environment"
+        ],
+        "NormalizedAliases": [
+          "sorrow regarding environment",
+          "environment"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1117",
+        "doc1118",
+        "doc1119",
+        "doc1120",
+        "doc1121",
+        "doc1122",
+        "doc1123",
+        "doc1124",
+        "doc1125",
+        "doc1126",
+        "doc1127",
+        "doc1128",
+        "doc1129",
+        "doc1130",
+        "doc1131",
+        "doc1132",
+        "doc1133",
+        "doc1134",
+        "doc1135",
+        "doc1136"
+      ],
+      "RetrievalPrecision": 0.15
+    },
+    {
+      "QuestionId": "nq_val_2472",
+      "Question": "what was the tower of london originally used for",
+      "TargetDocIds": [
+        "doc1157"
+      ],
+      "DistractorDocIds": [
+        "doc1137",
+        "doc1138",
+        "doc1139",
+        "doc1140",
+        "doc1141",
+        "doc1142",
+        "doc1143",
+        "doc1144",
+        "doc1145",
+        "doc1146",
+        "doc1147",
+        "doc1148",
+        "doc1149",
+        "doc1150",
+        "doc1151",
+        "doc1152",
+        "doc1153",
+        "doc1154",
+        "doc1155",
+        "doc1156"
+      ],
+      "Answer": {
+        "Value": "a royal residence",
+        "NormalizedValue": "royal residence",
+        "Aliases": [
+          "a royal residence",
+          "as a royal residence"
+        ],
+        "NormalizedAliases": [
+          "royal residence",
+          "as royal residence"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1137",
+        "doc1138",
+        "doc1139",
+        "doc1140",
+        "doc1141",
+        "doc1142",
+        "doc1143",
+        "doc1144",
+        "doc1145",
+        "doc1146",
+        "doc1147",
+        "doc1148",
+        "doc1149",
+        "doc1150",
+        "doc1151",
+        "doc1152",
+        "doc1153",
+        "doc1154",
+        "doc1155",
+        "doc1156"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_1083",
+      "Question": "what does it mean when your baby comes out feet first",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1158",
+        "doc1159",
+        "doc1160",
+        "doc1161",
+        "doc1162",
+        "doc1163",
+        "doc1164",
+        "doc1165",
+        "doc1166",
+        "doc1167",
+        "doc1168",
+        "doc1169",
+        "doc1170",
+        "doc1171",
+        "doc1172",
+        "doc1173",
+        "doc1174",
+        "doc1175",
+        "doc1176",
+        "doc1177"
+      ],
+      "Answer": {
+        "Value": "A footling breech",
+        "NormalizedValue": "footling breech",
+        "Aliases": [
+          "A footling breech"
+        ],
+        "NormalizedAliases": [
+          "footling breech"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1158",
+        "doc1159",
+        "doc1160",
+        "doc1161",
+        "doc1162",
+        "doc1163",
+        "doc1164",
+        "doc1165",
+        "doc1166",
+        "doc1167",
+        "doc1168",
+        "doc1169",
+        "doc1170",
+        "doc1171",
+        "doc1172",
+        "doc1173",
+        "doc1174",
+        "doc1175",
+        "doc1176",
+        "doc1177"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_3305",
+      "Question": "who plays scrooge mcduck in the new ducktales",
+      "TargetDocIds": [
+        "doc1178"
+      ],
+      "DistractorDocIds": [
+        "doc1179",
+        "doc1180",
+        "doc1181",
+        "doc1182",
+        "doc1183",
+        "doc1184",
+        "doc1185",
+        "doc1186",
+        "doc1187",
+        "doc1188",
+        "doc1189",
+        "doc1190",
+        "doc1191",
+        "doc1192",
+        "doc1193",
+        "doc1194",
+        "doc1195",
+        "doc1196",
+        "doc1197"
+      ],
+      "Answer": {
+        "Value": "David Tennant",
+        "NormalizedValue": "david tennant",
+        "Aliases": [
+          "David Tennant"
+        ],
+        "NormalizedAliases": [
+          "david tennant"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1178",
+        "doc1179",
+        "doc1180",
+        "doc1181",
+        "doc1182",
+        "doc1183",
+        "doc1184",
+        "doc1185",
+        "doc1186",
+        "doc1187",
+        "doc1188",
+        "doc1189",
+        "doc1190",
+        "doc1191",
+        "doc1192",
+        "doc1193",
+        "doc1194",
+        "doc1195",
+        "doc1196",
+        "doc1197"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_177",
+      "Question": "name two fibres which are made of proteins",
+      "TargetDocIds": [
+        "doc1200",
+        "doc1201",
+        "doc1204",
+        "doc1209",
+        "doc1211",
+        "doc1214",
+        "doc1216"
+      ],
+      "DistractorDocIds": [
+        "doc1198",
+        "doc1199",
+        "doc1202",
+        "doc1203",
+        "doc1205",
+        "doc1206",
+        "doc1207",
+        "doc1208",
+        "doc1210",
+        "doc1212",
+        "doc1213",
+        "doc1215",
+        "doc1217"
+      ],
+      "Answer": {
+        "Value": "feathers",
+        "NormalizedValue": "feathers",
+        "Aliases": [
+          "feathers",
+          "hair",
+          "wool",
+          "fur",
+          "silk"
+        ],
+        "NormalizedAliases": [
+          "feathers",
+          "hair",
+          "wool",
+          "fur",
+          "silk"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1198",
+        "doc1199",
+        "doc1200",
+        "doc1201",
+        "doc1202",
+        "doc1203",
+        "doc1204",
+        "doc1205",
+        "doc1206",
+        "doc1207",
+        "doc1208",
+        "doc1209",
+        "doc1210",
+        "doc1211",
+        "doc1212",
+        "doc1213",
+        "doc1214",
+        "doc1215",
+        "doc1216",
+        "doc1217"
+      ],
+      "RetrievalPrecision": 0.35
+    },
+    {
+      "QuestionId": "nq_val_2988",
+      "Question": "who did the united states fight in the war of 1812",
+      "TargetDocIds": [
+        "doc1218"
+      ],
+      "DistractorDocIds": [
+        "doc1219",
+        "doc1220",
+        "doc1221",
+        "doc1222",
+        "doc1223",
+        "doc1224",
+        "doc1225",
+        "doc1226",
+        "doc1227",
+        "doc1228",
+        "doc1229",
+        "doc1230",
+        "doc1231",
+        "doc1232",
+        "doc1233",
+        "doc1234",
+        "doc1235",
+        "doc1236",
+        "doc1237"
+      ],
+      "Answer": {
+        "Value": "United Kingdom",
+        "NormalizedValue": "united kingdom",
+        "Aliases": [
+          "United Kingdom"
+        ],
+        "NormalizedAliases": [
+          "united kingdom"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1218",
+        "doc1219",
+        "doc1220",
+        "doc1221",
+        "doc1222",
+        "doc1223",
+        "doc1224",
+        "doc1225",
+        "doc1226",
+        "doc1227",
+        "doc1228",
+        "doc1229",
+        "doc1230",
+        "doc1231",
+        "doc1232",
+        "doc1233",
+        "doc1234",
+        "doc1235",
+        "doc1236",
+        "doc1237"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_1881",
+      "Question": "who directed the best years of our lives",
+      "TargetDocIds": [
+        "doc1238",
+        "doc1239",
+        "doc1243"
+      ],
+      "DistractorDocIds": [
+        "doc1240",
+        "doc1241",
+        "doc1242",
+        "doc1244",
+        "doc1245",
+        "doc1246",
+        "doc1247",
+        "doc1248",
+        "doc1249",
+        "doc1250",
+        "doc1251",
+        "doc1252",
+        "doc1253",
+        "doc1254",
+        "doc1255",
+        "doc1256",
+        "doc1257"
+      ],
+      "Answer": {
+        "Value": "William Wyler",
+        "NormalizedValue": "william wyler",
+        "Aliases": [
+          "William Wyler"
+        ],
+        "NormalizedAliases": [
+          "william wyler"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1238",
+        "doc1239",
+        "doc1240",
+        "doc1241",
+        "doc1242",
+        "doc1243",
+        "doc1244",
+        "doc1245",
+        "doc1246",
+        "doc1247",
+        "doc1248",
+        "doc1249",
+        "doc1250",
+        "doc1251",
+        "doc1252",
+        "doc1253",
+        "doc1254",
+        "doc1255",
+        "doc1256",
+        "doc1257"
+      ],
+      "RetrievalPrecision": 0.15
+    },
+    {
+      "QuestionId": "nq_val_2196",
+      "Question": "who does the voice of amy on futurama",
+      "TargetDocIds": [
+        "doc1258",
+        "doc1260",
+        "doc1266",
+        "doc1267"
+      ],
+      "DistractorDocIds": [
+        "doc1259",
+        "doc1261",
+        "doc1262",
+        "doc1263",
+        "doc1264",
+        "doc1265",
+        "doc1268",
+        "doc1269",
+        "doc1270",
+        "doc1271",
+        "doc1272",
+        "doc1273",
+        "doc1274",
+        "doc1275",
+        "doc1276",
+        "doc1277"
+      ],
+      "Answer": {
+        "Value": "Lauren Tom",
+        "NormalizedValue": "lauren tom",
+        "Aliases": [
+          "Lauren Tom"
+        ],
+        "NormalizedAliases": [
+          "lauren tom"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1258",
+        "doc1259",
+        "doc1260",
+        "doc1261",
+        "doc1262",
+        "doc1263",
+        "doc1264",
+        "doc1265",
+        "doc1266",
+        "doc1267",
+        "doc1268",
+        "doc1269",
+        "doc1270",
+        "doc1271",
+        "doc1272",
+        "doc1273",
+        "doc1274",
+        "doc1275",
+        "doc1276",
+        "doc1277"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "nq_val_511",
+      "Question": "when did we first put a rover on mars",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1278",
+        "doc1279",
+        "doc1280",
+        "doc1281",
+        "doc1282",
+        "doc1283",
+        "doc1284",
+        "doc1285",
+        "doc1286",
+        "doc1287",
+        "doc1288",
+        "doc1289",
+        "doc1290",
+        "doc1291",
+        "doc1292",
+        "doc1293",
+        "doc1294",
+        "doc1295",
+        "doc1296",
+        "doc1297"
+      ],
+      "Answer": {
+        "Value": "January 2004",
+        "NormalizedValue": "january 2004",
+        "Aliases": [
+          "January 2004"
+        ],
+        "NormalizedAliases": [
+          "january 2004"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1278",
+        "doc1279",
+        "doc1280",
+        "doc1281",
+        "doc1282",
+        "doc1283",
+        "doc1284",
+        "doc1285",
+        "doc1286",
+        "doc1287",
+        "doc1288",
+        "doc1289",
+        "doc1290",
+        "doc1291",
+        "doc1292",
+        "doc1293",
+        "doc1294",
+        "doc1295",
+        "doc1296",
+        "doc1297"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_1550",
+      "Question": "the first line of http request message is called ____",
+      "TargetDocIds": [
+        "doc1298",
+        "doc1299",
+        "doc1301",
+        "doc1302"
+      ],
+      "DistractorDocIds": [
+        "doc1300",
+        "doc1303",
+        "doc1304",
+        "doc1305",
+        "doc1306",
+        "doc1307",
+        "doc1308",
+        "doc1309",
+        "doc1310",
+        "doc1311",
+        "doc1312",
+        "doc1313",
+        "doc1314",
+        "doc1315",
+        "doc1316",
+        "doc1317"
+      ],
+      "Answer": {
+        "Value": "A request line",
+        "NormalizedValue": "request line",
+        "Aliases": [
+          "A request line",
+          "A status line",
+          "the status line",
+          "status line"
+        ],
+        "NormalizedAliases": [
+          "request line",
+          "status line"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1298",
+        "doc1299",
+        "doc1300",
+        "doc1301",
+        "doc1302",
+        "doc1303",
+        "doc1304",
+        "doc1305",
+        "doc1306",
+        "doc1307",
+        "doc1308",
+        "doc1309",
+        "doc1310",
+        "doc1311",
+        "doc1312",
+        "doc1313",
+        "doc1314",
+        "doc1315",
+        "doc1316",
+        "doc1317"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "nq_val_322",
+      "Question": "what does hp mean in war and order",
+      "TargetDocIds": [
+        "doc1338"
+      ],
+      "DistractorDocIds": [
+        "doc1318",
+        "doc1319",
+        "doc1320",
+        "doc1321",
+        "doc1322",
+        "doc1323",
+        "doc1324",
+        "doc1325",
+        "doc1326",
+        "doc1327",
+        "doc1328",
+        "doc1329",
+        "doc1330",
+        "doc1331",
+        "doc1332",
+        "doc1333",
+        "doc1334",
+        "doc1335",
+        "doc1336",
+        "doc1337"
+      ],
+      "Answer": {
+        "Value": "hit points or health points",
+        "NormalizedValue": "hit points or health points",
+        "Aliases": [
+          "hit points or health points"
+        ],
+        "NormalizedAliases": [
+          "hit points or health points"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1318",
+        "doc1319",
+        "doc1320",
+        "doc1321",
+        "doc1322",
+        "doc1323",
+        "doc1324",
+        "doc1325",
+        "doc1326",
+        "doc1327",
+        "doc1328",
+        "doc1329",
+        "doc1330",
+        "doc1331",
+        "doc1332",
+        "doc1333",
+        "doc1334",
+        "doc1335",
+        "doc1336",
+        "doc1337"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_2261",
+      "Question": "what type of energy do satellites generally use to communicate with earth",
+      "TargetDocIds": [
+        "doc1350"
+      ],
+      "DistractorDocIds": [
+        "doc1339",
+        "doc1340",
+        "doc1341",
+        "doc1342",
+        "doc1343",
+        "doc1344",
+        "doc1345",
+        "doc1346",
+        "doc1347",
+        "doc1348",
+        "doc1349",
+        "doc1351",
+        "doc1352",
+        "doc1353",
+        "doc1354",
+        "doc1355",
+        "doc1356",
+        "doc1357",
+        "doc1358"
+      ],
+      "Answer": {
+        "Value": "radio and microwave frequencies",
+        "NormalizedValue": "radio and microwave frequencies",
+        "Aliases": [
+          "radio and microwave frequencies",
+          "electromagnetic waves"
+        ],
+        "NormalizedAliases": [
+          "radio and microwave frequencies",
+          "electromagnetic waves"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1339",
+        "doc1340",
+        "doc1341",
+        "doc1342",
+        "doc1343",
+        "doc1344",
+        "doc1345",
+        "doc1346",
+        "doc1347",
+        "doc1348",
+        "doc1349",
+        "doc1350",
+        "doc1351",
+        "doc1352",
+        "doc1353",
+        "doc1354",
+        "doc1355",
+        "doc1356",
+        "doc1357",
+        "doc1358"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_1200",
+      "Question": "computer based models of real life situation are called",
+      "TargetDocIds": [
+        "doc1359",
+        "doc1362"
+      ],
+      "DistractorDocIds": [
+        "doc1360",
+        "doc1361",
+        "doc1363",
+        "doc1364",
+        "doc1365",
+        "doc1366",
+        "doc1367",
+        "doc1368",
+        "doc1369",
+        "doc1370",
+        "doc1371",
+        "doc1372",
+        "doc1373",
+        "doc1374",
+        "doc1375",
+        "doc1376",
+        "doc1377",
+        "doc1378"
+      ],
+      "Answer": {
+        "Value": "Computer simulation",
+        "NormalizedValue": "computer simulation",
+        "Aliases": [
+          "Computer simulation",
+          "Computer simulations"
+        ],
+        "NormalizedAliases": [
+          "computer simulation",
+          "computer simulations"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1359",
+        "doc1360",
+        "doc1361",
+        "doc1362",
+        "doc1363",
+        "doc1364",
+        "doc1365",
+        "doc1366",
+        "doc1367",
+        "doc1368",
+        "doc1369",
+        "doc1370",
+        "doc1371",
+        "doc1372",
+        "doc1373",
+        "doc1374",
+        "doc1375",
+        "doc1376",
+        "doc1377",
+        "doc1378"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_val_3397",
+      "Question": "which river separates the bronx in new york city from manhattan island",
+      "TargetDocIds": [
+        "doc1379",
+        "doc1380",
+        "doc1382",
+        "doc1389",
+        "doc1393",
+        "doc1395"
+      ],
+      "DistractorDocIds": [
+        "doc1381",
+        "doc1383",
+        "doc1384",
+        "doc1385",
+        "doc1386",
+        "doc1387",
+        "doc1388",
+        "doc1390",
+        "doc1391",
+        "doc1392",
+        "doc1394",
+        "doc1396",
+        "doc1397",
+        "doc1398"
+      ],
+      "Answer": {
+        "Value": "Harlem River",
+        "NormalizedValue": "harlem river",
+        "Aliases": [
+          "Harlem River",
+          "the Harlem River"
+        ],
+        "NormalizedAliases": [
+          "harlem river"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1379",
+        "doc1380",
+        "doc1381",
+        "doc1382",
+        "doc1383",
+        "doc1384",
+        "doc1385",
+        "doc1386",
+        "doc1387",
+        "doc1388",
+        "doc1389",
+        "doc1390",
+        "doc1391",
+        "doc1392",
+        "doc1393",
+        "doc1394",
+        "doc1395",
+        "doc1396",
+        "doc1397",
+        "doc1398"
+      ],
+      "RetrievalPrecision": 0.3
+    },
+    {
+      "QuestionId": "nq_val_2574",
+      "Question": "who cracked the enigma code in world war 2",
+      "TargetDocIds": [
+        "doc1399",
+        "doc1409",
+        "doc1412"
+      ],
+      "DistractorDocIds": [
+        "doc1400",
+        "doc1401",
+        "doc1402",
+        "doc1403",
+        "doc1404",
+        "doc1405",
+        "doc1406",
+        "doc1407",
+        "doc1408",
+        "doc1410",
+        "doc1411",
+        "doc1413",
+        "doc1414",
+        "doc1415",
+        "doc1416",
+        "doc1417",
+        "doc1418"
+      ],
+      "Answer": {
+        "Value": "Turing",
+        "NormalizedValue": "turing",
+        "Aliases": [
+          "Turing"
+        ],
+        "NormalizedAliases": [
+          "turing"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1399",
+        "doc1400",
+        "doc1401",
+        "doc1402",
+        "doc1403",
+        "doc1404",
+        "doc1405",
+        "doc1406",
+        "doc1407",
+        "doc1408",
+        "doc1409",
+        "doc1410",
+        "doc1411",
+        "doc1412",
+        "doc1413",
+        "doc1414",
+        "doc1415",
+        "doc1416",
+        "doc1417",
+        "doc1418"
+      ],
+      "RetrievalPrecision": 0.15
+    },
+    {
+      "QuestionId": "nq_val_2533",
+      "Question": "where is the light between two oceans filmed",
+      "TargetDocIds": [
+        "doc1420",
+        "doc1429"
+      ],
+      "DistractorDocIds": [
+        "doc1419",
+        "doc1421",
+        "doc1422",
+        "doc1423",
+        "doc1424",
+        "doc1425",
+        "doc1426",
+        "doc1427",
+        "doc1428",
+        "doc1430",
+        "doc1431",
+        "doc1432",
+        "doc1433",
+        "doc1434",
+        "doc1435",
+        "doc1436",
+        "doc1437",
+        "doc1438"
+      ],
+      "Answer": {
+        "Value": "Australia",
+        "NormalizedValue": "australia",
+        "Aliases": [
+          "Australia",
+          "New Zealand"
+        ],
+        "NormalizedAliases": [
+          "australia",
+          "new zealand"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1419",
+        "doc1420",
+        "doc1421",
+        "doc1422",
+        "doc1423",
+        "doc1424",
+        "doc1425",
+        "doc1426",
+        "doc1427",
+        "doc1428",
+        "doc1429",
+        "doc1430",
+        "doc1431",
+        "doc1432",
+        "doc1433",
+        "doc1434",
+        "doc1435",
+        "doc1436",
+        "doc1437",
+        "doc1438"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_val_3529",
+      "Question": "when was the jury system abolished in india",
+      "TargetDocIds": [
+        "doc1458"
+      ],
+      "DistractorDocIds": [
+        "doc1439",
+        "doc1440",
+        "doc1441",
+        "doc1442",
+        "doc1443",
+        "doc1444",
+        "doc1445",
+        "doc1446",
+        "doc1447",
+        "doc1448",
+        "doc1449",
+        "doc1450",
+        "doc1451",
+        "doc1452",
+        "doc1453",
+        "doc1454",
+        "doc1455",
+        "doc1456",
+        "doc1457"
+      ],
+      "Answer": {
+        "Value": "1959",
+        "NormalizedValue": "1959",
+        "Aliases": [
+          "1959"
+        ],
+        "NormalizedAliases": [
+          "1959"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1439",
+        "doc1440",
+        "doc1441",
+        "doc1442",
+        "doc1443",
+        "doc1444",
+        "doc1445",
+        "doc1446",
+        "doc1447",
+        "doc1448",
+        "doc1449",
+        "doc1450",
+        "doc1451",
+        "doc1452",
+        "doc1453",
+        "doc1454",
+        "doc1455",
+        "doc1456",
+        "doc1457",
+        "doc1458"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_1481",
+      "Question": "who has won the most masters green jackets",
+      "TargetDocIds": [
+        "doc1474",
+        "doc1476"
+      ],
+      "DistractorDocIds": [
+        "doc1459",
+        "doc1460",
+        "doc1461",
+        "doc1462",
+        "doc1463",
+        "doc1464",
+        "doc1465",
+        "doc1466",
+        "doc1467",
+        "doc1468",
+        "doc1469",
+        "doc1470",
+        "doc1471",
+        "doc1472",
+        "doc1473",
+        "doc1475",
+        "doc1477",
+        "doc1478"
+      ],
+      "Answer": {
+        "Value": "Jack Nicklaus",
+        "NormalizedValue": "jack nicklaus",
+        "Aliases": [
+          "Jack Nicklaus"
+        ],
+        "NormalizedAliases": [
+          "jack nicklaus"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1459",
+        "doc1460",
+        "doc1461",
+        "doc1462",
+        "doc1463",
+        "doc1464",
+        "doc1465",
+        "doc1466",
+        "doc1467",
+        "doc1468",
+        "doc1469",
+        "doc1470",
+        "doc1471",
+        "doc1472",
+        "doc1473",
+        "doc1474",
+        "doc1475",
+        "doc1476",
+        "doc1477",
+        "doc1478"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_val_2364",
+      "Question": "what part of maryland is close to washington dc",
+      "TargetDocIds": [
+        "doc1479",
+        "doc1480",
+        "doc1492",
+        "doc1495"
+      ],
+      "DistractorDocIds": [
+        "doc1481",
+        "doc1482",
+        "doc1483",
+        "doc1484",
+        "doc1485",
+        "doc1486",
+        "doc1487",
+        "doc1488",
+        "doc1489",
+        "doc1490",
+        "doc1491",
+        "doc1493",
+        "doc1494",
+        "doc1496",
+        "doc1497",
+        "doc1498"
+      ],
+      "Answer": {
+        "Value": "Charles County",
+        "NormalizedValue": "charles county",
+        "Aliases": [
+          "Charles County",
+          "Calvert County",
+          "Montgomery County",
+          "Washington metropolitan area",
+          "Prince George's County",
+          "Frederick County"
+        ],
+        "NormalizedAliases": [
+          "charles county",
+          "calvert county",
+          "montgomery county",
+          "washington metropolitan area",
+          "prince george s county",
+          "frederick county"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1479",
+        "doc1480",
+        "doc1481",
+        "doc1482",
+        "doc1483",
+        "doc1484",
+        "doc1485",
+        "doc1486",
+        "doc1487",
+        "doc1488",
+        "doc1489",
+        "doc1490",
+        "doc1491",
+        "doc1492",
+        "doc1493",
+        "doc1494",
+        "doc1495",
+        "doc1496",
+        "doc1497",
+        "doc1498"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "nq_val_787",
+      "Question": "where was the original planet of the apes filmed at",
+      "TargetDocIds": [
+        "doc1519"
+      ],
+      "DistractorDocIds": [
+        "doc1499",
+        "doc1500",
+        "doc1501",
+        "doc1502",
+        "doc1503",
+        "doc1504",
+        "doc1505",
+        "doc1506",
+        "doc1507",
+        "doc1508",
+        "doc1509",
+        "doc1510",
+        "doc1511",
+        "doc1512",
+        "doc1513",
+        "doc1514",
+        "doc1515",
+        "doc1516",
+        "doc1517",
+        "doc1518"
+      ],
+      "Answer": {
+        "Value": "Utah",
+        "NormalizedValue": "utah",
+        "Aliases": [
+          "Utah",
+          "in northern Arizona",
+          "California",
+          "Arizona"
+        ],
+        "NormalizedAliases": [
+          "utah",
+          "in northern arizona",
+          "california",
+          "arizona"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1499",
+        "doc1500",
+        "doc1501",
+        "doc1502",
+        "doc1503",
+        "doc1504",
+        "doc1505",
+        "doc1506",
+        "doc1507",
+        "doc1508",
+        "doc1509",
+        "doc1510",
+        "doc1511",
+        "doc1512",
+        "doc1513",
+        "doc1514",
+        "doc1515",
+        "doc1516",
+        "doc1517",
+        "doc1518"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_2885",
+      "Question": "what nfl player has the most nfl rings",
+      "TargetDocIds": [
+        "doc1537"
+      ],
+      "DistractorDocIds": [
+        "doc1520",
+        "doc1521",
+        "doc1522",
+        "doc1523",
+        "doc1524",
+        "doc1525",
+        "doc1526",
+        "doc1527",
+        "doc1528",
+        "doc1529",
+        "doc1530",
+        "doc1531",
+        "doc1532",
+        "doc1533",
+        "doc1534",
+        "doc1535",
+        "doc1536",
+        "doc1538",
+        "doc1539"
+      ],
+      "Answer": {
+        "Value": "Charles Haley",
+        "NormalizedValue": "charles haley",
+        "Aliases": [
+          "Charles Haley",
+          "Neal Dahlen",
+          "Bill Belichick",
+          "Tom Brady",
+          "\"Mean Joe\" Greene"
+        ],
+        "NormalizedAliases": [
+          "charles haley",
+          "neal dahlen",
+          "bill belichick",
+          "tom brady",
+          "mean joe greene"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1520",
+        "doc1521",
+        "doc1522",
+        "doc1523",
+        "doc1524",
+        "doc1525",
+        "doc1526",
+        "doc1527",
+        "doc1528",
+        "doc1529",
+        "doc1530",
+        "doc1531",
+        "doc1532",
+        "doc1533",
+        "doc1534",
+        "doc1535",
+        "doc1536",
+        "doc1537",
+        "doc1538",
+        "doc1539"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_284",
+      "Question": "what is the name for the ch3coo- ion",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1540",
+        "doc1541",
+        "doc1542",
+        "doc1543",
+        "doc1544",
+        "doc1545",
+        "doc1546",
+        "doc1547",
+        "doc1548",
+        "doc1549",
+        "doc1550",
+        "doc1551",
+        "doc1552",
+        "doc1553",
+        "doc1554",
+        "doc1555",
+        "doc1556",
+        "doc1557",
+        "doc1558",
+        "doc1559"
+      ],
+      "Answer": {
+        "Value": "polyatomic anion",
+        "NormalizedValue": "polyatomic anion",
+        "Aliases": [
+          "polyatomic anion"
+        ],
+        "NormalizedAliases": [
+          "polyatomic anion"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1540",
+        "doc1541",
+        "doc1542",
+        "doc1543",
+        "doc1544",
+        "doc1545",
+        "doc1546",
+        "doc1547",
+        "doc1548",
+        "doc1549",
+        "doc1550",
+        "doc1551",
+        "doc1552",
+        "doc1553",
+        "doc1554",
+        "doc1555",
+        "doc1556",
+        "doc1557",
+        "doc1558",
+        "doc1559"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_187",
+      "Question": "who was originally cast to play indiana jones",
+      "TargetDocIds": [
+        "doc1580"
+      ],
+      "DistractorDocIds": [
+        "doc1560",
+        "doc1561",
+        "doc1562",
+        "doc1563",
+        "doc1564",
+        "doc1565",
+        "doc1566",
+        "doc1567",
+        "doc1568",
+        "doc1569",
+        "doc1570",
+        "doc1571",
+        "doc1572",
+        "doc1573",
+        "doc1574",
+        "doc1575",
+        "doc1576",
+        "doc1577",
+        "doc1578",
+        "doc1579"
+      ],
+      "Answer": {
+        "Value": "Tom Selleck",
+        "NormalizedValue": "tom selleck",
+        "Aliases": [
+          "Tom Selleck"
+        ],
+        "NormalizedAliases": [
+          "tom selleck"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1560",
+        "doc1561",
+        "doc1562",
+        "doc1563",
+        "doc1564",
+        "doc1565",
+        "doc1566",
+        "doc1567",
+        "doc1568",
+        "doc1569",
+        "doc1570",
+        "doc1571",
+        "doc1572",
+        "doc1573",
+        "doc1574",
+        "doc1575",
+        "doc1576",
+        "doc1577",
+        "doc1578",
+        "doc1579"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_2708",
+      "Question": "who will get ticket to finale in rising star 2",
+      "TargetDocIds": [
+        "doc1581"
+      ],
+      "DistractorDocIds": [
+        "doc1582",
+        "doc1583",
+        "doc1584",
+        "doc1585",
+        "doc1586",
+        "doc1587",
+        "doc1588",
+        "doc1589",
+        "doc1590",
+        "doc1591",
+        "doc1592",
+        "doc1593",
+        "doc1594",
+        "doc1595",
+        "doc1596",
+        "doc1597",
+        "doc1598",
+        "doc1599",
+        "doc1600"
+      ],
+      "Answer": {
+        "Value": "Hemant Brijwasi",
+        "NormalizedValue": "hemant brijwasi",
+        "Aliases": [
+          "Hemant Brijwasi"
+        ],
+        "NormalizedAliases": [
+          "hemant brijwasi"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1581",
+        "doc1582",
+        "doc1583",
+        "doc1584",
+        "doc1585",
+        "doc1586",
+        "doc1587",
+        "doc1588",
+        "doc1589",
+        "doc1590",
+        "doc1591",
+        "doc1592",
+        "doc1593",
+        "doc1594",
+        "doc1595",
+        "doc1596",
+        "doc1597",
+        "doc1598",
+        "doc1599",
+        "doc1600"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_933",
+      "Question": "authorities involved in formulating accounting standard in india",
+      "TargetDocIds": [
+        "doc1601",
+        "doc1606",
+        "doc1615"
+      ],
+      "DistractorDocIds": [
+        "doc1602",
+        "doc1603",
+        "doc1604",
+        "doc1605",
+        "doc1607",
+        "doc1608",
+        "doc1609",
+        "doc1610",
+        "doc1611",
+        "doc1612",
+        "doc1613",
+        "doc1614",
+        "doc1616",
+        "doc1617",
+        "doc1618",
+        "doc1619",
+        "doc1620"
+      ],
+      "Answer": {
+        "Value": "government department",
+        "NormalizedValue": "government department",
+        "Aliases": [
+          "government department",
+          "FICCI",
+          "other professional bodies",
+          "ASSOCHAM",
+          "CII",
+          "Accounting Standards Board",
+          "ICAI",
+          "academicians"
+        ],
+        "NormalizedAliases": [
+          "government department",
+          "ficci",
+          "other professional bodies",
+          "assocham",
+          "cii",
+          "accounting standards board",
+          "icai",
+          "academicians"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1601",
+        "doc1602",
+        "doc1603",
+        "doc1604",
+        "doc1605",
+        "doc1606",
+        "doc1607",
+        "doc1608",
+        "doc1609",
+        "doc1610",
+        "doc1611",
+        "doc1612",
+        "doc1613",
+        "doc1614",
+        "doc1615",
+        "doc1616",
+        "doc1617",
+        "doc1618",
+        "doc1619",
+        "doc1620"
+      ],
+      "RetrievalPrecision": 0.15
+    },
+    {
+      "QuestionId": "nq_val_3166",
+      "Question": "who drives the number 95 car in nascar",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1621",
+        "doc1622",
+        "doc1623",
+        "doc1624",
+        "doc1625",
+        "doc1626",
+        "doc1627",
+        "doc1628",
+        "doc1629",
+        "doc1630",
+        "doc1631",
+        "doc1632",
+        "doc1633",
+        "doc1634",
+        "doc1635",
+        "doc1636",
+        "doc1637",
+        "doc1638",
+        "doc1639",
+        "doc1640"
+      ],
+      "Answer": {
+        "Value": "Michael Christopher McDowell",
+        "NormalizedValue": "michael christopher mcdowell",
+        "Aliases": [
+          "Michael Christopher McDowell"
+        ],
+        "NormalizedAliases": [
+          "michael christopher mcdowell"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1621",
+        "doc1622",
+        "doc1623",
+        "doc1624",
+        "doc1625",
+        "doc1626",
+        "doc1627",
+        "doc1628",
+        "doc1629",
+        "doc1630",
+        "doc1631",
+        "doc1632",
+        "doc1633",
+        "doc1634",
+        "doc1635",
+        "doc1636",
+        "doc1637",
+        "doc1638",
+        "doc1639",
+        "doc1640"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_1185",
+      "Question": "who plays drew's boyfriend on the night shift",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1642",
+        "doc1643",
+        "doc1644",
+        "doc1645",
+        "doc1646",
+        "doc1647",
+        "doc1648",
+        "doc1649",
+        "doc1650",
+        "doc1651",
+        "doc1652",
+        "doc1653",
+        "doc1654",
+        "doc1655",
+        "doc1656",
+        "doc1657",
+        "doc1658",
+        "doc1659",
+        "doc1660",
+        "doc1661"
+      ],
+      "Answer": {
+        "Value": "Rick",
+        "NormalizedValue": "rick",
+        "Aliases": [
+          "Rick"
+        ],
+        "NormalizedAliases": [
+          "rick"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1642",
+        "doc1643",
+        "doc1644",
+        "doc1645",
+        "doc1646",
+        "doc1647",
+        "doc1648",
+        "doc1649",
+        "doc1650",
+        "doc1651",
+        "doc1652",
+        "doc1653",
+        "doc1654",
+        "doc1655",
+        "doc1656",
+        "doc1657",
+        "doc1658",
+        "doc1659",
+        "doc1660",
+        "doc1661"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_326",
+      "Question": "when did the nba create the 3 point line",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1663",
+        "doc1664",
+        "doc1665",
+        "doc1666",
+        "doc1667",
+        "doc1668",
+        "doc1669",
+        "doc1670",
+        "doc1671",
+        "doc1672",
+        "doc1673",
+        "doc1674",
+        "doc1675",
+        "doc1676",
+        "doc1677",
+        "doc1678",
+        "doc1679",
+        "doc1680",
+        "doc1681",
+        "doc1682"
+      ],
+      "Answer": {
+        "Value": "the 1979–80 season",
+        "NormalizedValue": "1979–80 season",
+        "Aliases": [
+          "the 1979–80 season",
+          "1979–80 season"
+        ],
+        "NormalizedAliases": [
+          "1979–80 season"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1663",
+        "doc1664",
+        "doc1665",
+        "doc1666",
+        "doc1667",
+        "doc1668",
+        "doc1669",
+        "doc1670",
+        "doc1671",
+        "doc1672",
+        "doc1673",
+        "doc1674",
+        "doc1675",
+        "doc1676",
+        "doc1677",
+        "doc1678",
+        "doc1679",
+        "doc1680",
+        "doc1681",
+        "doc1682"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_3503",
+      "Question": "who lives at the end of king lear",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1684",
+        "doc1685",
+        "doc1686",
+        "doc1687",
+        "doc1688",
+        "doc1689",
+        "doc1690",
+        "doc1691",
+        "doc1692",
+        "doc1693",
+        "doc1694",
+        "doc1695",
+        "doc1696",
+        "doc1697",
+        "doc1698",
+        "doc1699",
+        "doc1700",
+        "doc1701",
+        "doc1702",
+        "doc1703"
+      ],
+      "Answer": {
+        "Value": "Kent",
+        "NormalizedValue": "kent",
+        "Aliases": [
+          "Kent",
+          "Albany",
+          "Edgar"
+        ],
+        "NormalizedAliases": [
+          "kent",
+          "albany",
+          "edgar"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1684",
+        "doc1685",
+        "doc1686",
+        "doc1687",
+        "doc1688",
+        "doc1689",
+        "doc1690",
+        "doc1691",
+        "doc1692",
+        "doc1693",
+        "doc1694",
+        "doc1695",
+        "doc1696",
+        "doc1697",
+        "doc1698",
+        "doc1699",
+        "doc1700",
+        "doc1701",
+        "doc1702",
+        "doc1703"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_953",
+      "Question": "who decides where the super bowl is played",
+      "TargetDocIds": [
+        "doc1723"
+      ],
+      "DistractorDocIds": [
+        "doc1704",
+        "doc1705",
+        "doc1706",
+        "doc1707",
+        "doc1708",
+        "doc1709",
+        "doc1710",
+        "doc1711",
+        "doc1712",
+        "doc1713",
+        "doc1714",
+        "doc1715",
+        "doc1716",
+        "doc1717",
+        "doc1718",
+        "doc1719",
+        "doc1720",
+        "doc1721",
+        "doc1722"
+      ],
+      "Answer": {
+        "Value": "The NFL owners",
+        "NormalizedValue": "nfl owners",
+        "Aliases": [
+          "The NFL owners",
+          "NFL owners",
+          "the NFL"
+        ],
+        "NormalizedAliases": [
+          "nfl owners",
+          "nfl"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1704",
+        "doc1705",
+        "doc1706",
+        "doc1707",
+        "doc1708",
+        "doc1709",
+        "doc1710",
+        "doc1711",
+        "doc1712",
+        "doc1713",
+        "doc1714",
+        "doc1715",
+        "doc1716",
+        "doc1717",
+        "doc1718",
+        "doc1719",
+        "doc1720",
+        "doc1721",
+        "doc1722",
+        "doc1723"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_3549",
+      "Question": "tujhe dekha toh yeh jana sanam movie name",
+      "TargetDocIds": [
+        "doc1725"
+      ],
+      "DistractorDocIds": [
+        "doc1724",
+        "doc1726",
+        "doc1727",
+        "doc1728",
+        "doc1729",
+        "doc1730",
+        "doc1731",
+        "doc1732",
+        "doc1733",
+        "doc1734",
+        "doc1735",
+        "doc1736",
+        "doc1737",
+        "doc1738",
+        "doc1739",
+        "doc1740",
+        "doc1741",
+        "doc1742",
+        "doc1743"
+      ],
+      "Answer": {
+        "Value": "Dilwale Dulhania Le Jayenge",
+        "NormalizedValue": "dilwale dulhania le jayenge",
+        "Aliases": [
+          "Dilwale Dulhania Le Jayenge"
+        ],
+        "NormalizedAliases": [
+          "dilwale dulhania le jayenge"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1724",
+        "doc1725",
+        "doc1726",
+        "doc1727",
+        "doc1728",
+        "doc1729",
+        "doc1730",
+        "doc1731",
+        "doc1732",
+        "doc1733",
+        "doc1734",
+        "doc1735",
+        "doc1736",
+        "doc1737",
+        "doc1738",
+        "doc1739",
+        "doc1740",
+        "doc1741",
+        "doc1742",
+        "doc1743"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_413",
+      "Question": "what does the sun represent on the uruguay flag",
+      "TargetDocIds": [
+        "doc1744"
+      ],
+      "DistractorDocIds": [
+        "doc1745",
+        "doc1746",
+        "doc1747",
+        "doc1748",
+        "doc1749",
+        "doc1750",
+        "doc1751",
+        "doc1752",
+        "doc1753",
+        "doc1754",
+        "doc1755",
+        "doc1756",
+        "doc1757",
+        "doc1758",
+        "doc1759",
+        "doc1760",
+        "doc1761",
+        "doc1762",
+        "doc1763"
+      ],
+      "Answer": {
+        "Value": "the May Revolution of 1810",
+        "NormalizedValue": "may revolution of 1810",
+        "Aliases": [
+          "the May Revolution of 1810"
+        ],
+        "NormalizedAliases": [
+          "may revolution of 1810"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1744",
+        "doc1745",
+        "doc1746",
+        "doc1747",
+        "doc1748",
+        "doc1749",
+        "doc1750",
+        "doc1751",
+        "doc1752",
+        "doc1753",
+        "doc1754",
+        "doc1755",
+        "doc1756",
+        "doc1757",
+        "doc1758",
+        "doc1759",
+        "doc1760",
+        "doc1761",
+        "doc1762",
+        "doc1763"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_1857",
+      "Question": "who has played raoul in phantom of the opera",
+      "TargetDocIds": [
+        "doc1769",
+        "doc1770"
+      ],
+      "DistractorDocIds": [
+        "doc1764",
+        "doc1765",
+        "doc1766",
+        "doc1767",
+        "doc1768",
+        "doc1771",
+        "doc1772",
+        "doc1773",
+        "doc1774",
+        "doc1775",
+        "doc1776",
+        "doc1777",
+        "doc1778",
+        "doc1779",
+        "doc1780",
+        "doc1781",
+        "doc1782",
+        "doc1783"
+      ],
+      "Answer": {
+        "Value": "Tim Martin Gleason",
+        "NormalizedValue": "tim martin gleason",
+        "Aliases": [
+          "Tim Martin Gleason",
+          "Hadley Fraser",
+          "Steve Barton"
+        ],
+        "NormalizedAliases": [
+          "tim martin gleason",
+          "hadley fraser",
+          "steve barton"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1764",
+        "doc1765",
+        "doc1766",
+        "doc1767",
+        "doc1768",
+        "doc1769",
+        "doc1770",
+        "doc1771",
+        "doc1772",
+        "doc1773",
+        "doc1774",
+        "doc1775",
+        "doc1776",
+        "doc1777",
+        "doc1778",
+        "doc1779",
+        "doc1780",
+        "doc1781",
+        "doc1782",
+        "doc1783"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "nq_val_2603",
+      "Question": "where did the northernmost land action of the american civil war occur",
+      "TargetDocIds": [
+        "doc1784",
+        "doc1788",
+        "doc1791",
+        "doc1792"
+      ],
+      "DistractorDocIds": [
+        "doc1785",
+        "doc1786",
+        "doc1787",
+        "doc1789",
+        "doc1790",
+        "doc1793",
+        "doc1794",
+        "doc1795",
+        "doc1796",
+        "doc1797",
+        "doc1798",
+        "doc1799",
+        "doc1800",
+        "doc1801",
+        "doc1802",
+        "doc1803"
+      ],
+      "Answer": {
+        "Value": "St. Albans, Vermont",
+        "NormalizedValue": "st albans vermont",
+        "Aliases": [
+          "St. Albans, Vermont"
+        ],
+        "NormalizedAliases": [
+          "st albans vermont"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1784",
+        "doc1785",
+        "doc1786",
+        "doc1787",
+        "doc1788",
+        "doc1789",
+        "doc1790",
+        "doc1791",
+        "doc1792",
+        "doc1793",
+        "doc1794",
+        "doc1795",
+        "doc1796",
+        "doc1797",
+        "doc1798",
+        "doc1799",
+        "doc1800",
+        "doc1801",
+        "doc1802",
+        "doc1803"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "nq_val_3416",
+      "Question": "when will miraculous ladybug season 2 episode 12 come out",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1804",
+        "doc1805",
+        "doc1806",
+        "doc1807",
+        "doc1808",
+        "doc1809",
+        "doc1810",
+        "doc1811",
+        "doc1812",
+        "doc1813",
+        "doc1814",
+        "doc1815",
+        "doc1816",
+        "doc1817",
+        "doc1818",
+        "doc1819",
+        "doc1820",
+        "doc1821",
+        "doc1822",
+        "doc1823"
+      ],
+      "Answer": {
+        "Value": "30 March 2018",
+        "NormalizedValue": "30 march 2018",
+        "Aliases": [
+          "30 March 2018"
+        ],
+        "NormalizedAliases": [
+          "30 march 2018"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1804",
+        "doc1805",
+        "doc1806",
+        "doc1807",
+        "doc1808",
+        "doc1809",
+        "doc1810",
+        "doc1811",
+        "doc1812",
+        "doc1813",
+        "doc1814",
+        "doc1815",
+        "doc1816",
+        "doc1817",
+        "doc1818",
+        "doc1819",
+        "doc1820",
+        "doc1821",
+        "doc1822",
+        "doc1823"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_1494",
+      "Question": "what are the 3 layers of the meninges",
+      "TargetDocIds": [
+        "doc1824",
+        "doc1827",
+        "doc1830",
+        "doc1831",
+        "doc1832"
+      ],
+      "DistractorDocIds": [
+        "doc1825",
+        "doc1826",
+        "doc1828",
+        "doc1829",
+        "doc1833",
+        "doc1834",
+        "doc1835",
+        "doc1836",
+        "doc1837",
+        "doc1838",
+        "doc1839",
+        "doc1840",
+        "doc1841",
+        "doc1842",
+        "doc1843"
+      ],
+      "Answer": {
+        "Value": "the arachnoid mater",
+        "NormalizedValue": "arachnoid mater",
+        "Aliases": [
+          "the arachnoid mater",
+          "arachnoid mater",
+          "pia mater",
+          "the pia mater",
+          "dura mater"
+        ],
+        "NormalizedAliases": [
+          "arachnoid mater",
+          "pia mater",
+          "dura mater"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1824",
+        "doc1825",
+        "doc1826",
+        "doc1827",
+        "doc1828",
+        "doc1829",
+        "doc1830",
+        "doc1831",
+        "doc1832",
+        "doc1833",
+        "doc1834",
+        "doc1835",
+        "doc1836",
+        "doc1837",
+        "doc1838",
+        "doc1839",
+        "doc1840",
+        "doc1841",
+        "doc1842",
+        "doc1843"
+      ],
+      "RetrievalPrecision": 0.25
+    },
+    {
+      "QuestionId": "nq_val_666",
+      "Question": "who played in last train from gun hill",
+      "TargetDocIds": [
+        "doc1845",
+        "doc1846",
+        "doc1847",
+        "doc1848",
+        "doc1849",
+        "doc1850",
+        "doc1854",
+        "doc1855"
+      ],
+      "DistractorDocIds": [
+        "doc1844",
+        "doc1851",
+        "doc1852",
+        "doc1853",
+        "doc1856",
+        "doc1857",
+        "doc1858",
+        "doc1859",
+        "doc1860",
+        "doc1861",
+        "doc1862",
+        "doc1863"
+      ],
+      "Answer": {
+        "Value": "Bing Russell",
+        "NormalizedValue": "bing russell",
+        "Aliases": [
+          "Bing Russell",
+          "Earl Holliman",
+          "Val Avery",
+          "Brad Dexter",
+          "Kirk Douglas",
+          "Brian G. Hutton",
+          "Walter Sande",
+          "Carolyn Jones",
+          "Anthony Quinn",
+          "Ziva Rodann"
+        ],
+        "NormalizedAliases": [
+          "bing russell",
+          "earl holliman",
+          "val avery",
+          "brad dexter",
+          "kirk douglas",
+          "brian g hutton",
+          "walter sande",
+          "carolyn jones",
+          "anthony quinn",
+          "ziva rodann"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1844",
+        "doc1845",
+        "doc1846",
+        "doc1847",
+        "doc1848",
+        "doc1849",
+        "doc1850",
+        "doc1851",
+        "doc1852",
+        "doc1853",
+        "doc1854",
+        "doc1855",
+        "doc1856",
+        "doc1857",
+        "doc1858",
+        "doc1859",
+        "doc1860",
+        "doc1861",
+        "doc1862",
+        "doc1863"
+      ],
+      "RetrievalPrecision": 0.4
+    },
+    {
+      "QuestionId": "nq_val_1516",
+      "Question": "what is the democracy of the united states",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1864",
+        "doc1865",
+        "doc1866",
+        "doc1867",
+        "doc1868",
+        "doc1869",
+        "doc1870",
+        "doc1871",
+        "doc1872",
+        "doc1873",
+        "doc1874",
+        "doc1875",
+        "doc1876",
+        "doc1877",
+        "doc1878",
+        "doc1879",
+        "doc1880",
+        "doc1881",
+        "doc1882",
+        "doc1883"
+      ],
+      "Answer": {
+        "Value": "federal republic",
+        "NormalizedValue": "federal republic",
+        "Aliases": [
+          "federal republic"
+        ],
+        "NormalizedAliases": [
+          "federal republic"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1864",
+        "doc1865",
+        "doc1866",
+        "doc1867",
+        "doc1868",
+        "doc1869",
+        "doc1870",
+        "doc1871",
+        "doc1872",
+        "doc1873",
+        "doc1874",
+        "doc1875",
+        "doc1876",
+        "doc1877",
+        "doc1878",
+        "doc1879",
+        "doc1880",
+        "doc1881",
+        "doc1882",
+        "doc1883"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_1455",
+      "Question": "when does the heart develop and begin pumping blood",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1885",
+        "doc1886",
+        "doc1887",
+        "doc1888",
+        "doc1889",
+        "doc1890",
+        "doc1891",
+        "doc1892",
+        "doc1893",
+        "doc1894",
+        "doc1895",
+        "doc1896",
+        "doc1897",
+        "doc1898",
+        "doc1899",
+        "doc1900",
+        "doc1901",
+        "doc1902",
+        "doc1903",
+        "doc1904"
+      ],
+      "Answer": {
+        "Value": "by week 4 of development",
+        "NormalizedValue": "by week 4 of development",
+        "Aliases": [
+          "by week 4 of development",
+          "week 4 of development"
+        ],
+        "NormalizedAliases": [
+          "by week 4 of development",
+          "week 4 of development"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1885",
+        "doc1886",
+        "doc1887",
+        "doc1888",
+        "doc1889",
+        "doc1890",
+        "doc1891",
+        "doc1892",
+        "doc1893",
+        "doc1894",
+        "doc1895",
+        "doc1896",
+        "doc1897",
+        "doc1898",
+        "doc1899",
+        "doc1900",
+        "doc1901",
+        "doc1902",
+        "doc1903",
+        "doc1904"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_858",
+      "Question": "whats the movie called with justin timberlake and time",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1905",
+        "doc1906",
+        "doc1907",
+        "doc1908",
+        "doc1909",
+        "doc1910",
+        "doc1911",
+        "doc1912",
+        "doc1913",
+        "doc1914",
+        "doc1915",
+        "doc1916",
+        "doc1917",
+        "doc1918",
+        "doc1919",
+        "doc1920",
+        "doc1921",
+        "doc1922",
+        "doc1923",
+        "doc1924"
+      ],
+      "Answer": {
+        "Value": "In Time",
+        "NormalizedValue": "in time",
+        "Aliases": [
+          "In Time"
+        ],
+        "NormalizedAliases": [
+          "in time"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1905",
+        "doc1906",
+        "doc1907",
+        "doc1908",
+        "doc1909",
+        "doc1910",
+        "doc1911",
+        "doc1912",
+        "doc1913",
+        "doc1914",
+        "doc1915",
+        "doc1916",
+        "doc1917",
+        "doc1918",
+        "doc1919",
+        "doc1920",
+        "doc1921",
+        "doc1922",
+        "doc1923",
+        "doc1924"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_2745",
+      "Question": "what kind of dog is charkie from curious george",
+      "TargetDocIds": [
+        "doc1925"
+      ],
+      "DistractorDocIds": [
+        "doc1926",
+        "doc1927",
+        "doc1928",
+        "doc1929",
+        "doc1930",
+        "doc1931",
+        "doc1932",
+        "doc1933",
+        "doc1934",
+        "doc1935",
+        "doc1936",
+        "doc1937",
+        "doc1938",
+        "doc1939",
+        "doc1940",
+        "doc1941",
+        "doc1942",
+        "doc1943",
+        "doc1944"
+      ],
+      "Answer": {
+        "Value": "black cocker spaniel",
+        "NormalizedValue": "black cocker spaniel",
+        "Aliases": [
+          "black cocker spaniel",
+          "cocker spaniel"
+        ],
+        "NormalizedAliases": [
+          "black cocker spaniel",
+          "cocker spaniel"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1925",
+        "doc1926",
+        "doc1927",
+        "doc1928",
+        "doc1929",
+        "doc1930",
+        "doc1931",
+        "doc1932",
+        "doc1933",
+        "doc1934",
+        "doc1935",
+        "doc1936",
+        "doc1937",
+        "doc1938",
+        "doc1939",
+        "doc1940",
+        "doc1941",
+        "doc1942",
+        "doc1943",
+        "doc1944"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_1093",
+      "Question": "when does a wrinkle in time come out in canada",
+      "TargetDocIds": [
+        "doc1965"
+      ],
+      "DistractorDocIds": [
+        "doc1945",
+        "doc1946",
+        "doc1947",
+        "doc1948",
+        "doc1949",
+        "doc1950",
+        "doc1951",
+        "doc1952",
+        "doc1953",
+        "doc1954",
+        "doc1955",
+        "doc1956",
+        "doc1957",
+        "doc1958",
+        "doc1959",
+        "doc1960",
+        "doc1961",
+        "doc1962",
+        "doc1963",
+        "doc1964"
+      ],
+      "Answer": {
+        "Value": "March 9, 2018",
+        "NormalizedValue": "march 9 2018",
+        "Aliases": [
+          "March 9, 2018"
+        ],
+        "NormalizedAliases": [
+          "march 9 2018"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1945",
+        "doc1946",
+        "doc1947",
+        "doc1948",
+        "doc1949",
+        "doc1950",
+        "doc1951",
+        "doc1952",
+        "doc1953",
+        "doc1954",
+        "doc1955",
+        "doc1956",
+        "doc1957",
+        "doc1958",
+        "doc1959",
+        "doc1960",
+        "doc1961",
+        "doc1962",
+        "doc1963",
+        "doc1964"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "nq_val_2874",
+      "Question": "when was the first star wars film released",
+      "TargetDocIds": [
+        "doc1967",
+        "doc1968",
+        "doc1969",
+        "doc1971",
+        "doc1973",
+        "doc1979",
+        "doc1981",
+        "doc1982"
+      ],
+      "DistractorDocIds": [
+        "doc1966",
+        "doc1970",
+        "doc1972",
+        "doc1974",
+        "doc1975",
+        "doc1976",
+        "doc1977",
+        "doc1978",
+        "doc1980",
+        "doc1983",
+        "doc1984",
+        "doc1985"
+      ],
+      "Answer": {
+        "Value": "1977",
+        "NormalizedValue": "1977",
+        "Aliases": [
+          "1977",
+          "May 25, 1977"
+        ],
+        "NormalizedAliases": [
+          "1977",
+          "may 25 1977"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1966",
+        "doc1967",
+        "doc1968",
+        "doc1969",
+        "doc1970",
+        "doc1971",
+        "doc1972",
+        "doc1973",
+        "doc1974",
+        "doc1975",
+        "doc1976",
+        "doc1977",
+        "doc1978",
+        "doc1979",
+        "doc1980",
+        "doc1981",
+        "doc1982",
+        "doc1983",
+        "doc1984",
+        "doc1985"
+      ],
+      "RetrievalPrecision": 0.4
+    },
+    {
+      "QuestionId": "nq_val_2799",
+      "Question": "the witch and the hundred knight 2 us release",
+      "TargetDocIds": [
+        "doc1987"
+      ],
+      "DistractorDocIds": [
+        "doc1986",
+        "doc1988",
+        "doc1989",
+        "doc1990",
+        "doc1991",
+        "doc1992",
+        "doc1993",
+        "doc1994",
+        "doc1995",
+        "doc1996",
+        "doc1997",
+        "doc1998",
+        "doc1999",
+        "doc2000",
+        "doc2001",
+        "doc2002",
+        "doc2003",
+        "doc2004",
+        "doc2005"
+      ],
+      "Answer": {
+        "Value": "March 27, 2018",
+        "NormalizedValue": "march 27 2018",
+        "Aliases": [
+          "March 27, 2018",
+          "March 2018"
+        ],
+        "NormalizedAliases": [
+          "march 27 2018",
+          "march 2018"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1986",
+        "doc1987",
+        "doc1988",
+        "doc1989",
+        "doc1990",
+        "doc1991",
+        "doc1992",
+        "doc1993",
+        "doc1994",
+        "doc1995",
+        "doc1996",
+        "doc1997",
+        "doc1998",
+        "doc1999",
+        "doc2000",
+        "doc2001",
+        "doc2002",
+        "doc2003",
+        "doc2004",
+        "doc2005"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "nq_val_2654",
+      "Question": "what network is showing the monday night football game",
+      "TargetDocIds": [
+        "doc2010",
+        "doc2014",
+        "doc2017",
+        "doc2019"
+      ],
+      "DistractorDocIds": [
+        "doc2006",
+        "doc2007",
+        "doc2008",
+        "doc2009",
+        "doc2011",
+        "doc2012",
+        "doc2013",
+        "doc2015",
+        "doc2016",
+        "doc2018",
+        "doc2020",
+        "doc2021",
+        "doc2022",
+        "doc2023",
+        "doc2024",
+        "doc2025"
+      ],
+      "Answer": {
+        "Value": "ESPN",
+        "NormalizedValue": "espn",
+        "Aliases": [
+          "ESPN"
+        ],
+        "NormalizedAliases": [
+          "espn"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc2006",
+        "doc2007",
+        "doc2008",
+        "doc2009",
+        "doc2010",
+        "doc2011",
+        "doc2012",
+        "doc2013",
+        "doc2014",
+        "doc2015",
+        "doc2016",
+        "doc2017",
+        "doc2018",
+        "doc2019",
+        "doc2020",
+        "doc2021",
+        "doc2022",
+        "doc2023",
+        "doc2024",
+        "doc2025"
+      ],
+      "RetrievalPrecision": 0.2
+    }
+  ]
+}

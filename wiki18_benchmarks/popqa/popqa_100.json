@@ -1,0 +1,6586 @@
+{
+  "Data": [
+    {
+      "QuestionId": "popqa_1868517",
+      "Question": "Who was the composer of America?",
+      "TargetDocIds": [
+        "doc0021"
+      ],
+      "DistractorDocIds": [
+        "doc0001",
+        "doc0002",
+        "doc0003",
+        "doc0004",
+        "doc0005",
+        "doc0006",
+        "doc0007",
+        "doc0008",
+        "doc0009",
+        "doc0010",
+        "doc0011",
+        "doc0012",
+        "doc0013",
+        "doc0014",
+        "doc0015",
+        "doc0016",
+        "doc0017",
+        "doc0018",
+        "doc0019",
+        "doc0020"
+      ],
+      "Answer": {
+        "Value": "Paul Simon",
+        "NormalizedValue": "paul simon",
+        "Aliases": [
+          "Paul Simon",
+          "Paul Frederic Simon",
+          "Jerry Landis"
+        ],
+        "NormalizedAliases": [
+          "paul simon",
+          "paul frederic simon",
+          "jerry landis"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0001",
+        "doc0002",
+        "doc0003",
+        "doc0004",
+        "doc0005",
+        "doc0006",
+        "doc0007",
+        "doc0008",
+        "doc0009",
+        "doc0010",
+        "doc0011",
+        "doc0012",
+        "doc0013",
+        "doc0014",
+        "doc0015",
+        "doc0016",
+        "doc0017",
+        "doc0018",
+        "doc0019",
+        "doc0020"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1652383",
+      "Question": "What genre is Holiday?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0022",
+        "doc0023",
+        "doc0024",
+        "doc0025",
+        "doc0026",
+        "doc0027",
+        "doc0028",
+        "doc0029",
+        "doc0030",
+        "doc0031",
+        "doc0032",
+        "doc0033",
+        "doc0034",
+        "doc0035",
+        "doc0036",
+        "doc0037",
+        "doc0038",
+        "doc0039",
+        "doc0040",
+        "doc0041"
+      ],
+      "Answer": {
+        "Value": "punk rock",
+        "NormalizedValue": "punk rock",
+        "Aliases": [
+          "punk rock",
+          "punk",
+          "punk music"
+        ],
+        "NormalizedAliases": [
+          "punk rock",
+          "punk",
+          "punk music"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0022",
+        "doc0023",
+        "doc0024",
+        "doc0025",
+        "doc0026",
+        "doc0027",
+        "doc0028",
+        "doc0029",
+        "doc0030",
+        "doc0031",
+        "doc0032",
+        "doc0033",
+        "doc0034",
+        "doc0035",
+        "doc0036",
+        "doc0037",
+        "doc0038",
+        "doc0039",
+        "doc0040",
+        "doc0041"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_542248",
+      "Question": "What is Tadhg Dall Ó hUiginn's occupation?",
+      "TargetDocIds": [
+        "doc0042",
+        "doc0043",
+        "doc0045",
+        "doc0046",
+        "doc0060"
+      ],
+      "DistractorDocIds": [
+        "doc0044",
+        "doc0047",
+        "doc0048",
+        "doc0049",
+        "doc0050",
+        "doc0051",
+        "doc0052",
+        "doc0053",
+        "doc0054",
+        "doc0055",
+        "doc0056",
+        "doc0057",
+        "doc0058",
+        "doc0059",
+        "doc0061"
+      ],
+      "Answer": {
+        "Value": "poet",
+        "NormalizedValue": "poet",
+        "Aliases": [
+          "poet",
+          "poetess",
+          "bard"
+        ],
+        "NormalizedAliases": [
+          "poet",
+          "poetess",
+          "bard"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0042",
+        "doc0043",
+        "doc0044",
+        "doc0045",
+        "doc0046",
+        "doc0047",
+        "doc0048",
+        "doc0049",
+        "doc0050",
+        "doc0051",
+        "doc0052",
+        "doc0053",
+        "doc0054",
+        "doc0055",
+        "doc0056",
+        "doc0057",
+        "doc0058",
+        "doc0059",
+        "doc0060",
+        "doc0061"
+      ],
+      "RetrievalPrecision": 0.25
+    },
+    {
+      "QuestionId": "popqa_5278055",
+      "Question": "Who is the author of New Keywords?",
+      "TargetDocIds": [
+        "doc0082"
+      ],
+      "DistractorDocIds": [
+        "doc0062",
+        "doc0063",
+        "doc0064",
+        "doc0065",
+        "doc0066",
+        "doc0067",
+        "doc0068",
+        "doc0069",
+        "doc0070",
+        "doc0071",
+        "doc0072",
+        "doc0073",
+        "doc0074",
+        "doc0075",
+        "doc0076",
+        "doc0077",
+        "doc0078",
+        "doc0079",
+        "doc0080",
+        "doc0081"
+      ],
+      "Answer": {
+        "Value": "Lawrence Grossberg",
+        "NormalizedValue": "lawrence grossberg",
+        "Aliases": [
+          "Lawrence Grossberg",
+          "Tony Bennett",
+          "Anthony Dominick Benedetto",
+          "Anthony Dominick \"Tony\" Benedetto",
+          "Anthony Benedetto"
+        ],
+        "NormalizedAliases": [
+          "lawrence grossberg",
+          "tony bennett",
+          "anthony dominick benedetto",
+          "anthony dominick tony benedetto",
+          "anthony benedetto"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0062",
+        "doc0063",
+        "doc0064",
+        "doc0065",
+        "doc0066",
+        "doc0067",
+        "doc0068",
+        "doc0069",
+        "doc0070",
+        "doc0071",
+        "doc0072",
+        "doc0073",
+        "doc0074",
+        "doc0075",
+        "doc0076",
+        "doc0077",
+        "doc0078",
+        "doc0079",
+        "doc0080",
+        "doc0081"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1130706",
+      "Question": "Who was the producer of The Harvest Shall Come?",
+      "TargetDocIds": [
+        "doc0083"
+      ],
+      "DistractorDocIds": [
+        "doc0084",
+        "doc0085",
+        "doc0086",
+        "doc0087",
+        "doc0088",
+        "doc0089",
+        "doc0090",
+        "doc0091",
+        "doc0092",
+        "doc0093",
+        "doc0094",
+        "doc0095",
+        "doc0096",
+        "doc0097",
+        "doc0098",
+        "doc0099",
+        "doc0100",
+        "doc0101",
+        "doc0102"
+      ],
+      "Answer": {
+        "Value": "Basil Wright",
+        "NormalizedValue": "basil wright",
+        "Aliases": [
+          "Basil Wright"
+        ],
+        "NormalizedAliases": [
+          "basil wright"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0083",
+        "doc0084",
+        "doc0085",
+        "doc0086",
+        "doc0087",
+        "doc0088",
+        "doc0089",
+        "doc0090",
+        "doc0091",
+        "doc0092",
+        "doc0093",
+        "doc0094",
+        "doc0095",
+        "doc0096",
+        "doc0097",
+        "doc0098",
+        "doc0099",
+        "doc0100",
+        "doc0101",
+        "doc0102"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "popqa_4402885",
+      "Question": "In what country is Wilcza Jama, Sokółka County?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0103",
+        "doc0104",
+        "doc0105",
+        "doc0106",
+        "doc0107",
+        "doc0108",
+        "doc0109",
+        "doc0110",
+        "doc0111",
+        "doc0112",
+        "doc0113",
+        "doc0114",
+        "doc0115",
+        "doc0116",
+        "doc0117",
+        "doc0118",
+        "doc0119",
+        "doc0120",
+        "doc0121",
+        "doc0122"
+      ],
+      "Answer": {
+        "Value": "Poland",
+        "NormalizedValue": "poland",
+        "Aliases": [
+          "Poland",
+          "POL",
+          "Republic of Poland",
+          "PL",
+          "Polska"
+        ],
+        "NormalizedAliases": [
+          "poland",
+          "pol",
+          "republic of poland",
+          "pl",
+          "polska"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0103",
+        "doc0104",
+        "doc0105",
+        "doc0106",
+        "doc0107",
+        "doc0108",
+        "doc0109",
+        "doc0110",
+        "doc0111",
+        "doc0112",
+        "doc0113",
+        "doc0114",
+        "doc0115",
+        "doc0116",
+        "doc0117",
+        "doc0118",
+        "doc0119",
+        "doc0120",
+        "doc0121",
+        "doc0122"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3856137",
+      "Question": "In what country is Gimenells i el Pla de la Font?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0123",
+        "doc0124",
+        "doc0125",
+        "doc0126",
+        "doc0127",
+        "doc0128",
+        "doc0129",
+        "doc0130",
+        "doc0131",
+        "doc0132",
+        "doc0133",
+        "doc0134",
+        "doc0135",
+        "doc0136",
+        "doc0137",
+        "doc0138",
+        "doc0139",
+        "doc0140",
+        "doc0141",
+        "doc0142"
+      ],
+      "Answer": {
+        "Value": "Spain",
+        "NormalizedValue": "spain",
+        "Aliases": [
+          "Spain",
+          "España",
+          "Kingdom of Spain",
+          "ES",
+          "ESP"
+        ],
+        "NormalizedAliases": [
+          "spain",
+          "españa",
+          "kingdom of spain",
+          "es",
+          "esp"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0123",
+        "doc0124",
+        "doc0125",
+        "doc0126",
+        "doc0127",
+        "doc0128",
+        "doc0129",
+        "doc0130",
+        "doc0131",
+        "doc0132",
+        "doc0133",
+        "doc0134",
+        "doc0135",
+        "doc0136",
+        "doc0137",
+        "doc0138",
+        "doc0139",
+        "doc0140",
+        "doc0141",
+        "doc0142"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3006731",
+      "Question": "What genre is Killjoy?",
+      "TargetDocIds": [
+        "doc0157",
+        "doc0158"
+      ],
+      "DistractorDocIds": [
+        "doc0143",
+        "doc0144",
+        "doc0145",
+        "doc0146",
+        "doc0147",
+        "doc0148",
+        "doc0149",
+        "doc0150",
+        "doc0151",
+        "doc0152",
+        "doc0153",
+        "doc0154",
+        "doc0155",
+        "doc0156",
+        "doc0159",
+        "doc0160",
+        "doc0161",
+        "doc0162"
+      ],
+      "Answer": {
+        "Value": "slasher film",
+        "NormalizedValue": "slasher film",
+        "Aliases": [
+          "slasher film",
+          "horror film",
+          "horror movie",
+          "slasher movie",
+          "slasher"
+        ],
+        "NormalizedAliases": [
+          "slasher film",
+          "horror film",
+          "horror movie",
+          "slasher movie",
+          "slasher"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0143",
+        "doc0144",
+        "doc0145",
+        "doc0146",
+        "doc0147",
+        "doc0148",
+        "doc0149",
+        "doc0150",
+        "doc0151",
+        "doc0152",
+        "doc0153",
+        "doc0154",
+        "doc0155",
+        "doc0156",
+        "doc0157",
+        "doc0158",
+        "doc0159",
+        "doc0160",
+        "doc0161",
+        "doc0162"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_2536750",
+      "Question": "Who is the author of Nature?",
+      "TargetDocIds": [
+        "doc0183"
+      ],
+      "DistractorDocIds": [
+        "doc0163",
+        "doc0164",
+        "doc0165",
+        "doc0166",
+        "doc0167",
+        "doc0168",
+        "doc0169",
+        "doc0170",
+        "doc0171",
+        "doc0172",
+        "doc0173",
+        "doc0174",
+        "doc0175",
+        "doc0176",
+        "doc0177",
+        "doc0178",
+        "doc0179",
+        "doc0180",
+        "doc0181",
+        "doc0182"
+      ],
+      "Answer": {
+        "Value": "Ralph Waldo Emerson",
+        "NormalizedValue": "ralph waldo emerson",
+        "Aliases": [
+          "Ralph Waldo Emerson",
+          "R. W. Emerson",
+          "Waldo Emerson"
+        ],
+        "NormalizedAliases": [
+          "ralph waldo emerson",
+          "r w emerson",
+          "waldo emerson"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0163",
+        "doc0164",
+        "doc0165",
+        "doc0166",
+        "doc0167",
+        "doc0168",
+        "doc0169",
+        "doc0170",
+        "doc0171",
+        "doc0172",
+        "doc0173",
+        "doc0174",
+        "doc0175",
+        "doc0176",
+        "doc0177",
+        "doc0178",
+        "doc0179",
+        "doc0180",
+        "doc0181",
+        "doc0182"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_984804",
+      "Question": "What genre is Summer Sports: Paradise Island?",
+      "TargetDocIds": [
+        "doc0184",
+        "doc0185"
+      ],
+      "DistractorDocIds": [
+        "doc0186",
+        "doc0187",
+        "doc0188",
+        "doc0189",
+        "doc0190",
+        "doc0191",
+        "doc0192",
+        "doc0193",
+        "doc0194",
+        "doc0195",
+        "doc0196",
+        "doc0197",
+        "doc0198",
+        "doc0199",
+        "doc0200",
+        "doc0201",
+        "doc0202",
+        "doc0203"
+      ],
+      "Answer": {
+        "Value": "sports video game",
+        "NormalizedValue": "sports video game",
+        "Aliases": [
+          "sports video game",
+          "sports game",
+          "sports video games",
+          "sport video game"
+        ],
+        "NormalizedAliases": [
+          "sports video game",
+          "sports game",
+          "sports video games",
+          "sport video game"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0184",
+        "doc0185",
+        "doc0186",
+        "doc0187",
+        "doc0188",
+        "doc0189",
+        "doc0190",
+        "doc0191",
+        "doc0192",
+        "doc0193",
+        "doc0194",
+        "doc0195",
+        "doc0196",
+        "doc0197",
+        "doc0198",
+        "doc0199",
+        "doc0200",
+        "doc0201",
+        "doc0202",
+        "doc0203"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_5407426",
+      "Question": "What is the religion of Arturo Tabera Araoz?",
+      "TargetDocIds": [
+        "doc0204"
+      ],
+      "DistractorDocIds": [
+        "doc0205",
+        "doc0206",
+        "doc0207",
+        "doc0208",
+        "doc0209",
+        "doc0210",
+        "doc0211",
+        "doc0212",
+        "doc0213",
+        "doc0214",
+        "doc0215",
+        "doc0216",
+        "doc0217",
+        "doc0218",
+        "doc0219",
+        "doc0220",
+        "doc0221",
+        "doc0222",
+        "doc0223"
+      ],
+      "Answer": {
+        "Value": "Catholic Church",
+        "NormalizedValue": "catholic church",
+        "Aliases": [
+          "Catholic Church",
+          "Roman Catholic Church",
+          "Church",
+          "Roman Apostolic Catholic Church"
+        ],
+        "NormalizedAliases": [
+          "catholic church",
+          "roman catholic church",
+          "church",
+          "roman apostolic catholic church"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0204",
+        "doc0205",
+        "doc0206",
+        "doc0207",
+        "doc0208",
+        "doc0209",
+        "doc0210",
+        "doc0211",
+        "doc0212",
+        "doc0213",
+        "doc0214",
+        "doc0215",
+        "doc0216",
+        "doc0217",
+        "doc0218",
+        "doc0219",
+        "doc0220",
+        "doc0221",
+        "doc0222",
+        "doc0223"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "popqa_1150596",
+      "Question": "Who is the author of Silence?",
+      "TargetDocIds": [
+        "doc0244"
+      ],
+      "DistractorDocIds": [
+        "doc0224",
+        "doc0225",
+        "doc0226",
+        "doc0227",
+        "doc0228",
+        "doc0229",
+        "doc0230",
+        "doc0231",
+        "doc0232",
+        "doc0233",
+        "doc0234",
+        "doc0235",
+        "doc0236",
+        "doc0237",
+        "doc0238",
+        "doc0239",
+        "doc0240",
+        "doc0241",
+        "doc0242",
+        "doc0243"
+      ],
+      "Answer": {
+        "Value": "Harold Pinter",
+        "NormalizedValue": "harold pinter",
+        "Aliases": [
+          "Harold Pinter"
+        ],
+        "NormalizedAliases": [
+          "harold pinter"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0224",
+        "doc0225",
+        "doc0226",
+        "doc0227",
+        "doc0228",
+        "doc0229",
+        "doc0230",
+        "doc0231",
+        "doc0232",
+        "doc0233",
+        "doc0234",
+        "doc0235",
+        "doc0236",
+        "doc0237",
+        "doc0238",
+        "doc0239",
+        "doc0240",
+        "doc0241",
+        "doc0242",
+        "doc0243"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2875582",
+      "Question": "Who was the screenwriter for The Double?",
+      "TargetDocIds": [
+        "doc0265"
+      ],
+      "DistractorDocIds": [
+        "doc0245",
+        "doc0246",
+        "doc0247",
+        "doc0248",
+        "doc0249",
+        "doc0250",
+        "doc0251",
+        "doc0252",
+        "doc0253",
+        "doc0254",
+        "doc0255",
+        "doc0256",
+        "doc0257",
+        "doc0258",
+        "doc0259",
+        "doc0260",
+        "doc0261",
+        "doc0262",
+        "doc0263",
+        "doc0264"
+      ],
+      "Answer": {
+        "Value": "Michael Brandt",
+        "NormalizedValue": "michael brandt",
+        "Aliases": [
+          "Michael Brandt"
+        ],
+        "NormalizedAliases": [
+          "michael brandt"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0245",
+        "doc0246",
+        "doc0247",
+        "doc0248",
+        "doc0249",
+        "doc0250",
+        "doc0251",
+        "doc0252",
+        "doc0253",
+        "doc0254",
+        "doc0255",
+        "doc0256",
+        "doc0257",
+        "doc0258",
+        "doc0259",
+        "doc0260",
+        "doc0261",
+        "doc0262",
+        "doc0263",
+        "doc0264"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6391380",
+      "Question": "What genre is Diabolis Interium?",
+      "TargetDocIds": [
+        "doc0266",
+        "doc0267"
+      ],
+      "DistractorDocIds": [
+        "doc0268",
+        "doc0269",
+        "doc0270",
+        "doc0271",
+        "doc0272",
+        "doc0273",
+        "doc0274",
+        "doc0275",
+        "doc0276",
+        "doc0277",
+        "doc0278",
+        "doc0279",
+        "doc0280",
+        "doc0281",
+        "doc0282",
+        "doc0283",
+        "doc0284",
+        "doc0285"
+      ],
+      "Answer": {
+        "Value": "black metal",
+        "NormalizedValue": "black metal",
+        "Aliases": [
+          "black metal",
+          "Black Metal"
+        ],
+        "NormalizedAliases": [
+          "black metal"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0266",
+        "doc0267",
+        "doc0268",
+        "doc0269",
+        "doc0270",
+        "doc0271",
+        "doc0272",
+        "doc0273",
+        "doc0274",
+        "doc0275",
+        "doc0276",
+        "doc0277",
+        "doc0278",
+        "doc0279",
+        "doc0280",
+        "doc0281",
+        "doc0282",
+        "doc0283",
+        "doc0284",
+        "doc0285"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_5351097",
+      "Question": "Who was the screenwriter for Orpheus Descending?",
+      "TargetDocIds": [
+        "doc0287"
+      ],
+      "DistractorDocIds": [
+        "doc0286",
+        "doc0288",
+        "doc0289",
+        "doc0290",
+        "doc0291",
+        "doc0292",
+        "doc0293",
+        "doc0294",
+        "doc0295",
+        "doc0296",
+        "doc0297",
+        "doc0298",
+        "doc0299",
+        "doc0300",
+        "doc0301",
+        "doc0302",
+        "doc0303",
+        "doc0304",
+        "doc0305"
+      ],
+      "Answer": {
+        "Value": "Veena Sud",
+        "NormalizedValue": "veena sud",
+        "Aliases": [
+          "Veena Sud",
+          "Veena Cabreros Sud",
+          "Nic Pizzolatto",
+          "Nicholas Austin Pizzolatto"
+        ],
+        "NormalizedAliases": [
+          "veena sud",
+          "veena cabreros sud",
+          "nic pizzolatto",
+          "nicholas austin pizzolatto"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0286",
+        "doc0287",
+        "doc0288",
+        "doc0289",
+        "doc0290",
+        "doc0291",
+        "doc0292",
+        "doc0293",
+        "doc0294",
+        "doc0295",
+        "doc0296",
+        "doc0297",
+        "doc0298",
+        "doc0299",
+        "doc0300",
+        "doc0301",
+        "doc0302",
+        "doc0303",
+        "doc0304",
+        "doc0305"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "popqa_2964325",
+      "Question": "Who was the director of The Band?",
+      "TargetDocIds": [
+        "doc0326"
+      ],
+      "DistractorDocIds": [
+        "doc0306",
+        "doc0307",
+        "doc0308",
+        "doc0309",
+        "doc0310",
+        "doc0311",
+        "doc0312",
+        "doc0313",
+        "doc0314",
+        "doc0315",
+        "doc0316",
+        "doc0317",
+        "doc0318",
+        "doc0319",
+        "doc0320",
+        "doc0321",
+        "doc0322",
+        "doc0323",
+        "doc0324",
+        "doc0325"
+      ],
+      "Answer": {
+        "Value": "Avi Nesher",
+        "NormalizedValue": "avi nesher",
+        "Aliases": [
+          "Avi Nesher"
+        ],
+        "NormalizedAliases": [
+          "avi nesher"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0306",
+        "doc0307",
+        "doc0308",
+        "doc0309",
+        "doc0310",
+        "doc0311",
+        "doc0312",
+        "doc0313",
+        "doc0314",
+        "doc0315",
+        "doc0316",
+        "doc0317",
+        "doc0318",
+        "doc0319",
+        "doc0320",
+        "doc0321",
+        "doc0322",
+        "doc0323",
+        "doc0324",
+        "doc0325"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2120061",
+      "Question": "What is Darrell Hammond's occupation?",
+      "TargetDocIds": [
+        "doc0327",
+        "doc0328"
+      ],
+      "DistractorDocIds": [
+        "doc0329",
+        "doc0330",
+        "doc0331",
+        "doc0332",
+        "doc0333",
+        "doc0334",
+        "doc0335",
+        "doc0336",
+        "doc0337",
+        "doc0338",
+        "doc0339",
+        "doc0340",
+        "doc0341",
+        "doc0342",
+        "doc0343",
+        "doc0344",
+        "doc0345",
+        "doc0346"
+      ],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0327",
+        "doc0328",
+        "doc0329",
+        "doc0330",
+        "doc0331",
+        "doc0332",
+        "doc0333",
+        "doc0334",
+        "doc0335",
+        "doc0336",
+        "doc0337",
+        "doc0338",
+        "doc0339",
+        "doc0340",
+        "doc0341",
+        "doc0342",
+        "doc0343",
+        "doc0344",
+        "doc0345",
+        "doc0346"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_6112233",
+      "Question": "What is Virginia Haviland's occupation?",
+      "TargetDocIds": [
+        "doc0347",
+        "doc0348",
+        "doc0350",
+        "doc0353",
+        "doc0354",
+        "doc0358"
+      ],
+      "DistractorDocIds": [
+        "doc0349",
+        "doc0351",
+        "doc0352",
+        "doc0355",
+        "doc0356",
+        "doc0357",
+        "doc0359",
+        "doc0360",
+        "doc0361",
+        "doc0362",
+        "doc0363",
+        "doc0364",
+        "doc0365",
+        "doc0366"
+      ],
+      "Answer": {
+        "Value": "librarian",
+        "NormalizedValue": "librarian",
+        "Aliases": [
+          "librarian",
+          "library staff"
+        ],
+        "NormalizedAliases": [
+          "librarian",
+          "library staff"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0347",
+        "doc0348",
+        "doc0349",
+        "doc0350",
+        "doc0351",
+        "doc0352",
+        "doc0353",
+        "doc0354",
+        "doc0355",
+        "doc0356",
+        "doc0357",
+        "doc0358",
+        "doc0359",
+        "doc0360",
+        "doc0361",
+        "doc0362",
+        "doc0363",
+        "doc0364",
+        "doc0365",
+        "doc0366"
+      ],
+      "RetrievalPrecision": 0.3
+    },
+    {
+      "QuestionId": "popqa_1694258",
+      "Question": "What genre is Confession?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0367",
+        "doc0368",
+        "doc0369",
+        "doc0370",
+        "doc0371",
+        "doc0372",
+        "doc0373",
+        "doc0374",
+        "doc0375",
+        "doc0376",
+        "doc0377",
+        "doc0378",
+        "doc0379",
+        "doc0380",
+        "doc0381",
+        "doc0382",
+        "doc0383",
+        "doc0384",
+        "doc0385",
+        "doc0386"
+      ],
+      "Answer": {
+        "Value": "alternative metal",
+        "NormalizedValue": "alternative metal",
+        "Aliases": [
+          "alternative metal",
+          "alt-metal",
+          "Alternative Metal"
+        ],
+        "NormalizedAliases": [
+          "alternative metal",
+          "alt metal"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0367",
+        "doc0368",
+        "doc0369",
+        "doc0370",
+        "doc0371",
+        "doc0372",
+        "doc0373",
+        "doc0374",
+        "doc0375",
+        "doc0376",
+        "doc0377",
+        "doc0378",
+        "doc0379",
+        "doc0380",
+        "doc0381",
+        "doc0382",
+        "doc0383",
+        "doc0384",
+        "doc0385",
+        "doc0386"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4655726",
+      "Question": "In what country is Zamarramala?",
+      "TargetDocIds": [
+        "doc0389"
+      ],
+      "DistractorDocIds": [
+        "doc0388",
+        "doc0390",
+        "doc0391",
+        "doc0392",
+        "doc0393",
+        "doc0394",
+        "doc0395",
+        "doc0396",
+        "doc0397",
+        "doc0398",
+        "doc0399",
+        "doc0400",
+        "doc0401",
+        "doc0402",
+        "doc0403",
+        "doc0404",
+        "doc0405",
+        "doc0406",
+        "doc0407"
+      ],
+      "Answer": {
+        "Value": "Spain",
+        "NormalizedValue": "spain",
+        "Aliases": [
+          "Spain",
+          "España",
+          "Kingdom of Spain",
+          "ES",
+          "ESP"
+        ],
+        "NormalizedAliases": [
+          "spain",
+          "españa",
+          "kingdom of spain",
+          "es",
+          "esp"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0388",
+        "doc0389",
+        "doc0390",
+        "doc0391",
+        "doc0392",
+        "doc0393",
+        "doc0394",
+        "doc0395",
+        "doc0396",
+        "doc0397",
+        "doc0398",
+        "doc0399",
+        "doc0400",
+        "doc0401",
+        "doc0402",
+        "doc0403",
+        "doc0404",
+        "doc0405",
+        "doc0406",
+        "doc0407"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "popqa_6044354",
+      "Question": "In what country is Tupper-Barnett House?",
+      "TargetDocIds": [
+        "doc0408"
+      ],
+      "DistractorDocIds": [
+        "doc0409",
+        "doc0410",
+        "doc0411",
+        "doc0412",
+        "doc0413",
+        "doc0414",
+        "doc0415",
+        "doc0416",
+        "doc0417",
+        "doc0418",
+        "doc0419",
+        "doc0420",
+        "doc0421",
+        "doc0422",
+        "doc0423",
+        "doc0424",
+        "doc0425",
+        "doc0426",
+        "doc0427"
+      ],
+      "Answer": {
+        "Value": "United States of America",
+        "NormalizedValue": "united states of america",
+        "Aliases": [
+          "United States of America",
+          "the United States of America",
+          "America",
+          "U.S.A.",
+          "USA",
+          "U.S.",
+          "US",
+          "the US",
+          "the USA",
+          "US of A",
+          "the United States",
+          "U. S. A.",
+          "U. S.",
+          "the States",
+          "the U.S.",
+          "'Merica",
+          "U.S",
+          "United States",
+          "'Murica"
+        ],
+        "NormalizedAliases": [
+          "united states of america",
+          "america",
+          "u s",
+          "usa",
+          "us",
+          "us of",
+          "united states",
+          "states",
+          "merica",
+          "murica"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0408",
+        "doc0409",
+        "doc0410",
+        "doc0411",
+        "doc0412",
+        "doc0413",
+        "doc0414",
+        "doc0415",
+        "doc0416",
+        "doc0417",
+        "doc0418",
+        "doc0419",
+        "doc0420",
+        "doc0421",
+        "doc0422",
+        "doc0423",
+        "doc0424",
+        "doc0425",
+        "doc0426",
+        "doc0427"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "popqa_4086375",
+      "Question": "Who was the screenwriter for Face to Face?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0428",
+        "doc0429",
+        "doc0430",
+        "doc0431",
+        "doc0432",
+        "doc0433",
+        "doc0434",
+        "doc0435",
+        "doc0436",
+        "doc0437",
+        "doc0438",
+        "doc0439",
+        "doc0440",
+        "doc0441",
+        "doc0442",
+        "doc0443",
+        "doc0444",
+        "doc0445",
+        "doc0446",
+        "doc0447"
+      ],
+      "Answer": {
+        "Value": "Michael Rymer",
+        "NormalizedValue": "michael rymer",
+        "Aliases": [
+          "Michael Rymer"
+        ],
+        "NormalizedAliases": [
+          "michael rymer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0428",
+        "doc0429",
+        "doc0430",
+        "doc0431",
+        "doc0432",
+        "doc0433",
+        "doc0434",
+        "doc0435",
+        "doc0436",
+        "doc0437",
+        "doc0438",
+        "doc0439",
+        "doc0440",
+        "doc0441",
+        "doc0442",
+        "doc0443",
+        "doc0444",
+        "doc0445",
+        "doc0446",
+        "doc0447"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1250614",
+      "Question": "Who was the screenwriter for Porky's II: The Next Day?",
+      "TargetDocIds": [
+        "doc0449",
+        "doc0451"
+      ],
+      "DistractorDocIds": [
+        "doc0450",
+        "doc0452",
+        "doc0453",
+        "doc0454",
+        "doc0455",
+        "doc0456",
+        "doc0457",
+        "doc0458",
+        "doc0459",
+        "doc0460",
+        "doc0461",
+        "doc0462",
+        "doc0463",
+        "doc0464",
+        "doc0465",
+        "doc0466",
+        "doc0467",
+        "doc0468"
+      ],
+      "Answer": {
+        "Value": "Bob Clark",
+        "NormalizedValue": "bob clark",
+        "Aliases": [
+          "Bob Clark",
+          "Benjamin \"Bob\" Clark",
+          "Benjamin Robert Clark"
+        ],
+        "NormalizedAliases": [
+          "bob clark",
+          "benjamin bob clark",
+          "benjamin robert clark"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0449",
+        "doc0450",
+        "doc0451",
+        "doc0452",
+        "doc0453",
+        "doc0454",
+        "doc0455",
+        "doc0456",
+        "doc0457",
+        "doc0458",
+        "doc0459",
+        "doc0460",
+        "doc0461",
+        "doc0462",
+        "doc0463",
+        "doc0464",
+        "doc0465",
+        "doc0466",
+        "doc0467",
+        "doc0468"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_3538090",
+      "Question": "What is Bobby Henon's occupation?",
+      "TargetDocIds": [
+        "doc0469",
+        "doc0476"
+      ],
+      "DistractorDocIds": [
+        "doc0470",
+        "doc0471",
+        "doc0472",
+        "doc0473",
+        "doc0474",
+        "doc0475",
+        "doc0477",
+        "doc0478",
+        "doc0479",
+        "doc0480",
+        "doc0481",
+        "doc0482",
+        "doc0483",
+        "doc0484",
+        "doc0485",
+        "doc0486",
+        "doc0487",
+        "doc0488"
+      ],
+      "Answer": {
+        "Value": "politician",
+        "NormalizedValue": "politician",
+        "Aliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit.",
+          "pol"
+        ],
+        "NormalizedAliases": [
+          "politician",
+          "political leader",
+          "political figure",
+          "polit",
+          "pol"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0469",
+        "doc0470",
+        "doc0471",
+        "doc0472",
+        "doc0473",
+        "doc0474",
+        "doc0475",
+        "doc0476",
+        "doc0477",
+        "doc0478",
+        "doc0479",
+        "doc0480",
+        "doc0481",
+        "doc0482",
+        "doc0483",
+        "doc0484",
+        "doc0485",
+        "doc0486",
+        "doc0487",
+        "doc0488"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_4768224",
+      "Question": "Who was the screenwriter for Nowhere?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0489",
+        "doc0490",
+        "doc0491",
+        "doc0492",
+        "doc0493",
+        "doc0494",
+        "doc0495",
+        "doc0496",
+        "doc0497",
+        "doc0498",
+        "doc0499",
+        "doc0500",
+        "doc0501",
+        "doc0502",
+        "doc0503",
+        "doc0504",
+        "doc0505",
+        "doc0506",
+        "doc0507",
+        "doc0508"
+      ],
+      "Answer": {
+        "Value": "Gregg Araki",
+        "NormalizedValue": "gregg araki",
+        "Aliases": [
+          "Gregg Araki"
+        ],
+        "NormalizedAliases": [
+          "gregg araki"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0489",
+        "doc0490",
+        "doc0491",
+        "doc0492",
+        "doc0493",
+        "doc0494",
+        "doc0495",
+        "doc0496",
+        "doc0497",
+        "doc0498",
+        "doc0499",
+        "doc0500",
+        "doc0501",
+        "doc0502",
+        "doc0503",
+        "doc0504",
+        "doc0505",
+        "doc0506",
+        "doc0507",
+        "doc0508"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3026511",
+      "Question": "Who is the father of Krishna?",
+      "TargetDocIds": [
+        "doc0516",
+        "doc0528"
+      ],
+      "DistractorDocIds": [
+        "doc0510",
+        "doc0511",
+        "doc0512",
+        "doc0513",
+        "doc0514",
+        "doc0515",
+        "doc0517",
+        "doc0518",
+        "doc0519",
+        "doc0520",
+        "doc0521",
+        "doc0522",
+        "doc0523",
+        "doc0524",
+        "doc0525",
+        "doc0526",
+        "doc0527",
+        "doc0529"
+      ],
+      "Answer": {
+        "Value": "Vasudeva",
+        "NormalizedValue": "vasudeva",
+        "Aliases": [
+          "Vasudeva"
+        ],
+        "NormalizedAliases": [
+          "vasudeva"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0510",
+        "doc0511",
+        "doc0512",
+        "doc0513",
+        "doc0514",
+        "doc0515",
+        "doc0516",
+        "doc0517",
+        "doc0518",
+        "doc0519",
+        "doc0520",
+        "doc0521",
+        "doc0522",
+        "doc0523",
+        "doc0524",
+        "doc0525",
+        "doc0526",
+        "doc0527",
+        "doc0528",
+        "doc0529"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_5035834",
+      "Question": "What sport does Lukáš Bodeček play?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0530",
+        "doc0531",
+        "doc0532",
+        "doc0533",
+        "doc0534",
+        "doc0535",
+        "doc0536",
+        "doc0537",
+        "doc0538",
+        "doc0539",
+        "doc0540",
+        "doc0541",
+        "doc0542",
+        "doc0543",
+        "doc0544",
+        "doc0545",
+        "doc0546",
+        "doc0547",
+        "doc0548",
+        "doc0549"
+      ],
+      "Answer": {
+        "Value": "association football",
+        "NormalizedValue": "association football",
+        "Aliases": [
+          "association football",
+          "football",
+          "soccer"
+        ],
+        "NormalizedAliases": [
+          "association football",
+          "football",
+          "soccer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0530",
+        "doc0531",
+        "doc0532",
+        "doc0533",
+        "doc0534",
+        "doc0535",
+        "doc0536",
+        "doc0537",
+        "doc0538",
+        "doc0539",
+        "doc0540",
+        "doc0541",
+        "doc0542",
+        "doc0543",
+        "doc0544",
+        "doc0545",
+        "doc0546",
+        "doc0547",
+        "doc0548",
+        "doc0549"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2589947",
+      "Question": "Who was the composer of String quartets?",
+      "TargetDocIds": [
+        "doc0570"
+      ],
+      "DistractorDocIds": [
+        "doc0550",
+        "doc0551",
+        "doc0552",
+        "doc0553",
+        "doc0554",
+        "doc0555",
+        "doc0556",
+        "doc0557",
+        "doc0558",
+        "doc0559",
+        "doc0560",
+        "doc0561",
+        "doc0562",
+        "doc0563",
+        "doc0564",
+        "doc0565",
+        "doc0566",
+        "doc0567",
+        "doc0568",
+        "doc0569"
+      ],
+      "Answer": {
+        "Value": "Arnold Schoenberg",
+        "NormalizedValue": "arnold schoenberg",
+        "Aliases": [
+          "Arnold Schoenberg",
+          "Arnold Schönberg",
+          "A. Schenberg",
+          "Arnold Franz Walter Schoenberg",
+          "Arnold Schonberg",
+          "Arnolʹd Shenberg",
+          "A. Shenberg",
+          "Arnold Franz Walter Schönberg"
+        ],
+        "NormalizedAliases": [
+          "arnold schoenberg",
+          "arnold schönberg",
+          "schenberg",
+          "arnold franz walter schoenberg",
+          "arnold schonberg",
+          "arnolʹd shenberg",
+          "shenberg",
+          "arnold franz walter schönberg"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0550",
+        "doc0551",
+        "doc0552",
+        "doc0553",
+        "doc0554",
+        "doc0555",
+        "doc0556",
+        "doc0557",
+        "doc0558",
+        "doc0559",
+        "doc0560",
+        "doc0561",
+        "doc0562",
+        "doc0563",
+        "doc0564",
+        "doc0565",
+        "doc0566",
+        "doc0567",
+        "doc0568",
+        "doc0569"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2004556",
+      "Question": "What sport does Rotherham County F.C. play?",
+      "TargetDocIds": [
+        "doc0571",
+        "doc0572",
+        "doc0573",
+        "doc0574",
+        "doc0578",
+        "doc0579",
+        "doc0581",
+        "doc0582",
+        "doc0585",
+        "doc0586"
+      ],
+      "DistractorDocIds": [
+        "doc0575",
+        "doc0576",
+        "doc0577",
+        "doc0580",
+        "doc0583",
+        "doc0584",
+        "doc0587",
+        "doc0588",
+        "doc0589",
+        "doc0590"
+      ],
+      "Answer": {
+        "Value": "association football",
+        "NormalizedValue": "association football",
+        "Aliases": [
+          "association football",
+          "football",
+          "soccer"
+        ],
+        "NormalizedAliases": [
+          "association football",
+          "football",
+          "soccer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0571",
+        "doc0572",
+        "doc0573",
+        "doc0574",
+        "doc0575",
+        "doc0576",
+        "doc0577",
+        "doc0578",
+        "doc0579",
+        "doc0580",
+        "doc0581",
+        "doc0582",
+        "doc0583",
+        "doc0584",
+        "doc0585",
+        "doc0586",
+        "doc0587",
+        "doc0588",
+        "doc0589",
+        "doc0590"
+      ],
+      "RetrievalPrecision": 0.5
+    },
+    {
+      "QuestionId": "popqa_1934027",
+      "Question": "Who was the screenwriter for Frenchy?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0591",
+        "doc0592",
+        "doc0593",
+        "doc0594",
+        "doc0595",
+        "doc0596",
+        "doc0597",
+        "doc0598",
+        "doc0599",
+        "doc0600",
+        "doc0601",
+        "doc0602",
+        "doc0603",
+        "doc0604",
+        "doc0605",
+        "doc0606",
+        "doc0607",
+        "doc0608",
+        "doc0609",
+        "doc0610"
+      ],
+      "Answer": {
+        "Value": "Jean-Claude Van Damme",
+        "NormalizedValue": "jean claude van damme",
+        "Aliases": [
+          "Jean-Claude Van Damme",
+          "JCVD",
+          "Muscles from Brussels",
+          "Jean Claude van Damme"
+        ],
+        "NormalizedAliases": [
+          "jean claude van damme",
+          "jcvd",
+          "muscles from brussels"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0591",
+        "doc0592",
+        "doc0593",
+        "doc0594",
+        "doc0595",
+        "doc0596",
+        "doc0597",
+        "doc0598",
+        "doc0599",
+        "doc0600",
+        "doc0601",
+        "doc0602",
+        "doc0603",
+        "doc0604",
+        "doc0605",
+        "doc0606",
+        "doc0607",
+        "doc0608",
+        "doc0609",
+        "doc0610"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1331226",
+      "Question": "Who was the director of The Secrets?",
+      "TargetDocIds": [
+        "doc0631"
+      ],
+      "DistractorDocIds": [
+        "doc0611",
+        "doc0612",
+        "doc0613",
+        "doc0614",
+        "doc0615",
+        "doc0616",
+        "doc0617",
+        "doc0618",
+        "doc0619",
+        "doc0620",
+        "doc0621",
+        "doc0622",
+        "doc0623",
+        "doc0624",
+        "doc0625",
+        "doc0626",
+        "doc0627",
+        "doc0628",
+        "doc0629",
+        "doc0630"
+      ],
+      "Answer": {
+        "Value": "Avi Nesher",
+        "NormalizedValue": "avi nesher",
+        "Aliases": [
+          "Avi Nesher"
+        ],
+        "NormalizedAliases": [
+          "avi nesher"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0611",
+        "doc0612",
+        "doc0613",
+        "doc0614",
+        "doc0615",
+        "doc0616",
+        "doc0617",
+        "doc0618",
+        "doc0619",
+        "doc0620",
+        "doc0621",
+        "doc0622",
+        "doc0623",
+        "doc0624",
+        "doc0625",
+        "doc0626",
+        "doc0627",
+        "doc0628",
+        "doc0629",
+        "doc0630"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4824494",
+      "Question": "In what country is Kavanagh, Alberta?",
+      "TargetDocIds": [
+        "doc0632",
+        "doc0633"
+      ],
+      "DistractorDocIds": [
+        "doc0634",
+        "doc0635",
+        "doc0636",
+        "doc0637",
+        "doc0638",
+        "doc0639",
+        "doc0640",
+        "doc0641",
+        "doc0642",
+        "doc0643",
+        "doc0644",
+        "doc0645",
+        "doc0646",
+        "doc0647",
+        "doc0648",
+        "doc0649",
+        "doc0650",
+        "doc0651"
+      ],
+      "Answer": {
+        "Value": "Canada",
+        "NormalizedValue": "canada",
+        "Aliases": [
+          "Canada",
+          "Dominion of Canada",
+          "British North America",
+          "CAN",
+          "CA",
+          "ca",
+          "can",
+          "Can."
+        ],
+        "NormalizedAliases": [
+          "canada",
+          "dominion of canada",
+          "british north america",
+          "can",
+          "ca"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0632",
+        "doc0633",
+        "doc0634",
+        "doc0635",
+        "doc0636",
+        "doc0637",
+        "doc0638",
+        "doc0639",
+        "doc0640",
+        "doc0641",
+        "doc0642",
+        "doc0643",
+        "doc0644",
+        "doc0645",
+        "doc0646",
+        "doc0647",
+        "doc0648",
+        "doc0649",
+        "doc0650",
+        "doc0651"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_1994846",
+      "Question": "Who was the director of Your Face?",
+      "TargetDocIds": [
+        "doc0672"
+      ],
+      "DistractorDocIds": [
+        "doc0652",
+        "doc0653",
+        "doc0654",
+        "doc0655",
+        "doc0656",
+        "doc0657",
+        "doc0658",
+        "doc0659",
+        "doc0660",
+        "doc0661",
+        "doc0662",
+        "doc0663",
+        "doc0664",
+        "doc0665",
+        "doc0666",
+        "doc0667",
+        "doc0668",
+        "doc0669",
+        "doc0670",
+        "doc0671"
+      ],
+      "Answer": {
+        "Value": "Bill Plympton",
+        "NormalizedValue": "bill plympton",
+        "Aliases": [
+          "Bill Plympton",
+          "William Plympton"
+        ],
+        "NormalizedAliases": [
+          "bill plympton",
+          "william plympton"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0652",
+        "doc0653",
+        "doc0654",
+        "doc0655",
+        "doc0656",
+        "doc0657",
+        "doc0658",
+        "doc0659",
+        "doc0660",
+        "doc0661",
+        "doc0662",
+        "doc0663",
+        "doc0664",
+        "doc0665",
+        "doc0666",
+        "doc0667",
+        "doc0668",
+        "doc0669",
+        "doc0670",
+        "doc0671"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1159774",
+      "Question": "Who was the screenwriter for One on One?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0673",
+        "doc0674",
+        "doc0675",
+        "doc0676",
+        "doc0677",
+        "doc0678",
+        "doc0679",
+        "doc0680",
+        "doc0681",
+        "doc0682",
+        "doc0683",
+        "doc0684",
+        "doc0685",
+        "doc0686",
+        "doc0687",
+        "doc0688",
+        "doc0689",
+        "doc0690",
+        "doc0691",
+        "doc0692"
+      ],
+      "Answer": {
+        "Value": "Kim Ki-duk",
+        "NormalizedValue": "kim ki duk",
+        "Aliases": [
+          "Kim Ki-duk",
+          "Ki-duk Kim",
+          "Kim Gi-deok"
+        ],
+        "NormalizedAliases": [
+          "kim ki duk",
+          "ki duk kim",
+          "kim gi deok"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0673",
+        "doc0674",
+        "doc0675",
+        "doc0676",
+        "doc0677",
+        "doc0678",
+        "doc0679",
+        "doc0680",
+        "doc0681",
+        "doc0682",
+        "doc0683",
+        "doc0684",
+        "doc0685",
+        "doc0686",
+        "doc0687",
+        "doc0688",
+        "doc0689",
+        "doc0690",
+        "doc0691",
+        "doc0692"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6312438",
+      "Question": "Who was the producer of The General?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0693",
+        "doc0694",
+        "doc0695",
+        "doc0696",
+        "doc0697",
+        "doc0698",
+        "doc0699",
+        "doc0700",
+        "doc0701",
+        "doc0702",
+        "doc0703",
+        "doc0704",
+        "doc0705",
+        "doc0706",
+        "doc0707",
+        "doc0708",
+        "doc0709",
+        "doc0710",
+        "doc0711",
+        "doc0712"
+      ],
+      "Answer": {
+        "Value": "Joseph M. Schenck",
+        "NormalizedValue": "joseph m schenck",
+        "Aliases": [
+          "Joseph M. Schenck",
+          "Buster Keaton",
+          "Joseph Frank Keaton",
+          "Joseph F. Keaton",
+          "Joseph Keaton",
+          "Joseph Francis Keaton",
+          "Frigo",
+          "Joseph Michael Schenck",
+          "Joe Schenck",
+          "Joseph Schenck"
+        ],
+        "NormalizedAliases": [
+          "joseph m schenck",
+          "buster keaton",
+          "joseph frank keaton",
+          "joseph f keaton",
+          "joseph keaton",
+          "joseph francis keaton",
+          "frigo",
+          "joseph michael schenck",
+          "joe schenck",
+          "joseph schenck"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0693",
+        "doc0694",
+        "doc0695",
+        "doc0696",
+        "doc0697",
+        "doc0698",
+        "doc0699",
+        "doc0700",
+        "doc0701",
+        "doc0702",
+        "doc0703",
+        "doc0704",
+        "doc0705",
+        "doc0706",
+        "doc0707",
+        "doc0708",
+        "doc0709",
+        "doc0710",
+        "doc0711",
+        "doc0712"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4979670",
+      "Question": "Who is the author of The Will to Power?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0713",
+        "doc0714",
+        "doc0715",
+        "doc0716",
+        "doc0717",
+        "doc0718",
+        "doc0719",
+        "doc0720",
+        "doc0721",
+        "doc0722",
+        "doc0723",
+        "doc0724",
+        "doc0725",
+        "doc0726",
+        "doc0727",
+        "doc0728",
+        "doc0729",
+        "doc0730",
+        "doc0731",
+        "doc0732"
+      ],
+      "Answer": {
+        "Value": "Friedrich Nietzsche",
+        "NormalizedValue": "friedrich nietzsche",
+        "Aliases": [
+          "Friedrich Nietzsche",
+          "Frîdrîk Nîtşe",
+          "Fridrih Wilhelm Niče",
+          "Friedrich Wilhelm Nietzsche",
+          "Federico Nietzsche",
+          "Frédéric Nietzsche",
+          "Friederich Nietzsche",
+          "Fryderyk Nietzsche",
+          "Fridrikh Nitche",
+          "Frederic Nietzsche",
+          "Phreiderikos Nitse"
+        ],
+        "NormalizedAliases": [
+          "friedrich nietzsche",
+          "frîdrîk nîtşe",
+          "fridrih wilhelm niče",
+          "friedrich wilhelm nietzsche",
+          "federico nietzsche",
+          "frédéric nietzsche",
+          "friederich nietzsche",
+          "fryderyk nietzsche",
+          "fridrikh nitche",
+          "frederic nietzsche",
+          "phreiderikos nitse"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0713",
+        "doc0714",
+        "doc0715",
+        "doc0716",
+        "doc0717",
+        "doc0718",
+        "doc0719",
+        "doc0720",
+        "doc0721",
+        "doc0722",
+        "doc0723",
+        "doc0724",
+        "doc0725",
+        "doc0726",
+        "doc0727",
+        "doc0728",
+        "doc0729",
+        "doc0730",
+        "doc0731",
+        "doc0732"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_832908",
+      "Question": "What is the capital of Canada?",
+      "TargetDocIds": [
+        "doc0734",
+        "doc0750"
+      ],
+      "DistractorDocIds": [
+        "doc0735",
+        "doc0736",
+        "doc0737",
+        "doc0738",
+        "doc0739",
+        "doc0740",
+        "doc0741",
+        "doc0742",
+        "doc0743",
+        "doc0744",
+        "doc0745",
+        "doc0746",
+        "doc0747",
+        "doc0748",
+        "doc0749",
+        "doc0751",
+        "doc0752",
+        "doc0753"
+      ],
+      "Answer": {
+        "Value": "Ottawa",
+        "NormalizedValue": "ottawa",
+        "Aliases": [
+          "Ottawa",
+          "Ottawa (Ontario)",
+          "Bytown"
+        ],
+        "NormalizedAliases": [
+          "ottawa",
+          "ottawa ontario",
+          "bytown"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0734",
+        "doc0735",
+        "doc0736",
+        "doc0737",
+        "doc0738",
+        "doc0739",
+        "doc0740",
+        "doc0741",
+        "doc0742",
+        "doc0743",
+        "doc0744",
+        "doc0745",
+        "doc0746",
+        "doc0747",
+        "doc0748",
+        "doc0749",
+        "doc0750",
+        "doc0751",
+        "doc0752",
+        "doc0753"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_6392317",
+      "Question": "What is Elisa Bridges's occupation?",
+      "TargetDocIds": [
+        "doc0755",
+        "doc0757"
+      ],
+      "DistractorDocIds": [
+        "doc0754",
+        "doc0756",
+        "doc0758",
+        "doc0759",
+        "doc0760",
+        "doc0761",
+        "doc0762",
+        "doc0763",
+        "doc0764",
+        "doc0765",
+        "doc0766",
+        "doc0767",
+        "doc0768",
+        "doc0769",
+        "doc0770",
+        "doc0771",
+        "doc0772",
+        "doc0773"
+      ],
+      "Answer": {
+        "Value": "actor",
+        "NormalizedValue": "actor",
+        "Aliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses",
+          "Playboy Playmate",
+          "Playmate"
+        ],
+        "NormalizedAliases": [
+          "actor",
+          "actress",
+          "actors",
+          "actresses",
+          "playboy playmate",
+          "playmate"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0754",
+        "doc0755",
+        "doc0756",
+        "doc0757",
+        "doc0758",
+        "doc0759",
+        "doc0760",
+        "doc0761",
+        "doc0762",
+        "doc0763",
+        "doc0764",
+        "doc0765",
+        "doc0766",
+        "doc0767",
+        "doc0768",
+        "doc0769",
+        "doc0770",
+        "doc0771",
+        "doc0772",
+        "doc0773"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_1948461",
+      "Question": "Who is the author of Baby?",
+      "TargetDocIds": [
+        "doc0794"
+      ],
+      "DistractorDocIds": [
+        "doc0774",
+        "doc0775",
+        "doc0776",
+        "doc0777",
+        "doc0778",
+        "doc0779",
+        "doc0780",
+        "doc0781",
+        "doc0782",
+        "doc0783",
+        "doc0784",
+        "doc0785",
+        "doc0786",
+        "doc0787",
+        "doc0788",
+        "doc0789",
+        "doc0790",
+        "doc0791",
+        "doc0792",
+        "doc0793"
+      ],
+      "Answer": {
+        "Value": "Patricia MacLachlan",
+        "NormalizedValue": "patricia maclachlan",
+        "Aliases": [
+          "Patricia MacLachlan",
+          "Patricia McLachlan",
+          "Patty MacLachlan"
+        ],
+        "NormalizedAliases": [
+          "patricia maclachlan",
+          "patricia mclachlan",
+          "patty maclachlan"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0774",
+        "doc0775",
+        "doc0776",
+        "doc0777",
+        "doc0778",
+        "doc0779",
+        "doc0780",
+        "doc0781",
+        "doc0782",
+        "doc0783",
+        "doc0784",
+        "doc0785",
+        "doc0786",
+        "doc0787",
+        "doc0788",
+        "doc0789",
+        "doc0790",
+        "doc0791",
+        "doc0792",
+        "doc0793"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6533986",
+      "Question": "Who is the author of Meltdown?",
+      "TargetDocIds": [
+        "doc0815"
+      ],
+      "DistractorDocIds": [
+        "doc0795",
+        "doc0796",
+        "doc0797",
+        "doc0798",
+        "doc0799",
+        "doc0800",
+        "doc0801",
+        "doc0802",
+        "doc0803",
+        "doc0804",
+        "doc0805",
+        "doc0806",
+        "doc0807",
+        "doc0808",
+        "doc0809",
+        "doc0810",
+        "doc0811",
+        "doc0812",
+        "doc0813",
+        "doc0814"
+      ],
+      "Answer": {
+        "Value": "Thomas Woods",
+        "NormalizedValue": "thomas woods",
+        "Aliases": [
+          "Thomas Woods"
+        ],
+        "NormalizedAliases": [
+          "thomas woods"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0795",
+        "doc0796",
+        "doc0797",
+        "doc0798",
+        "doc0799",
+        "doc0800",
+        "doc0801",
+        "doc0802",
+        "doc0803",
+        "doc0804",
+        "doc0805",
+        "doc0806",
+        "doc0807",
+        "doc0808",
+        "doc0809",
+        "doc0810",
+        "doc0811",
+        "doc0812",
+        "doc0813",
+        "doc0814"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1474135",
+      "Question": "What genre is Johnny Harris?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0816",
+        "doc0817",
+        "doc0818",
+        "doc0819",
+        "doc0820",
+        "doc0821",
+        "doc0822",
+        "doc0823",
+        "doc0824",
+        "doc0825",
+        "doc0826",
+        "doc0827",
+        "doc0828",
+        "doc0829",
+        "doc0830",
+        "doc0831",
+        "doc0832",
+        "doc0833",
+        "doc0834",
+        "doc0835"
+      ],
+      "Answer": {
+        "Value": "pop music",
+        "NormalizedValue": "pop music",
+        "Aliases": [
+          "pop music",
+          "pop",
+          "Pop"
+        ],
+        "NormalizedAliases": [
+          "pop music",
+          "pop"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0816",
+        "doc0817",
+        "doc0818",
+        "doc0819",
+        "doc0820",
+        "doc0821",
+        "doc0822",
+        "doc0823",
+        "doc0824",
+        "doc0825",
+        "doc0826",
+        "doc0827",
+        "doc0828",
+        "doc0829",
+        "doc0830",
+        "doc0831",
+        "doc0832",
+        "doc0833",
+        "doc0834",
+        "doc0835"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3731527",
+      "Question": "What sport does Christophe Ott play?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0837",
+        "doc0838",
+        "doc0839",
+        "doc0840",
+        "doc0841",
+        "doc0842",
+        "doc0843",
+        "doc0844",
+        "doc0845",
+        "doc0846",
+        "doc0847",
+        "doc0848",
+        "doc0849",
+        "doc0850",
+        "doc0851",
+        "doc0852",
+        "doc0532",
+        "doc0853",
+        "doc0854",
+        "doc0855"
+      ],
+      "Answer": {
+        "Value": "association football",
+        "NormalizedValue": "association football",
+        "Aliases": [
+          "association football",
+          "football",
+          "soccer"
+        ],
+        "NormalizedAliases": [
+          "association football",
+          "football",
+          "soccer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0837",
+        "doc0838",
+        "doc0839",
+        "doc0840",
+        "doc0841",
+        "doc0842",
+        "doc0843",
+        "doc0844",
+        "doc0845",
+        "doc0846",
+        "doc0847",
+        "doc0848",
+        "doc0849",
+        "doc0850",
+        "doc0851",
+        "doc0852",
+        "doc0532",
+        "doc0853",
+        "doc0854",
+        "doc0855"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4782804",
+      "Question": "Who was the director of Blow?",
+      "TargetDocIds": [
+        "doc0876"
+      ],
+      "DistractorDocIds": [
+        "doc0856",
+        "doc0857",
+        "doc0858",
+        "doc0859",
+        "doc0860",
+        "doc0861",
+        "doc0862",
+        "doc0863",
+        "doc0864",
+        "doc0865",
+        "doc0866",
+        "doc0867",
+        "doc0868",
+        "doc0869",
+        "doc0870",
+        "doc0871",
+        "doc0872",
+        "doc0873",
+        "doc0874",
+        "doc0875"
+      ],
+      "Answer": {
+        "Value": "Ted Demme",
+        "NormalizedValue": "ted demme",
+        "Aliases": [
+          "Ted Demme"
+        ],
+        "NormalizedAliases": [
+          "ted demme"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0856",
+        "doc0857",
+        "doc0858",
+        "doc0859",
+        "doc0860",
+        "doc0861",
+        "doc0862",
+        "doc0863",
+        "doc0864",
+        "doc0865",
+        "doc0866",
+        "doc0867",
+        "doc0868",
+        "doc0869",
+        "doc0870",
+        "doc0871",
+        "doc0872",
+        "doc0873",
+        "doc0874",
+        "doc0875"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5951309",
+      "Question": "Who was the producer of The Rescue?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0877",
+        "doc0878",
+        "doc0879",
+        "doc0880",
+        "doc0881",
+        "doc0882",
+        "doc0883",
+        "doc0884",
+        "doc0885",
+        "doc0886",
+        "doc0887",
+        "doc0888",
+        "doc0889",
+        "doc0890",
+        "doc0891",
+        "doc0892",
+        "doc0893",
+        "doc0894",
+        "doc0895",
+        "doc0896"
+      ],
+      "Answer": {
+        "Value": "Samuel Goldwyn",
+        "NormalizedValue": "samuel goldwyn",
+        "Aliases": [
+          "Samuel Goldwyn",
+          "Samuel Goldfish",
+          "Szmuel Gelbfisz"
+        ],
+        "NormalizedAliases": [
+          "samuel goldwyn",
+          "samuel goldfish",
+          "szmuel gelbfisz"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0877",
+        "doc0878",
+        "doc0879",
+        "doc0880",
+        "doc0881",
+        "doc0882",
+        "doc0883",
+        "doc0884",
+        "doc0885",
+        "doc0886",
+        "doc0887",
+        "doc0888",
+        "doc0889",
+        "doc0890",
+        "doc0891",
+        "doc0892",
+        "doc0893",
+        "doc0894",
+        "doc0895",
+        "doc0896"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1503852",
+      "Question": "Who was the producer of Echo?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0897",
+        "doc0898",
+        "doc0899",
+        "doc0900",
+        "doc0901",
+        "doc0902",
+        "doc0903",
+        "doc0904",
+        "doc0905",
+        "doc0906",
+        "doc0907",
+        "doc0908",
+        "doc0909",
+        "doc0910",
+        "doc0911",
+        "doc0912",
+        "doc0913",
+        "doc0914",
+        "doc0915",
+        "doc0916"
+      ],
+      "Answer": {
+        "Value": "Rick Rubin",
+        "NormalizedValue": "rick rubin",
+        "Aliases": [
+          "Rick Rubin",
+          "Mike Campbell",
+          "Michael Wayne Campbell",
+          "Tom Petty",
+          "Thomas Earl Petty",
+          "Charlie T. Wilbury, Jr.",
+          "Frederick Jay Rubin",
+          "DJ Double R",
+          "Rubin"
+        ],
+        "NormalizedAliases": [
+          "rick rubin",
+          "mike campbell",
+          "michael wayne campbell",
+          "tom petty",
+          "thomas earl petty",
+          "charlie t wilbury jr",
+          "frederick jay rubin",
+          "dj double r",
+          "rubin"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0897",
+        "doc0898",
+        "doc0899",
+        "doc0900",
+        "doc0901",
+        "doc0902",
+        "doc0903",
+        "doc0904",
+        "doc0905",
+        "doc0906",
+        "doc0907",
+        "doc0908",
+        "doc0909",
+        "doc0910",
+        "doc0911",
+        "doc0912",
+        "doc0913",
+        "doc0914",
+        "doc0915",
+        "doc0916"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_510782",
+      "Question": "What genre is Sherlock Holmes: The Mystery of the Mummy?",
+      "TargetDocIds": [
+        "doc0918",
+        "doc0919"
+      ],
+      "DistractorDocIds": [
+        "doc0920",
+        "doc0921",
+        "doc0922",
+        "doc0923",
+        "doc0924",
+        "doc0925",
+        "doc0926",
+        "doc0927",
+        "doc0928",
+        "doc0929",
+        "doc0930",
+        "doc0931",
+        "doc0932",
+        "doc0933",
+        "doc0934",
+        "doc0935",
+        "doc0936",
+        "doc0937"
+      ],
+      "Answer": {
+        "Value": "adventure game",
+        "NormalizedValue": "adventure game",
+        "Aliases": [
+          "adventure game",
+          "adventure video game"
+        ],
+        "NormalizedAliases": [
+          "adventure game",
+          "adventure video game"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0918",
+        "doc0919",
+        "doc0920",
+        "doc0921",
+        "doc0922",
+        "doc0923",
+        "doc0924",
+        "doc0925",
+        "doc0926",
+        "doc0927",
+        "doc0928",
+        "doc0929",
+        "doc0930",
+        "doc0931",
+        "doc0932",
+        "doc0933",
+        "doc0934",
+        "doc0935",
+        "doc0936",
+        "doc0937"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_1650366",
+      "Question": "In what country is Randfontein Local Municipality?",
+      "TargetDocIds": [
+        "doc0938",
+        "doc0939",
+        "doc0941",
+        "doc0942",
+        "doc0943",
+        "doc0946",
+        "doc0949",
+        "doc0953",
+        "doc0957"
+      ],
+      "DistractorDocIds": [
+        "doc0940",
+        "doc0944",
+        "doc0945",
+        "doc0947",
+        "doc0948",
+        "doc0950",
+        "doc0951",
+        "doc0952",
+        "doc0954",
+        "doc0955",
+        "doc0956"
+      ],
+      "Answer": {
+        "Value": "South Africa",
+        "NormalizedValue": "south africa",
+        "Aliases": [
+          "South Africa",
+          "Republic of South Africa",
+          "RSA",
+          "SA",
+          "za",
+          "🇿🇦",
+          "zaf"
+        ],
+        "NormalizedAliases": [
+          "south africa",
+          "republic of south africa",
+          "rsa",
+          "sa",
+          "za",
+          "🇿🇦",
+          "zaf"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0938",
+        "doc0939",
+        "doc0940",
+        "doc0941",
+        "doc0942",
+        "doc0943",
+        "doc0944",
+        "doc0945",
+        "doc0946",
+        "doc0947",
+        "doc0948",
+        "doc0949",
+        "doc0950",
+        "doc0951",
+        "doc0952",
+        "doc0953",
+        "doc0954",
+        "doc0955",
+        "doc0956",
+        "doc0957"
+      ],
+      "RetrievalPrecision": 0.45
+    },
+    {
+      "QuestionId": "popqa_4281795",
+      "Question": "Who is the author of Greed?",
+      "TargetDocIds": [
+        "doc0978"
+      ],
+      "DistractorDocIds": [
+        "doc0958",
+        "doc0959",
+        "doc0960",
+        "doc0961",
+        "doc0962",
+        "doc0963",
+        "doc0964",
+        "doc0965",
+        "doc0966",
+        "doc0967",
+        "doc0968",
+        "doc0969",
+        "doc0970",
+        "doc0971",
+        "doc0972",
+        "doc0973",
+        "doc0974",
+        "doc0975",
+        "doc0976",
+        "doc0977"
+      ],
+      "Answer": {
+        "Value": "Elfriede Jelinek",
+        "NormalizedValue": "elfriede jelinek",
+        "Aliases": [
+          "Elfriede Jelinek"
+        ],
+        "NormalizedAliases": [
+          "elfriede jelinek"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0958",
+        "doc0959",
+        "doc0960",
+        "doc0961",
+        "doc0962",
+        "doc0963",
+        "doc0964",
+        "doc0965",
+        "doc0966",
+        "doc0967",
+        "doc0968",
+        "doc0969",
+        "doc0970",
+        "doc0971",
+        "doc0972",
+        "doc0973",
+        "doc0974",
+        "doc0975",
+        "doc0976",
+        "doc0977"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5163170",
+      "Question": "Who was the producer of Mickey?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc0979",
+        "doc0980",
+        "doc0981",
+        "doc0982",
+        "doc0983",
+        "doc0984",
+        "doc0985",
+        "doc0986",
+        "doc0987",
+        "doc0988",
+        "doc0989",
+        "doc0990",
+        "doc0991",
+        "doc0992",
+        "doc0993",
+        "doc0994",
+        "doc0995",
+        "doc0996",
+        "doc0997",
+        "doc0998"
+      ],
+      "Answer": {
+        "Value": "John Grisham",
+        "NormalizedValue": "john grisham",
+        "Aliases": [
+          "John Grisham",
+          "John Ray Grisham, Jr.",
+          "John Ray Grisham Jr"
+        ],
+        "NormalizedAliases": [
+          "john grisham",
+          "john ray grisham jr"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0979",
+        "doc0980",
+        "doc0981",
+        "doc0982",
+        "doc0983",
+        "doc0984",
+        "doc0985",
+        "doc0986",
+        "doc0987",
+        "doc0988",
+        "doc0989",
+        "doc0990",
+        "doc0991",
+        "doc0992",
+        "doc0993",
+        "doc0994",
+        "doc0995",
+        "doc0996",
+        "doc0997",
+        "doc0998"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3727461",
+      "Question": "What genre is christ.?",
+      "TargetDocIds": [
+        "doc1020"
+      ],
+      "DistractorDocIds": [
+        "doc1000",
+        "doc1001",
+        "doc1002",
+        "doc1003",
+        "doc1004",
+        "doc1005",
+        "doc1006",
+        "doc1007",
+        "doc1008",
+        "doc1009",
+        "doc1010",
+        "doc1011",
+        "doc1012",
+        "doc1013",
+        "doc1014",
+        "doc1015",
+        "doc1016",
+        "doc1017",
+        "doc1018",
+        "doc1019"
+      ],
+      "Answer": {
+        "Value": "electronic music",
+        "NormalizedValue": "electronic music",
+        "Aliases": [
+          "electronic music",
+          "electrosonic"
+        ],
+        "NormalizedAliases": [
+          "electronic music",
+          "electrosonic"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1000",
+        "doc1001",
+        "doc1002",
+        "doc1003",
+        "doc1004",
+        "doc1005",
+        "doc1006",
+        "doc1007",
+        "doc1008",
+        "doc1009",
+        "doc1010",
+        "doc1011",
+        "doc1012",
+        "doc1013",
+        "doc1014",
+        "doc1015",
+        "doc1016",
+        "doc1017",
+        "doc1018",
+        "doc1019"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2734115",
+      "Question": "What genre is BT?",
+      "TargetDocIds": [
+        "doc1023",
+        "doc1024"
+      ],
+      "DistractorDocIds": [
+        "doc1021",
+        "doc1022",
+        "doc1025",
+        "doc1026",
+        "doc1027",
+        "doc1028",
+        "doc1029",
+        "doc1030",
+        "doc1031",
+        "doc1032",
+        "doc1033",
+        "doc1034",
+        "doc1035",
+        "doc1036",
+        "doc1037",
+        "doc1038",
+        "doc1039",
+        "doc1040"
+      ],
+      "Answer": {
+        "Value": "electronica",
+        "NormalizedValue": "electronica",
+        "Aliases": [
+          "electronica",
+          "electornic listening music"
+        ],
+        "NormalizedAliases": [
+          "electronica",
+          "electornic listening music"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1021",
+        "doc1022",
+        "doc1023",
+        "doc1024",
+        "doc1025",
+        "doc1026",
+        "doc1027",
+        "doc1028",
+        "doc1029",
+        "doc1030",
+        "doc1031",
+        "doc1032",
+        "doc1033",
+        "doc1034",
+        "doc1035",
+        "doc1036",
+        "doc1037",
+        "doc1038",
+        "doc1039",
+        "doc1040"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_2949028",
+      "Question": "Who was the director of Sugar?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1041",
+        "doc1042",
+        "doc1043",
+        "doc1044",
+        "doc1045",
+        "doc1046",
+        "doc1047",
+        "doc1048",
+        "doc1049",
+        "doc1050",
+        "doc1051",
+        "doc1052",
+        "doc1053",
+        "doc1054",
+        "doc1055",
+        "doc1056",
+        "doc1057",
+        "doc1058",
+        "doc1059",
+        "doc1060"
+      ],
+      "Answer": {
+        "Value": "Sergio Martino",
+        "NormalizedValue": "sergio martino",
+        "Aliases": [
+          "Sergio Martino",
+          "Martin Dolman",
+          "Christian Plummer"
+        ],
+        "NormalizedAliases": [
+          "sergio martino",
+          "martin dolman",
+          "christian plummer"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1041",
+        "doc1042",
+        "doc1043",
+        "doc1044",
+        "doc1045",
+        "doc1046",
+        "doc1047",
+        "doc1048",
+        "doc1049",
+        "doc1050",
+        "doc1051",
+        "doc1052",
+        "doc1053",
+        "doc1054",
+        "doc1055",
+        "doc1056",
+        "doc1057",
+        "doc1058",
+        "doc1059",
+        "doc1060"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1948707",
+      "Question": "What genre is The Little Prince?",
+      "TargetDocIds": [
+        "doc1081"
+      ],
+      "DistractorDocIds": [
+        "doc1061",
+        "doc1062",
+        "doc1063",
+        "doc1064",
+        "doc1065",
+        "doc1066",
+        "doc1067",
+        "doc1068",
+        "doc1069",
+        "doc1070",
+        "doc1071",
+        "doc1072",
+        "doc1073",
+        "doc1074",
+        "doc1075",
+        "doc1076",
+        "doc1077",
+        "doc1078",
+        "doc1079",
+        "doc1080"
+      ],
+      "Answer": {
+        "Value": "novella",
+        "NormalizedValue": "novella",
+        "Aliases": [
+          "novella"
+        ],
+        "NormalizedAliases": [
+          "novella"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1061",
+        "doc1062",
+        "doc1063",
+        "doc1064",
+        "doc1065",
+        "doc1066",
+        "doc1067",
+        "doc1068",
+        "doc1069",
+        "doc1070",
+        "doc1071",
+        "doc1072",
+        "doc1073",
+        "doc1074",
+        "doc1075",
+        "doc1076",
+        "doc1077",
+        "doc1078",
+        "doc1079",
+        "doc1080"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2055647",
+      "Question": "Who was the director of Moon?",
+      "TargetDocIds": [
+        "doc1087"
+      ],
+      "DistractorDocIds": [
+        "doc1082",
+        "doc1083",
+        "doc1084",
+        "doc1085",
+        "doc1086",
+        "doc1088",
+        "doc1089",
+        "doc1090",
+        "doc1091",
+        "doc1092",
+        "doc1093",
+        "doc1094",
+        "doc1095",
+        "doc1096",
+        "doc1097",
+        "doc1098",
+        "doc1099",
+        "doc1100",
+        "doc1101"
+      ],
+      "Answer": {
+        "Value": "Duncan Jones",
+        "NormalizedValue": "duncan jones",
+        "Aliases": [
+          "Duncan Jones",
+          "Duncan Zowie Haywood Jones"
+        ],
+        "NormalizedAliases": [
+          "duncan jones",
+          "duncan zowie haywood jones"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1082",
+        "doc1083",
+        "doc1084",
+        "doc1085",
+        "doc1086",
+        "doc1087",
+        "doc1088",
+        "doc1089",
+        "doc1090",
+        "doc1091",
+        "doc1092",
+        "doc1093",
+        "doc1094",
+        "doc1095",
+        "doc1096",
+        "doc1097",
+        "doc1098",
+        "doc1099",
+        "doc1100",
+        "doc1101"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "popqa_2534092",
+      "Question": "What is the capital of Haute-Corse?",
+      "TargetDocIds": [
+        "doc1104",
+        "doc1105",
+        "doc1111",
+        "doc1118"
+      ],
+      "DistractorDocIds": [
+        "doc1102",
+        "doc1103",
+        "doc1106",
+        "doc1107",
+        "doc1108",
+        "doc1109",
+        "doc1110",
+        "doc1112",
+        "doc1113",
+        "doc1114",
+        "doc1115",
+        "doc1116",
+        "doc1117",
+        "doc1119",
+        "doc1120",
+        "doc1121"
+      ],
+      "Answer": {
+        "Value": "Bastia",
+        "NormalizedValue": "bastia",
+        "Aliases": [
+          "Bastia",
+          "Bastìa"
+        ],
+        "NormalizedAliases": [
+          "bastia",
+          "bastìa"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1102",
+        "doc1103",
+        "doc1104",
+        "doc1105",
+        "doc1106",
+        "doc1107",
+        "doc1108",
+        "doc1109",
+        "doc1110",
+        "doc1111",
+        "doc1112",
+        "doc1113",
+        "doc1114",
+        "doc1115",
+        "doc1116",
+        "doc1117",
+        "doc1118",
+        "doc1119",
+        "doc1120",
+        "doc1121"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "popqa_2284612",
+      "Question": "Who was the producer of The Bay?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1122",
+        "doc1123",
+        "doc1124",
+        "doc1125",
+        "doc1126",
+        "doc1127",
+        "doc1128",
+        "doc1129",
+        "doc1130",
+        "doc1131",
+        "doc1132",
+        "doc1133",
+        "doc1134",
+        "doc1135",
+        "doc1136",
+        "doc1137",
+        "doc1138",
+        "doc1139",
+        "doc1140",
+        "doc1141"
+      ],
+      "Answer": {
+        "Value": "Barry Levinson",
+        "NormalizedValue": "barry levinson",
+        "Aliases": [
+          "Barry Levinson"
+        ],
+        "NormalizedAliases": [
+          "barry levinson"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1122",
+        "doc1123",
+        "doc1124",
+        "doc1125",
+        "doc1126",
+        "doc1127",
+        "doc1128",
+        "doc1129",
+        "doc1130",
+        "doc1131",
+        "doc1132",
+        "doc1133",
+        "doc1134",
+        "doc1135",
+        "doc1136",
+        "doc1137",
+        "doc1138",
+        "doc1139",
+        "doc1140",
+        "doc1141"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5068265",
+      "Question": "Who was the screenwriter for Manhattan?",
+      "TargetDocIds": [
+        "doc1161"
+      ],
+      "DistractorDocIds": [
+        "doc1143",
+        "doc0691",
+        "doc1144",
+        "doc1145",
+        "doc1146",
+        "doc1147",
+        "doc1148",
+        "doc1149",
+        "doc1150",
+        "doc0254",
+        "doc1151",
+        "doc1152",
+        "doc1153",
+        "doc1154",
+        "doc1155",
+        "doc1156",
+        "doc1157",
+        "doc1158",
+        "doc1159",
+        "doc1160"
+      ],
+      "Answer": {
+        "Value": "Edward Kitsis",
+        "NormalizedValue": "edward kitsis",
+        "Aliases": [
+          "Edward Kitsis",
+          "Adam Horowitz",
+          "Edward \"Eddy\" Lawrence Kitsis",
+          "Edward Lawrence Kitsis"
+        ],
+        "NormalizedAliases": [
+          "edward kitsis",
+          "adam horowitz",
+          "edward eddy lawrence kitsis",
+          "edward lawrence kitsis"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1143",
+        "doc0691",
+        "doc1144",
+        "doc1145",
+        "doc1146",
+        "doc1147",
+        "doc1148",
+        "doc1149",
+        "doc1150",
+        "doc0254",
+        "doc1151",
+        "doc1152",
+        "doc1153",
+        "doc1154",
+        "doc1155",
+        "doc1156",
+        "doc1157",
+        "doc1158",
+        "doc1159",
+        "doc1160"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6404309",
+      "Question": "Who was the producer of A Good Year?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1162",
+        "doc1163",
+        "doc1164",
+        "doc1165",
+        "doc1166",
+        "doc1167",
+        "doc1168",
+        "doc1169",
+        "doc1170",
+        "doc1171",
+        "doc1172",
+        "doc1173",
+        "doc1174",
+        "doc1175",
+        "doc1176",
+        "doc1177",
+        "doc1178",
+        "doc1179",
+        "doc1180",
+        "doc1181"
+      ],
+      "Answer": {
+        "Value": "Ridley Scott",
+        "NormalizedValue": "ridley scott",
+        "Aliases": [
+          "Ridley Scott",
+          "Sir Ridley Scott"
+        ],
+        "NormalizedAliases": [
+          "ridley scott",
+          "sir ridley scott"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1162",
+        "doc1163",
+        "doc1164",
+        "doc1165",
+        "doc1166",
+        "doc1167",
+        "doc1168",
+        "doc1169",
+        "doc1170",
+        "doc1171",
+        "doc1172",
+        "doc1173",
+        "doc1174",
+        "doc1175",
+        "doc1176",
+        "doc1177",
+        "doc1178",
+        "doc1179",
+        "doc1180",
+        "doc1181"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2877675",
+      "Question": "Who is the author of Blood Test?",
+      "TargetDocIds": [
+        "doc1203"
+      ],
+      "DistractorDocIds": [
+        "doc1183",
+        "doc1184",
+        "doc1185",
+        "doc1186",
+        "doc1187",
+        "doc1188",
+        "doc1189",
+        "doc1190",
+        "doc1191",
+        "doc1192",
+        "doc1193",
+        "doc1194",
+        "doc1195",
+        "doc1196",
+        "doc1197",
+        "doc1198",
+        "doc1199",
+        "doc1200",
+        "doc1201",
+        "doc1202"
+      ],
+      "Answer": {
+        "Value": "Jonathan Kellerman",
+        "NormalizedValue": "jonathan kellerman",
+        "Aliases": [
+          "Jonathan Kellerman",
+          "Jonathan Seth Kellerman"
+        ],
+        "NormalizedAliases": [
+          "jonathan kellerman",
+          "jonathan seth kellerman"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1183",
+        "doc1184",
+        "doc1185",
+        "doc1186",
+        "doc1187",
+        "doc1188",
+        "doc1189",
+        "doc1190",
+        "doc1191",
+        "doc1192",
+        "doc1193",
+        "doc1194",
+        "doc1195",
+        "doc1196",
+        "doc1197",
+        "doc1198",
+        "doc1199",
+        "doc1200",
+        "doc1201",
+        "doc1202"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6450718",
+      "Question": "In what city was Ricardo Sánchez born?",
+      "TargetDocIds": [
+        "doc1207",
+        "doc1208"
+      ],
+      "DistractorDocIds": [
+        "doc1204",
+        "doc1205",
+        "doc1206",
+        "doc1209",
+        "doc1210",
+        "doc1211",
+        "doc1212",
+        "doc1213",
+        "doc1214",
+        "doc1215",
+        "doc1216",
+        "doc1217",
+        "doc1218",
+        "doc1219",
+        "doc1220",
+        "doc1221",
+        "doc1222",
+        "doc1223"
+      ],
+      "Answer": {
+        "Value": "Guadalajara",
+        "NormalizedValue": "guadalajara",
+        "Aliases": [
+          "Guadalajara",
+          "Guadalajara, Jalisco",
+          "Guadalajara, Jalisco, Mexico",
+          "Guadalajara, Mexico",
+          "Guadalajara, México"
+        ],
+        "NormalizedAliases": [
+          "guadalajara",
+          "guadalajara jalisco",
+          "guadalajara jalisco mexico",
+          "guadalajara mexico",
+          "guadalajara méxico"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1204",
+        "doc1205",
+        "doc1206",
+        "doc1207",
+        "doc1208",
+        "doc1209",
+        "doc1210",
+        "doc1211",
+        "doc1212",
+        "doc1213",
+        "doc1214",
+        "doc1215",
+        "doc1216",
+        "doc1217",
+        "doc1218",
+        "doc1219",
+        "doc1220",
+        "doc1221",
+        "doc1222",
+        "doc1223"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_2856539",
+      "Question": "Who is the author of The Little Stranger?",
+      "TargetDocIds": [
+        "doc1227",
+        "doc1228",
+        "doc1231",
+        "doc1239"
+      ],
+      "DistractorDocIds": [
+        "doc1224",
+        "doc1225",
+        "doc1226",
+        "doc1229",
+        "doc1230",
+        "doc1232",
+        "doc1233",
+        "doc1234",
+        "doc1235",
+        "doc1236",
+        "doc1237",
+        "doc1238",
+        "doc1240",
+        "doc1241",
+        "doc1242",
+        "doc1243"
+      ],
+      "Answer": {
+        "Value": "Sarah Waters",
+        "NormalizedValue": "sarah waters",
+        "Aliases": [
+          "Sarah Waters",
+          "Sarah Ann Waters"
+        ],
+        "NormalizedAliases": [
+          "sarah waters",
+          "sarah ann waters"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1224",
+        "doc1225",
+        "doc1226",
+        "doc1227",
+        "doc1228",
+        "doc1229",
+        "doc1230",
+        "doc1231",
+        "doc1232",
+        "doc1233",
+        "doc1234",
+        "doc1235",
+        "doc1236",
+        "doc1237",
+        "doc1238",
+        "doc1239",
+        "doc1240",
+        "doc1241",
+        "doc1242",
+        "doc1243"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "popqa_3064924",
+      "Question": "Who was the director of Alter Kahn und junge Liebe?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1244",
+        "doc1245",
+        "doc1246",
+        "doc1247",
+        "doc1248",
+        "doc1249",
+        "doc1250",
+        "doc1251",
+        "doc1252",
+        "doc1253",
+        "doc1254",
+        "doc1255",
+        "doc1256",
+        "doc1257",
+        "doc1258",
+        "doc1259",
+        "doc1260",
+        "doc1261",
+        "doc1262",
+        "doc1263"
+      ],
+      "Answer": {
+        "Value": "Werner Jacobs",
+        "NormalizedValue": "werner jacobs",
+        "Aliases": [
+          "Werner Jacobs"
+        ],
+        "NormalizedAliases": [
+          "werner jacobs"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1244",
+        "doc1245",
+        "doc1246",
+        "doc1247",
+        "doc1248",
+        "doc1249",
+        "doc1250",
+        "doc1251",
+        "doc1252",
+        "doc1253",
+        "doc1254",
+        "doc1255",
+        "doc1256",
+        "doc1257",
+        "doc1258",
+        "doc1259",
+        "doc1260",
+        "doc1261",
+        "doc1262",
+        "doc1263"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6395653",
+      "Question": "Who was the screenwriter for Secrets?",
+      "TargetDocIds": [
+        "doc1284"
+      ],
+      "DistractorDocIds": [
+        "doc1264",
+        "doc1265",
+        "doc1266",
+        "doc1267",
+        "doc1268",
+        "doc1269",
+        "doc1270",
+        "doc1271",
+        "doc1272",
+        "doc1273",
+        "doc1274",
+        "doc1275",
+        "doc1276",
+        "doc1277",
+        "doc1278",
+        "doc1279",
+        "doc1280",
+        "doc1281",
+        "doc1282",
+        "doc1283"
+      ],
+      "Answer": {
+        "Value": "Angela Kang",
+        "NormalizedValue": "angela kang",
+        "Aliases": [
+          "Angela Kang"
+        ],
+        "NormalizedAliases": [
+          "angela kang"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1264",
+        "doc1265",
+        "doc1266",
+        "doc1267",
+        "doc1268",
+        "doc1269",
+        "doc1270",
+        "doc1271",
+        "doc1272",
+        "doc1273",
+        "doc1274",
+        "doc1275",
+        "doc1276",
+        "doc1277",
+        "doc1278",
+        "doc1279",
+        "doc1280",
+        "doc1281",
+        "doc1282",
+        "doc1283"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4549803",
+      "Question": "What genre is The Band?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1285",
+        "doc1286",
+        "doc1287",
+        "doc1288",
+        "doc1289",
+        "doc1290",
+        "doc1291",
+        "doc0368",
+        "doc1292",
+        "doc1293",
+        "doc1294",
+        "doc1295",
+        "doc1296",
+        "doc1297",
+        "doc1298",
+        "doc1299",
+        "doc1300",
+        "doc1301",
+        "doc1302",
+        "doc1303"
+      ],
+      "Answer": {
+        "Value": "country rock",
+        "NormalizedValue": "country rock",
+        "Aliases": [
+          "country rock",
+          "rock music",
+          "rock and roll",
+          "rock",
+          "Rock",
+          "folk rock",
+          "Folk Rock",
+          "roots rock",
+          "Roots Rock",
+          "blues rock",
+          "Blues Rock",
+          "alternative country",
+          "alt-country",
+          "insurgent country",
+          "Americana",
+          "Alt-Country",
+          "Country Rock",
+          "country music",
+          "country and western",
+          "country & western",
+          "country",
+          "Nashville sound"
+        ],
+        "NormalizedAliases": [
+          "country rock",
+          "rock music",
+          "rock and roll",
+          "rock",
+          "folk rock",
+          "roots rock",
+          "blues rock",
+          "alternative country",
+          "alt country",
+          "insurgent country",
+          "americana",
+          "country music",
+          "country and western",
+          "country western",
+          "country",
+          "nashville sound"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1285",
+        "doc1286",
+        "doc1287",
+        "doc1288",
+        "doc1289",
+        "doc1290",
+        "doc1291",
+        "doc0368",
+        "doc1292",
+        "doc1293",
+        "doc1294",
+        "doc1295",
+        "doc1296",
+        "doc1297",
+        "doc1298",
+        "doc1299",
+        "doc1300",
+        "doc1301",
+        "doc1302",
+        "doc1303"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5483068",
+      "Question": "Who was the director of Practical Jokers?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1304",
+        "doc1305",
+        "doc1306",
+        "doc1307",
+        "doc1308",
+        "doc1309",
+        "doc1310",
+        "doc1311",
+        "doc1312",
+        "doc1313",
+        "doc1314",
+        "doc1315",
+        "doc1316",
+        "doc1317",
+        "doc1318",
+        "doc1319",
+        "doc1320",
+        "doc1321",
+        "doc1322",
+        "doc1323"
+      ],
+      "Answer": {
+        "Value": "George Sidney",
+        "NormalizedValue": "george sidney",
+        "Aliases": [
+          "George Sidney"
+        ],
+        "NormalizedAliases": [
+          "george sidney"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1304",
+        "doc1305",
+        "doc1306",
+        "doc1307",
+        "doc1308",
+        "doc1309",
+        "doc1310",
+        "doc1311",
+        "doc1312",
+        "doc1313",
+        "doc1314",
+        "doc1315",
+        "doc1316",
+        "doc1317",
+        "doc1318",
+        "doc1319",
+        "doc1320",
+        "doc1321",
+        "doc1322",
+        "doc1323"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5013941",
+      "Question": "What genre is Loose?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1324",
+        "doc1325",
+        "doc1326",
+        "doc1327",
+        "doc1328",
+        "doc1329",
+        "doc1330",
+        "doc1331",
+        "doc1332",
+        "doc1333",
+        "doc1334",
+        "doc1335",
+        "doc1336",
+        "doc1337",
+        "doc1338",
+        "doc1339",
+        "doc1340",
+        "doc1341",
+        "doc1342",
+        "doc1343"
+      ],
+      "Answer": {
+        "Value": "rock music",
+        "NormalizedValue": "rock music",
+        "Aliases": [
+          "rock music",
+          "rock and roll",
+          "rock",
+          "Rock"
+        ],
+        "NormalizedAliases": [
+          "rock music",
+          "rock and roll",
+          "rock"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1324",
+        "doc1325",
+        "doc1326",
+        "doc1327",
+        "doc1328",
+        "doc1329",
+        "doc1330",
+        "doc1331",
+        "doc1332",
+        "doc1333",
+        "doc1334",
+        "doc1335",
+        "doc1336",
+        "doc1337",
+        "doc1338",
+        "doc1339",
+        "doc1340",
+        "doc1341",
+        "doc1342",
+        "doc1343"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6159788",
+      "Question": "Who was the screenwriter for Underworld?",
+      "TargetDocIds": [
+        "doc1364"
+      ],
+      "DistractorDocIds": [
+        "doc1344",
+        "doc1345",
+        "doc1346",
+        "doc1347",
+        "doc1348",
+        "doc1349",
+        "doc1350",
+        "doc1351",
+        "doc1352",
+        "doc1353",
+        "doc1354",
+        "doc1355",
+        "doc1356",
+        "doc1357",
+        "doc1358",
+        "doc1359",
+        "doc1360",
+        "doc1361",
+        "doc1362",
+        "doc1363"
+      ],
+      "Answer": {
+        "Value": "Clive Barker",
+        "NormalizedValue": "clive barker",
+        "Aliases": [
+          "Clive Barker"
+        ],
+        "NormalizedAliases": [
+          "clive barker"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1344",
+        "doc1345",
+        "doc1346",
+        "doc1347",
+        "doc1348",
+        "doc1349",
+        "doc1350",
+        "doc1351",
+        "doc1352",
+        "doc1353",
+        "doc1354",
+        "doc1355",
+        "doc1356",
+        "doc1357",
+        "doc1358",
+        "doc1359",
+        "doc1360",
+        "doc1361",
+        "doc1362",
+        "doc1363"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_285184",
+      "Question": "Who was the producer of X?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1365",
+        "doc1366",
+        "doc1367",
+        "doc1368",
+        "doc1369",
+        "doc1370",
+        "doc1371",
+        "doc1372",
+        "doc1373",
+        "doc1374",
+        "doc1375",
+        "doc1376",
+        "doc1377",
+        "doc1378",
+        "doc1379",
+        "doc1380",
+        "doc1381",
+        "doc1382",
+        "doc1383",
+        "doc1384"
+      ],
+      "Answer": {
+        "Value": "Roger Corman",
+        "NormalizedValue": "roger corman",
+        "Aliases": [
+          "Roger Corman",
+          "Roger William Corman"
+        ],
+        "NormalizedAliases": [
+          "roger corman",
+          "roger william corman"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1365",
+        "doc1366",
+        "doc1367",
+        "doc1368",
+        "doc1369",
+        "doc1370",
+        "doc1371",
+        "doc1372",
+        "doc1373",
+        "doc1374",
+        "doc1375",
+        "doc1376",
+        "doc1377",
+        "doc1378",
+        "doc1379",
+        "doc1380",
+        "doc1381",
+        "doc1382",
+        "doc1383",
+        "doc1384"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1689521",
+      "Question": "Who is the mother of Samson?",
+      "TargetDocIds": [
+        "doc1406"
+      ],
+      "DistractorDocIds": [
+        "doc1386",
+        "doc1387",
+        "doc1388",
+        "doc1389",
+        "doc1390",
+        "doc1391",
+        "doc1392",
+        "doc1393",
+        "doc1394",
+        "doc1395",
+        "doc1396",
+        "doc1397",
+        "doc1398",
+        "doc1399",
+        "doc1400",
+        "doc1401",
+        "doc1402",
+        "doc1403",
+        "doc1404",
+        "doc1405"
+      ],
+      "Answer": {
+        "Value": "Wife of Manoah",
+        "NormalizedValue": "wife of manoah",
+        "Aliases": [
+          "Wife of Manoah"
+        ],
+        "NormalizedAliases": [
+          "wife of manoah"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1386",
+        "doc1387",
+        "doc1388",
+        "doc1389",
+        "doc1390",
+        "doc1391",
+        "doc1392",
+        "doc1393",
+        "doc1394",
+        "doc1395",
+        "doc1396",
+        "doc1397",
+        "doc1398",
+        "doc1399",
+        "doc1400",
+        "doc1401",
+        "doc1402",
+        "doc1403",
+        "doc1404",
+        "doc1405"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1900422",
+      "Question": "Who was the composer of Frozen?",
+      "TargetDocIds": [
+        "doc1407",
+        "doc1408",
+        "doc1410",
+        "doc1423"
+      ],
+      "DistractorDocIds": [
+        "doc1409",
+        "doc1411",
+        "doc1412",
+        "doc1413",
+        "doc1414",
+        "doc1415",
+        "doc1416",
+        "doc1417",
+        "doc1418",
+        "doc1419",
+        "doc1420",
+        "doc1421",
+        "doc1422",
+        "doc1424",
+        "doc1425",
+        "doc1426"
+      ],
+      "Answer": {
+        "Value": "Kristen Anderson-Lopez",
+        "NormalizedValue": "kristen anderson lopez",
+        "Aliases": [
+          "Kristen Anderson-Lopez",
+          "Christophe Beck",
+          "Jean-Christophe Beck",
+          "Robert Lopez",
+          "Robert Joseph Lopez",
+          "Kristen Anderson",
+          "Kristen Jane Anderson"
+        ],
+        "NormalizedAliases": [
+          "kristen anderson lopez",
+          "christophe beck",
+          "jean christophe beck",
+          "robert lopez",
+          "robert joseph lopez",
+          "kristen anderson",
+          "kristen jane anderson"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1407",
+        "doc1408",
+        "doc1409",
+        "doc1410",
+        "doc1411",
+        "doc1412",
+        "doc1413",
+        "doc1414",
+        "doc1415",
+        "doc1416",
+        "doc1417",
+        "doc1418",
+        "doc1419",
+        "doc1420",
+        "doc1421",
+        "doc1422",
+        "doc1423",
+        "doc1424",
+        "doc1425",
+        "doc1426"
+      ],
+      "RetrievalPrecision": 0.2
+    },
+    {
+      "QuestionId": "popqa_4237006",
+      "Question": "Who was the composer of Getting to Know You?",
+      "TargetDocIds": [
+        "doc1447"
+      ],
+      "DistractorDocIds": [
+        "doc1427",
+        "doc1428",
+        "doc1429",
+        "doc1430",
+        "doc1431",
+        "doc1432",
+        "doc1433",
+        "doc1434",
+        "doc1435",
+        "doc1436",
+        "doc1437",
+        "doc1438",
+        "doc1439",
+        "doc1440",
+        "doc1441",
+        "doc1442",
+        "doc1443",
+        "doc1444",
+        "doc1445",
+        "doc1446"
+      ],
+      "Answer": {
+        "Value": "Richard Rodgers",
+        "NormalizedValue": "richard rodgers",
+        "Aliases": [
+          "Richard Rodgers",
+          "Richard Charles Rodgers"
+        ],
+        "NormalizedAliases": [
+          "richard rodgers",
+          "richard charles rodgers"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1427",
+        "doc1428",
+        "doc1429",
+        "doc1430",
+        "doc1431",
+        "doc1432",
+        "doc1433",
+        "doc1434",
+        "doc1435",
+        "doc1436",
+        "doc1437",
+        "doc1438",
+        "doc1439",
+        "doc1440",
+        "doc1441",
+        "doc1442",
+        "doc1443",
+        "doc1444",
+        "doc1445",
+        "doc1446"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5925",
+      "Question": "What is the capital of The Gambia?",
+      "TargetDocIds": [
+        "doc1448",
+        "doc1450",
+        "doc1451",
+        "doc1454",
+        "doc1455",
+        "doc1456",
+        "doc1460",
+        "doc1461",
+        "doc1463",
+        "doc1465",
+        "doc1466",
+        "doc1467"
+      ],
+      "DistractorDocIds": [
+        "doc1449",
+        "doc1452",
+        "doc1453",
+        "doc1457",
+        "doc1458",
+        "doc1459",
+        "doc1462",
+        "doc1464"
+      ],
+      "Answer": {
+        "Value": "Banjul",
+        "NormalizedValue": "banjul",
+        "Aliases": [
+          "Banjul"
+        ],
+        "NormalizedAliases": [
+          "banjul"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1448",
+        "doc1449",
+        "doc1450",
+        "doc1451",
+        "doc1452",
+        "doc1453",
+        "doc1454",
+        "doc1455",
+        "doc1456",
+        "doc1457",
+        "doc1458",
+        "doc1459",
+        "doc1460",
+        "doc1461",
+        "doc1462",
+        "doc1463",
+        "doc1464",
+        "doc1465",
+        "doc1466",
+        "doc1467"
+      ],
+      "RetrievalPrecision": 0.6
+    },
+    {
+      "QuestionId": "popqa_4999128",
+      "Question": "Who was the director of Little Man?",
+      "TargetDocIds": [
+        "doc1487"
+      ],
+      "DistractorDocIds": [
+        "doc1468",
+        "doc1469",
+        "doc1470",
+        "doc1471",
+        "doc1472",
+        "doc1148",
+        "doc1473",
+        "doc1474",
+        "doc1475",
+        "doc1476",
+        "doc1477",
+        "doc1478",
+        "doc1479",
+        "doc1480",
+        "doc1481",
+        "doc1482",
+        "doc1483",
+        "doc1484",
+        "doc1485",
+        "doc1486"
+      ],
+      "Answer": {
+        "Value": "Nicole Conn",
+        "NormalizedValue": "nicole conn",
+        "Aliases": [
+          "Nicole Conn"
+        ],
+        "NormalizedAliases": [
+          "nicole conn"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1468",
+        "doc1469",
+        "doc1470",
+        "doc1471",
+        "doc1472",
+        "doc1148",
+        "doc1473",
+        "doc1474",
+        "doc1475",
+        "doc1476",
+        "doc1477",
+        "doc1478",
+        "doc1479",
+        "doc1480",
+        "doc1481",
+        "doc1482",
+        "doc1483",
+        "doc1484",
+        "doc1485",
+        "doc1486"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4635",
+      "Question": "Who was the screenwriter for Frequency?",
+      "TargetDocIds": [
+        "doc1493",
+        "doc1505"
+      ],
+      "DistractorDocIds": [
+        "doc1488",
+        "doc1489",
+        "doc1490",
+        "doc1491",
+        "doc1492",
+        "doc0264",
+        "doc1494",
+        "doc1495",
+        "doc1496",
+        "doc1497",
+        "doc1498",
+        "doc1499",
+        "doc1500",
+        "doc1501",
+        "doc1502",
+        "doc1503",
+        "doc1504",
+        "doc1506"
+      ],
+      "Answer": {
+        "Value": "Toby Emmerich",
+        "NormalizedValue": "toby emmerich",
+        "Aliases": [
+          "Toby Emmerich"
+        ],
+        "NormalizedAliases": [
+          "toby emmerich"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1488",
+        "doc1489",
+        "doc1490",
+        "doc1491",
+        "doc1492",
+        "doc1493",
+        "doc0264",
+        "doc1494",
+        "doc1495",
+        "doc1496",
+        "doc1497",
+        "doc1498",
+        "doc1499",
+        "doc1500",
+        "doc1501",
+        "doc1502",
+        "doc1503",
+        "doc1504",
+        "doc1505",
+        "doc1506"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_1833420",
+      "Question": "Who is the father of Urraca of Castile?",
+      "TargetDocIds": [
+        "doc1507",
+        "doc1508"
+      ],
+      "DistractorDocIds": [
+        "doc1509",
+        "doc1510",
+        "doc1511",
+        "doc1512",
+        "doc1513",
+        "doc1514",
+        "doc1515",
+        "doc1516",
+        "doc1517",
+        "doc1518",
+        "doc1519",
+        "doc1520",
+        "doc1521",
+        "doc1522",
+        "doc1523",
+        "doc1524",
+        "doc1525",
+        "doc1526"
+      ],
+      "Answer": {
+        "Value": "Alfonso VIII",
+        "NormalizedValue": "alfonso viii",
+        "Aliases": [
+          "Alfonso VIII"
+        ],
+        "NormalizedAliases": [
+          "alfonso viii"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1507",
+        "doc1508",
+        "doc1509",
+        "doc1510",
+        "doc1511",
+        "doc1512",
+        "doc1513",
+        "doc1514",
+        "doc1515",
+        "doc1516",
+        "doc1517",
+        "doc1518",
+        "doc1519",
+        "doc1520",
+        "doc1521",
+        "doc1522",
+        "doc1523",
+        "doc1524",
+        "doc1525",
+        "doc1526"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_6271105",
+      "Question": "What sport does Dragons play?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1527",
+        "doc1528",
+        "doc1529",
+        "doc1530",
+        "doc1531",
+        "doc1532",
+        "doc0532",
+        "doc1533",
+        "doc1534",
+        "doc1535",
+        "doc1536",
+        "doc1537",
+        "doc1538",
+        "doc1539",
+        "doc1540",
+        "doc1541",
+        "doc1542",
+        "doc1543",
+        "doc1544",
+        "doc1545"
+      ],
+      "Answer": {
+        "Value": "rugby union",
+        "NormalizedValue": "rugby union",
+        "Aliases": [
+          "rugby union",
+          "rugby"
+        ],
+        "NormalizedAliases": [
+          "rugby union",
+          "rugby"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1527",
+        "doc1528",
+        "doc1529",
+        "doc1530",
+        "doc1531",
+        "doc1532",
+        "doc0532",
+        "doc1533",
+        "doc1534",
+        "doc1535",
+        "doc1536",
+        "doc1537",
+        "doc1538",
+        "doc1539",
+        "doc1540",
+        "doc1541",
+        "doc1542",
+        "doc1543",
+        "doc1544",
+        "doc1545"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5919594",
+      "Question": "What genre is The Cross?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1546",
+        "doc1547",
+        "doc1548",
+        "doc1549",
+        "doc1550",
+        "doc1551",
+        "doc1552",
+        "doc1295",
+        "doc1553",
+        "doc1554",
+        "doc0368",
+        "doc1555",
+        "doc1556",
+        "doc1557",
+        "doc1558",
+        "doc1559",
+        "doc1560",
+        "doc1561",
+        "doc1562",
+        "doc1563"
+      ],
+      "Answer": {
+        "Value": "documentary film",
+        "NormalizedValue": "documentary film",
+        "Aliases": [
+          "documentary film",
+          "documentary movie",
+          "doc",
+          "film documentary",
+          "motion picture documentary",
+          "documentary",
+          "factual film"
+        ],
+        "NormalizedAliases": [
+          "documentary film",
+          "documentary movie",
+          "doc",
+          "film documentary",
+          "motion picture documentary",
+          "documentary",
+          "factual film"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1546",
+        "doc1547",
+        "doc1548",
+        "doc1549",
+        "doc1550",
+        "doc1551",
+        "doc1552",
+        "doc1295",
+        "doc1553",
+        "doc1554",
+        "doc0368",
+        "doc1555",
+        "doc1556",
+        "doc1557",
+        "doc1558",
+        "doc1559",
+        "doc1560",
+        "doc1561",
+        "doc1562",
+        "doc1563"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_5047005",
+      "Question": "In what city was Paul Singer born?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1565",
+        "doc1566",
+        "doc1567",
+        "doc1568",
+        "doc1569",
+        "doc1570",
+        "doc1571",
+        "doc1572",
+        "doc1573",
+        "doc1574",
+        "doc1575",
+        "doc1576",
+        "doc1577",
+        "doc1578",
+        "doc1579",
+        "doc1580",
+        "doc1581",
+        "doc1582",
+        "doc1583",
+        "doc1584"
+      ],
+      "Answer": {
+        "Value": "Berlin",
+        "NormalizedValue": "berlin",
+        "Aliases": [
+          "Berlin",
+          "Berlin, Germany",
+          "Berlin (Germany)",
+          "DE-BE"
+        ],
+        "NormalizedAliases": [
+          "berlin",
+          "berlin germany",
+          "de be"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1565",
+        "doc1566",
+        "doc1567",
+        "doc1568",
+        "doc1569",
+        "doc1570",
+        "doc1571",
+        "doc1572",
+        "doc1573",
+        "doc1574",
+        "doc1575",
+        "doc1576",
+        "doc1577",
+        "doc1578",
+        "doc1579",
+        "doc1580",
+        "doc1581",
+        "doc1582",
+        "doc1583",
+        "doc1584"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6220351",
+      "Question": "Who was the composer of Xxplosive?",
+      "TargetDocIds": [
+        "doc1592"
+      ],
+      "DistractorDocIds": [
+        "doc1585",
+        "doc1586",
+        "doc1587",
+        "doc1588",
+        "doc1589",
+        "doc1590",
+        "doc1591",
+        "doc1593",
+        "doc1594",
+        "doc1595",
+        "doc1596",
+        "doc1597",
+        "doc1598",
+        "doc1599",
+        "doc1600",
+        "doc1601",
+        "doc1602",
+        "doc1603",
+        "doc1604"
+      ],
+      "Answer": {
+        "Value": "Dr. Dre",
+        "NormalizedValue": "dr dre",
+        "Aliases": [
+          "Dr. Dre",
+          "Andre Romelle Young",
+          "The Mechanic",
+          "Brickhard"
+        ],
+        "NormalizedAliases": [
+          "dr dre",
+          "andre romelle young",
+          "mechanic",
+          "brickhard"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1585",
+        "doc1586",
+        "doc1587",
+        "doc1588",
+        "doc1589",
+        "doc1590",
+        "doc1591",
+        "doc1592",
+        "doc1593",
+        "doc1594",
+        "doc1595",
+        "doc1596",
+        "doc1597",
+        "doc1598",
+        "doc1599",
+        "doc1600",
+        "doc1601",
+        "doc1602",
+        "doc1603",
+        "doc1604"
+      ],
+      "RetrievalPrecision": 0.05
+    },
+    {
+      "QuestionId": "popqa_5112830",
+      "Question": "In what country is Masset Inlet?",
+      "TargetDocIds": [
+        "doc1606",
+        "doc1608",
+        "doc1609",
+        "doc1610",
+        "doc1612",
+        "doc1615",
+        "doc1616",
+        "doc1619",
+        "doc1622"
+      ],
+      "DistractorDocIds": [
+        "doc1605",
+        "doc1607",
+        "doc1611",
+        "doc1613",
+        "doc1614",
+        "doc1617",
+        "doc1618",
+        "doc1620",
+        "doc1621",
+        "doc1623",
+        "doc1624"
+      ],
+      "Answer": {
+        "Value": "Canada",
+        "NormalizedValue": "canada",
+        "Aliases": [
+          "Canada",
+          "Dominion of Canada",
+          "British North America",
+          "CAN",
+          "CA",
+          "ca",
+          "can",
+          "Can."
+        ],
+        "NormalizedAliases": [
+          "canada",
+          "dominion of canada",
+          "british north america",
+          "can",
+          "ca"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1605",
+        "doc1606",
+        "doc1607",
+        "doc1608",
+        "doc1609",
+        "doc1610",
+        "doc1611",
+        "doc1612",
+        "doc1613",
+        "doc1614",
+        "doc1615",
+        "doc1616",
+        "doc1617",
+        "doc1618",
+        "doc1619",
+        "doc1620",
+        "doc1621",
+        "doc1622",
+        "doc1623",
+        "doc1624"
+      ],
+      "RetrievalPrecision": 0.45
+    },
+    {
+      "QuestionId": "popqa_1149680",
+      "Question": "Who is the author of Darkfever?",
+      "TargetDocIds": [
+        "doc1626",
+        "doc1627"
+      ],
+      "DistractorDocIds": [
+        "doc1625",
+        "doc1628",
+        "doc1629",
+        "doc1630",
+        "doc1631",
+        "doc1632",
+        "doc1633",
+        "doc1634",
+        "doc1635",
+        "doc1636",
+        "doc1637",
+        "doc1638",
+        "doc1639",
+        "doc1640",
+        "doc1641",
+        "doc1642",
+        "doc1643",
+        "doc1644"
+      ],
+      "Answer": {
+        "Value": "Karen Marie Moning",
+        "NormalizedValue": "karen marie moning",
+        "Aliases": [
+          "Karen Marie Moning"
+        ],
+        "NormalizedAliases": [
+          "karen marie moning"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1625",
+        "doc1626",
+        "doc1627",
+        "doc1628",
+        "doc1629",
+        "doc1630",
+        "doc1631",
+        "doc1632",
+        "doc1633",
+        "doc1634",
+        "doc1635",
+        "doc1636",
+        "doc1637",
+        "doc1638",
+        "doc1639",
+        "doc1640",
+        "doc1641",
+        "doc1642",
+        "doc1643",
+        "doc1644"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_2149779",
+      "Question": "Who was the producer of Accident?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1645",
+        "doc1646",
+        "doc1647",
+        "doc1648",
+        "doc1649",
+        "doc1650",
+        "doc1651",
+        "doc1652",
+        "doc1653",
+        "doc1654",
+        "doc1655",
+        "doc1656",
+        "doc1657",
+        "doc1658",
+        "doc1659",
+        "doc1660",
+        "doc1661",
+        "doc1662",
+        "doc1663",
+        "doc1664"
+      ],
+      "Answer": {
+        "Value": "Johnnie To",
+        "NormalizedValue": "johnnie to",
+        "Aliases": [
+          "Johnnie To",
+          "Johnnie To Kei-fung"
+        ],
+        "NormalizedAliases": [
+          "johnnie to",
+          "johnnie to kei fung"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1645",
+        "doc1646",
+        "doc1647",
+        "doc1648",
+        "doc1649",
+        "doc1650",
+        "doc1651",
+        "doc1652",
+        "doc1653",
+        "doc1654",
+        "doc1655",
+        "doc1656",
+        "doc1657",
+        "doc1658",
+        "doc1659",
+        "doc1660",
+        "doc1661",
+        "doc1662",
+        "doc1663",
+        "doc1664"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4115134",
+      "Question": "What genre is Flare?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1665",
+        "doc1666",
+        "doc1667",
+        "doc1668",
+        "doc1669",
+        "doc1670",
+        "doc1671",
+        "doc1672",
+        "doc1673",
+        "doc1674",
+        "doc1675",
+        "doc1676",
+        "doc1677",
+        "doc1678",
+        "doc1679",
+        "doc1680",
+        "doc1681",
+        "doc1682",
+        "doc1285",
+        "doc1683"
+      ],
+      "Answer": {
+        "Value": "J-pop",
+        "NormalizedValue": "j pop",
+        "Aliases": [
+          "J-pop",
+          "Japanese pop",
+          "jpop"
+        ],
+        "NormalizedAliases": [
+          "j pop",
+          "japanese pop",
+          "jpop"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1665",
+        "doc1666",
+        "doc1667",
+        "doc1668",
+        "doc1669",
+        "doc1670",
+        "doc1671",
+        "doc1672",
+        "doc1673",
+        "doc1674",
+        "doc1675",
+        "doc1676",
+        "doc1677",
+        "doc1678",
+        "doc1679",
+        "doc1680",
+        "doc1681",
+        "doc1682",
+        "doc1285",
+        "doc1683"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2440723",
+      "Question": "What is the capital of Cao Wei?",
+      "TargetDocIds": [
+        "doc1684",
+        "doc1685",
+        "doc1686",
+        "doc1687",
+        "doc1688",
+        "doc1689",
+        "doc1690",
+        "doc1692",
+        "doc1693",
+        "doc1695",
+        "doc1696",
+        "doc1698",
+        "doc1700",
+        "doc1701"
+      ],
+      "DistractorDocIds": [
+        "doc1691",
+        "doc1694",
+        "doc1697",
+        "doc1699",
+        "doc1702",
+        "doc1703"
+      ],
+      "Answer": {
+        "Value": "Luoyang",
+        "NormalizedValue": "luoyang",
+        "Aliases": [
+          "Luoyang",
+          "Loyang",
+          "Jingluo",
+          "Luoyi",
+          "Shendu",
+          "Xijing"
+        ],
+        "NormalizedAliases": [
+          "luoyang",
+          "loyang",
+          "jingluo",
+          "luoyi",
+          "shendu",
+          "xijing"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1684",
+        "doc1685",
+        "doc1686",
+        "doc1687",
+        "doc1688",
+        "doc1689",
+        "doc1690",
+        "doc1691",
+        "doc1692",
+        "doc1693",
+        "doc1694",
+        "doc1695",
+        "doc1696",
+        "doc1697",
+        "doc1698",
+        "doc1699",
+        "doc1700",
+        "doc1701",
+        "doc1702",
+        "doc1703"
+      ],
+      "RetrievalPrecision": 0.7
+    },
+    {
+      "QuestionId": "popqa_5802763",
+      "Question": "In what country is Springwood High School?",
+      "TargetDocIds": [
+        "doc1709",
+        "doc1715"
+      ],
+      "DistractorDocIds": [
+        "doc1704",
+        "doc1705",
+        "doc1706",
+        "doc1707",
+        "doc1708",
+        "doc1710",
+        "doc1711",
+        "doc1712",
+        "doc1713",
+        "doc1714",
+        "doc1716",
+        "doc1717",
+        "doc1718",
+        "doc1719",
+        "doc1720",
+        "doc1721",
+        "doc1722",
+        "doc1723"
+      ],
+      "Answer": {
+        "Value": "United States of America",
+        "NormalizedValue": "united states of america",
+        "Aliases": [
+          "United States of America",
+          "the United States of America",
+          "America",
+          "U.S.A.",
+          "USA",
+          "U.S.",
+          "US",
+          "the US",
+          "the USA",
+          "US of A",
+          "the United States",
+          "U. S. A.",
+          "U. S.",
+          "the States",
+          "the U.S.",
+          "'Merica",
+          "U.S",
+          "United States",
+          "'Murica"
+        ],
+        "NormalizedAliases": [
+          "united states of america",
+          "america",
+          "u s",
+          "usa",
+          "us",
+          "us of",
+          "united states",
+          "states",
+          "merica",
+          "murica"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1704",
+        "doc1705",
+        "doc1706",
+        "doc1707",
+        "doc1708",
+        "doc1709",
+        "doc1710",
+        "doc1711",
+        "doc1712",
+        "doc1713",
+        "doc1714",
+        "doc1715",
+        "doc1716",
+        "doc1717",
+        "doc1718",
+        "doc1719",
+        "doc1720",
+        "doc1721",
+        "doc1722",
+        "doc1723"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_4073090",
+      "Question": "What is the capital of West Coast Region?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1724",
+        "doc1725",
+        "doc1726",
+        "doc1727",
+        "doc1728",
+        "doc1729",
+        "doc1730",
+        "doc1731",
+        "doc1732",
+        "doc1733",
+        "doc1734",
+        "doc1735",
+        "doc1736",
+        "doc1737",
+        "doc1738",
+        "doc1739",
+        "doc1740",
+        "doc1741",
+        "doc1742",
+        "doc1743"
+      ],
+      "Answer": {
+        "Value": "Greymouth",
+        "NormalizedValue": "greymouth",
+        "Aliases": [
+          "Greymouth"
+        ],
+        "NormalizedAliases": [
+          "greymouth"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1724",
+        "doc1725",
+        "doc1726",
+        "doc1727",
+        "doc1728",
+        "doc1729",
+        "doc1730",
+        "doc1731",
+        "doc1732",
+        "doc1733",
+        "doc1734",
+        "doc1735",
+        "doc1736",
+        "doc1737",
+        "doc1738",
+        "doc1739",
+        "doc1740",
+        "doc1741",
+        "doc1742",
+        "doc1743"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_2075682",
+      "Question": "What genre is Satanic Slaughter?",
+      "TargetDocIds": [
+        "doc1745",
+        "doc1746"
+      ],
+      "DistractorDocIds": [
+        "doc1747",
+        "doc1748",
+        "doc1749",
+        "doc1750",
+        "doc1751",
+        "doc1752",
+        "doc1753",
+        "doc1754",
+        "doc1755",
+        "doc1756",
+        "doc1757",
+        "doc1758",
+        "doc1759",
+        "doc1760",
+        "doc1761",
+        "doc1762",
+        "doc1763",
+        "doc1764"
+      ],
+      "Answer": {
+        "Value": "black metal",
+        "NormalizedValue": "black metal",
+        "Aliases": [
+          "black metal",
+          "Black Metal"
+        ],
+        "NormalizedAliases": [
+          "black metal"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1745",
+        "doc1746",
+        "doc1747",
+        "doc1748",
+        "doc1749",
+        "doc1750",
+        "doc1751",
+        "doc1752",
+        "doc1753",
+        "doc1754",
+        "doc1755",
+        "doc1756",
+        "doc1757",
+        "doc1758",
+        "doc1759",
+        "doc1760",
+        "doc1761",
+        "doc1762",
+        "doc1763",
+        "doc1764"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_442362",
+      "Question": "Who was the director of Emma?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1765",
+        "doc1766",
+        "doc1767",
+        "doc1768",
+        "doc1769",
+        "doc1770",
+        "doc1771",
+        "doc1772",
+        "doc1773",
+        "doc1774",
+        "doc1775",
+        "doc1776",
+        "doc1777",
+        "doc1778",
+        "doc1779",
+        "doc1780",
+        "doc1781",
+        "doc1782",
+        "doc1783",
+        "doc1784"
+      ],
+      "Answer": {
+        "Value": "Douglas McGrath",
+        "NormalizedValue": "douglas mcgrath",
+        "Aliases": [
+          "Douglas McGrath",
+          "Douglas Geoffrey McGrath"
+        ],
+        "NormalizedAliases": [
+          "douglas mcgrath",
+          "douglas geoffrey mcgrath"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1765",
+        "doc1766",
+        "doc1767",
+        "doc1768",
+        "doc1769",
+        "doc1770",
+        "doc1771",
+        "doc1772",
+        "doc1773",
+        "doc1774",
+        "doc1775",
+        "doc1776",
+        "doc1777",
+        "doc1778",
+        "doc1779",
+        "doc1780",
+        "doc1781",
+        "doc1782",
+        "doc1783",
+        "doc1784"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6250382",
+      "Question": "Who was the producer of Barcelona?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1786",
+        "doc1787",
+        "doc1788",
+        "doc1789",
+        "doc1790",
+        "doc1791",
+        "doc1792",
+        "doc1793",
+        "doc1794",
+        "doc1795",
+        "doc1796",
+        "doc1797",
+        "doc1798",
+        "doc1799",
+        "doc1800",
+        "doc1801",
+        "doc1802",
+        "doc1803",
+        "doc1804",
+        "doc1805"
+      ],
+      "Answer": {
+        "Value": "Freddie Mercury",
+        "NormalizedValue": "freddie mercury",
+        "Aliases": [
+          "Freddie Mercury",
+          "Farrokh Bulsara"
+        ],
+        "NormalizedAliases": [
+          "freddie mercury",
+          "farrokh bulsara"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1786",
+        "doc1787",
+        "doc1788",
+        "doc1789",
+        "doc1790",
+        "doc1791",
+        "doc1792",
+        "doc1793",
+        "doc1794",
+        "doc1795",
+        "doc1796",
+        "doc1797",
+        "doc1798",
+        "doc1799",
+        "doc1800",
+        "doc1801",
+        "doc1802",
+        "doc1803",
+        "doc1804",
+        "doc1805"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_1353084",
+      "Question": "Who was the director of Asthamayam?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1807",
+        "doc1808",
+        "doc1809",
+        "doc1810",
+        "doc0620",
+        "doc1811",
+        "doc1812",
+        "doc1813",
+        "doc1814",
+        "doc1815",
+        "doc1816",
+        "doc1817",
+        "doc1818",
+        "doc1819",
+        "doc1820",
+        "doc1821",
+        "doc1822",
+        "doc1823",
+        "doc1824",
+        "doc1825"
+      ],
+      "Answer": {
+        "Value": "P. Chandrakumar",
+        "NormalizedValue": "p chandrakumar",
+        "Aliases": [
+          "P. Chandrakumar"
+        ],
+        "NormalizedAliases": [
+          "p chandrakumar"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1807",
+        "doc1808",
+        "doc1809",
+        "doc1810",
+        "doc0620",
+        "doc1811",
+        "doc1812",
+        "doc1813",
+        "doc1814",
+        "doc1815",
+        "doc1816",
+        "doc1817",
+        "doc1818",
+        "doc1819",
+        "doc1820",
+        "doc1821",
+        "doc1822",
+        "doc1823",
+        "doc1824",
+        "doc1825"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3413407",
+      "Question": "Who was the composer of Aval Appadithan?",
+      "TargetDocIds": [
+        "doc1826",
+        "doc1827",
+        "doc1842"
+      ],
+      "DistractorDocIds": [
+        "doc1828",
+        "doc1829",
+        "doc1830",
+        "doc1831",
+        "doc1832",
+        "doc1833",
+        "doc1834",
+        "doc1835",
+        "doc1836",
+        "doc1837",
+        "doc1838",
+        "doc1839",
+        "doc1840",
+        "doc1841",
+        "doc1843",
+        "doc1844",
+        "doc1845"
+      ],
+      "Answer": {
+        "Value": "Ilaiyaraaja",
+        "NormalizedValue": "ilaiyaraaja",
+        "Aliases": [
+          "Ilaiyaraaja",
+          "Ilayaraja",
+          "Ilaya Raja",
+          "Raja"
+        ],
+        "NormalizedAliases": [
+          "ilaiyaraaja",
+          "ilayaraja",
+          "ilaya raja",
+          "raja"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1826",
+        "doc1827",
+        "doc1828",
+        "doc1829",
+        "doc1830",
+        "doc1831",
+        "doc1832",
+        "doc1833",
+        "doc1834",
+        "doc1835",
+        "doc1836",
+        "doc1837",
+        "doc1838",
+        "doc1839",
+        "doc1840",
+        "doc1841",
+        "doc1842",
+        "doc1843",
+        "doc1844",
+        "doc1845"
+      ],
+      "RetrievalPrecision": 0.15
+    },
+    {
+      "QuestionId": "popqa_3667148",
+      "Question": "What is the capital of Orangeburg County?",
+      "TargetDocIds": [
+        "doc1849",
+        "doc1850",
+        "doc1856"
+      ],
+      "DistractorDocIds": [
+        "doc1846",
+        "doc1847",
+        "doc1848",
+        "doc1851",
+        "doc1852",
+        "doc1853",
+        "doc1854",
+        "doc1855",
+        "doc1857",
+        "doc1858",
+        "doc1859",
+        "doc1860",
+        "doc1861",
+        "doc1862",
+        "doc1863",
+        "doc1864",
+        "doc1865"
+      ],
+      "Answer": {
+        "Value": "Orangeburg",
+        "NormalizedValue": "orangeburg",
+        "Aliases": [
+          "Orangeburg",
+          "Orangeburg, South Carolina"
+        ],
+        "NormalizedAliases": [
+          "orangeburg",
+          "orangeburg south carolina"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1846",
+        "doc1847",
+        "doc1848",
+        "doc1849",
+        "doc1850",
+        "doc1851",
+        "doc1852",
+        "doc1853",
+        "doc1854",
+        "doc1855",
+        "doc1856",
+        "doc1857",
+        "doc1858",
+        "doc1859",
+        "doc1860",
+        "doc1861",
+        "doc1862",
+        "doc1863",
+        "doc1864",
+        "doc1865"
+      ],
+      "RetrievalPrecision": 0.15
+    },
+    {
+      "QuestionId": "popqa_1305274",
+      "Question": "Who was the director of La Balance?",
+      "TargetDocIds": [
+        "doc1866",
+        "doc1870"
+      ],
+      "DistractorDocIds": [
+        "doc1867",
+        "doc1868",
+        "doc1869",
+        "doc1871",
+        "doc1872",
+        "doc1873",
+        "doc1874",
+        "doc1875",
+        "doc1876",
+        "doc1877",
+        "doc1878",
+        "doc1879",
+        "doc1880",
+        "doc1881",
+        "doc1882",
+        "doc1883",
+        "doc1884",
+        "doc1885"
+      ],
+      "Answer": {
+        "Value": "Bob Swaim",
+        "NormalizedValue": "bob swaim",
+        "Aliases": [
+          "Bob Swaim"
+        ],
+        "NormalizedAliases": [
+          "bob swaim"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1866",
+        "doc1867",
+        "doc1868",
+        "doc1869",
+        "doc1870",
+        "doc1871",
+        "doc1872",
+        "doc1873",
+        "doc1874",
+        "doc1875",
+        "doc1876",
+        "doc1877",
+        "doc1878",
+        "doc1879",
+        "doc1880",
+        "doc1881",
+        "doc1882",
+        "doc1883",
+        "doc1884",
+        "doc1885"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_3562123",
+      "Question": "What genre is Brave?",
+      "TargetDocIds": [
+        "doc1906"
+      ],
+      "DistractorDocIds": [
+        "doc1886",
+        "doc1887",
+        "doc1888",
+        "doc1889",
+        "doc1890",
+        "doc1891",
+        "doc1892",
+        "doc1893",
+        "doc1894",
+        "doc1895",
+        "doc1896",
+        "doc1897",
+        "doc1898",
+        "doc1899",
+        "doc1900",
+        "doc1901",
+        "doc1902",
+        "doc1903",
+        "doc1904",
+        "doc1905"
+      ],
+      "Answer": {
+        "Value": "musical film",
+        "NormalizedValue": "musical film",
+        "Aliases": [
+          "musical film",
+          "musical movie"
+        ],
+        "NormalizedAliases": [
+          "musical film",
+          "musical movie"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1886",
+        "doc1887",
+        "doc1888",
+        "doc1889",
+        "doc1890",
+        "doc1891",
+        "doc1892",
+        "doc1893",
+        "doc1894",
+        "doc1895",
+        "doc1896",
+        "doc1897",
+        "doc1898",
+        "doc1899",
+        "doc1900",
+        "doc1901",
+        "doc1902",
+        "doc1903",
+        "doc1904",
+        "doc1905"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_3544134",
+      "Question": "Who was the director of MASH?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1907",
+        "doc1908",
+        "doc1909",
+        "doc1910",
+        "doc1911",
+        "doc1912",
+        "doc1913",
+        "doc1914",
+        "doc1915",
+        "doc1916",
+        "doc1917",
+        "doc1918",
+        "doc1919",
+        "doc1920",
+        "doc1921",
+        "doc1922",
+        "doc1923",
+        "doc1924",
+        "doc1925",
+        "doc1926"
+      ],
+      "Answer": {
+        "Value": "Fred Williamson",
+        "NormalizedValue": "fred williamson",
+        "Aliases": [
+          "Fred Williamson",
+          "Frederick Robert Williamson",
+          "Robert Altman"
+        ],
+        "NormalizedAliases": [
+          "fred williamson",
+          "frederick robert williamson",
+          "robert altman"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1907",
+        "doc1908",
+        "doc1909",
+        "doc1910",
+        "doc1911",
+        "doc1912",
+        "doc1913",
+        "doc1914",
+        "doc1915",
+        "doc1916",
+        "doc1917",
+        "doc1918",
+        "doc1919",
+        "doc1920",
+        "doc1921",
+        "doc1922",
+        "doc1923",
+        "doc1924",
+        "doc1925",
+        "doc1926"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_4638370",
+      "Question": "Who was the director of Now and Then?",
+      "TargetDocIds": [
+        "doc1947"
+      ],
+      "DistractorDocIds": [
+        "doc1928",
+        "doc1929",
+        "doc1930",
+        "doc1931",
+        "doc1932",
+        "doc1933",
+        "doc1934",
+        "doc1935",
+        "doc1936",
+        "doc1937",
+        "doc1938",
+        "doc0306",
+        "doc1939",
+        "doc1940",
+        "doc1941",
+        "doc1942",
+        "doc1943",
+        "doc1944",
+        "doc1945",
+        "doc1946"
+      ],
+      "Answer": {
+        "Value": "Lesli Linka Glatter",
+        "NormalizedValue": "lesli linka glatter",
+        "Aliases": [
+          "Lesli Linka Glatter"
+        ],
+        "NormalizedAliases": [
+          "lesli linka glatter"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1928",
+        "doc1929",
+        "doc1930",
+        "doc1931",
+        "doc1932",
+        "doc1933",
+        "doc1934",
+        "doc1935",
+        "doc1936",
+        "doc1937",
+        "doc1938",
+        "doc0306",
+        "doc1939",
+        "doc1940",
+        "doc1941",
+        "doc1942",
+        "doc1943",
+        "doc1944",
+        "doc1945",
+        "doc1946"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_6489468",
+      "Question": "In what country is Rajalakshmi Engineering College?",
+      "TargetDocIds": [
+        "doc1948",
+        "doc1949",
+        "doc1950",
+        "doc1951",
+        "doc1952",
+        "doc1955",
+        "doc1966"
+      ],
+      "DistractorDocIds": [
+        "doc1953",
+        "doc1954",
+        "doc1956",
+        "doc1957",
+        "doc1958",
+        "doc1959",
+        "doc1960",
+        "doc1961",
+        "doc1962",
+        "doc1963",
+        "doc1964",
+        "doc1965",
+        "doc1967"
+      ],
+      "Answer": {
+        "Value": "India",
+        "NormalizedValue": "india",
+        "Aliases": [
+          "India",
+          "Bharat",
+          "Hindustan",
+          "Bharatvarsh",
+          "in",
+          "IN",
+          "Republic of India",
+          "🇮🇳",
+          "IND",
+          "Aryavratt"
+        ],
+        "NormalizedAliases": [
+          "india",
+          "bharat",
+          "hindustan",
+          "bharatvarsh",
+          "in",
+          "republic of india",
+          "🇮🇳",
+          "ind",
+          "aryavratt"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1948",
+        "doc1949",
+        "doc1950",
+        "doc1951",
+        "doc1952",
+        "doc1953",
+        "doc1954",
+        "doc1955",
+        "doc1956",
+        "doc1957",
+        "doc1958",
+        "doc1959",
+        "doc1960",
+        "doc1961",
+        "doc1962",
+        "doc1963",
+        "doc1964",
+        "doc1965",
+        "doc1966",
+        "doc1967"
+      ],
+      "RetrievalPrecision": 0.35
+    },
+    {
+      "QuestionId": "popqa_5484099",
+      "Question": "Who was the composer of Come into My World?",
+      "TargetDocIds": [
+        "doc1974",
+        "doc1975"
+      ],
+      "DistractorDocIds": [
+        "doc1968",
+        "doc1969",
+        "doc1970",
+        "doc1971",
+        "doc1972",
+        "doc1973",
+        "doc1976",
+        "doc1977",
+        "doc1978",
+        "doc1979",
+        "doc1980",
+        "doc1981",
+        "doc1982",
+        "doc1983",
+        "doc1984",
+        "doc1985",
+        "doc1986",
+        "doc1987"
+      ],
+      "Answer": {
+        "Value": "Cathy Dennis",
+        "NormalizedValue": "cathy dennis",
+        "Aliases": [
+          "Cathy Dennis",
+          "Catherine Roseanne Dennis",
+          "Rob Davis",
+          "Robert Berkeley Davis"
+        ],
+        "NormalizedAliases": [
+          "cathy dennis",
+          "catherine roseanne dennis",
+          "rob davis",
+          "robert berkeley davis"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1968",
+        "doc1969",
+        "doc1970",
+        "doc1971",
+        "doc1972",
+        "doc1973",
+        "doc1974",
+        "doc1975",
+        "doc1976",
+        "doc1977",
+        "doc1978",
+        "doc1979",
+        "doc1980",
+        "doc1981",
+        "doc1982",
+        "doc1983",
+        "doc1984",
+        "doc1985",
+        "doc1986",
+        "doc1987"
+      ],
+      "RetrievalPrecision": 0.1
+    },
+    {
+      "QuestionId": "popqa_3956256",
+      "Question": "Who was the producer of Orchestral Favorites?",
+      "TargetDocIds": [],
+      "DistractorDocIds": [
+        "doc1988",
+        "doc1989",
+        "doc1990",
+        "doc1991",
+        "doc1992",
+        "doc1993",
+        "doc1994",
+        "doc1995",
+        "doc1996",
+        "doc1997",
+        "doc1998",
+        "doc1999",
+        "doc2000",
+        "doc2001",
+        "doc2002",
+        "doc2003",
+        "doc2004",
+        "doc2005",
+        "doc2006",
+        "doc2007"
+      ],
+      "Answer": {
+        "Value": "Frank Zappa",
+        "NormalizedValue": "frank zappa",
+        "Aliases": [
+          "Frank Zappa",
+          "Frank Vincent Zappa"
+        ],
+        "NormalizedAliases": [
+          "frank zappa",
+          "frank vincent zappa"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc1988",
+        "doc1989",
+        "doc1990",
+        "doc1991",
+        "doc1992",
+        "doc1993",
+        "doc1994",
+        "doc1995",
+        "doc1996",
+        "doc1997",
+        "doc1998",
+        "doc1999",
+        "doc2000",
+        "doc2001",
+        "doc2002",
+        "doc2003",
+        "doc2004",
+        "doc2005",
+        "doc2006",
+        "doc2007"
+      ],
+      "RetrievalPrecision": 0.0
+    },
+    {
+      "QuestionId": "popqa_542631",
+      "Question": "What sport does Logi Geirsson play?",
+      "TargetDocIds": [
+        "doc2015"
+      ],
+      "DistractorDocIds": [
+        "doc2008",
+        "doc2009",
+        "doc2010",
+        "doc2011",
+        "doc2012",
+        "doc2013",
+        "doc2014",
+        "doc2016",
+        "doc2017",
+        "doc2018",
+        "doc2019",
+        "doc2020",
+        "doc2021",
+        "doc2022",
+        "doc2023",
+        "doc0532",
+        "doc2024",
+        "doc2025",
+        "doc2026"
+      ],
+      "Answer": {
+        "Value": "handball",
+        "NormalizedValue": "handball",
+        "Aliases": [
+          "handball",
+          "Olympic handball",
+          "European team handball",
+          "European handball",
+          "Borden ball",
+          "Pallammanu",
+          "team handball"
+        ],
+        "NormalizedAliases": [
+          "handball",
+          "olympic handball",
+          "european team handball",
+          "european handball",
+          "borden ball",
+          "pallammanu",
+          "team handball"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc2008",
+        "doc2009",
+        "doc2010",
+        "doc2011",
+        "doc2012",
+        "doc2013",
+        "doc2014",
+        "doc2015",
+        "doc2016",
+        "doc2017",
+        "doc2018",
+        "doc2019",
+        "doc2020",
+        "doc2021",
+        "doc2022",
+        "doc2023",
+        "doc0532",
+        "doc2024",
+        "doc2025",
+        "doc2026"
+      ],
+      "RetrievalPrecision": 0.05
+    }
+  ]
+}
