@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Any, Protocol, TypedDict, runtime_checkable
+from typing import Any, NotRequired, Protocol, TypedDict, runtime_checkable
 
 
 @dataclass
@@ -88,13 +88,15 @@ class RetrievedChunk(TypedDict):
         chunk_id: Định danh duy nhất của chunk được truy xuất.
         doc_id: Mã tài liệu gốc để đối chiếu với ``TargetDocIds`` khi đánh giá.
         text: Nội dung văn bản của chunk.
-        score: Điểm tương đồng (Cosine Similarity, Okapi BM25 hoặc Hybrid).
+        score: Điểm tương đồng đã chuẩn hóa về thang ``[0.0, 1.0]``.
+        raw_score: Điểm gốc chưa chuẩn hóa (Cosine Similarity, Okapi BM25 hoặc Hybrid RRF).
     """
 
     chunk_id: str
     doc_id: str
     text: str
     score: float
+    raw_score: NotRequired[float]
 
 
 @runtime_checkable

@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import json
 import time
+from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import TYPE_CHECKING
@@ -15,7 +16,7 @@ if TYPE_CHECKING:
 
     from generation import GenerationClient
     from retrieval import RetrievalClient
-    from schema import Chunk, RetrievedChunk
+    from schema import Chunk, EvalSample, RetrievedChunk
 
 DEFAULT_DATASETS = ["nq", "triviaqa", "bioasq", "popqa"]
 SUPPORTED_DATASETS = ["nq", "triviaqa", "bioasq", "popqa", "asqa", "rgb"]
@@ -51,7 +52,10 @@ def parse_args() -> argparse.Namespace:
         "--rag-retriever",
         default="auto",
         choices=["auto", "bm25", "dense", "hybrid"],
-        help="Phương pháp retrieval dùng làm ngữ cảnh cho Generation (mặc định: auto).",
+        help=(
+            "Phương pháp retrieval dùng làm ngữ cảnh cho Generation "
+            "(mặc định: auto — chọn 1 phương pháp có điểm Overall cao nhất cho toàn bộ datasets)."
+        ),
     )
     parser.add_argument(
         "--astute-t",
@@ -189,7 +193,7 @@ def retrieve_by_method(
 
 
 def pick_best_retrieval_method(dataset_retrieval_summary: dict[str, dict[str, float]]) -> str:
-    """Chọn phương thức retrieval tốt nhất trên 1 dataset (ưu tiên hit_rate -> recall -> precision)."""
+    """Chọn phương thức retrieval tốt nhất trên 1 bảng summary (ưu tiên hit_rate -> recall -> precision)."""
     tie_priority = {"hybrid": 2, "dense": 1, "bm25": 0}
     return max(
         dataset_retrieval_summary.keys(),
@@ -200,6 +204,113 @@ def pick_best_retrieval_method(dataset_retrieval_summary: dict[str, dict[str, fl
             tie_priority.get(m, 0),
         ),
     )
+
+
+def compute_overall_retrieval_summary(
+    retrieval_summary: dict[str, dict[str, dict[str, float]]],
+    datasets: list[str],
+    retrievers: tuple[str, ...] = RETRIEVERS,
+) -> dict[str, dict[str, float]]:
+    """Tính trung bình Overall (macro-average) cho từng phương pháp retrieval trên toàn bộ datasets."""
+    n_ds = len(datasets) or 1
+    overall: dict[str, dict[str, float]] = {}
+    for method in retrievers:
+        overall[method] = {
+            metric: sum(
+                float(retrieval_summary.get(ds, {}).get(method, {}).get(metric, 0.0))
+                for ds in datasets
+            )
+            / n_ds
+            for metric in ("hit_rate", "precision", "recall")
+        }
+    return overall
+
+
+def pick_best_overall_retrieval_method(
+    retrieval_summary: dict[str, dict[str, dict[str, float]]],
+    datasets: list[str],
+    retrievers: tuple[str, ...] = RETRIEVERS,
+) -> tuple[str, dict[str, dict[str, float]]]:
+    """Chọn 1 phương thức retrieval duy nhất có điểm Overall cao nhất cho toàn bộ datasets."""
+    overall_summary = compute_overall_retrieval_summary(
+        retrieval_summary=retrieval_summary,
+        datasets=datasets,
+        retrievers=retrievers,
+    )
+    return pick_best_retrieval_method(overall_summary), overall_summary
+
+
+@dataclass
+class _PreparedDatasetRetrieval:
+    """Kết quả Pha 1 (Retrieval) cho 1 dataset trước khi chốt retriever Overall."""
+
+    dataset_name: str
+    display_name: str
+    samples: list[EvalSample]
+    ckpt_rag_path: Path
+    ret_summary: dict[str, dict[str, float]]
+    retrieved_cache: dict[str, dict[str, list[RetrievedChunk]]]
+    retrieval_per_question: dict[str, dict[str, dict]]
+
+
+def _sync_resumed_rag_chunks(
+    record: dict,
+    latest_chunks: list[RetrievedChunk],
+    method: str,
+) -> None:
+    """Đảm bảo bản ghi checkpoint RAG cũ cũng có score chuẩn hóa [0, 1] và raw_score."""
+    from retrieval.retrieval_client import (
+        SCORE_SCALE_NORMALIZED,
+        normalize_legacy_retrieved_chunks,
+    )
+
+    ret_block = record.setdefault("retrieval", {})
+    old_chunks = ret_block.get("chunks")
+    if not isinstance(old_chunks, list):
+        return
+
+    already_normalized = (
+        ret_block.get("score_scale") == SCORE_SCALE_NORMALIZED
+        and all(isinstance(ch, dict) and "raw_score" in ch for ch in old_chunks)
+    )
+    if already_normalized:
+        return
+
+    if (
+        len(old_chunks) == len(latest_chunks)
+        and all(
+            isinstance(o, dict)
+            and o.get("doc_id") == n["doc_id"]
+            and o.get("text") == n["text"]
+            for o, n in zip(old_chunks, latest_chunks)
+        )
+    ):
+        for old_ch, new_ch in zip(old_chunks, latest_chunks):
+            old_ch["score"] = float(new_ch["score"])
+            old_ch["raw_score"] = float(new_ch.get("raw_score", new_ch["score"]))
+        ret_block["score_scale"] = SCORE_SCALE_NORMALIZED
+        return
+
+    if method in ("dense", "hybrid"):
+        converted, ok = normalize_legacy_retrieved_chunks(
+            method=method,
+            retrieved_chunks=[
+                {
+                    "chunk_id": ch.get("chunk_id", ""),
+                    "doc_id": ch.get("doc_id", ""),
+                    "text": ch.get("text", ""),
+                    "score": ch.get("score", 0.0),
+                    **({"raw_score": ch["raw_score"]} if "raw_score" in ch else {}),
+                }
+                for ch in old_chunks
+                if isinstance(ch, dict)
+            ],
+        )
+        if ok and len(converted) == len(old_chunks):
+            for old_ch, conv_ch in zip(old_chunks, converted):
+                old_ch["score"] = float(conv_ch["score"])
+                old_ch["raw_score"] = float(conv_ch.get("raw_score", conv_ch["score"]))
+            ret_block["score_scale"] = SCORE_SCALE_NORMALIZED
 
 
 def format_ground_truth_with_aliases(ground_truth: str, aliases: list[str]) -> str:
@@ -309,15 +420,17 @@ def create_clients(
     return retrieval_client, gen_client, judge_client
 
 
-def evaluate_single_dataset(
+def prepare_dataset_retrieval(
     dataset_name: str,
     args: argparse.Namespace,
     retrieval_client: RetrievalClient,
-    gen_client: GenerationClient,
-    judge_client: GenerationClient,
-) -> tuple[dict[str, dict[str, float]], dict[str, dict[str, float | None]], str, list[dict]]:
-    """Chạy đánh giá độc lập cho 1 dataset (Retrieval + 3 chế độ Generation + Checkpoint)."""
+) -> _PreparedDatasetRetrieval:
+    """Pha 1: Nạp dữ liệu & chạy đánh giá 3 phương pháp Retrieval (BM25, Dense, Hybrid) cho 1 dataset."""
     from eval.loader import get_dataset_config, load_chunks_and_vectors, load_test_samples
+    from retrieval.retrieval_client import (
+        SCORE_SCALE_NORMALIZED,
+        normalize_legacy_retrieved_chunks,
+    )
 
     cfg = get_dataset_config(dataset_name)
     resume = not args.no_resume
@@ -331,9 +444,9 @@ def evaluate_single_dataset(
         ckpt_ret_path.unlink(missing_ok=True)
         ckpt_rag_path.unlink(missing_ok=True)
 
-    print(f"\n==================== DATASET: {cfg['display_name']} ====================")
+    print(f"\n==================== [PHA 1 - RETRIEVAL] {cfg['display_name']} ====================")
     samples = load_test_samples(cfg["eval_path"], max_samples=args.limit)
-    print(f"[1/3] Đã nạp {len(samples)} câu hỏi từ '{cfg['eval_path']}'.")
+    print(f"[1/2] Đã nạp {len(samples)} câu hỏi từ '{cfg['eval_path']}'.")
 
     chunks, vectors = load_chunks_and_vectors(
         retrieval_client=retrieval_client,
@@ -344,20 +457,40 @@ def evaluate_single_dataset(
         request_delay=args.delay,
         resume=resume,
     )
-    print(f"[1/3] Sẵn sàng với {len(chunks)} chunks.")
+    print(f"[1/2] Sẵn sàng với {len(chunks)} chunks.")
 
-    # Bước 2: Đánh giá 3 phương pháp Retrieval (BM25, Dense, Hybrid)
+    # Bước 2: Đánh giá 3 phương pháp Retrieval (BM25, Dense, Hybrid) với score chuẩn hóa [0, 1]
     retrieval_ckpt: dict[tuple[str, str], dict] = {}
+    existing_norm_keys: set[tuple[str, str]] = set()
     if resume:
         for row in load_jsonl_checkpoint(ckpt_ret_path):
-            if row.get("top_k") == args.top_k:
-                retrieval_ckpt[(row["method"], row["question_id"])] = row
+            if row.get("top_k") != args.top_k:
+                continue
+            method_name = row.get("method")
+            qid = row.get("question_id")
+            if not method_name or not qid:
+                continue
+            key = (method_name, qid)
+            if row.get("score_scale") == SCORE_SCALE_NORMALIZED:
+                retrieval_ckpt[key] = row
+                existing_norm_keys.add(key)
+            elif key not in existing_norm_keys:
+                converted_chunks, ok = normalize_legacy_retrieved_chunks(
+                    method=method_name,
+                    retrieved_chunks=row.get("retrieved_chunks", []),
+                )
+                if ok:
+                    retrieval_ckpt[key] = {
+                        **row,
+                        "score_scale": SCORE_SCALE_NORMALIZED,
+                        "retrieved_chunks": converted_chunks,
+                    }
 
     retrieved_cache: dict[str, dict[str, list[RetrievedChunk]]] = {m: {} for m in RETRIEVERS}
     retrieval_per_question: dict[str, dict[str, dict]] = {s.question_id: {} for s in samples}
     dataset_ret_summary: dict[str, dict[str, float]] = {}
 
-    print(f"[2/3] Đang đánh giá Retrieval (top_k={args.top_k})...")
+    print(f"[2/2] Đang đánh giá Retrieval (top_k={args.top_k}, score=[0, 1])...")
     for method in RETRIEVERS:
         hit_rates: list[float] = []
         precisions: list[float] = []
@@ -372,6 +505,9 @@ def evaluate_single_dataset(
                 metrics = saved["metrics"]
                 retrieved_doc_ids = saved["retrieved_doc_ids"]
                 resumed_count += 1
+                if ckpt_key not in existing_norm_keys:
+                    append_jsonl_checkpoint(ckpt_ret_path, saved)
+                    existing_norm_keys.add(ckpt_key)
             else:
                 api_failed = False
                 try:
@@ -392,17 +528,17 @@ def evaluate_single_dataset(
                 metrics = calc_retrieval_metrics(retrieved_doc_ids, sample.relevant_doc_ids)
 
                 if not api_failed:
-                    append_jsonl_checkpoint(
-                        ckpt_ret_path,
-                        {
-                            "method": method,
-                            "question_id": sample.question_id,
-                            "top_k": args.top_k,
-                            "retrieved_chunks": retrieved,
-                            "retrieved_doc_ids": retrieved_doc_ids,
-                            "metrics": metrics,
-                        },
-                    )
+                    new_row = {
+                        "method": method,
+                        "question_id": sample.question_id,
+                        "top_k": args.top_k,
+                        "score_scale": SCORE_SCALE_NORMALIZED,
+                        "retrieved_chunks": retrieved,
+                        "retrieved_doc_ids": retrieved_doc_ids,
+                        "metrics": metrics,
+                    }
+                    append_jsonl_checkpoint(ckpt_ret_path, new_row)
+                    existing_norm_keys.add(ckpt_key)
                 if args.delay > 0 and method in ("dense", "hybrid"):
                     time.sleep(args.delay)
 
@@ -428,17 +564,36 @@ def evaluate_single_dataset(
             "recall": sum(recalls) / n,
         }
 
-    rag_method = (
-        pick_best_retrieval_method(dataset_ret_summary)
-        if args.rag_retriever == "auto"
-        else args.rag_retriever
-    )
-    print(
-        f"[3/3] Đang đánh giá Generation (No RAG, Standard RAG, Answer Refinement, ASTUTE RAG) "
-        f"với '{rag_method.upper()}'..."
+    return _PreparedDatasetRetrieval(
+        dataset_name=dataset_name,
+        display_name=cfg["display_name"],
+        samples=samples,
+        ckpt_rag_path=ckpt_rag_path,
+        ret_summary=dataset_ret_summary,
+        retrieved_cache=retrieved_cache,
+        retrieval_per_question=retrieval_per_question,
     )
 
-    # Bước 3: Đánh giá 3 chế độ Generation (No RAG, Standard RAG, ASTUTE RAG)
+
+def evaluate_dataset_generation(
+    prepared: _PreparedDatasetRetrieval,
+    rag_method: str,
+    args: argparse.Namespace,
+    gen_client: GenerationClient,
+    judge_client: GenerationClient,
+) -> tuple[dict[str, dict[str, float | None]], list[dict]]:
+    """Pha 2: Chạy 4 chế độ Generation + LLM Judge cho 1 dataset với retriever đã chốt."""
+    from retrieval.retrieval_client import SCORE_SCALE_NORMALIZED
+
+    resume = not args.no_resume
+    samples = prepared.samples
+    ckpt_rag_path = prepared.ckpt_rag_path
+
+    print(
+        f"\n==================== [PHA 2 - GENERATION] {prepared.display_name} "
+        f"(Retriever: {rag_method.upper()}) ===================="
+    )
+
     rag_ckpt: dict[str, dict] = {}
     if resume:
         for row in load_jsonl_checkpoint(ckpt_rag_path):
@@ -457,9 +612,11 @@ def evaluate_single_dataset(
     }
 
     for idx, sample in enumerate(samples, start=1):
+        retrieved_chunks = prepared.retrieved_cache[rag_method][sample.question_id]
         if sample.question_id in rag_ckpt:
             record = rag_ckpt[sample.question_id]
-            record["retrieval"]["all_methods"] = retrieval_per_question[sample.question_id]
+            record["retrieval"]["all_methods"] = prepared.retrieval_per_question[sample.question_id]
+            _sync_resumed_rag_chunks(record, retrieved_chunks, rag_method)
             preds = record["predictions"]
             for mode in GENERATION_MODES:
                 m_scores = preds[mode]["metrics"]
@@ -471,12 +628,12 @@ def evaluate_single_dataset(
             print(f"  - [{idx}/{len(samples)}] {sample.question_id} (checkpoint)")
             continue
 
-        retrieved_chunks = retrieved_cache[rag_method][sample.question_id]
         formatted_chunks = [
             {
                 "rank": rank,
                 "doc_id": c["doc_id"],
                 "score": float(c["score"]),
+                "raw_score": float(c.get("raw_score", c["score"])),
                 "contains_answer": bool(
                     calc_exact_match(c["text"], sample.ground_truth, sample.aliases)
                 ),
@@ -485,7 +642,7 @@ def evaluate_single_dataset(
             for rank, c in enumerate(retrieved_chunks, start=1)
         ]
         has_gold_chunk = any(ch["contains_answer"] for ch in formatted_chunks)
-        ret_info = retrieval_per_question[sample.question_id][rag_method]
+        ret_info = prepared.retrieval_per_question[sample.question_id][rag_method]
 
         standard_context = "\n\n".join(c["text"] for c in retrieved_chunks)
         astute_context = [c["text"] for c in retrieved_chunks]
@@ -573,7 +730,7 @@ def evaluate_single_dataset(
                 gen_totals[mode_key]["faithfulness"].append(float(judge_res["faithfulness"]))
 
         record = {
-            "dataset": dataset_name,
+            "dataset": prepared.dataset_name,
             "question_id": sample.question_id,
             "question": sample.question,
             "top_k": args.top_k,
@@ -585,12 +742,13 @@ def evaluate_single_dataset(
             },
             "retrieval": {
                 "retriever_name": rag_method,
+                "score_scale": SCORE_SCALE_NORMALIZED,
                 "hit": ret_info["hit"],
                 "precision": ret_info["precision"],
                 "recall": ret_info["recall"],
                 "has_gold_chunk": has_gold_chunk,
                 "chunks": formatted_chunks,
-                "all_methods": retrieval_per_question[sample.question_id],
+                "all_methods": prepared.retrieval_per_question[sample.question_id],
             },
             "predictions": predictions,
         }
@@ -611,7 +769,40 @@ def evaluate_single_dataset(
             "correctness": sum(gen_totals[mode]["correctness"]) / n,
         }
 
-    return dataset_ret_summary, dataset_gen_summary, rag_method, dataset_results
+    return dataset_gen_summary, dataset_results
+
+
+def evaluate_single_dataset(
+    dataset_name: str,
+    args: argparse.Namespace,
+    retrieval_client: RetrievalClient,
+    gen_client: GenerationClient,
+    judge_client: GenerationClient,
+    rag_method: str | None = None,
+) -> tuple[dict[str, dict[str, float]], dict[str, dict[str, float | None]], str, list[dict]]:
+    """Chạy đánh giá trọn gói cho 1 dataset (giữ tương thích ngược nếu gọi riêng lẻ)."""
+    prepared = prepare_dataset_retrieval(
+        dataset_name=dataset_name,
+        args=args,
+        retrieval_client=retrieval_client,
+    )
+    chosen_method = (
+        rag_method
+        if rag_method is not None
+        else (
+            pick_best_retrieval_method(prepared.ret_summary)
+            if args.rag_retriever == "auto"
+            else args.rag_retriever
+        )
+    )
+    dataset_gen_summary, dataset_results = evaluate_dataset_generation(
+        prepared=prepared,
+        rag_method=chosen_method,
+        args=args,
+        gen_client=gen_client,
+        judge_client=judge_client,
+    )
+    return prepared.ret_summary, dataset_gen_summary, chosen_method, dataset_results
 
 
 def main() -> None:
@@ -641,26 +832,57 @@ def main() -> None:
         args.output_dir = "outputs"
 
     from eval.reporter import export_evaluation_outputs
+    from retrieval.retrieval_client import SCORE_SCALE_NORMALIZED
 
     datasets = [ds.strip().lower() for ds in args.datasets]
     retrieval_client, gen_client, judge_client = create_clients(args)
 
+    # Pha 1: Chạy đánh giá Retrieval cho toàn bộ datasets trước
+    prepared_datasets: list[_PreparedDatasetRetrieval] = []
     retrieval_summary: dict[str, dict[str, dict[str, float]]] = {}
-    generation_summary: dict[str, dict[str, dict[str, float | None]]] = {}
-    rag_selection: dict[str, str] = {}
-    all_results: list[dict] = []
-
     for ds in datasets:
-        ds_ret, ds_gen, rag_method, ds_results = evaluate_single_dataset(
+        prepared = prepare_dataset_retrieval(
             dataset_name=ds,
             args=args,
             retrieval_client=retrieval_client,
+        )
+        prepared_datasets.append(prepared)
+        retrieval_summary[ds] = prepared.ret_summary
+
+    # Chốt 1 phương pháp retrieval duy nhất dựa trên điểm Overall cao nhất cho toàn bộ datasets
+    best_overall_method, overall_ret_summary = pick_best_overall_retrieval_method(
+        retrieval_summary=retrieval_summary,
+        datasets=datasets,
+    )
+    selected_rag_method = (
+        best_overall_method if args.rag_retriever == "auto" else args.rag_retriever
+    )
+    print(
+        f"\n================ CHỐT RETRIEVER OVERALL (ÁP DỤNG CHO {len(datasets)} BỘ) ================"
+    )
+    for method in RETRIEVERS:
+        s = overall_ret_summary[method]
+        marker = " <-- ĐƯỢC CHỌN" if method == selected_rag_method else ""
+        print(
+            f"  - {method.upper():<6} Overall | "
+            f"Hit={s['hit_rate']:.4f} | Precision={s['precision']:.4f} | Recall={s['recall']:.4f}"
+            f"{marker}"
+        )
+
+    # Pha 2: Chạy Generation trên toàn bộ datasets bằng cùng 1 retriever đã chốt
+    generation_summary: dict[str, dict[str, dict[str, float | None]]] = {}
+    rag_selection: dict[str, str] = {}
+    all_results: list[dict] = []
+    for prepared in prepared_datasets:
+        ds_gen, ds_results = evaluate_dataset_generation(
+            prepared=prepared,
+            rag_method=selected_rag_method,
+            args=args,
             gen_client=gen_client,
             judge_client=judge_client,
         )
-        retrieval_summary[ds] = ds_ret
-        generation_summary[ds] = ds_gen
-        rag_selection[ds] = rag_method
+        generation_summary[prepared.dataset_name] = ds_gen
+        rag_selection[prepared.dataset_name] = selected_rag_method
         all_results.extend(ds_results)
 
     full_result = {
@@ -673,7 +895,11 @@ def main() -> None:
             "top_k": args.top_k,
             "datasets": datasets,
             "limit_per_dataset": args.limit,
+            "rag_retriever_strategy": "overall_auto" if args.rag_retriever == "auto" else "fixed",
+            "selected_overall_retriever": selected_rag_method,
             "rag_retriever_selection": rag_selection,
+            "overall_retrieval_summary": overall_ret_summary,
+            "chunk_score_scale": SCORE_SCALE_NORMALIZED,
         },
         "retrieval_summary": retrieval_summary,
         "generation_summary": generation_summary,

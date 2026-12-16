@@ -26,6 +26,17 @@ from eval.reporter import (
 )
 from generation import GenerationClient
 from indexing import IndexStore
+from retrieval.retrieval_client import (
+    DEFAULT_BM25_B,
+    DEFAULT_BM25_K1,
+    DEFAULT_RRF_ALPHA,
+    DEFAULT_RRF_K,
+    SCORE_SCALE_NORMALIZED,
+    normalize_bm25_scores,
+    normalize_dense_scores,
+    normalize_legacy_retrieved_chunks,
+    normalize_rrf_scores,
+)
 from schema import Chunk, EvalSample, RetrievedChunk
 
 DEFAULT_DATASETS = ["nq", "triviaqa", "bioasq", "popqa"]
@@ -89,7 +100,10 @@ def parse_args() -> argparse.Namespace:
         "--rag-retriever",
         default="auto",
         choices=["auto", "bm25", "dense", "hybrid"],
-        help="Phương pháp retrieval dùng làm ngữ cảnh cho Generation (mặc định: auto).",
+        help=(
+            "Phương pháp retrieval dùng làm ngữ cảnh cho Generation "
+            "(mặc định: auto — chọn 1 phương pháp có điểm Overall cao nhất cho toàn bộ datasets)."
+        ),
     )
     parser.add_argument(
         "--astute-t",
@@ -214,9 +228,10 @@ class PreparedDataset:
     display_name: str
     samples: list[EvalSample]
     ret_summary: dict[str, dict[str, float]]
-    rag_method: str
-    retrieved_for_rag: dict[str, list[RetrievedChunk]]
+    retrieved_cache: dict[str, dict[str, list[RetrievedChunk]]]
     retrieval_per_question: dict[str, dict[str, dict]]
+    rag_method: str = ""
+    retrieved_for_rag: dict[str, list[RetrievedChunk]] = field(default_factory=dict)
 
 
 @dataclass
@@ -340,7 +355,7 @@ def append_jsonl_checkpoint(
 
 
 def pick_best_retrieval_method(dataset_retrieval_summary: dict[str, dict[str, float]]) -> str:
-    """Chọn phương thức retrieval tốt nhất trên 1 dataset (ưu tiên hit_rate -> recall -> precision)."""
+    """Chọn phương thức retrieval tốt nhất trên 1 bảng summary (ưu tiên hit_rate -> recall -> precision)."""
     tie_priority = {"hybrid": 2, "dense": 1, "bm25": 0}
     return max(
         dataset_retrieval_summary.keys(),
@@ -351,6 +366,95 @@ def pick_best_retrieval_method(dataset_retrieval_summary: dict[str, dict[str, fl
             tie_priority.get(m, 0),
         ),
     )
+
+
+def compute_overall_retrieval_summary(
+    retrieval_summary: dict[str, dict[str, dict[str, float]]],
+    datasets: list[str],
+    retrievers: tuple[str, ...] = RETRIEVERS,
+) -> dict[str, dict[str, float]]:
+    """Tính trung bình Overall (macro-average) cho từng phương pháp retrieval trên toàn bộ datasets."""
+    n_ds = len(datasets) or 1
+    overall: dict[str, dict[str, float]] = {}
+    for method in retrievers:
+        overall[method] = {
+            metric: sum(
+                float(retrieval_summary.get(ds, {}).get(method, {}).get(metric, 0.0))
+                for ds in datasets
+            )
+            / n_ds
+            for metric in ("hit_rate", "precision", "recall")
+        }
+    return overall
+
+
+def pick_best_overall_retrieval_method(
+    retrieval_summary: dict[str, dict[str, dict[str, float]]],
+    datasets: list[str],
+    retrievers: tuple[str, ...] = RETRIEVERS,
+) -> tuple[str, dict[str, dict[str, float]]]:
+    """Chọn 1 phương thức retrieval duy nhất có điểm Overall cao nhất cho toàn bộ datasets."""
+    overall_summary = compute_overall_retrieval_summary(
+        retrieval_summary=retrieval_summary,
+        datasets=datasets,
+        retrievers=retrievers,
+    )
+    return pick_best_retrieval_method(overall_summary), overall_summary
+
+
+def _sync_resumed_rag_chunks(
+    record: dict,
+    latest_chunks: list[RetrievedChunk],
+    method: str,
+) -> None:
+    """Đảm bảo bản ghi checkpoint RAG cũ cũng có score chuẩn hóa [0, 1] và raw_score."""
+    ret_block = record.setdefault("retrieval", {})
+    old_chunks = ret_block.get("chunks")
+    if not isinstance(old_chunks, list):
+        return
+
+    already_normalized = (
+        ret_block.get("score_scale") == SCORE_SCALE_NORMALIZED
+        and all(isinstance(ch, dict) and "raw_score" in ch for ch in old_chunks)
+    )
+    if already_normalized:
+        return
+
+    if (
+        len(old_chunks) == len(latest_chunks)
+        and all(
+            isinstance(o, dict)
+            and o.get("doc_id") == n["doc_id"]
+            and o.get("text") == n["text"]
+            for o, n in zip(old_chunks, latest_chunks)
+        )
+    ):
+        for old_ch, new_ch in zip(old_chunks, latest_chunks):
+            old_ch["score"] = float(new_ch["score"])
+            old_ch["raw_score"] = float(new_ch.get("raw_score", new_ch["score"]))
+        ret_block["score_scale"] = SCORE_SCALE_NORMALIZED
+        return
+
+    if method in ("dense", "hybrid"):
+        converted, ok = normalize_legacy_retrieved_chunks(
+            method=method,
+            retrieved_chunks=[
+                {
+                    "chunk_id": ch.get("chunk_id", ""),
+                    "doc_id": ch.get("doc_id", ""),
+                    "text": ch.get("text", ""),
+                    "score": ch.get("score", 0.0),
+                    **({"raw_score": ch["raw_score"]} if "raw_score" in ch else {}),
+                }
+                for ch in old_chunks
+                if isinstance(ch, dict)
+            ],
+        )
+        if ok and len(converted) == len(old_chunks):
+            for old_ch, conv_ch in zip(old_chunks, converted):
+                old_ch["score"] = float(conv_ch["score"])
+                old_ch["raw_score"] = float(conv_ch.get("raw_score", conv_ch["score"]))
+            ret_block["score_scale"] = SCORE_SCALE_NORMALIZED
 
 
 def format_ground_truth_with_aliases(ground_truth: str, aliases: list[str]) -> str:
@@ -433,12 +537,16 @@ class FastRetriever:
     def __init__(
         self,
         chunks: list[Chunk],
-        vectors: np.ndarray,
-        k1: float = 1.5,
-        b: float = 0.75,
+        vectors: np.ndarray | None = None,
+        k1: float = DEFAULT_BM25_K1,
+        b: float = DEFAULT_BM25_B,
     ) -> None:
         self.chunks = chunks
-        self.vectors = np.asarray(vectors, dtype=np.float32)
+        self.vectors = (
+            np.asarray(vectors, dtype=np.float32)
+            if vectors is not None
+            else np.empty((0, 0), dtype=np.float32)
+        )
         self.doc_norms = (
             np.linalg.norm(self.vectors, axis=1)
             if len(self.vectors) > 0
@@ -467,38 +575,65 @@ class FastRetriever:
                 df = len(plist)
                 self.idf[term] = math.log((n - df + 0.5) / (df + 0.5) + 1.0)
 
-    def _format_top_k(self, scores: list[float], top_k: int) -> list[RetrievedChunk]:
-        ranked = sorted(range(len(self.chunks)), key=lambda i: scores[i], reverse=True)[:top_k]
+    def _format_top_k(
+        self,
+        scores: list[float],
+        top_k: int,
+        raw_scores: list[float] | None = None,
+    ) -> list[RetrievedChunk]:
+        rank_by = raw_scores if raw_scores is not None else scores
+        ranked = sorted(range(len(self.chunks)), key=lambda i: rank_by[i], reverse=True)[:top_k]
         return [
             {
                 "chunk_id": self.chunks[i].chunk_id,
                 "doc_id": self.chunks[i].doc_id,
                 "text": self.chunks[i].text,
                 "score": float(scores[i]),
+                "raw_score": float(rank_by[i]),
             }
             for i in ranked
         ]
 
-    def bm25_scores(self, query: str) -> list[float]:
+    def bm25_scores_with_bound(self, query: str) -> tuple[list[float], float]:
         n = len(self.chunks)
         if n == 0:
-            return []
+            return [], 0.0
+        query_terms = _bm25_tokenize(query)
+        max_idf = math.log((n + 0.5) / 0.5 + 1.0)
+        max_theoretical_score = 0.0
         scores = [0.0] * n
-        for term in _bm25_tokenize(query):
+        for term in query_terms:
             plist = self.postings.get(term)
             if not plist:
+                max_theoretical_score += max_idf * (self.k1 + 1.0)
                 continue
             idf = self.idf[term]
+            max_theoretical_score += idf * (self.k1 + 1.0)
             for i, f in plist:
                 scores[i] += idf * (f * (self.k1 + 1.0)) / (f + self.doc_norm_factors[i])
+        return scores, max_theoretical_score
+
+    def bm25_scores(self, query: str) -> list[float]:
+        scores, _ = self.bm25_scores_with_bound(query)
         return scores
+
+    def bm25_retrieve_top_k(self, query: str, top_k: int = 5) -> list[RetrievedChunk]:
+        raw_b, max_b = self.bm25_scores_with_bound(query)
+        norm_b = normalize_bm25_scores(raw_b, max_b)
+        return self._format_top_k(norm_b, top_k, raw_scores=raw_b)
 
     def dense_scores(self, query_vec: np.ndarray) -> list[float]:
         if len(self.vectors) == 0:
             return []
         q = np.asarray(query_vec, dtype=np.float32)
         norms = self.doc_norms * np.linalg.norm(q)
-        scores = np.where(norms > 0, (self.vectors @ q) / norms, 0.0)
+        dots = self.vectors @ q
+        scores = np.divide(
+            dots,
+            norms,
+            out=np.zeros(len(self.vectors), dtype=np.float32),
+            where=norms > 0,
+        )
         return scores.tolist()
 
     def retrieve_all(
@@ -506,25 +641,29 @@ class FastRetriever:
         query: str,
         query_vec: np.ndarray,
         top_k: int = 5,
-        alpha: float = 0.5,
-        rrf_k: int = 60,
+        alpha: float = DEFAULT_RRF_ALPHA,
+        rrf_k: int = DEFAULT_RRF_K,
     ) -> dict[str, list[RetrievedChunk]]:
         n = len(self.chunks)
-        b_scores = self.bm25_scores(query)
-        d_scores = self.dense_scores(query_vec)
+        raw_b_scores, max_b_score = self.bm25_scores_with_bound(query)
+        raw_d_scores = self.dense_scores(query_vec)
 
-        bm25_order = sorted(range(n), key=lambda i: b_scores[i], reverse=True)
-        dense_order = sorted(range(n), key=lambda i: d_scores[i], reverse=True)
+        bm25_order = sorted(range(n), key=lambda i: raw_b_scores[i], reverse=True)
+        dense_order = sorted(range(n), key=lambda i: raw_d_scores[i], reverse=True)
         bm25_ranks = {idx: rank for rank, idx in enumerate(bm25_order, start=1)}
         dense_ranks = {idx: rank for rank, idx in enumerate(dense_order, start=1)}
-        h_scores = [
+        raw_h_scores = [
             (1.0 - alpha) / (rrf_k + bm25_ranks[i]) + alpha / (rrf_k + dense_ranks[i])
             for i in range(n)
         ]
+
+        norm_b_scores = normalize_bm25_scores(raw_b_scores, max_b_score)
+        norm_d_scores = normalize_dense_scores(raw_d_scores)
+        norm_h_scores = normalize_rrf_scores(raw_h_scores, rrf_k=rrf_k)
         return {
-            "bm25": self._format_top_k(b_scores, top_k),
-            "dense": self._format_top_k(d_scores, top_k),
-            "hybrid": self._format_top_k(h_scores, top_k),
+            "bm25": self._format_top_k(norm_b_scores, top_k, raw_scores=raw_b_scores),
+            "dense": self._format_top_k(norm_d_scores, top_k, raw_scores=raw_d_scores),
+            "hybrid": self._format_top_k(norm_h_scores, top_k, raw_scores=raw_h_scores),
         }
 
 
@@ -685,24 +824,49 @@ def prepare_shared_dataset(
     samples = load_test_samples(cfg["eval_path"], max_samples=args.limit)
     log(f"[1/2] Đã nạp {len(samples)} câu hỏi từ '{cfg['eval_path']}'.")
 
-    # Gom checkpoint retrieval sẵn có từ tất cả nhánh (tái sử dụng 100% nếu đã chạy)
+    # Gom checkpoint retrieval sẵn có từ tất cả nhánh (ưu tiên bản ghi đã chuẩn hóa [0, 1])
     retrieval_ckpt: dict[tuple[str, str], dict] = {}
+    normalized_keys: set[tuple[str, str]] = set()
     if resume:
         for ckpt_dir in branch_ckpt_dirs:
             ret_path = ckpt_dir / "checkpoint_retrieval.jsonl"
             for row in load_jsonl_checkpoint(ret_path):
-                if row.get("top_k") == args.top_k:
-                    key = (row["method"], row["question_id"])
-                    if key not in retrieval_ckpt:
-                        retrieval_ckpt[key] = row
+                if row.get("top_k") != args.top_k:
+                    continue
+                method_name = row.get("method")
+                qid = row.get("question_id")
+                if not method_name or not qid:
+                    continue
+                key = (method_name, qid)
+                if row.get("score_scale") == SCORE_SCALE_NORMALIZED:
+                    retrieval_ckpt[key] = row
+                    normalized_keys.add(key)
+                elif key not in normalized_keys and key not in retrieval_ckpt:
+                    converted_chunks, ok = normalize_legacy_retrieved_chunks(
+                        method=method_name,
+                        retrieved_chunks=row.get("retrieved_chunks", []),
+                    )
+                    if ok:
+                        retrieval_ckpt[key] = {
+                            **row,
+                            "score_scale": SCORE_SCALE_NORMALIZED,
+                            "retrieved_chunks": converted_chunks,
+                        }
 
-    missing_samples = [
+    missing_vector_samples = [
         s
         for s in samples
-        if any((m, s.question_id) not in retrieval_ckpt for m in RETRIEVERS)
+        if any((m, s.question_id) not in retrieval_ckpt for m in ("dense", "hybrid"))
+    ]
+    missing_vector_qids = {s.question_id for s in missing_vector_samples}
+    missing_bm25_only_samples = [
+        s
+        for s in samples
+        if ("bm25", s.question_id) not in retrieval_ckpt
+        and s.question_id not in missing_vector_qids
     ]
 
-    if missing_samples:
+    if missing_vector_samples:
         chunks, vectors = _load_or_build_shared_chunks_and_vectors(
             dataset_name=dataset_name,
             corpus_dir=cfg["corpus_dir"],
@@ -712,12 +876,12 @@ def prepare_shared_dataset(
             args=args,
         )
         log(
-            f"[2/2] Đang tính Retrieval (BM25/Dense/Hybrid, top_k={args.top_k}) cho "
-            f"{len(missing_samples)}/{len(samples)} câu chưa có checkpoint..."
+            f"[2/2] Đang tính Retrieval (BM25/Dense/Hybrid, top_k={args.top_k}, score=[0, 1]) cho "
+            f"{len(missing_vector_samples)}/{len(samples)} câu chưa có checkpoint..."
         )
         retriever = FastRetriever(chunks=chunks, vectors=vectors)
         query_vecs = _embed_texts_parallel(
-            texts=[s.question for s in missing_samples],
+            texts=[s.question for s in missing_vector_samples],
             tl_clients=tl_clients,
             embedding_model=args.embedding_model,
             batch_size=args.batch_size,
@@ -727,7 +891,7 @@ def prepare_shared_dataset(
             delay=args.delay,
         )
 
-        for sample, q_vec in zip(missing_samples, query_vecs):
+        for sample, q_vec in zip(missing_vector_samples, query_vecs):
             all_res = retriever.retrieve_all(
                 query=sample.question,
                 query_vec=q_vec,
@@ -744,14 +908,55 @@ def prepare_shared_dataset(
                     "method": method,
                     "question_id": sample.question_id,
                     "top_k": args.top_k,
+                    "score_scale": SCORE_SCALE_NORMALIZED,
                     "retrieved_chunks": retrieved,
                     "retrieved_doc_ids": retrieved_doc_ids,
                     "metrics": metrics,
                 }
+
+        for sample in missing_bm25_only_samples:
+            retrieved = retriever.bm25_retrieve_top_k(query=sample.question, top_k=args.top_k)
+            retrieved_doc_ids = [c["doc_id"] for c in retrieved]
+            metrics = calc_retrieval_metrics(retrieved_doc_ids, sample.relevant_doc_ids)
+            retrieval_ckpt[("bm25", sample.question_id)] = {
+                "method": "bm25",
+                "question_id": sample.question_id,
+                "top_k": args.top_k,
+                "score_scale": SCORE_SCALE_NORMALIZED,
+                "retrieved_chunks": retrieved,
+                "retrieved_doc_ids": retrieved_doc_ids,
+                "metrics": metrics,
+            }
     else:
-        log(
-            f"[2/2] Tái sử dụng 100% checkpoint Retrieval ({len(samples) * len(RETRIEVERS)} bản ghi) cho {cfg['display_name']}."
-        )
+        if missing_bm25_only_samples:
+            log(
+                f"[2/2] Chuẩn hóa lại cục bộ BM25 ([0, 1], không tốn API) cho "
+                f"{len(missing_bm25_only_samples)}/{len(samples)} câu từ checkpoint cũ..."
+            )
+            chunks = load_chunks(
+                index_dir=str(Path(args.index_root) / dataset_name),
+                corpus_dir=cfg["corpus_dir"],
+            )
+            bm25_retriever = FastRetriever(chunks=chunks, vectors=None)
+            for sample in missing_bm25_only_samples:
+                retrieved = bm25_retriever.bm25_retrieve_top_k(
+                    query=sample.question, top_k=args.top_k
+                )
+                retrieved_doc_ids = [c["doc_id"] for c in retrieved]
+                metrics = calc_retrieval_metrics(retrieved_doc_ids, sample.relevant_doc_ids)
+                retrieval_ckpt[("bm25", sample.question_id)] = {
+                    "method": "bm25",
+                    "question_id": sample.question_id,
+                    "top_k": args.top_k,
+                    "score_scale": SCORE_SCALE_NORMALIZED,
+                    "retrieved_chunks": retrieved,
+                    "retrieved_doc_ids": retrieved_doc_ids,
+                    "metrics": metrics,
+                }
+        else:
+            log(
+                f"[2/2] Tái sử dụng 100% checkpoint Retrieval ({len(samples) * len(RETRIEVERS)} bản ghi) cho {cfg['display_name']}."
+            )
         # Đồng bộ luôn checkpoint_embeddings.npy nếu có sẵn ở một nhánh để các nhánh đều tự độc lập
         src_emb_dir = next(
             (
@@ -773,18 +978,21 @@ def prepare_shared_dataset(
                 if not dst_ids.is_file():
                     shutil.copy2(src_emb_dir / "checkpoint_chunk_ids.txt", dst_ids)
 
-    # Đồng bộ checkpoint_retrieval.jsonl đầy đủ cho từng nhánh
+    # Đồng bộ checkpoint_retrieval.jsonl đầy đủ (đã chuẩn hóa [0, 1]) cho từng nhánh
     for ckpt_dir in branch_ckpt_dirs:
         ret_path = ckpt_dir / "checkpoint_retrieval.jsonl"
-        existing_keys: set[tuple[str, str]] = set()
+        existing_norm_keys: set[tuple[str, str]] = set()
         if resume:
             for row in load_jsonl_checkpoint(ret_path):
-                if row.get("top_k") == args.top_k:
-                    existing_keys.add((row["method"], row["question_id"]))
+                if (
+                    row.get("top_k") == args.top_k
+                    and row.get("score_scale") == SCORE_SCALE_NORMALIZED
+                ):
+                    existing_norm_keys.add((row["method"], row["question_id"]))
         for method in RETRIEVERS:
             for sample in samples:
                 key = (method, sample.question_id)
-                if key not in existing_keys:
+                if key not in existing_norm_keys:
                     append_jsonl_checkpoint(ret_path, retrieval_ckpt[key])
 
     # Tổng hợp Retrieval summary & cache cho bước Generation
@@ -820,18 +1028,14 @@ def prepare_shared_dataset(
             "recall": sum(recalls) / n,
         }
 
-    rag_method = (
-        pick_best_retrieval_method(dataset_ret_summary)
-        if args.rag_retriever == "auto"
-        else args.rag_retriever
-    )
     log(
         f"  [Retrieval xong - {cfg['display_name']}] "
         + " | ".join(
-            f"{m.upper()} Hit={dataset_ret_summary[m]['hit_rate']:.2f}"
+            f"{m.upper()} Hit={dataset_ret_summary[m]['hit_rate']:.2f} "
+            f"P={dataset_ret_summary[m]['precision']:.2f} "
+            f"R={dataset_ret_summary[m]['recall']:.2f}"
             for m in RETRIEVERS
         )
-        + f" -> Chọn '{rag_method.upper()}'"
     )
 
     return PreparedDataset(
@@ -839,8 +1043,7 @@ def prepare_shared_dataset(
         display_name=cfg["display_name"],
         samples=samples,
         ret_summary=dataset_ret_summary,
-        rag_method=rag_method,
-        retrieved_for_rag=retrieved_cache[rag_method],
+        retrieved_cache=retrieved_cache,
         retrieval_per_question=retrieval_per_question,
     )
 
@@ -879,18 +1082,20 @@ def evaluate_branch_on_dataset(
     pending_trackers: list[_QuestionTracker] = []
 
     for sample in samples:
+        retrieved_chunks = prepared.retrieved_for_rag[sample.question_id]
         if sample.question_id in rag_ckpt:
             record = rag_ckpt[sample.question_id]
             record["retrieval"]["all_methods"] = prepared.retrieval_per_question[sample.question_id]
+            _sync_resumed_rag_chunks(record, retrieved_chunks, rag_method)
             results_by_qid[sample.question_id] = record
             continue
 
-        retrieved_chunks = prepared.retrieved_for_rag[sample.question_id]
         formatted_chunks = [
             {
                 "rank": rank,
                 "doc_id": c["doc_id"],
                 "score": float(c["score"]),
+                "raw_score": float(c.get("raw_score", c["score"])),
                 "contains_answer": bool(
                     calc_exact_match(c["text"], sample.ground_truth, sample.aliases)
                 ),
@@ -964,6 +1169,7 @@ def evaluate_branch_on_dataset(
                         },
                         "retrieval": {
                             "retriever_name": rag_method,
+                            "score_scale": SCORE_SCALE_NORMALIZED,
                             "hit": tracker.ret_info["hit"],
                             "precision": tracker.ret_info["precision"],
                             "recall": tracker.ret_info["recall"],
@@ -1176,7 +1382,11 @@ def run_branch_pipeline(
     t_branch = time.perf_counter()
     datasets = [p.name for p in prepared_datasets]
     retrieval_summary = {p.name: p.ret_summary for p in prepared_datasets}
+    overall_ret_summary = compute_overall_retrieval_summary(retrieval_summary, datasets)
     rag_selection = {p.name: p.rag_method for p in prepared_datasets}
+    selected_overall_retriever = (
+        prepared_datasets[0].rag_method if prepared_datasets else args.rag_retriever
+    )
     generation_summary: dict[str, dict[str, dict[str, float | None]]] = {}
     all_results: list[dict] = []
 
@@ -1206,7 +1416,11 @@ def run_branch_pipeline(
             "top_k": args.top_k,
             "datasets": datasets,
             "limit_per_dataset": args.limit,
+            "rag_retriever_strategy": "overall_auto" if args.rag_retriever == "auto" else "fixed",
+            "selected_overall_retriever": selected_overall_retriever,
             "rag_retriever_selection": rag_selection,
+            "overall_retrieval_summary": overall_ret_summary,
+            "chunk_score_scale": SCORE_SCALE_NORMALIZED,
             "gen_workers": branch.gen_workers,
             "judge_workers": args.judge_workers,
             "elapsed_seconds": round(time.perf_counter() - t_branch, 2),
@@ -1333,7 +1547,32 @@ def main() -> None:
         )
         for ds in datasets
     ]
-    log(f"\n[Giai đoạn 1 xong] Chuẩn bị Retrieval cho {len(datasets)} dataset trong {time.perf_counter() - t0:.1f}s.")
+
+    # Chốt 1 retriever duy nhất dựa trên điểm Overall cao nhất cho toàn bộ datasets
+    retrieval_summary_all = {p.name: p.ret_summary for p in prepared_datasets}
+    best_overall_method, overall_ret_summary = pick_best_overall_retrieval_method(
+        retrieval_summary=retrieval_summary_all,
+        datasets=datasets,
+    )
+    selected_rag_method = (
+        best_overall_method if args.rag_retriever == "auto" else args.rag_retriever
+    )
+    for prepared in prepared_datasets:
+        prepared.rag_method = selected_rag_method
+        prepared.retrieved_for_rag = prepared.retrieved_cache[selected_rag_method]
+
+    log(
+        f"\n[Giai đoạn 1 xong] Chuẩn bị Retrieval cho {len(datasets)} dataset trong {time.perf_counter() - t0:.1f}s."
+    )
+    log(f"================ CHỐT RETRIEVER OVERALL (ÁP DỤNG CHO {len(datasets)} BỘ) ================")
+    for method in RETRIEVERS:
+        s = overall_ret_summary[method]
+        marker = " <-- ĐƯỢC CHỌN" if method == selected_rag_method else ""
+        log(
+            f"  - {method.upper():<6} Overall | "
+            f"Hit={s['hit_rate']:.4f} | Precision={s['precision']:.4f} | Recall={s['recall']:.4f}"
+            f"{marker}"
+        )
 
     # Giai đoạn 2: Chạy song song tất cả nhánh model độc lập (nhánh nhanh không phải đợi nhánh chậm)
     log("\n[Giai đoạn 2] Đang chạy song song các nhánh model...")
