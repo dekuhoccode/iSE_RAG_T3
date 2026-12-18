@@ -6,7 +6,7 @@ import re
 
 
 def clean_text(text: str) -> str:
-    """Làm sạch văn bản thô đọc từ file Markdown của tập TriviaQA.
+    """Làm sạch văn bản thô đọc từ file Markdown (hỗ trợ cả TriviaQA/Astute và DPR Wiki18).
 
     Args:
         text: Chuỗi văn bản thô đọc từ file ``.md``.
@@ -14,11 +14,13 @@ def clean_text(text: str) -> str:
     Returns:
         str: Chuỗi văn bản đã được làm sạch.
     """
-    #Chuẩn hóa xuống dòng (\r\n, \r -> \n).
-    text = text.replace("\r\n", "\n").replace("\r","\n")
-    #Gộp nhiều khoảng trắng liên tiếp trên cùng dòng và thu gọn >2 dòng trống liên tiếp thành \n\n.
+    # Chuẩn hóa xuống dòng (\r\n, \r -> \n) và khoảng trắng không ngắt dòng (\xa0 -> space).
+    text = text.replace("\r\n", "\n").replace("\r", "\n").replace("\xa0", " ")
+    # Khử lỗi escape dấu ngoặc kép kiểu CSV (""..."" -> "...") phổ biến trong DPR Wiki18 TSV.
+    text = text.replace('""', '"')
+    # Gộp nhiều khoảng trắng liên tiếp trên cùng dòng và thu gọn >2 dòng trống liên tiếp thành \n\n.
     text = re.sub(r"[ \t]+", " ", text)
-    #Xóa khoảng trắng thừa đầu/cuối (.strip()) và trả về chuỗi sạch.
+    # Xóa khoảng trắng thừa đầu/cuối (.strip()) và trả về chuỗi sạch.
     text = re.sub(r"\n{3,}", "\n\n", text)
     return text.strip()
 

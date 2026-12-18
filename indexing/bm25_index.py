@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from schema import Chunk
+from schema import Chunk, format_chunk_text_with_title
 import re
 from collections import Counter
 import math
@@ -101,7 +101,7 @@ class BM25Index:
         if not self.chunks:
             return
         for doc_idx, chunk in enumerate(self.chunks):
-            tokens = self.tokenize(f"{chunk.title} {chunk.text}")
+            tokens = self.tokenize(format_chunk_text_with_title(chunk.title, chunk.text))
             self.doc_lens.append(len(tokens))
             tf_counts = Counter(tokens)
             for term, tf in tf_counts.items():

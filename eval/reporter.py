@@ -246,11 +246,19 @@ def build_console_summary(
         lines.append("  Retrieval:")
         for ret in retriever_keys:
             s = retrieval_summary.get(ds, {}).get(ret, {})
+            labeled_suffix = ""
+            if "hit_rate_labeled" in s and s["hit_rate_labeled"] is not None:
+                labeled_cnt = s.get("labeled_count")
+                cnt_tag = f"/{int(labeled_cnt)}q" if labeled_cnt is not None else ""
+                labeled_suffix = (
+                    f" | Labeled{cnt_tag}: Hit={float(s['hit_rate_labeled']):.2f}, "
+                    f"R={float(s.get('recall_labeled', 0.0)):.2f}"
+                )
             lines.append(
                 f"    - {RETRIEVER_LABELS.get(ret, ret):<8} | "
                 f"Hit Rate: {s.get('hit_rate', 0.0):.2f} | "
                 f"Precision: {s.get('precision', 0.0):.2f} | "
-                f"Recall: {s.get('recall', 0.0):.2f}"
+                f"Recall: {s.get('recall', 0.0):.2f}{labeled_suffix}"
             )
         lines.append("  Generation:")
         for mode in mode_keys:

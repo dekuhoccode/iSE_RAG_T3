@@ -1,0 +1,1368 @@
+# Chunks truy xuất của các câu sai — PopQA (GEMINI / `gemini-3.1-flash-lite`)
+
+- **Nguồn dữ liệu:** `output 19 12 2026/gemini/fullresult.json`
+- **Model sinh câu trả lời:** `gemini-3.1-flash-lite` | **Judge:** `gemini-3.8-flash`
+- **Retriever sử dụng cho RAG:** `dense` (`top_k = 5`, title-aware)
+- **Tiêu chí lọc câu sai:** `ASTUTE RAG` có `EM == 0` (khớp `astute_error_logs.xlsx`)
+- **Tổng số câu hỏi trong bộ PopQA:** **100**
+- **Số câu lỗi được liệt kê:** **26**
+
+## Mục lục nhanh các câu sai
+
+| # | Question ID | EM | Correctness | Faithfulness | Hit | Gold Chunk | Phân loại nhanh |
+|---:|---|---:|---:|---:|:---:|:---:|---|
+| 1 | `popqa_1652383` | `0.00` | `0.00` | `1.00` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 2 | `popqa_2875582` | `0.00` | `0.00` | `0.00` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 3 | `popqa_5351097` | `0.00` | `0.00` | `0.60` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 4 | `popqa_2964325` | `0.00` | `0.00` | `0.00` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 5 | `popqa_1694258` | `0.00` | `0.00` | `1.00` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 6 | `popqa_4086375` | `0.00` | `0.00` | `0.00` | ❌ | ✅ | ERR_01 — CÓ GOLD CHUNK NHƯNG SUY LUẬN SAI |
+| 7 | `popqa_5035834` | `0.00` | `0.00` | `1.00` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 8 | `popqa_1934027` | `0.00` | `0.00` | `0.00` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 9 | `popqa_1159774` | `0.00` | `0.00` | `0.00` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 10 | `popqa_1474135` | `0.00` | `0.10` | `1.00` | ❌ | ✅ | ERR_01 — CÓ GOLD CHUNK NHƯNG SUY LUẬN SAI |
+| 11 | `popqa_3731527` | `0.00` | `0.00` | `1.00` | ❌ | ✅ | ERR_01 — CÓ GOLD CHUNK NHƯNG SUY LUẬN SAI |
+| 12 | `popqa_5951309` | `0.00` | `0.00` | `0.50` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 13 | `popqa_5163170` | `0.00` | `0.00` | `0.30` | ❌ | ✅ | ERR_01 — CÓ GOLD CHUNK NHƯNG SUY LUẬN SAI |
+| 14 | `popqa_2734115` | `0.00` | `0.90` | `0.85` | ✅ | ✅ | ERR_05 — LỆCH ĐỊNH DẠNG EM (CORRECTNESS ≥ 0.8) |
+| 15 | `popqa_2949028` | `0.00` | `0.00` | `0.50` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 16 | `popqa_3064924` | `0.00` | `0.00` | `0.00` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 17 | `popqa_5483068` | `0.00` | `0.00` | `0.50` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 18 | `popqa_5013941` | `0.00` | `0.00` | `1.00` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 19 | `popqa_285184` | `0.00` | `0.00` | `1.00` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 20 | `popqa_4999128` | `0.00` | `0.00` | `0.00` | ✅ | ✅ | ERR_01 — CÓ GOLD CHUNK NHƯNG SUY LUẬN SAI |
+| 21 | `popqa_5919594` | `0.00` | `0.00` | `1.00` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 22 | `popqa_5047005` | `0.00` | `0.00` | `0.50` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 23 | `popqa_2149779` | `0.00` | `0.00` | `1.00` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 24 | `popqa_4115134` | `0.00` | `0.00` | `1.00` | ❌ | ❌ | ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS) |
+| 25 | `popqa_4073090` | `0.00` | `0.00` | `1.00` | ❌ | ✅ | ERR_01 — CÓ GOLD CHUNK NHƯNG SUY LUẬN SAI |
+| 26 | `popqa_3562123` | `0.00` | `1.00` | `0.70` | ✅ | ✅ | ERR_05 — LỆCH ĐỊNH DẠNG EM (CORRECTNESS ≥ 0.8) |
+
+---
+
+## 1. `popqa_1652383` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** What genre is Holiday?
+- **Đáp án chuẩn (`ground_truth`):** punk rock *(aliases: punk rock, punk, punk music)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The term "Holiday" refers to different musical acts with distinct genres:
+* **Holiday Mountain** is an electronic music duo that performs a fusion of EDM, hip hop, reggae, dubstep, and Cumbia, which they describe as "heavy futuristic dance."
+* **Vlad Holiday** is a singer, songwriter, and producer primarily associated with the indie rock genre.
+- **Điểm số:** EM = `0.00` | Faithfulness = `1.00` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** I don't know
+- **Lý do Judge:** The prediction is entirely faithful to the provided retrieval sources, which lacked information about the intended subject. However, it fails to identify the correct entity and genre specified in the Ground Truth ("punk rock"), resulting in a correctness score of 0.0.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Holiday is a 1938 American romantic comedy film.
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not know.
+- **Answer Refinement** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): The term "Holiday" does not refer to a single genre, as it is the title of various works across different categories. Examples include the electronic/dance music of the duo "Holiday Mountain," the indie rock associated with "Vlad Holiday," the 2014 comedy-drama film "What We Did on Our Holiday," and the 1969 folk rock album "What We Did on Our Holidays" by Fairport Convention.
+  - *Initial Answer (`P_INIT`):* Pop
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc0025` | `title`: `Holiday Mountain` | `score`: `0.6289` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Holiday Mountain Holiday Mountain is an electronic music duo founded in 2011 by Mexican-American songwriter and keyboardist Laura Patiño with drummer and producer Zander Kagle. The two met in Boston while attending Berklee College of Music in 2011. The trio is inspired by music groups like Santigold, Major Lazer, and Die Antwoord. The duo combines edm, hip hop, reggae, dubstep, and Cumbia to create a heavy futuristic dance genre. Patiño’s vocal stylings & fashion sense is influenced by Billie Holiday, M.I.A., Amy Winehouse, and Gwen Stefani. The name Holiday Mountain is a combination of Billie Holiday and the Rocky Mountains,
+~~~
+
+**Chunk 2** — `doc_id`: `doc0031` | `title`: `Holiday Showdown` | `score`: `0.6096` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+of what makes a good holiday and sends them away together for two weeks. The rules are non-negotiable, for each week of the holiday one of the families is in charge in their ideal holiday location. Both families have a challenge - to convince the other of the wonders of their holiday. "Holiday Showdown" guarantees stress and conflict aplenty but also surprising insights discovering what happens when one family’s idea of holiday heaven is someone else’s holiday hell! In 2007, "Holiday Showdown" was re-branded as "Holiday Showdown: Extreme", but kept its original format. Below are some of the episodes that
+~~~
+
+**Chunk 3** — `doc_id`: `doc0027` | `title`: `Vlad Holiday` | `score`: `0.5926` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Vlad Holiday Vlad Holiday (born May 24, 1989) is a Romanian-born singer, songwriter, producer, and multi-instrumentalist based in New York City. On July 28, 2017, Nylon (magazine) premiered Holiday's solo project debut "Quit Playing Cool". The song was also featured on Spotify's New Indie Mix playlist, as well as All Genres Hot Tracks on iTunes and Apple Music. Holiday was the lead singer and founder of the New York City-based indie rock band Born Cages. In addition, Holiday is also a music producer, who's worked on albums like Donald Cumming's Out Calls Only (Razor & Tie), Public Access TV's Never
+~~~
+
+**Chunk 4** — `doc_id`: `doc0041` | `title`: `What We Did on Our Holiday` | `score`: `0.5920` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+film received positive reviews from critics. Review aggregator website Rotten Tomatoes reports a 73% rating based on 41 reviews with an average rating of 6.2/10. The site's consensus states: "Witty and well-cast, "What We Did on Our Holiday" injects unlikely laughs into a story dealing with dark, difficult themes." On Metacritic, the film has a 54 out of 100 rating, based on 14 critics. What We Did on Our Holiday What We Did on Our Holiday is a 2014 British comedy-drama film written and directed by Andy Hamilton and Guy Jenkin. The film, starring David Tennant, Rosamund Pike, and Billy
+~~~
+
+**Chunk 5** — `doc_id`: `doc0040` | `title`: `What We Did on Our Holidays` | `score`: `0.5893` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Casal, of Ryan Adams and the Cardinals, later listed "What We Did on Our Holidays" as one of his favourite albums of all time. What We Did on Our Holidays What We Did on Our Holidays (released as Fairport Convention in the United States) is the 1969 second album by the band Fairport Convention. It was their first album to feature singer-songwriter Sandy Denny, whose "haunting, ethereal vocals gave Fairport a big boost", according to Richie Unterberger. The album also showed a move towards the folk rock for which they became noted, including tracks later to become perennial favourites such
+~~~
+
+---
+
+## 2. `popqa_2875582` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** Who was the screenwriter for The Double?
+- **Đáp án chuẩn (`ground_truth`):** Michael Brandt *(aliases: Michael Brandt)*
+- **Tài liệu đích (`target_doc_ids`):** `doc0265`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The screenwriters for the 2013 film *The Double* are Richard Ayoade and Avi Korine.
+- **Điểm số:** EM = `0.00` | Faithfulness = `0.00` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** The 2013 film *The Double*, directed by Richard Ayoade, was written by **Richard Ayoade** and **Avi Korine**.
+- **Lý do Judge:** The prediction is not supported by any of the provided retrieval documents, which do not mention the film *The Double* or its screenwriters. Additionally, the prediction identifies screenwriters for a different film of the same name (2013) rather than matching the Ground Truth of Michael Brandt (for the 2011 film).
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Avi Korine and Richard Ayoade
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not know.
+- **Answer Refinement** (EM=`0.00` | Faith=`0.00` | Corr=`0.00`): Richard Ayoade and Avi Korine
+  - *Initial Answer (`P_INIT`):* Richard Ayoade and Avi Korine
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc1494` | `title`: `Screenwriter` | `score`: `0.6166` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Screenwriter A screenplay writer (also called screenwriter for short), scriptwriter or scenarist, is a writer who practices the craft of screenwriting, writing screenplays on which mass media, such as films, television programs and video games, are based. Screenwriting is a freelance profession. No education is required to become a professional screenwriter, just good storytelling abilities and imagination. Screenwriters are not hired employees but contracted freelancers. Most, if not all, screenwriters start their careers writing on speculation (spec) and so write without being hired or paid for it. If such a script is sold, it is called a spec script. What
+~~~
+
+**Chunk 2** — `doc_id`: `doc1495` | `title`: `Screenwriter` | `score`: `0.6084` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+dead. Most professional screenwriters in the U.S. are unionized and are represented by the Writers Guild of America. Although membership in the WGA is recommended, it is not required of a screenwriter to join. The WGA is the final arbiter on awarding writing credit for projects under its jurisdiction. The WGA also looks upon and verifies film copyright materials. Screenwriter A screenplay writer (also called screenwriter for short), scriptwriter or scenarist, is a writer who practices the craft of screenwriting, writing screenplays on which mass media, such as films, television programs and video games, are based. Screenwriting is a freelance
+~~~
+
+**Chunk 3** — `doc_id`: `doc0245` | `title`: `Hart to Hart` | `score`: `0.6000` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+start of the opening credits. Screenwriter and novelist Sidney Sheldon had originally written a script for CBS entitled "Double Twist" in the early 1970s about a married couple who were also both spies. The script remained unfilmed for several years before producers Aaron Spelling and Leonard Goldberg decided to update the idea for a potential television series. They offered the script to screenwriter Tom Mankiewicz, who had by that time written several screenplays including three of the James Bond films. Their instruction to Mankiewicz was to update the script to make it more contemporary and viable for a potential weekly
+~~~
+
+**Chunk 4** — `doc_id`: `doc1499` | `title`: `Screenwriter` | `score`: `0.5974` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+a screenwriter. The initiator of the project gets the exclusive writing assignment. They are referred to as "exclusive" assignments or "pitched" assignments. Screenwriters who often pitch new projects, whether original or an adaptation, often do not have to worry about competing for assignments and are often more successful. When word is put out about a project a film studio, production company, or producer wants done, they are referred to as "open" assignments. Open assignments are more competitive. If screenwriters are competing for an open assignment, more-established writers usually win the assignments. A screenwriter can also be approached and personally offered
+~~~
+
+**Chunk 5** — `doc_id`: `doc0445` | `title`: `Hossein Amini` | `score`: `0.5913` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Mortensen, Kirsten Dunst and Oscar Isaac. Mick LaSalle describes "The Two Faces of January" as having "the allure of a thriller and the haunting quality of a character study." In September 2013, Amini delivered a screenwriting lecture as part of the BAFTA and BFI Screenwriters' Lecture Series. He has also given lectures at the Central Film School. Hossein Amini Hossein Amini (; born 18 January 1966) is a British-Iranian screenwriter and film director. Amini has worked as a screenwriter since the early 1990s. He was nominated for numerous awards for the 1997 film "The Wings of the Dove", including an
+~~~
+
+---
+
+## 3. `popqa_5351097` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** Who was the screenwriter for Orpheus Descending?
+- **Đáp án chuẩn (`ground_truth`):** Veena Sud *(aliases: Nicholas Austin Pizzolatto, Veena Cabreros Sud, Nic Pizzolatto, Veena Sud)*
+- **Tài liệu đích (`target_doc_ids`):** `doc0287`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The play *Orpheus Descending* was written by Tennessee Williams. The 1960 film adaptation, titled *The Fugitive Kind*, was written by screenwriters Tennessee Williams and Meade Roberts. The provided documents do not explicitly name the screenwriter for the 1990 television film adaptation, though it is described as a faithful version of the stage play.
+- **Điểm số:** EM = `0.00` | Faithfulness = `0.60` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** **Document: Screenwriting Credits for *Orpheus Descending***  The play *Orpheus Descending* was written by Tennessee Williams.   Regarding its adaptation into the 1960 motion picture titled *The Fugitive Kind*, the screenwriters were **Tennessee Williams** and **Meade Roberts**.  If you are inquiring about a different adaptation or a specific teleplay version, I don't know.
+- **Lý do Judge:** Faithfulness: The prediction introduces details not found in the retrieval text (specifically, that the 1960 film was written by Meade Roberts and the year 1960 itself). 
+
+Correctness: The prediction completely misses the correct answer provided in the Ground Truth (Veena Sud, referring to the television episode "Orpheus Descending").
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Tennessee Williams and Meade Roberts
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not know.
+- **Answer Refinement** (EM=`0.00` | Faith=`0.00` | Corr=`0.00`): Tennessee Williams (the play was adapted for the 1990 television film by Tennessee Williams).
+  - *Initial Answer (`P_INIT`):* Tennessee Williams and Meade Roberts
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc0292` | `title`: `Orpheus Descending` | `score`: `0.7451` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Orpheus Descending Orpheus Descending is a play by Tennessee Williams. It was first presented on Broadway in 1957 where it enjoyed a brief run (68 performances) with only modest success. It was revived on Broadway in 1989, directed by Peter Hall and starring Vanessa Redgrave and Kevin Anderson. The production ran for 13 previews and 97 performances. The play is a rewrite of an earlier play by Williams called "Battle of Angels", which was written in 1940. Williams wrote the character of Myra Torrance for Tallulah Bankhead, but she turned down the role, saying "The play is impossible, darling, but
+~~~
+
+**Chunk 2** — `doc_id`: `doc0294` | `title`: `Orpheus Descending (film)` | `score`: `0.7445` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+down by cancer. Then Lady Torrance meets the orpheuse, a young man named Val Xavier (Kevin Anderson), an Elvis Presley-inspired drifter. A romantic entanglement ensues as Lady Torrance puts behind the misery of marriage behind her and finds passion and happiness with Val. Orpheus Descending (film) Orpheus Descending is a 1990 American television film starring Vanessa Redgrave and directed by Peter Hall. It is an adaptation of Tennessee Williams' play of the same name. Hall had directed Redgrave in an acclaimed Broadway production of the play a year earlier. The stage actors such as Redgrave, Kevin Anderson and Brad Sullivan
+~~~
+
+**Chunk 3** — `doc_id`: `doc0290` | `title`: `Orpheus Descending` | `score`: `0.7389` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Fugitive Kind"; it was directed by Sidney Lumet, and flopped like the stage production. "Orpheus Descending", a more faithful version – a film adaptation of the Peter Hall stage production – was released in 1990, starring Vanessa Redgrave. The play was also adapted as a two-act opera by Bruce Saylor and J. D. McClatchy in 1994. Orpheus Descending Orpheus Descending is a play by Tennessee Williams. It was first presented on Broadway in 1957 where it enjoyed a brief run (68 performances) with only modest success. It was revived on Broadway in 1989, directed by Peter Hall and starring Vanessa
+~~~
+
+**Chunk 4** — `doc_id`: `doc0293` | `title`: `Orpheus Descending (film)` | `score`: `0.7275` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Orpheus Descending (film) Orpheus Descending is a 1990 American television film starring Vanessa Redgrave and directed by Peter Hall. It is an adaptation of Tennessee Williams' play of the same name. Hall had directed Redgrave in an acclaimed Broadway production of the play a year earlier. The stage actors such as Redgrave, Kevin Anderson and Brad Sullivan reprised their roles for the film. Lady Torrance (Redgrave) is introduced as a disillusioned character; her Sicilian father was murdered by the Ku Klux Klan and she's been trapped in a miserable marriage for twenty years. Her tyrannical and bigoted husband is struck
+~~~
+
+**Chunk 5** — `doc_id`: `doc0295` | `title`: `Orpheus Descending` | `score`: `0.7067` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+sit down and have a drink with me." The production premiered on Broadway the same year, starring Miriam Hopkins. It was the first produced play written by Williams and by his account it "failed spectacularly". "Battle of Angels" remained un-produced in New York for 34 years, until the Circle Repertory Company opened their sixth season with it in 1974, directed by Marshall W. Mason. When "Orpheus Descending" appeared in 1957, Williams wrote: "On the surface it was and still is the tale of a wild-spirited boy who wanders into a conventional community of the South and creates the commotion of
+~~~
+
+---
+
+## 4. `popqa_2964325` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** Who was the director of The Band?
+- **Đáp án chuẩn (`ground_truth`):** Avi Nesher *(aliases: Avi Nesher)*
+- **Tài liệu đích (`target_doc_ids`):** `doc0326`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** "The Band" was a rock group and did not have a "director." The 1978 documentary film about them, *The Last Waltz*, was directed by Martin Scorsese.
+- **Điểm số:** EM = `0.00` | Faithfulness = `0.00` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** **Document: The Band**  **Director:** I don't know.  **Context:** "The Band" is a Canadian-American rock group formed in Toronto in 1967. As a musical ensemble, the group did not have a "director." However, they were the subject of the 1978 concert documentary film titled *The Last Waltz*, which was directed by Martin Scorsese.
+- **Lý do Judge:** The prediction is entirely unfaithful to the provided retrieval sources, relying on outside knowledge about the rock group "The Band" and the film *The Last Waltz*. Furthermore, it is incorrect, as the question refers to the 1978 Israeli film *The Band* directed by Avi Nesher.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Martin Scorsese
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not know.
+- **Answer Refinement** (EM=`0.00` | Faith=`0.00` | Corr=`0.00`): Martin Scorsese (who directed the 1978 concert film *The Last Waltz* about the group)
+  - *Initial Answer (`P_INIT`):* Martin Scorsese
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc0309` | `title`: `Band of the Hour` | `score`: `0.6169` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+keep the name. The band was founded in 1933 by Walter E. Shaeffer, who had served with the United States Marine Band as a musician and concertmaster. During the 1950s, composer Henry Fillmore became a major patron of the band. He provided funding for the construction of Henry Fillmore Band Hall, the band's home base. Fred McCall was Director of Bands from 1948 to 1971, when he became Director Emeritus. William B. Russell was Director of Bands from 1972 to 1991. Michael Mann served as the band's director as well as Associate Director of Bands from 1991 to 2000. In
+~~~
+
+**Chunk 2** — `doc_id`: `doc0313` | `title`: `UCLA Bruin Marching Band` | `score`: `0.6013` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Wyclef Jean appeared in the video as the Band's Drum Major, and also played the marching snare drum. The music video received heavy rotation on MTV and BET. Notable directors of the band include W. G. Powell, the first director of the ROTC band, Ben Laietsky 1928-31 (former member of the Sousa Band), Leroy Allen 1934-47, Patton McNaughton 1947-51, Clarence Sawhill 1952-72, assistant director Kelly James 1955-81, and Robert Winslow 1972-74. The current director of the marching band since 1982 is Gordon Henderson who is a graduate of the University of Kentucky. The previous assistant directors of the marching band
+~~~
+
+**Chunk 3** — `doc_id`: `doc0315` | `title`: `Director of Bands` | `score`: `0.5932` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+number of standard conventions have developed. Music Education for Aspiring Director of Bands Director of Bands A Director of Bands is the head figure of a marching or concert form of bands, a person who leads a musical ensemble. The Director, by history and tradition, must know all the concepts of music and must be able to teach all different kinds of instrumental musicians in order to make a performance at a certain dateline before the scheduled performance. Most students attend a four-year university to earn a Bachelor's degree in music. Degrees earned after a Bachelor's are a Master's degree
+~~~
+
+**Chunk 4** — `doc_id`: `doc1082` | `title`: `The Moons` | `score`: `0.5771` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+to complete The Moons line-up. The final single to come from the album late in 2012 was the song Something Soon. The song featured Paul Weller and completed the trilogy of collectors singles. A music video was made also featuring Weller and became a hot favourite to Moons fans and the indie scene. All of The Moons videos were made by director Joe Connor who had already worked with many bands such as The Courteeners, Band of Skulls and Paul Weller. Joe's work for The Moons undoubtedly give the band the perfect transition to screen. The Moons loyalty to Joe
+~~~
+
+**Chunk 5** — `doc_id`: `doc0317` | `title`: `Phi Beta Mu` | `score`: `0.5770` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+The 2017 recipient of this prestigious award was the Plano East Senior High School Band, from Plano, Texas, under the direction of Director of Bands, Mr. Evelio Villarreal, and Associate Directors Mr. John Brennan and Mr. Lee Redfearn III. The 2017 receiver of this award is Jerry Junkin, the director of bands at the University of Texas. The 2017 receiver for this award is Dennis Fisher, who is currently a guest director of the Volga Band in Saratov, Russia. Phi Beta Mu Phi Beta Mu, International Bandmasters' Fraternity (ΦΒΜ), is an honorary fraternity for band directors. The fraternity was designed
+~~~
+
+---
+
+## 5. `popqa_1694258` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** What genre is Confession?
+- **Đáp án chuẩn (`ground_truth`):** alternative metal *(aliases: alternative metal, alt-metal, Alternative Metal)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The term "Confession" refers to two distinct concepts in the provided documents: 
+1. As a genre, a "Confession album" (or "confession book") was a popular late 19th-century British autograph book that replaced free-form poetry with a formulaic set of questions for friends to answer. This genre is considered the precursor to modern formats like the Proust Questionnaire and children's "friendship books." 
+2. As a dramatic device, "confession" refers to the specific narrative revelations or monologues provided by characters in the play *In the Blood* to disclose personal secrets and motivations within the framework of a classic tragedy.
+- **Điểm số:** EM = `0.00` | Faithfulness = `1.00` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** I don't know
+- **Lý do Judge:** The prediction is completely faithful to the provided retrieval documents, which do not contain information about the music artist/band "Confession". However, compared to the ground truth ("alternative metal"), the prediction is completely incorrect.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Psychological thriller
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): The confession album was a type of autograph book popular in late nineteenth-century Britain.
+- **Answer Refinement** (EM=`0.00` | Faith=`0.50` | Corr=`0.00`): The term "Confession" can refer to a historical genre of "confession books" or "confession albums," which were popular in late 19th-century Britain as a type of autograph book containing a formulaic questionnaire. In literature and film, however, the title is frequently used for works in the psychological thriller or drama genres.
+  - *Initial Answer (`P_INIT`):* Psychological thriller
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc0384` | `title`: `Confession album` | `score`: `0.7402` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+answer. He begins: My favorite virtue, I confess, is chivalrous devotedness, My favorite quality in man, the manful genius that can With iron will and eye sublime, up to the heights of empire climb; Although in woman, as I think, gentleness is perfection's pink This ubiquity was accompanied by a certain exasperation. In a novel of 1886, a character asks: ""A propos" of the confessional, did any of you ever come under the torture of that modern Inquisition, the 'Confession Book?'" Early twentieth century writers look back on the books as a long unfashionable genre. A writer in 1915 records:
+~~~
+
+**Chunk 2** — `doc_id`: `doc0372` | `title`: `Confession album` | `score`: `0.6925` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+in their own answer to the question Confession album The confession album, or confession book, was a kind of autograph book popular in late nineteenth century Britain. Instead of leaving free room for invented or remembered poetry, it provided a formulaic catechism. The genre died out towards the end of the century, with occasional brief revivals in the twentieth century. The same kind of form is now found in the Dutch "vriendenboek" ("friends book") and German "Freundschaftsbuch" ("friendship book"), used by small children; and the questions that the confession album contained live on in the Proust Questionnaire often used for
+~~~
+
+**Chunk 3** — `doc_id`: `doc0371` | `title`: `Confession album` | `score`: `0.6798` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Confession album The confession album, or confession book, was a kind of autograph book popular in late nineteenth century Britain. Instead of leaving free room for invented or remembered poetry, it provided a formulaic catechism. The genre died out towards the end of the century, with occasional brief revivals in the twentieth century. The same kind of form is now found in the Dutch "vriendenboek" ("friends book") and German "Freundschaftsbuch" ("friendship book"), used by small children; and the questions that the confession album contained live on in the Proust Questionnaire often used for celebrity interviews. The questions posed in a
+~~~
+
+**Chunk 4** — `doc_id`: `doc0383` | `title`: `Confession album` | `score`: `0.6727` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+1870. For some of these, she sent the questions to friends, asking them to fill them out and return them. Her comments in a letter of November 1865 suggest that she regarded the genre as a novelty: I have a whole book filled up in that way and the answers are very amusing when compared with one another. These Confession books have put albums and stamp books quite into the shade. … I should much like to have answers. It is more interesting and amusing than a mere Autograph. By the end of the decade, the printed and bound confession
+~~~
+
+**Chunk 5** — `doc_id`: `doc0367` | `title`: `In the Blood (play)` | `score`: `0.6464` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+thoughts near the end. The Doctor's confession is how Hester gave herself to help him out of despair of being alone. The Welfare lady's confession is her first threesome experience thanks to Hester's assistance. Amiga Gringa's confession is what sexual experience Hester and she had to make money together. Reverend D's confession is how Hester's predicament turned him toward God. Chilli's confession is reflecting on young love and how times change. Finally, Hester's confession is about men's quick love and that she should have thousands of bad children. The genre of In The Blood fits with classic tragedy, similar to
+~~~
+
+---
+
+## 6. `popqa_4086375` — [ERR_01 — CÓ GOLD CHUNK NHƯNG SUY LUẬN SAI]
+
+- **Câu hỏi:** Who was the screenwriter for Face to Face?
+- **Đáp án chuẩn (`ground_truth`):** Michael Rymer *(aliases: Michael Rymer)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `True` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The screenwriter for the 2011 film *Face to Face* is David Williamson (based on his play), while the screenwriter for the 1976 film *Face to Face* (*Ansikte mot ansikte*) is Ingmar Bergman.
+- **Điểm số:** EM = `0.00` | Faithfulness = `0.00` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** The 1976 film *Face to Face* (*Ansikte mot ansikte*), directed by Ingmar Bergman, was written by **Ingmar Bergman**.
+- **Lý do Judge:** The prediction is not faithful to the retrieval source, as the source only states David Williamson wrote the play upon which the film is based (not the screenplay), and it makes no mention of the 1976 film or Ingmar Bergman. Furthermore, the prediction is incorrect as it fails to identify Michael Rymer as the screenwriter.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Ingmar Bergman
+- **Standard RAG** (EM=`0.00` | Faith=`0.00` | Corr=`0.00`): David Williamson
+- **Answer Refinement** (EM=`0.00` | Faith=`0.00` | Corr=`0.00`): Ingmar Bergman wrote the 1976 film Face to Face.
+  - *Initial Answer (`P_INIT`):* Ingmar Bergman
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc0448` | `title`: `Face to Face (2011 film)` | `score`: `0.6975` | ✅ `[CHỨA ĐÁP ÁN]`
+~~~text
+Face to Face (2011 film) Face to Face (2011) is an independent Australian film directed by Michael Rymer, based on the play of the same name, written by Australian playwright David Williamson. The film stars Vince Colosimo, Sigrid Thornton, Luke Ford and Matthew Newton. A young construction worker rams into the back of his boss's Jaguar in a fit of anger at being sacked. Rather than fronting court, he’s given the chance to explain his actions in a community conference. This face-to-face confrontation between the young man, his boss, his boss's wife, co-workers, best mate and mother lifts the lid
+~~~
+
+**Chunk 2** — `doc_id`: `doc0431` | `title`: `The King's Face` | `score`: `0.6579` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+based on the story about a face-reading fortuneteller who gets caught up in a political battle for the throne. The film sold 9 million tickets in 2013, and two books in the series (backstories for the characters in the film) have been released thus far. Jupiter Film said they approached KBS Media in 2012 about a 24-episode TV drama adaptation of "The Face Reader" and handed over scripts and outlines, and mentioned "War of Money" screenwriter Lee Hyang-hee as a good candidate for penning the remake. But KBS Media and Jupiter Film could not agree on terms and negotiations fell
+~~~
+
+**Chunk 3** — `doc_id`: `doc0441` | `title`: `The King's Face` | `score`: `0.6323` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+through. Jupiter Film alleged that after KBS Media backed out of the deal, the latter took the idea and made their own version, including hiring the screenwriter they'd suggested. KBS in turn issued the following statement: ""The King's Face" is a totally different drama in people, era, and setting, with different plot and conflict structure, and mode of expression from "The Face Reader"." While waiting for the court's final decision, KBS decided to go ahead with the production and made casting announcements. The court ruling in November 2014 was in KBS's favor, stating that there was no plagiarism involved. The
+~~~
+
+**Chunk 4** — `doc_id`: `doc1494` | `title`: `Screenwriter` | `score`: `0.6224` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Screenwriter A screenplay writer (also called screenwriter for short), scriptwriter or scenarist, is a writer who practices the craft of screenwriting, writing screenplays on which mass media, such as films, television programs and video games, are based. Screenwriting is a freelance profession. No education is required to become a professional screenwriter, just good storytelling abilities and imagination. Screenwriters are not hired employees but contracted freelancers. Most, if not all, screenwriters start their careers writing on speculation (spec) and so write without being hired or paid for it. If such a script is sold, it is called a spec script. What
+~~~
+
+**Chunk 5** — `doc_id`: `doc0428` | `title`: `Alice Wu` | `score`: `0.6037` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+computer science, but began writing a novel while working at Microsoft. Deciding the story would work better as a film, she signed up for a screenwriting class, in which she penned the feature script "Saving Face". Encouraged by her screenwriting teacher, she left Microsoft in the late 1990s to try to turn the script into a film, giving herself a five-year window. Production had begun when she reached the fifth year. In 2001, the script for "Saving Face" won the Coalition of Asian Pacifics in Entertainment screenwriting award. "Saving Face" was released in 2004 and is her most noted work.
+~~~
+
+---
+
+## 7. `popqa_5035834` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** What sport does Lukáš Bodeček play?
+- **Đáp án chuẩn (`ground_truth`):** association football *(aliases: football, association football, soccer)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The provided documents do not contain information regarding an individual named Lukáš Bodeček; therefore, it is not possible to answer what sport he plays based on the provided context.
+- **Điểm số:** EM = `0.00` | Faithfulness = `1.00` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** I don't know
+- **Lý do Judge:** The prediction faithfully reflects that the retrieval source contains no information about Lukáš Bodeček. However, it fails to provide the correct answer ("association football") matching the ground truth.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Floorball
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not know.
+- **Answer Refinement** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not have information about a sport played by Lukáš Bodeček, as he is not mentioned in the provided documents.
+  - *Initial Answer (`P_INIT`):* I don't know
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc0536` | `title`: `Lukáš Plšek` | `score`: `0.6782` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Lukáš Plšek Lukáš Plšek (born 15 September 1983) is a Czech ice hockey goaltender. Plšek began his career with HC Vsetín playing in the under-18 and under-20 league before moving to the full squad. He spent six seasons with Vsetín, where he was mostly a backup goalie, only playing 21 games in total. He also played for various second tier teams in aid of development. In 2005 he moved to Zlín but only played four games for them as once again he was sent to the second liga for development. In 2006, Plšek moved to Denmark to join IK Aarhus
+~~~
+
+**Chunk 2** — `doc_id`: `doc0541` | `title`: `Lukáš Bohunický` | `score`: `0.6778` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Lukáš Bohunický Lukáš Bohunický (born October 30, 1987) is a Slovak professional ice hockey defenceman. He is currently playing for Motor České Budějovice of the 1st Czech Republic Hockey League. Bohunický has played professionally for HC Slovan Bratislava in the Slovak Extraliga and HK Ruzinov 99 Bratislava in Slovak 2.Liga. He spent his Junior Hockey career playing two seasons for the Kootenay Ice of the Canadian Western Hockey League. He has also played on the Slovakia men's national under-18 ice hockey team in the IIHF World U18 Championship and Slovakia's national under-17 ice hockey team in the World Under-17 Hockey
+~~~
+
+**Chunk 3** — `doc_id`: `doc0546` | `title`: `Lukáš Bohunický` | `score`: `0.6762` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Challenge. On February 8, 2012, he was signed by the Missouri Mavericks of the Central Hockey League for the remainder of their 2011-12 season. On October 19, 2012, he signed with BK Mladá Boleslav. Lukáš Bohunický Lukáš Bohunický (born October 30, 1987) is a Slovak professional ice hockey defenceman. He is currently playing for Motor České Budějovice of the 1st Czech Republic Hockey League. Bohunický has played professionally for HC Slovan Bratislava in the Slovak Extraliga and HK Ruzinov 99 Bratislava in Slovak 2.Liga. He spent his Junior Hockey career playing two seasons for the Kootenay Ice of the Canadian
+~~~
+
+**Chunk 4** — `doc_id`: `doc0545` | `title`: `Lukáš Smítal` | `score`: `0.6744` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Lukáš Smítal Lukáš Smítal (born 15 August 1974) is a Czech professional ice hockey right winger who currently plays for and coaches the Bracknell Bees in the English Premier Ice Hockey League. Smítal rejoined the Bees after four seasons with local rival club, the Guildford Flames. Smítal played for the Czech Republic U-20 (under 20 years old) team in 1994, where he scored two points in six games. Smítal spent most of his career (1996–99, 2000–04) in North America playing in the ECHL and the AHL. Smítal holds the record for most goals scored as a member of the former
+~~~
+
+**Chunk 5** — `doc_id`: `doc0543` | `title`: `Lukáš Nachtman` | `score`: `0.6722` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Lukáš Nachtman Lukáš Nachtman (born 11 May 1984 in Prague) is a Czech footballer who plays for FC Neded in the Slovak Third League. Nachtman began his career with FC Tempo Prague and joined Junior Praha in 1997, where he played for one year, signing for SK Slavia Prague in 1998. He played for the reserve team of Slavia before making his début for the senior side on 2 August 2003 against FK Chmel Blšany. In 2004 Nachtman joined Blšany on loan. Nachtman subsequently returned to Slavia before signing for Slovak side FC Rimavská Sobota on 28 February 2008. He
+~~~
+
+---
+
+## 8. `popqa_1934027` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** Who was the screenwriter for Frenchy?
+- **Đáp án chuẩn (`ground_truth`):** Jean-Claude Van Damme *(aliases: Muscles from Brussels, Jean Claude van Damme, JCVD, Jean-Claude Van Damme)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The screenwriter for the 1950 film *Frenchie* was Oscar Brodney.
+- **Điểm số:** EM = `0.00` | Faithfulness = `0.00` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** I don't know
+- **Lý do Judge:** The prediction is entirely unfaithful to the retrieval source, as the name Oscar Brodney does not appear anywhere in the provided documents. Furthermore, the prediction is incorrect, referring to a different film (*Frenchie* from 1950) rather than the film *Frenchy* written by Jean-Claude Van Damme.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): S.J. Perelman
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not know.
+- **Answer Refinement** (EM=`0.00` | Faith=`0.00` | Corr=`0.00`): The screenwriter for the 1950 film Frenchie was Oscar Brodney.
+  - *Initial Answer (`P_INIT`):* I don't know
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc0598` | `title`: `Frenchie` | `score`: `0.6803` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+and Tom kills him in self-defense. When things look bleak for him, Diane confesses that it was she who killed her husband. Tom assumes that Frenchie will leave town now, but Frenchie goes into a cell, closes the door and throws away the key, letting Tom know she's not going anywhere. Frenchie Frenchie is a 1950 American Technicolor Western film directed by Louis King starring Joel McCrea and Shelley Winters. The plot is loosely based on the western "Destry Rides Again". Frank Dawson is killed in the town of Bottleneck by his double-crossing partner Jack Lambert, leaving a young girl
+~~~
+
+**Chunk 2** — `doc_id`: `doc0605` | `title`: `Frenchie` | `score`: `0.6682` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+the casino the Scarlet Angel but learns that sheriff Tom Banning has cleaned up the town, forcing gamblers to go to nearby Chuckaluck, where the man in charge is Lambert. Frenchie gets in touch with Lance Cole, a man who helped her in New Orleans, and asks him to come to Bottleneck to run the Scarlet Angel with her. Lambert's gambling interests are threatened, so he plans to ambush Cole's stage. Tom intervenes and prevents bloodshed. Cole is in love with Frenchie and suspicious that Tom might be taking an interest in her. Tom's former fiancee, Diane, is jealous, too.
+~~~
+
+**Chunk 3** — `doc_id`: `doc0595` | `title`: `Frenchie` | `score`: `0.6658` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+She ended up marrying a rich banker, Clyde Gorman, only for his money. She and her husband rally the Bottleneck townspeople to get rid of these new gamblers in town. Frenchie visits her father's grave, seen by Tom, who guesses correctly that she is Dawson's daughter. He rides to Chuckaluck to prevent trouble, but Lambert tries to shoot him. The men of Bottleneck who want Frenchie gone head for the hills when she lies to them about a gold discovery there. Diane declares her love to Tom, who rejects her. Diane goes to the Scarlet Angel to confront Frenchie and
+~~~
+
+**Chunk 4** — `doc_id`: `doc0602` | `title`: `Frenchie` | `score`: `0.6514` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+lets it slip that her husband is Lambert's silent partner. The women get into a fight, which Tom breaks up. Frenchie now knows the identities of the two men who murdered her dad. When she decides against vengeance, Cole figures she won't kill Gorman because that would make Diane a widow, free to be with Tom. An unknown figure shoots Gorman in the back. Tom is accused and locked up in his own jail. Frenchie organizes a jailbreak, but Tom is suspicious because he thinks Frenchie could be setting him up to be gunned down by a posse. Lambert draws
+~~~
+
+**Chunk 5** — `doc_id`: `doc1494` | `title`: `Screenwriter` | `score`: `0.6501` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Screenwriter A screenplay writer (also called screenwriter for short), scriptwriter or scenarist, is a writer who practices the craft of screenwriting, writing screenplays on which mass media, such as films, television programs and video games, are based. Screenwriting is a freelance profession. No education is required to become a professional screenwriter, just good storytelling abilities and imagination. Screenwriters are not hired employees but contracted freelancers. Most, if not all, screenwriters start their careers writing on speculation (spec) and so write without being hired or paid for it. If such a script is sold, it is called a spec script. What
+~~~
+
+---
+
+## 9. `popqa_1159774` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** Who was the screenwriter for One on One?
+- **Đáp án chuẩn (`ground_truth`):** Kim Ki-duk *(aliases: Kim Ki-duk, Ki-duk Kim, Kim Gi-deok)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The screenwriters for the 1977 film *One on One* were Robby Benson and Jerry Segal.
+- **Điểm số:** EM = `0.00` | Faithfulness = `0.00` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** **Document: Screenwriters for *One on One***  The 1977 film *One on One* was written by **Robby Benson** and **Jerry Segal**.
+- **Lý do Judge:** The prediction is entirely unsupported by the provided retrieval source, which contains no information about the film *One on One* or its writers. Additionally, the prediction fails to match the ground truth, which identifies Kim Ki-duk as the screenwriter.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Robby Benson and Jerry Segal
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not know.
+- **Answer Refinement** (EM=`0.00` | Faith=`0.00` | Corr=`0.00`): Robby Benson and Jerry Segal
+  - *Initial Answer (`P_INIT`):* Robby Benson and Jerry Segal
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc1494` | `title`: `Screenwriter` | `score`: `0.6182` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Screenwriter A screenplay writer (also called screenwriter for short), scriptwriter or scenarist, is a writer who practices the craft of screenwriting, writing screenplays on which mass media, such as films, television programs and video games, are based. Screenwriting is a freelance profession. No education is required to become a professional screenwriter, just good storytelling abilities and imagination. Screenwriters are not hired employees but contracted freelancers. Most, if not all, screenwriters start their careers writing on speculation (spec) and so write without being hired or paid for it. If such a script is sold, it is called a spec script. What
+~~~
+
+**Chunk 2** — `doc_id`: `doc1499` | `title`: `Screenwriter` | `score`: `0.6058` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+a screenwriter. The initiator of the project gets the exclusive writing assignment. They are referred to as "exclusive" assignments or "pitched" assignments. Screenwriters who often pitch new projects, whether original or an adaptation, often do not have to worry about competing for assignments and are often more successful. When word is put out about a project a film studio, production company, or producer wants done, they are referred to as "open" assignments. Open assignments are more competitive. If screenwriters are competing for an open assignment, more-established writers usually win the assignments. A screenwriter can also be approached and personally offered
+~~~
+
+**Chunk 3** — `doc_id`: `doc1495` | `title`: `Screenwriter` | `score`: `0.5971` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+dead. Most professional screenwriters in the U.S. are unionized and are represented by the Writers Guild of America. Although membership in the WGA is recommended, it is not required of a screenwriter to join. The WGA is the final arbiter on awarding writing credit for projects under its jurisdiction. The WGA also looks upon and verifies film copyright materials. Screenwriter A screenplay writer (also called screenwriter for short), scriptwriter or scenarist, is a writer who practices the craft of screenwriting, writing screenplays on which mass media, such as films, television programs and video games, are based. Screenwriting is a freelance
+~~~
+
+**Chunk 4** — `doc_id`: `doc0673` | `title`: `Josann McGibbon` | `score`: `0.5874` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+played one of her episodes against pre-fame Kathy Najimy, who lost on her appearance. Josann McGibbon Josann McGibbon is an American screenwriter working in partnership with Sara Parriott. The team's first major success as a screenwriter was the early Brad Pitt film, "The Favor". Their biggest hits since then include "Three Men and a Little Lady" and "Runaway Bride". In 2007, McGibbon and Parriott co-wrote and produced the hit Debra Messing miniseries, "The Starter Wife". "The Starter Wife" received 10 Emmy nominations in 2007, including for best screenwriting, and won one Emmy Award. It was also nominated for Golden Globe
+~~~
+
+**Chunk 5** — `doc_id`: `doc0685` | `title`: `Austin Film Festival` | `score`: `0.5768` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+at the creative process behind the making of popular movies and television shows. The series consists of footage from AFF panels and screenings, featuring screenwriters and filmmakers discussing their talents and films. Each episode is aired with one or two short films that have been previously screened at the Festival with an introduction from the film's writer or director. In October 2013, AFF published "On Story--Screenwriters and Their Craft" with the University of Texas Press. This book presents the advice of award-winning screenwriters who have appeared on the show "On Story", including John Lee Hancock, Peter Hedges, Lawrence Kasdan, Whit
+~~~
+
+---
+
+## 10. `popqa_1474135` — [ERR_01 — CÓ GOLD CHUNK NHƯNG SUY LUẬN SAI]
+
+- **Câu hỏi:** What genre is Johnny Harris?
+- **Đáp án chuẩn (`ground_truth`):** pop music *(aliases: Pop, pop, pop music)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `True` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The term "Johnny Harris" refers to different individuals. The musician Johnny Harris (born 1932) is a composer, producer, arranger, and musical director whose background includes big band music and the beat group "The Shubdubs." Another individual using the name "Johnny Harris" was a piano player who toured as an impersonator of the vocal group The Ink Spots.
+- **Điểm số:** EM = `0.00` | Faithfulness = `1.00` | Correctness = `0.10`
+- **Internal Passage (`P_GEN`):** I don't know
+- **Lý do Judge:** The prediction is completely supported by the provided retrieval source documents. However, it fails to directly answer the question with the correct primary genre specified in the ground truth ("pop music").
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Documentary/Video Journalism
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not know.
+- **Answer Refinement** (EM=`0.00` | Faith=`0.60` | Corr=`0.00`): "Johnny Harris" is not a genre; it is a common name shared by several notable individuals, including a popular YouTuber and documentary filmmaker, a Scottish composer and musician, an English actor and screenwriter, and a former American football player.
+  - *Initial Answer (`P_INIT`):* Documentary / Video Essay
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc0827` | `title`: `Johnny Harris (musician)` | `score`: `0.7252` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Johnny Harris (musician) Johnny Harris (born John Stanley Livingstone Harris in 1932) is a Scottish-born composer (of Welsh parentage), producer, arranger, conductor, and musical director. He has lived in the U.S. since 1972. Johnny Harris was born in Edinburgh, Scotland and is a graduate of the Guildhall School of Music in London. Originally a trumpet player with the Norman Burns band & big bands led by Vic Lewis, Ken Mackintosh, Cyril Stapleton and then a member of the short-lived beat group The Shubdubs with drummer Jimmie Nicol and organist Roger Coulam. In 1964, he recorded a Beatles cover version album
+~~~
+
+**Chunk 2** — `doc_id`: `doc0828` | `title`: `Johnny Harris (musician)` | `score`: `0.7198` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+(arranger/producer/musical director) Johnny Harris (musician) Johnny Harris (born John Stanley Livingstone Harris in 1932) is a Scottish-born composer (of Welsh parentage), producer, arranger, conductor, and musical director. He has lived in the U.S. since 1972. Johnny Harris was born in Edinburgh, Scotland and is a graduate of the Guildhall School of Music in London. Originally a trumpet player with the Norman Burns band & big bands led by Vic Lewis, Ken Mackintosh, Cyril Stapleton and then a member of the short-lived beat group The Shubdubs with drummer Jimmie Nicol and organist Roger Coulam. In 1964, he recorded a Beatles cover
+~~~
+
+**Chunk 3** — `doc_id`: `doc0826` | `title`: `Johnny Harris (actor)` | `score`: `0.6935` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+as winning two National Film Awards for 'Best Action' and 'Best Breakthrough Performance'. Harris also received a Writers Guild of Great Britain 'Best Debut Screenplay' Award nomination. and BIFA Award Nominations for 'Best Actor' and 'Best Debut Screenplay' In 2018 Harris returned to our television screens to play Agamemnon in the BBC / Netflix series "". Filming took place on location in Cape Town, South Africa. https://www.bigissue.com/interviews/johnny-harris-jawbone-love-letter-period-life/ Johnny Harris (actor) Johnny Harris (born 3 November 1973) is an English actor, screenwriter and producer best known for his roles in film and television, including "", "Jawbone", "This is England '86", "Snow
+~~~
+
+**Chunk 4** — `doc_id`: `doc0834` | `title`: `Johnnie Harris` | `score`: `0.6753` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Johnnie Harris Johnnie Harris (born August 21, 1972) is a former American football defensive back. He played in the Arena Football League for the Tampa Bay Storm (1996–1998), Orlando Predators (2005), Grand Rapids Rampage (2006–2007), Philadelphia Soul (2007) and Dallas Desperados (2008). Harris also played in the National Football League as a defensive back for the Oakland Raiders (1999–2001) and the New York Giants (2000–2003). Harris also played two seasons in the Canadian Football League (1996–1997) winning a Grey Cup championship both times. He played one with the San Antonio Texans (1995) and two with the Toronto Argonauts Harris was
+~~~
+
+**Chunk 5** — `doc_id`: `doc0836` | `title`: `Ace Harris` | `score`: `0.6570` | ✅ `[CHỨA ĐÁP ÁN]`
+~~~text
+Pop hits including "Whispering Grass", "Maybe", "We Three (My Echo, My Shadow & Me)", "Java Jive", "I'll Never Smile Again", "I'd Climb The Highest Mountain", "We'll Meet Again", "Do I Worry", "Until The Real Thing Comes Along", "I Don't Want To Set The World On Fire", "Someone's Rocking My Dreamboat", "It's A Sin To Tell A Lie" and more. After Harris died in 1964, another Piano player named "Johnny Harris" toured with a group pretending to be The Ink Spots. This other "Johnny Harris" pretended to be the Johnny "Ace" Harris that recorded toured and appeared in movies with the
+~~~
+
+---
+
+## 11. `popqa_3731527` — [ERR_01 — CÓ GOLD CHUNK NHƯNG SUY LUẬN SAI]
+
+- **Câu hỏi:** What sport does Christophe Ott play?
+- **Đáp án chuẩn (`ground_truth`):** association football *(aliases: football, association football, soccer)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `True` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The provided documents do not contain information regarding a person named Christophe Ott; therefore, it is not possible to answer what sport he plays based on the provided context.
+- **Điểm số:** EM = `0.00` | Faithfulness = `1.00` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** I don't know
+- **Lý do Judge:** The prediction is completely faithful to the provided context, correctly identifying that the documents do not contain information about Christophe Ott. However, it does not provide the correct answer as specified in the ground truth.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Ice hockey
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not know.
+- **Answer Refinement** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): There is no publicly available information confirming that a professional athlete named Christophe Ott exists or plays a specific sport.
+  - *Initial Answer (`P_INIT`):* I don't know
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc0854` | `title`: `Alfredo Ott` | `score`: `0.6707` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+second division and in 2013 Ott comes back to CB Clavijo but this time for playing at LEB Oro. Alfredo Ott Alfredo Joseph Ott III (born January 27, 1983) is an American basketball player for Río Ourense Termal of Spain's LEB Oro. He previously played two years for the Worthing Thunder of England's EBL Division 1 (now in the BBL), and Dillard University Blue Devils of National Association of Intercollegiate Athletics (NAIA) Division One. Born and raised in New Orleans, Louisiana, Ott played college basketball at Dillard University from 2001 to 2005. He helped to lead the Bleu Devils to
+~~~
+
+**Chunk 2** — `doc_id`: `doc0850` | `title`: `Manuel Ott` | `score`: `0.6535` | ✅ `[CHỨA ĐÁP ÁN]`
+~~~text
+Manuel Ott Manuel Gelito Ott (born 6 May 1992) is a Filipino footballer who plays as a central midfielder for Ceres–Negros and represents the Philippines at international level. Born in Munich, Ott had his youth career at SV Ilmmünster, FSV Pfaffenhofen, and TSV 1860 München before eventually joining with FC Ingolstadt II in 2009. He signed for Ceres–Negros in July 2014. Ott was scouted to play for the Philippine national football team in 2010; a scout tasked to find potential players for the Philippine national team across Europe invited Ott for a trial training camp in Taiwan. At that time,
+~~~
+
+**Chunk 3** — `doc_id`: `doc0855` | `title`: `Brad Ott` | `score`: `0.6451` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Brad Ott Bradley Howell Ott (born December 29, 1969) is an American professional golfer who played on the Nationwide Tour. Ott joined the Nationwide Tour in 1996. In his rookie season he recorded three top-10 finishes including a runner-up finish. He then took a hiatus from the Tour and rejoined in 2002. In his return to the Tour he recorded two top-10 finished and a runner-up finish. He picked up his first win on Tour in 2004 at the Price Cutter Charity Championship. He played on the Nationwide Tour until 2008. Ott played on the Sunshine Tour in 1995 and
+~~~
+
+**Chunk 4** — `doc_id`: `doc0852` | `title`: `Brittany Ott` | `score`: `0.6321` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+I'm definitely going to stand up and help fight as much as I can." Brittany Ott Brittany "The Otter" Ott (born June 12, 1990 in St. Clair Shores, Michigan) is an American professional ice hockey player. Ott currently plays for the Boston Pride of the National Women's Hockey League (NWHL). She previously played two seasons for the Boston Blades in the Canadian Women's Hockey League. Ott played college hockey for the Maine Black Bears before declaring herself into the 2013 CWHL Draft. She is the first goaltender to have won the Clarkson Cup and the Isobel Cup in a career.
+~~~
+
+**Chunk 5** — `doc_id`: `doc0840` | `title`: `Brittany Ott` | `score`: `0.6313` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+watching goalies like Jonathan Quick, he's phenomenal, the way he moves. His lateral game is just unbelievable. I like watching Pekka Rinne. He's excellent, just does whatever it takes to make that save. Doesn't matter if it looks ugly or if it looks pretty, he's just going to make that save. Tuukka [Rask] is awesome to watch, like with his post coverage, he's down on his knees. That's not how I play it but it's still fun to watch players like that." Ott was born in St. Clair Shores, Michigan, part of Metro Detroit. She played her minor hockey for
+~~~
+
+---
+
+## 12. `popqa_5951309` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** Who was the producer of The Rescue?
+- **Đáp án chuẩn (`ground_truth`):** Samuel Goldwyn *(aliases: Samuel Goldfish, Szmuel Gelbfisz, Samuel Goldwyn)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** There are multiple films titled *The Rescue*:
+
+*   **The Rescue (1988):** Produced by **Laura Ziskin**.
+*   **The Rescue (2021 documentary):** Produced by **Elizabeth Chai Vasarhelyi, Jimmy Chin, John Battsek, and P.J. van Sandwijk**.
+
+If you are referring to a different production, please provide additional context such as the release year.
+- **Điểm số:** EM = `0.00` | Faithfulness = `0.50` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** **Document: Production Information for "The Rescue"**  **Question:** Who was the producer of The Rescue?  **Answer:** There are multiple films titled *The Rescue*. Please see the production details below:  *   **The Rescue (1988):** Produced by **Laura Ziskin**. *   **The Rescue (2021 documentary):** Produced by **Elizabeth Chai Vasarhelyi, Jimmy Chin, John Battsek, and P.J. van Sandwijk**.  If you are referring to a different film titled *The Rescue*, please provide additional context (such as the release year or genre), as I do not know which specific production you are inquiring about.
+- **Lý do Judge:** The prediction fails to identify the producer specified in the Ground Truth (Samuel Goldwyn), scoring 0.0 for correctness. For faithfulness, while the mention of Laura Ziskin for the 1988 film is supported by doc0895, the details about the 2021 documentary are not present in the provided retrieval sources.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): P.J. van Sandwijk, John Battsek, Elena Cosentini, and Jimmy Chin
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): Laura Ziskin
+- **Answer Refinement** (EM=`0.00` | Faith=`0.00` | Corr=`0.00`): The 2021 documentary film The Rescue was produced by E. Chai Vasarhelyi, Jimmy Chin, John Battsek, and P.J. van Sandwijk.
+  - *Initial Answer (`P_INIT`):* The 2021 documentary film The Rescue was produced by E. Chai Vasarhelyi, Jimmy Chin, John Battsek, and P.J. van Sandwijk.
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc0895` | `title`: `The Rescue (1988 film)` | `score`: `0.7358` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+The Rescue (1988 film) The Rescue is a 1988 adventure film about a group of teenagers who infiltrate a North Korean prison to rescue their Navy SEAL fathers. It was written by Michael J. Henderson, Jim Thomas, and John Thomas, produced by Laura Ziskin, and directed by Ferdinand Fairfax. The film stars Kevin Dillon, Ned Vaughn, Marc Price, Charles Haid, Christine Harnos, Ian Giatti, and James Cromwell. The film opens on a U.S. military base in South Korea. Personnel receives word that a U.S. Navy submarine has become disabled in international waters near North Korea. A team of four Navy
+~~~
+
+**Chunk 2** — `doc_id`: `doc0877` | `title`: `The Rescue (Doctor Who)` | `score`: `0.7219` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+while awaiting rescue. "The Rescue" was produced in a six-episode block with "The Romans" and was the first story produced in "Doctor Who" second production block. Rehearsals and recording took place from 30 November to 11 December 1964, entirely in-studio. The two episodes were watched by 12 and 13 million viewers in the UK respectively and have received generally positive reviews from critics, who praise the character-based storytelling, although plot holes were noted. Both episodes of "The Rescue" have been retained in the BBC archives, and the story has been novelised and released on VHS and DVD. The serial is
+~~~
+
+**Chunk 3** — `doc_id`: `doc0891` | `title`: `Rescue: Special Ops` | `score`: `0.6198` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Rescue: Special Ops Rescue: Special Ops is an Australian television drama series that first screened on the Nine Network in 2009. Filmed in and around Sydney, the program is produced by Southern Star Group with the assistance of Screen Australia and the New South Wales Government. The series focuses on a team of experienced professional paramedics who specialise in rescue operations. It premiered on Sunday 2 August 2009, and the season finale of the first season aired on Sunday 25 October. A second season screened from 28 June 2010. The third and final season consisting of 22 episodes screened from
+~~~
+
+**Chunk 4** — `doc_id`: `doc1646` | `title`: `The 33 (film)` | `score`: `0.6174` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+based on the events of the 2010 Copiapó mining accident, also known as the "Chilean mining accident". It is directed by Patricia Riggen and written by Mikko Alanne and José Rivera. Producer Mike Medavoy, who also produced "Apocalypse Now", worked with the miners, their families, and those involved to put the film together. On 13 August 2014, it was announced that "The 33" would be the first film to receive the Colombian Film Commission's incentive, which includes 40% for film services and 20% for film logistics services of the amount spent in the country. Antonio Banderas, who portrays "Super" Mario
+~~~
+
+**Chunk 5** — `doc_id`: `doc0881` | `title`: `Rescue Pets` | `score`: `0.6171` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Rescue Pets Rescue Pets are a plush toy series manufactured and marketed by MGA Entertainment. They are mainly dogs, but can be other animals such as a cat or penguin. The series was released in 2006 with the first Rescue Pets and Rescue Pets Puppies. Their expressions often make them look sad or pitiful to enhance their cuteness. Many of the television spots are produced by Image Line Media. Some Rescue Pets, known as "MyePets", include a secret code that can be entered online, enabling those who buy the toys to play games and take care of their pets online
+~~~
+
+---
+
+## 13. `popqa_5163170` — [ERR_01 — CÓ GOLD CHUNK NHƯNG SUY LUẬN SAI]
+
+- **Câu hỏi:** Who was the producer of Mickey?
+- **Đáp án chuẩn (`ground_truth`):** John Grisham *(aliases: John Grisham, John Ray Grisham Jr, John Ray Grisham, Jr.)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `True` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The producer of "Mickey" depends on the specific work:
+* For the **1918 film**, the producer was the Mabel Normand Feature Film Company (Mabel Normand).
+* For the **2004 film**, the producers were John Shepherd, Harry Connick Jr., and others.
+* For the **Mickey Mouse cartoons**, the producer was Walt Disney.
+* For the **1981 song by Toni Basil**, the producers were Mike Chapman and Nicky Chinn.
+- **Điểm số:** EM = `0.00` | Faithfulness = `0.30` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** **Document: Production Information for "Mickey"**  The identity of the producer for "Mickey" depends on the specific work being referenced, as the title has been used for various media projects. Please see the clarifications below:  *   **"Mickey" (2004 film):** The producers of this film were John Shepherd, Harry Connick Jr., and others. *   **"Mickey" (1918 film):** The producer of this silent film was Mabel Normand. *   **"Mickey" (Toni Basil song):** The producers of the 1981 hit single "Mickey" were Mike Chapman and Nicky Chinn. *   **Mickey Mouse (Character):** If you are referring to th
+- **Lý do Judge:** The prediction fails to identify John Grisham as the producer, matching neither the Ground Truth nor providing the correct producer for the 2004 film. In addition, much of the prediction (such as the 1981 Toni Basil song and specific producer names for the 2004 film) is not supported by the provided Retrieval Source.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Mike Chapman
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): The Mabel Normand Feature Film Company
+- **Answer Refinement** (EM=`0.00` | Faith=`0.00` | Corr=`0.00`): Mike Chapman
+  - *Initial Answer (`P_INIT`):* Mike Chapman
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc0984` | `title`: `Mickey (1918 film)` | `score`: `0.7049` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+of $8 million and made on a budget of $250,000. Mickey (1918 film) Mickey is a 1918 silent comedy-drama film starring Mabel Normand, directed by F. Richard Jones and James Young, and written by J.G. Hawks. The movie was produced by the Mabel Normand Feature Film Company. Mickey (Normand) is an adult orphan who has been raised since girlhood in poverty near Feather River, California by an unsuccessful miner, Joe Meadows, and his housekeeper, Minnie. Mickey is the free-spirited, uncultured daughter of the miner's deceased partner. Meadows took charge of Mickey at his dying partner's request. Mickey is sent to
+~~~
+
+**Chunk 2** — `doc_id`: `doc0985` | `title`: `Mickey (1918 film)` | `score`: `0.6978` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Mickey (1918 film) Mickey is a 1918 silent comedy-drama film starring Mabel Normand, directed by F. Richard Jones and James Young, and written by J.G. Hawks. The movie was produced by the Mabel Normand Feature Film Company. Mickey (Normand) is an adult orphan who has been raised since girlhood in poverty near Feather River, California by an unsuccessful miner, Joe Meadows, and his housekeeper, Minnie. Mickey is the free-spirited, uncultured daughter of the miner's deceased partner. Meadows took charge of Mickey at his dying partner's request. Mickey is sent to live in Great Neck, Long Island--part of suburban New York
+~~~
+
+**Chunk 3** — `doc_id`: `doc0999` | `title`: `Mickey (2004 film)` | `score`: `0.6626` | ✅ `[CHỨA ĐÁP ÁN]`
+~~~text
+Mickey (2004 film) Mickey is a 2004 American baseball drama film that stars Harry Connick, Jr., directed by Hugh Wilson (his final directorial effort), and written by best-selling novelist John Grisham. "Mickey" was filmed in 2004, at baseball fields in Colonial Heights, Richmond, and Petersburg, Virginia, and also South Williamsport, Pennsylvania, home of baseball's Little League World Series (LLWS). Grisham played Little League in his home state of Mississippi. He wrote the first draft for "Mickey" in 1995, inspired by his Little League experience as a coach. Grisham and director Wilson live in the Virginia area where much of the
+~~~
+
+**Chunk 4** — `doc_id`: `doc0994` | `title`: `Mickey J. Meyer` | `score`: `0.6492` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+his reputation as a quality film music composer/music producer. Mickey set his eyes on a grand tour in the next ten years post his success after “Happy Days”. It is the year 2018 and Mickey is ready to realize his dream as a touring artist. Mickey will produce his own Tour of the USA which will be like never before for the Telugu audiences. Having scored 100s of hits to his credit, Mickey is embarking on his first ever musical tour which will be on a grand scale and will change the way music concerts are produced/performed. Mickey’s Tour of
+~~~
+
+**Chunk 5** — `doc_id`: `doc0998` | `title`: `The Dognapper` | `score`: `0.6433` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+The Dognapper The Dognapper is a 1934 animated short film produced by Walt Disney Productions and released by United Artists. The cartoon stars Mickey Mouse and Donald Duck as police officers who chase Pegleg Pete after he dognaps Fifi, Minnie Mouse's pet Pekingese. The film was directed by David Hand and features the voices of Clarence Nash as Mickey and Donald and Billy Bletcher as Pete. This was the first and only time that Mickey was voiced by Nash; Walt was in Europe at the time and was unavailable to record his lines for Mickey, thus, Nash took over. "The
+~~~
+
+---
+
+## 14. `popqa_2734115` — [ERR_05 — LỆCH ĐỊNH DẠNG EM (CORRECTNESS ≥ 0.8)]
+
+- **Câu hỏi:** What genre is BT?
+- **Đáp án chuẩn (`ground_truth`):** electronica *(aliases: electornic listening music, electronica)*
+- **Tài liệu đích (`target_doc_ids`):** `doc1023`, `doc1024`
+- **Retrieval (`dense`):** Hit = `True` | Has Gold Chunk = `True` | Precision = `0.40` | Recall = `1.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** BT is an electronic music producer whose work spans multiple genres, most notably trance, intelligent dance music (IDM), progressive house, nu skool breaks, and orchestral film composition. He is widely recognized for his experimental approach to electronic music, which incorporates elements of pop, ambient, and glitch production techniques like the "stutter edit."
+- **Điểm số:** EM = `0.00` | Faithfulness = `0.85` | Correctness = `0.90`
+- **Internal Passage (`P_GEN`):** **Document: Musical Genre of BT**  BT (Brian Transeau) is a musician, composer, and producer widely recognized for his contributions to electronic music. His work spans several genres and subgenres, including:  *   **Trance:** BT is considered a pioneer of the trance genre, particularly in the 1990s, with influential tracks like "Embracing the Sunshine" and "Flaming June." *   **Progressive House:** Much of his early work helped define the progressive house sound. *   **IDM (Intelligent Dance Music) / Glitch:** BT is well-known for his complex, highly technical production style, often incorpor
+- **Lý do Judge:** The prediction accurately identifies BT as an electronic music artist and lists his primary genres and styles, matching the ground truth. However, on faithfulness, mentions of "ambient" and "glitch" are not explicitly supported by the provided retrieval source text, though the rest of the information is well-supported.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`1.00`): Electronic
+- **Standard RAG** (EM=`1.00` | Faith=`1.00` | Corr=`1.00`): Electronica
+- **Answer Refinement** (EM=`1.00` | Faith=`1.00` | Corr=`1.00`): BT (Brian Wayne Transeau) is an American musician and composer primarily associated with the electronica genre. He is recognized as a pioneer of trance and intelligent dance music (IDM) and is credited with helping define the nu skool breaks genre. His work is highly eclectic, encompassing a wide range of styles including progressive house, breakbeat, pop, bass music, classical, and film composition.
+  - *Initial Answer (`P_INIT`):* Electronic dance music (EDM), specifically trance, progressive house, and breakbeat.
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc1024` | `title`: `BT (musician)` | `score`: `0.7582` | ✅ `[CHỨA ĐÁP ÁN]`
+~~~text
+BT (musician) Brian Wayne Transeau (born October 4, 1971), known by his initials as BT, is an American musician, composer, singer, songwriter, DJ and audio technician. An artist in the electronica music genre, he is credited as a pioneer of the trance and intelligent dance music styles that paved the way for EDM, and for "stretching electronic music to its technical breaking point." He also creates music within many other styles, such as classical, film composition and bass music. BT is also known for pioneering the stutter edit. This production technique consists of taking a small fragment of sound and
+~~~
+
+**Chunk 2** — `doc_id`: `doc1021` | `title`: `BT (musician)` | `score`: `0.7443` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+of musical aliases, including Prana, Elastic Chakra, Elastic Reality, Libra, Dharma, Kaistar and GTB. In the early years of BT's career, he became a pioneering artist in the trance genre, this despite the fact that he doesn’t consider himself a DJ, since he infrequently spins records and comes from an eclectic music background. When he started out, such common elements as a build, breakdown and drop were unclassified. BT's was a unique interpretation of what electronic music could be. His first trance recordings, "A Moment of Truth" and "Relativity", became hits in dance clubs in the UK. His productions were
+~~~
+
+**Chunk 3** — `doc_id`: `doc1023` | `title`: `BT (musician)` | `score`: `0.7404` | ✅ `[CHỨA ĐÁP ÁN]`
+~~~text
+the World's No 1 DJ at the end of the poll. BT peaked at number 70 in 2000, his first year on the list. In 2011, at the 53rd Annual Grammy Awards, BT's sixth studio album "These Hopeful Machines" was nominated for Best Electronic/Dance Album, but lost to "La Roux" by La Roux. Studio albums BT (musician) Brian Wayne Transeau (born October 4, 1971), known by his initials as BT, is an American musician, composer, singer, songwriter, DJ and audio technician. An artist in the electronica music genre, he is credited as a pioneer of the trance and intelligent dance
+~~~
+
+**Chunk 4** — `doc_id`: `doc1022` | `title`: `BT (musician)` | `score`: `0.7307` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Run to You", and BT collaborated with Simon Hale on "Firewater" and "Remember." In 1999, BT released his third album, "Movement in Still Life", and continued his previous experimentation outside of the trance genre. The album features a strong element of nu skool breaks, a genre he helped define with "Hip-Hop Phenomenon" in collaboration with Tsunami One aka Adam Freeland and Kevin Beber. Along with trance collaborations with Paul van Dyk and DJ Rap, "Movement" includes pop ("Never Gonna Come Back Down" with M. Doughty on vocals), progressive house ("Dreaming" with Kirsty Hawkshaw on vocals) and hip hop-influenced tracks ("Madskill
+~~~
+
+**Chunk 5** — `doc_id`: `doc1029` | `title`: `BT (musician)` | `score`: `0.7099` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+of Truth", the first track he ever recorded. BT's fourth studio album, released on August 5, 2003, featured more vocal tracks than his previous fare, including six with vocals by BT himself. "Emotional Technology" was his most experimental album to date, exploring a range of genres; many consider it the "poppiest" of all his work. "Emotional Technology" spent 25 weeks on the "Billboard" Dance/Electronic Albums chart, reaching the top spot, and it reached #138 on the "Billboard" 200 charts. The biggest single from the album, "Somnambulist (Simply Being Loved)", draws heavily from the breakbeats and new wave dance of New
+~~~
+
+---
+
+## 15. `popqa_2949028` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** Who was the director of Sugar?
+- **Đáp án chuẩn (`ground_truth`):** Sergio Martino *(aliases: Christian Plummer, Sergio Martino, Martin Dolman)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The 2008 film titled *Sugar* was directed by Anna Boden and Ryan Fleck. If you are referring to the 1965 Thai film titled *Sugar Is Not Sweet*, it was directed by Rattana Pestonji.
+- **Điểm số:** EM = `0.00` | Faithfulness = `0.50` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** **Document: Information Regarding the Film "Sugar"**  The film *Sugar* (2008), which follows the story of a young Dominican baseball player migrating to the United States, was directed by **Anna Boden and Ryan Fleck**.  If you are referring to a different film titled *Sugar* (such as the 2023 Apple TV+ series or another production), please clarify, as I don't know which specific project you are inquiring about if it is not the 2008 feature film.
+- **Lý do Judge:** Faithfulness: The mention of the 1965 film *Sugar Is Not Sweet* directed by Rattana Pestonji is supported by the retrieval documents. However, the mention of the 2008 film *Sugar* directed by Anna Boden and Ryan Fleck is not found anywhere in the retrieval source.
+Correctness: The prediction does not identify Sergio Martino, who is the director of the film *Sugar* specified in the ground truth.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Anna Boden and Ryan Fleck
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not know.
+- **Answer Refinement** (EM=`0.00` | Faith=`0.00` | Corr=`0.00`): Anna Boden and Ryan Fleck
+  - *Initial Answer (`P_INIT`):* Anna Boden and Ryan Fleck
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc1060` | `title`: `Sugar Is Not Sweet` | `score`: `0.6511` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Sugar Is Not Sweet Sugar Is Not Sweet ( or "Namtarn mai warn") is a 1965 Thai romantic comedy film written and directed by Rattana Pestonji. It was the director's final feature film. The film was featured in a retrospective program to the director at the 2005 Pusan International Film Festival. Chaokun Charoenkesa, the owner of a shop that sells hair-loss treatments, wants to pay back his debt of kindness to a friend, whose formula is responsible for the Chaokun’s prosperity. So he arranges for his good-for-nothing son, Manas, to marry Sugar, the daughter of his dear friend. Rattana Pestonji
+~~~
+
+**Chunk 2** — `doc_id`: `doc1043` | `title`: `Sugar Is Not Sweet` | `score`: `0.6423` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+has a cameo appearance in this film as the doctor who treats Chaokun in his moment of death. Sugar Is Not Sweet Sugar Is Not Sweet ( or "Namtarn mai warn") is a 1965 Thai romantic comedy film written and directed by Rattana Pestonji. It was the director's final feature film. The film was featured in a retrospective program to the director at the 2005 Pusan International Film Festival. Chaokun Charoenkesa, the owner of a shop that sells hair-loss treatments, wants to pay back his debt of kindness to a friend, whose formula is responsible for the Chaokun’s prosperity. So
+~~~
+
+**Chunk 3** — `doc_id`: `doc1044` | `title`: `Sugar Bowl Ski Resort` | `score`: `0.6238` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+of ski footage, that was released in 1999. Junior Bounous who was the ski school director at Sugar Bowl in 1958 and the first American born Ski School Director in the US, was also featured in over 10 Warren Miller films. Bounous would later go on to be inducted into the U.S. National Ski and Snowboard Hall of Fame in 1996. By 1964 Interstate 80 was constructed over the crest of Donner Pass to replace the older Historic U.S. 40, which today is named Donner Pass Road. Sugar Bowl is one of the oldest and longest running ski resorts on
+~~~
+
+**Chunk 4** — `doc_id`: `doc1048` | `title`: `Big Money Rustlas` | `score`: `0.6227` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Tank (Jody Sadler), who cripples Sugar Wolf's shooting hand. Dirty Sanchez (Mark Jury), a former rival of Big Baby Chips, whose hands had been crippled by Big Baby Chips, trains Sugar Wolf to fight with his other hand. Sugar Wolf challenges Big Baby Chips to a showdown, and guns down the gambler, who reveals himself to be Grizzly Wolf. The film's director, Paul Andresen, had previously worked with Joseph Bruce and Joseph Utsler on the long form music video "Bowling Balls". Andresen was enthusiastic to work on the film because of previous experiences with Psychopathic Records, and Bruce's sense of
+~~~
+
+**Chunk 5** — `doc_id`: `doc1042` | `title`: `Sugar` | `score`: `0.6206` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+The first inventor of a process to produce sugar in cube form was Moravian Jakub Kryštof Rad, director of a sugar company in Dačice. He began sugar-cube production after being granted a five-year patent for the process on January 23, 1843. Henry Tate of Tate & Lyle was another early manufacturer of sugar cubes at his refineries in Liverpool and London. Tate purchased a patent for sugar-cube manufacture from German Eugen Langen, who in 1872 had invented a different method of processing of sugar cubes. Sugar was rationed during World War I and more sharply during World War II. This
+~~~
+
+---
+
+## 16. `popqa_3064924` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** Who was the director of Alter Kahn und junge Liebe?
+- **Đáp án chuẩn (`ground_truth`):** Werner Jacobs *(aliases: Werner Jacobs)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The director of the 1957 film *Alter Kahn und junge Liebe* was Thomas Engel.
+- **Điểm số:** EM = `0.00` | Faithfulness = `0.00` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** **Document: Information regarding "Alter Kahn und junge Liebe"**  **Question:** Who was the director of *Alter Kahn und junge Liebe*?  **Answer:** The director of the 1957 film *Alter Kahn und junge Liebe* was **Thomas Engel**.
+- **Lý do Judge:** The prediction incorrectly names Thomas Engel as the director instead of Werner Jacobs (or Hans Heinrich for the 1957 version). Furthermore, Thomas Engel is not mentioned anywhere in the retrieval source, making the answer neither faithful nor correct.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Franz Antel
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): Hans Heinrich
+- **Answer Refinement** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): Hans Heinrich
+  - *Initial Answer (`P_INIT`):* Franz Josef Gottlieb
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc1244` | `title`: `Old Barge, Young Love (1957 film)` | `score`: `0.7257` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Old Barge, Young Love (1957 film) Alter Kahn und junge Liebe (English-language title: "Old Barge, Young Love") is an East German (then GDR) romance film directed by Hans Heinrich. It was released in 1957. Skipper Vollbeck leads a small group of barges traveling down the Havel from Berlin to Waren. To meet his debtors' demands, he loaded his ship with cement almost beyond its capability to carry. Horst, the skipper of one of the other boats, and Vollbeck's son Kalle both fall in love with the older skipper's niece Anna, who joined the journey. Eventually, she chooses Kalle and they
+~~~
+
+**Chunk 2** — `doc_id`: `doc1245` | `title`: `Drei Mann in einem Boot` | `score`: `0.6527` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+characters are similar. The novel itself is also mentioned in a dialog. Like many German movies of that time, this movie features a few original songs, like: The paintings at the auction in Amsterdam are „A Woman with a dog“ by Pierre-Auguste Renoir and „The Peasant Dance“ von Pieter Brueghel the Elter. The last paining is named "A little peasant peace" in the movie. The movie Alter Kahn und junge Liebe, starring Roy Black contains slight similarity with the plot of this movie (travel on a boat from Bodensee to Amsterdam, a crew of three, two men and a girl,
+~~~
+
+**Chunk 3** — `doc_id`: `doc1247` | `title`: `The Faithful Hussar` | `score`: `0.6074` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+mein feiner Knab. Mit mir wills gehen ins kühle Grab." "Ach nein, ach nein, mein liebes Kind, Dieweil wir so Verliebte sind." "Ach nein, ach nein, nicht so geschwind, Dieweil wir zwei Verliebte sind; Ach nein, ach nein, Herzliebste mein, Die Lieb und Treu muß länger sein." Er nahm sie gleich in seinen Arm, Da war sie kalt und nimmer warm; "Geschwind, geschwind bringt mir ein Licht! Sonst stirbt mein Schatz, daß's niemand sicht." Und als das Mägdlein gestorben war, Da legt er's auf die Totenbahr. Wo krieg ich nun sechs junge Knab'n, Die mein Herzlieb zu Grabe trag'n? Wo
+~~~
+
+**Chunk 4** — `doc_id`: `doc1259` | `title`: `Anna und die Liebe` | `score`: `0.6033` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Anna und die Liebe Anna und die Liebe ("Anna and (the) Love") is the eleventh Telenovela made in Germany. It has aired since 25 August 2008 on German channel Sat.1 and Austrian Channel ORF 1. In its first season, Anna Polauke is extremely shy. In front of strange and important people, she can't utter a single word or simply starts to stutter. She works at her mother's restaurant "Goldelse" ("Golden Elisabeth"), dreaming about working at the advertising agency "Broda & Broda". Because of her impediment, her job interview ends up being a disaster. Also, she suffers from her stepfather Armin
+~~~
+
+**Chunk 5** — `doc_id`: `doc1257` | `title`: `Anna und die Liebe` | `score`: `0.5950` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+to the show) centered on Anna with Tom and Enrique (episode 565–798). Fourth and final season (episode 799–926) is with Nina and Luca. Anna und die Liebe Anna und die Liebe ("Anna and (the) Love") is the eleventh Telenovela made in Germany. It has aired since 25 August 2008 on German channel Sat.1 and Austrian Channel ORF 1. In its first season, Anna Polauke is extremely shy. In front of strange and important people, she can't utter a single word or simply starts to stutter. She works at her mother's restaurant "Goldelse" ("Golden Elisabeth"), dreaming about working at the advertising
+~~~
+
+---
+
+## 17. `popqa_5483068` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** Who was the director of Practical Jokers?
+- **Đáp án chuẩn (`ground_truth`):** George Sidney *(aliases: George Sidney)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** There is no single director for the television series "Impractical Jokers," as it utilizes a rotating team of directors (including Peter Fowkes, Pat McCarthy, and Chris Wagner) and is creatively led by its stars. If you are referring to the 1967 British film titled "The Jokers," it was directed by Michael Winner.
+- **Điểm số:** EM = `0.00` | Faithfulness = `0.50` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** **Document: Information Regarding the Direction of "Impractical Jokers"**  The television series *Impractical Jokers* does not have a single, permanent director. Instead, the show utilizes a rotating team of directors and producers who oversee the production of its hidden-camera segments and studio portions.  Key individuals involved in the direction and production of the series include:  *   **Joe Gatto, James Murray, Brian Quinn, and Sal Vulcano:** While they are the stars and executive producers, they are heavily involved in the creative direction of the show. *   **Peter Fowkes:** Has serv
+- **Lý do Judge:** The prediction does not identify George Sidney as the director of the film "Practical Jokers" (a 1938 short film), making it completely incorrect. In terms of faithfulness, while the mention of Michael Winner directing "The Jokers" is supported by doc1322, the details regarding the directors of "Impractical Jokers" are not found in the provided sources.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Andrew Hood, Pete Pitocco, and Bryan Johnston
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not know.
+- **Answer Refinement** (EM=`0.00` | Faith=`0.00` | Corr=`0.00`): The television series *Impractical Jokers* does not have a single director; it is produced by a team, with various directors credited for different episodes, including Peter Fucile, Andrew Hood, and others.
+  - *Initial Answer (`P_INIT`):* The television series *Impractical Jokers* does not have a single director; it is produced by a team, with various directors credited for different episodes, including Peter Fucile, Andrew Hood, and others.
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc1317` | `title`: `Practical joke` | `score`: `0.6819` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+in a faux action film, "Windy City Heat", where the filming which is ostensibly for the film's DVD extras actually documents the long chain of pranks and jokes performed at Caravallo's expense. Practical joke A practical joke, or prank, is a mischievous trick played on someone, generally causing the victim to experience embarrassment, perplexity, confusion, or discomfort. A person who performs a practical joke is called a "practical joker". Other terms for practical jokes include gag, jape, or shenanigan. Practical jokes differ from confidence tricks or hoaxes in that the victim finds out, or is let in on the joke,
+~~~
+
+**Chunk 2** — `doc_id`: `doc1316` | `title`: `Practical joke` | `score`: `0.6621` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Practical joke A practical joke, or prank, is a mischievous trick played on someone, generally causing the victim to experience embarrassment, perplexity, confusion, or discomfort. A person who performs a practical joke is called a "practical joker". Other terms for practical jokes include gag, jape, or shenanigan. Practical jokes differ from confidence tricks or hoaxes in that the victim finds out, or is let in on the joke, rather than being talked into handing over money or other valuables. Practical jokes are generally lighthearted and without lasting impact; they aim to make the victim feel humbled or foolish, but not
+~~~
+
+**Chunk 3** — `doc_id`: `doc1322` | `title`: `The Jokers` | `score`: `0.6560` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+shot in a number of London locations for nine weeks in the summer of 1966. Filming started 23 June 1966. "The New York Times" wrote, "ANOTHER of those wonderfully eccentric British crime comedies, to compare with such whoppers as "The League of Gentlemen," "Private's Progress" and "The Lavender Hill Mob," has popped up in Universal's "The Jokers," which came to the Sutton yesterday. And right away its young director, Michael Winner, justifies his name." The Jokers The Jokers is a 1967 British comedy film written by Dick Clement and Ian La Frenais, and directed by Michael Winner. The film stars
+~~~
+
+**Chunk 4** — `doc_id`: `doc1320` | `title`: `Practical joke` | `score`: `0.6466` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+victimized or humiliated. Thus most practical jokes are affectionate gestures of humour and designed to encourage laughter. However, practical jokes performed with cruelty can constitute bullying, whose intent is to harass or exclude rather than reinforce social bonds through ritual humbling. Some countries in Western culture traditionally emphasize the carrying out of practical jokes on April Fools' Day. A practical joke is "practical" because it consists of someone doing something physical, in contrast to a verbal or written joke. For example, the joker who is setting up and conducting the practical joke might hang a bucket of water above a
+~~~
+
+**Chunk 5** — `doc_id`: `doc1312` | `title`: `Impractical Jokers` | `score`: `0.6437` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+the context of TruTV's programming resources, it's actually quite practical—and occasionally funny." Impractical Jokers: Jokers Wild was a spin-off of "Impractical Jokers" in which the guys filmed a different style of skits that differ from ones that they normally film for the tv show. These skits are story type as opposed to live interaction with people. The first episode of "Jokers Wild" aired on September 25, 2014. Only 4 episodes of the 6 that were filmed for this series ever aired on TruTv as the show did not do well in the ratings and was cancelled after 4 episodes. Impractical
+~~~
+
+---
+
+## 18. `popqa_5013941` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** What genre is Loose?
+- **Đáp án chuẩn (`ground_truth`):** rock music *(aliases: rock music, Rock, rock, rock and roll)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** "Loose" is not a genre. The term refers to the band "Knocked Loose," which plays a style of music described as a mix of hardcore and metalcore. In a literary or academic context, "genre" is a category of composition, and "Loose" does not qualify as one.
+- **Điểm số:** EM = `0.00` | Faithfulness = `1.00` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** I don't know
+- **Lý do Judge:** The prediction is faithful to the provided retrieval sources, which discuss the band "Knocked Loose" and define what a literary genre is. However, it fails to identify the intended subject (likely an album or work titled "Loose") and incorrectly states that it is not a genre instead of answering "rock music", making it entirely incorrect compared to the Ground Truth.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Pop
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not know.
+- **Answer Refinement** (EM=`0.00` | Faith=`0.00` | Corr=`0.00`): Pop
+  - *Initial Answer (`P_INIT`):* Pop
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc1337` | `title`: `Knocked Loose` | `score`: `0.6478` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+malice". Bryan Garris, the band's lead vocalist, has described their sound as being "sandwiched between hardcore and metalcore", although he has stated that the band's intention was to produce a diverse sound that was difficult to categorise. Knocked Loose have been credited as one of the forerunners of the first-wave metalcore "revival" scene of the late 2010s, alongside bands such as Code Orange, Counterparts, Kublai Khan, Varials and Jesus Piece. As is common within the metalcore and hardcore punk genres, Knocked Loose incorporate slow-tempo breakdowns into their music. Studio albums EPs and splits Singles Knocked Loose Knocked Loose is an
+~~~
+
+**Chunk 2** — `doc_id`: `doc1331` | `title`: `Genre` | `score`: `0.6208` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+and short story. They can all be in the genres prose or poetry, which shows best how loosely genres are defined. Additionally, a genre such as satire might appear in any of the above, not only as a subgenre but as a mixture of genres. Finally, they are defined by the general cultural movement of the historical period in which they were composed. In popular fiction, which is especially divided by genres, genre fiction is the more usual term. In literature, genre has been known as an intangible taxonomy. This taxonomy implies a concept of containment or that an idea
+~~~
+
+**Chunk 3** — `doc_id`: `doc1327` | `title`: `Literary genre` | `score`: `0.6124` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+It may be the retelling of a true story with only the names changed. The other way around, semi-fiction may also involve fictional events with a semi-fictional character, such as Jerry Seinfeld. Genres may easily be confused with literary techniques, but, though only loosely defined, they are not the same; examples are parody, frame story, constrained writing, stream of consciousness. Literary genre A literary genre is a category of literary composition. Genres may be determined by literary technique, tone, content, or even (as in the case of fiction) length. The distinctions between genres and categories are flexible and loosely defined,
+~~~
+
+**Chunk 4** — `doc_id`: `doc1325` | `title`: `Literary genre` | `score`: `0.6026` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Literary genre A literary genre is a category of literary composition. Genres may be determined by literary technique, tone, content, or even (as in the case of fiction) length. The distinctions between genres and categories are flexible and loosely defined, often with subgroups. The most general genres in literature are (in loose chronological order) epic, tragedy, comedy, and creative nonfiction. They can all be in the form of prose or poetry. Additionally, a genre such as satire, allegory or pastoral might appear in any of the above, not only as a subgenre (see below), but as a mixture of genres.
+~~~
+
+**Chunk 5** — `doc_id`: `doc1326` | `title`: `Genre` | `score`: `0.6005` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+academic art. The genres in hierarchical order are: A literary genre is a category of literary composition. Genres may be determined by literary technique, tone, content, or even (as in the case of fiction) length. Genre should not be confused with age category, by which literature may be classified as either adult, young adult, or children's. They also must not be confused with format, such as graphic novel or picture book. The distinctions between genres and categories are flexible and loosely defined, often with subgroups. The most general genres in literature are (in loose chronological order) epic, tragedy, comedy, novel,
+~~~
+
+---
+
+## 19. `popqa_285184` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** Who was the producer of X?
+- **Đáp án chuẩn (`ground_truth`):** Roger Corman *(aliases: Roger William Corman, Roger Corman)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The identity of the producer depends on the specific "X" to which you are referring:
+*   **Agent X (TV series):** The executive producers are Armyan Bernstein, Sharon Stone, and William Blake Herron.
+*   **The X-Files:** R. W. Goodwin served as the senior executive producer, and Rob Bowman served as an executive producer.
+*   **Overlord X:** He is a producer himself and worked with a team called "The Beatruners."
+*   **El Factor X:** José Gaviria is a producer associated with the show.
+
+If you are referring to a different entity, please specify the name.
+- **Điểm số:** EM = `0.00` | Faithfulness = `1.00` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** Please provide the name of the specific entity or work you are referring to as "X." Once you provide the subject, I will be able to generate the document for you. If the information regarding the producer is unavailable or unclear, I will state "I don't know."
+- **Lý do Judge:** The prediction is entirely faithful to the provided retrieval sources, which discuss various entities named with 'X' rather than the film produced by Roger Corman. However, it does not provide the ground truth answer (Roger Corman), making it incorrect.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Please provide the specific name of "X" so I can give you an accurate answer.
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not know.
+- **Answer Refinement** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): The term "X" is ambiguous and refers to multiple distinct subjects in the provided documents, such as the TV series *Agent X* (produced by TNT Originals and Beacon Pictures), the music producer Overlord X, or the television show *El Factor X*. Without further clarification regarding which "X" you are referring to, it is not possible to provide a definitive answer.
+  - *Initial Answer (`P_INIT`):* I don't know.
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc1367` | `title`: `Agent X (TV series)` | `score`: `0.6467` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+who handles sensitive cases that the CIA and the FBI cannot. "Agent X" is produced by TNT Originals in association with Beacon Pictures. Armyan Bernstein and Sharon Stone are executive producers. William Blake Herron, who will also executive-produce, wrote the pilot, which was directed by Peter O'Fallon. On Metacritic, the show holds a rating of 43/100, based on 15 reviews. On Rotten Tomatoes, it has a 28% approval rating based on 18 reviews, with an average rating of 5.8/10. The critics' consensus reads: "Unintentionally hilarious, poorly paced, and overall redundant, "Agent X" is a secret agent drama that should have
+~~~
+
+**Chunk 2** — `doc_id`: `doc1372` | `title`: `The X-Files (film)` | `score`: `0.6327` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+the pilot episode of "The X-Files" and directed several episodes in the first two seasons. "The X-Files" marked his first contribution as producer to a feature film. Carter's choice for director was Rob Bowman, who had been the series' executive producer and a director before the production base was moved from Vancouver to Los Angeles. During production, the filmmakers went to great lengths to preserve secrecy, including printing the script on red paper to prevent photocopying, and leaking disinformation to the media and giving the film the codename "Project Blackwood". The code was cracked by fans who speculated on the
+~~~
+
+**Chunk 3** — `doc_id`: `doc1380` | `title`: `Overlord X` | `score`: `0.6187` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+win the MOBOs best unsigned award with a track he produced called "2nd Best" that led her to sign an album deal with WEA/East West Records. Overlord X at this time was working with a keyboardist/engineer and producer and joined forces with Mike soul The duo combined a production team called The beatruners and produced numerous tracks together over three years. Just before that, X put together the girl group Tommi, who released the single "Like What" which got to number 12 in the UK Singles Chart (Sony, 2003). The band is still going with original members Bambi and Peekaboo
+~~~
+
+**Chunk 4** — `doc_id`: `doc1369` | `title`: `R. W. Goodwin` | `score`: `0.6142` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+married to actress Sheila Larken, who played Scully's mother on the X-Files. Producer "High Risk," with James Brolin and Anthony Quinn. R. W. Goodwin Robert W. Goodwin (born 1943), billed as R. W. Goodwin, is an Australian-born American television producer and director best known for his work as senior executive producer of "The X-Files". He lives in Bellingham, Washington. He also directed and produced the 2009 low-budget independent feature "Alien Trespass". Goodwin worked as Co-Executive Producer for the X-Files from 1993 through 1998. He had first met series creator Chris Carter when the two were working on separate series for
+~~~
+
+**Chunk 5** — `doc_id`: `doc1381` | `title`: `El Factor X` | `score`: `0.6076` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+El Factor X El Factor X is the Colombian television music competition to find new singing talent. It is the based on the original British competition "The X Factor", created by Simon Cowell. It is the first version produced in Latin America. The show started screening in September 2005. The judges were Marbelle, singer Juan Carlos Coronel, and José Gaviria, a producer who has worked with stars like Carlos Santana. The winner was Julio César Meza. A second series followed in 2006 won by Francisco Villarreal and a third one, after a 2-year hiatus, in 2009 won by the duo
+~~~
+
+---
+
+## 20. `popqa_4999128` — [ERR_01 — CÓ GOLD CHUNK NHƯNG SUY LUẬN SAI]
+
+- **Câu hỏi:** Who was the director of Little Man?
+- **Đáp án chuẩn (`ground_truth`):** Nicole Conn *(aliases: Nicole Conn)*
+- **Tài liệu đích (`target_doc_ids`):** `doc1487`
+- **Retrieval (`dense`):** Hit = `True` | Has Gold Chunk = `True` | Precision = `0.20` | Recall = `1.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The film *Little Man* (2006) was directed by Keenen Ivory Wayans.
+- **Điểm số:** EM = `0.00` | Faithfulness = `0.00` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** **Document: Information Regarding the Film "Little Man"**  **Director:** The film *Little Man* (2006) was directed by Keenen Ivory Wayans.  If you require further information regarding the production or cast of this film, please let me know.
+- **Lý do Judge:** The prediction claims that Keenen Ivory Wayans directed the film, which is completely unsupported by the provided Retrieval Source (which supports Nicole Conn for the documentary *little man*). Furthermore, the prediction does not match the Ground Truth.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Keenen Ivory Wayans
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not know.
+- **Answer Refinement** (EM=`0.00` | Faith=`0.00` | Corr=`0.00`): Keenen Ivory Wayans
+  - *Initial Answer (`P_INIT`):* Keenen Ivory Wayans
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc1486` | `title`: `The Little Man (The Pink Panther)` | `score`: `0.6417` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+rid of the Pink Panther, only to side with the feline later on in the short. The Little Man (The Pink Panther) The Little Man was a regular character who appeared in the original "Pink Panther" shorts created by David DePatie and Friz Freleng. The Little Man is considered the main antagonist of the Pink Panther series. The Little Man first appeared in 1964 in the first entry of the "Pink Panther" animated series, "The Pink Phink". The character became a foil for the Pink Panther and would appear throughout the series in its 16-year duration. The Little Man appears
+~~~
+
+**Chunk 2** — `doc_id`: `doc1148` | `title`: `Mark Levin (director)` | `score`: `0.6144` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Mark Levin (director) Mark Levin (born August 20, 1968) is an American film director and screenwriter. He has been a screenwriter, producer, and director in both television and film for over twenty years. He is mostly known for directing the films "Little Manhattan" and "Nim's Island". He is married to his collaborator, the screenwriter and director Jennifer Flackett. As a screenwriter, they also wrote the films "Madeline", "Wimbledon" and "Journey to the Center of the Earth". They are the creators of The Man’s Guide To Love, which began as a successful video blog offering man to man advice on the
+~~~
+
+**Chunk 3** — `doc_id`: `doc1468` | `title`: `It Was I Who Drew the Little Man` | `score`: `0.6022` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+It Was I Who Drew the Little Man It Was I Who Drew the Little Man (; tr.: Chelovechka narisoval ya) is a 1960 Soviet cel-animated feature film directed by the "grandmothers of the Russian animation", Brumberg sisters, and Valentin Lalayants. It was produced at the Soyuzmultfilm studio in Moscow. The film is an expanded remake of a 1948 21-minute film by the same directors called "Fedya Zaytsev". In Russia, the film is available as part of the DVD collection called "Здравствуй, школа!" ("Hello, School!"). No English-subtitled version has been released. On the first of September, Fedya Zaytsev is the
+~~~
+
+**Chunk 4** — `doc_id`: `doc1487` | `title`: `Nicole Conn` | `score`: `0.6005` | ✅ `[CHỨA ĐÁP ÁN]`
+~~~text
+are pieces of jewelry inspired by the dog tags soldiers wear into battle. The NICU Preemie Tags are considered by Conn as a way to honor all the children who were once premature babies fighting for their lives in the NICU and all the people who have loved and nurtured those children. Nicole Conn Nicole Conn (born October 29, 1959 in Mesa, Arizona) is a film director, producer, and screenwriter most famous for her debut feature, the lesbian love story "Claire of the Moon" (1992). Conn's "little man" is a documentary about the extremely premature birth of her son, Nicholas.
+~~~
+
+**Chunk 5** — `doc_id`: `doc1479` | `title`: `The Little Death (2006 film)` | `score`: `0.6001` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+to claim it. But the rooms have been renumbered and Sam's hunt soon leads him into the world of a mysterious young woman in what is ultimately "a sinister tale of a very unmerry Christmas." Critic Curt Holman wrote "Director Morgan Nichols displays an eerie, deadpan style reminiscent of David Lynch or Barton Fink-era Coen Brothers." The Little Death (2006 film) the little Death (sometimes listed as The Little Death) is a 2006 American micro-budget mystery-thriller directed by Morgan Nichols. It stars Chris Butler, Laura Lee Bahr, Oded Gross, G. Maximilian Zarou, and tells the story of a man who
+~~~
+
+---
+
+## 21. `popqa_5919594` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** What genre is The Cross?
+- **Đáp án chuẩn (`ground_truth`):** documentary film *(aliases: documentary film, documentary movie, factual film, doc, motion picture documentary)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** There is no genre known as "The Cross." The term is used in the provided text as part of the phrase "cross-genre" (or "hybrid genre"), which describes works that blend multiple styles, or as part of the title of the thriller novel *Sign of the Cross* by Chris Kuzneski.
+- **Điểm số:** EM = `0.00` | Faithfulness = `1.00` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** I don't know
+- **Lý do Judge:** The prediction faithfully reflects the provided retrieval sources, which did not contain information about the film "The Cross". However, because the retrieval sources were missing the relevant context, the prediction is completely incorrect compared to the ground truth ("documentary film").
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Historical fiction
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not know.
+- **Answer Refinement** (EM=`0.00` | Faith=`0.00` | Corr=`0.00`): Historical fiction
+  - *Initial Answer (`P_INIT`):* Historical fiction
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc1548` | `title`: `Cross-genre` | `score`: `0.6830` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Cross-genre A cross-genre (or hybrid genre) is a genre in fiction that blends themes and elements from two or more different genres. As opposed to the (literary and political) conservatism of most genre fiction, cross-genre writing offers opportunities for opening up debates and stimulating discussion. Such hybrid genres are not new but a longstanding element in the fictional process: perhaps the most famous example is William Blake's "Marriage of Heaven and Hell", with its blend of poetry, prose, and engravings. In contemporary literature Dimitris Lyacos's trilogy Poena Damni (, With the people from the bridge, The First Death) combines fictional
+~~~
+
+**Chunk 2** — `doc_id`: `doc1552` | `title`: `Cross-genre` | `score`: `0.6578` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+prose with drama and poetry in a multilayered narrative developing through the different characters of the work. Fredric Jameson has highlighted the progressive elements in Third World Literature that defies genre expectations such as Xala; and in science fiction like "The Left Hand of Darkness" with its exploration of gender roles. Dean Koontz considers himself a cross-genre writer, not a horror writer: “I write cross-genre books-suspense mixed with love story, with humor, sometimes with two tablespoons of science fiction, sometimes with a pinch of horror, sometimes with a sprinkle of paprika...” Diane P. Freedman, "An Alchemy of Genres" (1997) Cross-genre
+~~~
+
+**Chunk 3** — `doc_id`: `doc1547` | `title`: `Genre-busting` | `score`: `0.6237` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+and it's just a description of my brother walking through a block of flats. It's horror. And there's social history, there's political stuff. Why not mix it all together? Because that's what life is actually like. We laugh, we cry, you know, we buy the t-shirt." Genre-busting "Genre-busting" is a term used occasionally in reviews of written work, music and visual art and refers to the author or artist's ability to cross over two or more established styles. For instance, in writing, to combine the horror genre with a western or hard-boiled detective story with science fiction. In music the
+~~~
+
+**Chunk 4** — `doc_id`: `doc1563` | `title`: `Sign of the Cross (novel)` | `score`: `0.6113` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+selected to solve the puzzle. From "Publishers Weekly" — "Kuzneski knows what fans of the genre want: compelling and well-researched history, high-tech 21st-century sleuthing, and a lot of action." From Crime Squad (United Kingdom) — "In "Sign of the Cross", Chris Kuzneski has created an entirely original world-view and tells us an extraordinary tale with one hell of a sting to it. He writes like a dream and his thriller style is nigh on flawless. Indeed, the author has created a page-turning style that older thriller pros would give up serious appendages to perfect." From Clive Cussler — "Harrowing, but
+~~~
+
+**Chunk 5** — `doc_id`: `doc1560` | `title`: `El Gran Silencio` | `score`: `0.5861` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+cumbia grupero and rap but, their musical style crosses various genres and can combine any number including hip-hop, reggae, norteño, cumbia, rock-and-roll, polka, huapango and vallenato. Much of what keeps it together are Latin folk rhythms and the use of accordion licks. The band has called their work“freestyle norteño popular;” however, founder Tony Hernandez strongly links the music to rock as he says that rock showed that mixing genres is possible and they maintain rock’s rebellious nature. Their work, especially their early work, has received criticism, and some dismiss it as "naco" (low class), as they celebrate subcultures such as
+~~~
+
+---
+
+## 22. `popqa_5047005` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** In what city was Paul Singer born?
+- **Đáp án chuẩn (`ground_truth`):** Berlin *(aliases: Berlin (Germany), Berlin, Germany, DE-BE, Berlin)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** There are two notable individuals named Paul Singer:
+1. Paul Elliott Singer (the American businessman) was born in New York City.
+2. Paul Israel Singer (the Austrian-born Brazilian economist) was born in a suburb of Vienna, Austria.
+- **Điểm số:** EM = `0.00` | Faithfulness = `0.50` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** Paul Singer was born in New York City.
+- **Lý do Judge:** The prediction does not match the Ground Truth of Berlin. Furthermore, regarding faithfulness, the retrieval source states that Paul Elliott Singer lives on New York City's Upper West Side, but does not state that he was born in New York City.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): New York City
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not know.
+- **Answer Refinement** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): Paul Israel Singer (the economist) was born in a suburb of Vienna, Austria. The birthplace of Paul Elliott Singer (the American businessman) is not specified in the provided documents.
+  - *Initial Answer (`P_INIT`):* New York City
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc1566` | `title`: `Paul Singer (businessman)` | `score`: `0.7819` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+He has two sons, Andrew and Gordon. He lives on New York City's Upper West Side and has a house in Aspen, Colorado. Singer began studying classical piano at the age of 10, and forms part of a family band, together with "one of his sons on guitar, the other on drums", and "his son-in-law on saxophone." He enjoys Led Zeppelin and has played onstage with Meat Loaf. He is a fan of Arsenal F.C. Paul Singer (businessman) Paul Elliott Singer (born August 22, 1944) is an American billionaire hedge fund manager, activist, investor, vulture capitalist, and philanthropist. His hedge
+~~~
+
+**Chunk 2** — `doc_id`: `doc1583` | `title`: `Paul Singer (economist)` | `score`: `0.7550` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Paul Singer (economist) Paul Israel Singer (24 March 1932 – 16 April 2018) was an Austrian-born Brazilian economist and scholar. Paul Singer was born into a family of small Jewish merchants based in , a working-class suburb of Vienna. In 1938, after the German annexation of Austria, and the beginning of persecution of the Jews, the family decided to emigrate. In 1940, they settled in São Paulo Brazil where they already had some relatives. In 1948 he joined the Dror kibbutz movement (current Habonim Dror). In 1951 Singer graduated in electrotechnology at Getúlio Vargas Technical School in São Paulo, practicing
+~~~
+
+**Chunk 3** — `doc_id`: `doc1568` | `title`: `Paul Singer (economist)` | `score`: `0.7179` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+the post until 1992. Paul Singer died in São Paulo, in 16 April 2018. Singer's last studies were on solidarity economy and projects focused on local development. In 2011, working with the federal government as National Secretary for Solidarity Economy of the Ministry of Labor and Employment, Paul Singer presented his ideas on community banks. Singer believed that these banks are instruments for the eradication of extreme poverty. Paul Singer (economist) Paul Israel Singer (24 March 1932 – 16 April 2018) was an Austrian-born Brazilian economist and scholar. Paul Singer was born into a family of small Jewish merchants based
+~~~
+
+**Chunk 4** — `doc_id`: `doc1582` | `title`: `Paul Hipp` | `score`: `0.6219` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Paul Hipp Paul Hipp (born July 16, 1963) is an American actor, singer, songwriter and filmmaker. Paul Hipp was born in Philadelphia but grew up in Warminster. Hipp left Pennsylvania for New York City immediately after high school, starting his career playing guitar and singing for tips on the streets of Greenwich Village while studying acting with legendary acting coach Mira Rostova and at HB Studio with William Hickey. Paul soon found employment as a musician at various clubs in the Village. At the same time he started landing roles on TV shows and commercials. He made his New York
+~~~
+
+**Chunk 5** — `doc_id`: `doc1575` | `title`: `Paul Hipp` | `score`: `0.6128` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+CD of songs from and inspired by the film "No Somos Animales" called "Buenos Aires" in the fall of 2015. Paul Hipp Paul Hipp (born July 16, 1963) is an American actor, singer, songwriter and filmmaker. Paul Hipp was born in Philadelphia but grew up in Warminster. Hipp left Pennsylvania for New York City immediately after high school, starting his career playing guitar and singing for tips on the streets of Greenwich Village while studying acting with legendary acting coach Mira Rostova and at HB Studio with William Hickey. Paul soon found employment as a musician at various clubs in
+~~~
+
+---
+
+## 23. `popqa_2149779` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** Who was the producer of Accident?
+- **Đáp án chuẩn (`ground_truth`):** Johnnie To *(aliases: Johnnie To Kei-fung, Johnnie To)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The producer of the 2008 Kannada film *Accident* is Vishishta Productions, headed by Mr. Raghunath G. Please note that there are multiple films and media works titled *Accident* or similar (such as *Accident Man* or *Little Accident*), each with different producers; if you are referring to a different film, please provide the release year or director for clarification.
+- **Điểm số:** EM = `0.00` | Faithfulness = `1.00` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** Please provide the document you are referring to.   Because there are multiple films titled *Accident* (such as the 1967 film directed by Joseph Losey, the 2009 Hong Kong film, or the 2017 film), I cannot identify the producer without the specific text you would like me to analyze.   Once you provide the document, I will be able to answer your question or state "I don't know" if the information is not contained within it.
+- **Lý do Judge:** The prediction is entirely faithful to the provided retrieval context, which only contained information about the 2008 Kannada film *Accident*. However, it is incorrect because the Ground Truth refers to Johnnie To (producer of the 2009 film *Accident*).
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Joseph Losey and Norman Priggen
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): Vishishta Productions
+- **Answer Refinement** (EM=`0.00` | Faith=`0.00` | Corr=`0.00`): Joseph Losey and Norman Priggen
+  - *Initial Answer (`P_INIT`):* Joseph Losey and Norman Priggen
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc1655` | `title`: `Accident (2008 film)` | `score`: `0.7016` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+worker. On returning from a three-week foreign trip, he is shocked to discover that his wife and her co-worker had died in an accident. Sawanth cannot convince himself this is merely an accident and commences an investigation. It is one of the most critically acclaimed films of the decade in Kannada cinema. The movie is produced by Vishishta Productions, which is headed by Mr Raghunath G. This is the third directorial venture of actor-director Ramesh Aravind who had experimented with this film as he had drifted away from his usual genre of comedy films. Rekha Vedavyas had an important role
+~~~
+
+**Chunk 2** — `doc_id`: `doc1658` | `title`: `Accident Man (film)` | `score`: `0.6578` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+accountable and avenge the one person who actually meant something to him. The film went into production under LINK Entertainment and Six Demon Films's management. Scott Adkins produced, wrote the screenplay, and stars in this comic strip adaptation. Ashley Greene also joined the cast. The film was released on February 6, 2018. Accident Man (film) Accident Man is a 2018 British action-thriller film directed by Jesse V. Johnson, based on characters created by Pat Mills and Tony Skinner. The film stars Scott Adkins, Ashley Greene, Ray Stevenson, Michael Jai White and Ray Park. The film was released on 6 February
+~~~
+
+**Chunk 3** — `doc_id`: `doc1648` | `title`: `Little Accident` | `score`: `0.6558` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+and the 1939 film "Little Accident" starring Hugh Herbert and Florence Rice. Both films were released by Universal Pictures. Little Accident Little Accident was a 1928 Broadway three-act comedy written by Floyd Dell and Thomas Mitchell (who also played Norman Overbeck in the play). It was based on Dell's 1927 novel "An Unmarried Father". It was produced by Crosby Gaige and directed by Joseph Graham and Arthur Hurley running for 303 performances from October 9, 1928 to July 1929 at the Morosco Theatre and the Ambassador Theatre. It was included in Burns Mantle's "The Best Plays of 1928-1929". The play
+~~~
+
+**Chunk 4** — `doc_id`: `doc1647` | `title`: `Little Accident` | `score`: `0.6497` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Little Accident Little Accident was a 1928 Broadway three-act comedy written by Floyd Dell and Thomas Mitchell (who also played Norman Overbeck in the play). It was based on Dell's 1927 novel "An Unmarried Father". It was produced by Crosby Gaige and directed by Joseph Graham and Arthur Hurley running for 303 performances from October 9, 1928 to July 1929 at the Morosco Theatre and the Ambassador Theatre. It was included in Burns Mantle's "The Best Plays of 1928-1929". The play and the novel were made into the 1930 film "The Little Accident" starring Douglas Fairbanks Jr. and Anita Page
+~~~
+
+**Chunk 5** — `doc_id`: `doc1650` | `title`: `Accidents Can Happen` | `score`: `0.6366` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+commissioned. Accidents Can Happen Accidents Can Happen was a television series produced by Twofour, which was broadcast on daytime BBC One in three series from 2004 to 2006. Presented by Nadia Sawalha, "Accidents Can Happen" follows what happens when disaster strikes a home - from floods and fires to crashes and explosions. Sawalha meets families as they pick up the pieces and navigate the process of re-building their homes. The stories featured in the show include families caught up in the Carlisle floods, a family business destroyed in the Boscastle disaster and people who have lost everything in horrific fires.
+~~~
+
+---
+
+## 24. `popqa_4115134` — [ERR_04 — THIẾU HỤT TRI THỨC KÉP (MISS)]
+
+- **Câu hỏi:** What genre is Flare?
+- **Đáp án chuẩn (`ground_truth`):** J-pop *(aliases: J-pop, jpop, Japanese pop)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `False` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** "Flare" is not a genre. The term refers to a fictional character (Tyris Flare from the "Golden Axe" series), a technology company involved in console development, or a specific type of solar phenomenon (Hyder flare).
+- **Điểm số:** EM = `0.00` | Faithfulness = `1.00` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** I don't know
+- **Lý do Judge:** The prediction accurately reflects the information provided in the retrieval sources, which discuss Tyris Flare, the company Flare, and Hyder flares rather than the musical entity Flare. However, the answer is completely incorrect according to the Ground Truth, which states that the genre of Flare is J-pop.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Electronic dance music
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): I do not know.
+- **Answer Refinement** (EM=`0.00` | Faith=`0.00` | Corr=`0.00`): Electronic/Synthwave
+  - *Initial Answer (`P_INIT`):* Electronic/Synthwave
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc1671` | `title`: `Tyris Flare` | `score`: `0.6189` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+the most popular early heroes of the beat 'em up and hack and slash genres. She is known as one of the iconic female characters of the 16-bit era, however her reboot incarnation has been controversial. In the early "Golden Axe" beat 'em up games, Tyris Flare is a former princess of the Firewood Kingdom, where she lived happily with her parents, the king and the queen. One fateful day, on her 17th birthday (fourth in the PC Engine version), an evil army led by the giant Death Adder invaded her kingdom. Her father and the kingdom's army tried to
+~~~
+
+**Chunk 2** — `doc_id`: `doc1668` | `title`: `Konix Multisystem` | `score`: `0.6088` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+handle the maths of 3D models faster than the 32-bit Acorn Archimedes. In spite of these specifications and bearing in mind their target gaming market, Flare aimed to retail their machine for around £200, half of what the Amiga and ST were selling for. Ultimately, Flare's resources to put it into mass production were limited. Holloway approached Flare and proposed a merger of their respective technologies to create an innovative new kind of gaming console with the computer hardware built into the main controller and in July 1988 a partnership was formed. Development work was carried out by Flare, with
+~~~
+
+**Chunk 3** — `doc_id`: `doc1326` | `title`: `Genre` | `score`: `0.5946` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+academic art. The genres in hierarchical order are: A literary genre is a category of literary composition. Genres may be determined by literary technique, tone, content, or even (as in the case of fiction) length. Genre should not be confused with age category, by which literature may be classified as either adult, young adult, or children's. They also must not be confused with format, such as graphic novel or picture book. The distinctions between genres and categories are flexible and loosely defined, often with subgroups. The most general genres in literature are (in loose chronological order) epic, tragedy, comedy, novel,
+~~~
+
+**Chunk 4** — `doc_id`: `doc1548` | `title`: `Cross-genre` | `score`: `0.5825` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Cross-genre A cross-genre (or hybrid genre) is a genre in fiction that blends themes and elements from two or more different genres. As opposed to the (literary and political) conservatism of most genre fiction, cross-genre writing offers opportunities for opening up debates and stimulating discussion. Such hybrid genres are not new but a longstanding element in the fictional process: perhaps the most famous example is William Blake's "Marriage of Heaven and Hell", with its blend of poetry, prose, and engravings. In contemporary literature Dimitris Lyacos's trilogy Poena Damni (, With the people from the bridge, The First Death) combines fictional
+~~~
+
+**Chunk 5** — `doc_id`: `doc1665` | `title`: `Hyder flare` | `score`: `0.5822` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Hyder’s findings and his mechanism, on what actually produces the flare. Although rare, a notable occurrence that took place November 1, 2014, confirmed that they display special characteristics distinguishing them from solar flares. The explanation for these solar flares comes from Hyder’s two-fold observations. One, flares tended to have a parallel ribbon shape to them with one on either side of the filament channel. Two, these flares were not caused by or associated with geomagnetic storms. Quiescent filaments have been believed to belong to a magnetic trough, which can disappear due to the field’s reconfiguration. When this happens, the filamentary
+~~~
+
+---
+
+## 25. `popqa_4073090` — [ERR_01 — CÓ GOLD CHUNK NHƯNG SUY LUẬN SAI]
+
+- **Câu hỏi:** What is the capital of West Coast Region?
+- **Đáp án chuẩn (`ground_truth`):** Greymouth *(aliases: Greymouth)*
+- **Tài liệu đích (`target_doc_ids`):** `(không có nhãn)`
+- **Retrieval (`dense`):** Hit = `False` | Has Gold Chunk = `True` | Precision = `0.00` | Recall = `0.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The capital of the West Coast Region (in The Gambia) is Brikama.
+- **Điểm số:** EM = `0.00` | Faithfulness = `1.00` | Correctness = `0.00`
+- **Internal Passage (`P_GEN`):** **Document: West Coast Region Administrative Information**  **Question:** What is the capital of West Coast Region?  **Answer:** The capital of the West Coast Region (in The Gambia) is Brikama.
+- **Lý do Judge:** The prediction is completely faithful to doc1729 in the retrieval source, which mentions that the capital of the West Coast Region in The Gambia was Brikama. However, it does not match the ground truth, which refers to Greymouth (the main town/seat in the West Coast region of New Zealand).
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Brikama
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): Brikama
+- **Answer Refinement** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): Brikama
+  - *Initial Answer (`P_INIT`):* Brikama
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc1735` | `title`: `Western Region (Ghana)` | `score`: `0.7203` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Western Region (Ghana) The Western Region is located in south Ghana, spreads from the Ivory Coast border in the west to the Central region in the east, includes the capital and large twin city of Sekondi-Takoradi on the coast, coastal Axim, and a hilly inland area including Elubo. It includes Ghana's southernmost location, Cape Three Points, where crude oil was discovered in commercial quantities in June 2007. The Western Region enjoys a long coastline that stretches from South Ghana's border with Ivory Coast to the Western region's boundary with the Central Region on the east. The Western Region has the
+~~~
+
+**Chunk 2** — `doc_id`: `doc1729` | `title`: `West Coast Division (Gambia)` | `score`: `0.7027` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+West Coast Division (Gambia) West Coast Region, originally the Western Division, was one of the five administrative divisions of the Gambia. Its capital was Brikama. It was subsequently reorganised as the Brikama Local Government Area (LGA), without any change in the area covered. Per 2013 census, the region had a population of 699,704 with a population density of 397. The total number of households was 45,396 as of 2003. As of 2003, the total area of the region is 1764.3 km. The infant mortality rate was 71 for every thousand births and the under-five mortality was 93 per every thousand
+~~~
+
+**Chunk 3** — `doc_id`: `doc1744` | `title`: `Greymouth` | `score`: `0.6244` | ✅ `[CHỨA ĐÁP ÁN]`
+~~~text
+Greymouth Greymouth () (Māori: "Māwhera") is the largest town in the West Coast region in the South Island of New Zealand, and the seat of the Grey District Council. The population of the whole Grey District is , which accounts for % of the West Coast's inhabitants. The Greymouth urban area had an estimated population of The District Council expects growth of 1.5% per year between 2006 and 2016. The town is located at the mouth of the Grey River, on a narrow coastal plain close to the foot of the Southern Alps. In clear weather, Aoraki / Mount Cook
+~~~
+
+**Chunk 4** — `doc_id`: `doc1738` | `title`: `Maritime Guinea` | `score`: `0.6240` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Maritime Guinea Maritime Guinea (), also known as Lower Guinea, is one of the four natural regions of Guinea. It is located in the west of the country, between the Atlantic Ocean and the Fouta Djallon plateau. Conakry, Guinea's capital and largest city, is located in the region. Maritime Guinea includes the Atlantic coast and coastal plain. The coast is indented with rias, or drowned river valleys, that form inlets, tidal marshes, mangrove forests, and estuaries, and numerous offshore islands. Conakry occupies Tombo Island and the adjacent Kaloum Peninsula. The region is bounded by the Atlantic Ocean to the west,
+~~~
+
+**Chunk 5** — `doc_id`: `doc1725` | `title`: `Lima Region` | `score`: `0.6171` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Lima Region Lima Region () is located in the central coast of the country, its "regional seat" (capital city) is Huacho. Lima Province, which contains the city of Lima, the country's capital, is located west of the Lima Region; this province is autonomous and not under the jurisdiction of the Regional Government. The region is bordered by the Ancash Region on the north, the Huánuco Region, Pasco Region, and Junín Region on the east, the Huancavelica Region on the southeast, the Ica Region on the south, and the Pacific Ocean and the Lima Province on the west. The region has
+~~~
+
+---
+
+## 26. `popqa_3562123` — [ERR_05 — LỆCH ĐỊNH DẠNG EM (CORRECTNESS ≥ 0.8)]
+
+- **Câu hỏi:** What genre is Brave?
+- **Đáp án chuẩn (`ground_truth`):** musical film *(aliases: musical film, musical movie)*
+- **Tài liệu đích (`target_doc_ids`):** `doc1906`
+- **Retrieval (`dense`):** Hit = `True` | Has Gold Chunk = `True` | Precision = `0.20` | Recall = `1.00`
+
+### Chi tiết ASTUTE RAG
+
+- **Đáp án ASTUTE RAG:** The genre of "Brave" depends on the specific work being referenced:
+*   **Brave: The Search for Spirit Dancer (Video Game):** Action-adventure and platformer.
+*   **Brave (1994 Film):** Musical.
+*   **Brave (2012 Pixar Film):** Fantasy, adventure, comedy, and family.
+- **Điểm số:** EM = `0.00` | Faithfulness = `0.70` | Correctness = `1.00`
+- **Internal Passage (`P_GEN`):** **Document: Genre Classification of "Brave"**  The 2012 animated feature film *Brave*, produced by Pixar Animation Studios and released by Walt Disney Pictures, is classified under the following genres:  *   **Fantasy:** The film features magical elements, including a witch, enchanted objects, and supernatural transformations. *   **Adventure:** The narrative follows the protagonist, Merida, on a journey through the Scottish Highlands to resolve a conflict and change her fate. *   **Comedy:** The film incorporates humorous characters, dialogue, and situational comedy throughout the story. *   
+- **Lý do Judge:** The prediction correctly identifies that the 1994 film *Brave* is a musical film, matching the ground truth. However, it also includes details about the 2012 Pixar film *Brave*, which is not mentioned in the retrieval source, slightly lowering its faithfulness score.
+
+### So sánh các chế độ khác
+
+- **No RAG** (EM=`0.00` | Corr=`0.00`): Fantasy
+- **Standard RAG** (EM=`0.00` | Faith=`1.00` | Corr=`0.00`): Action-adventure platformer
+- **Answer Refinement** (EM=`1.00` | Faith=`1.00` | Corr=`1.00`): The genre of "Brave" depends on the specific work: *Brave: The Search for Spirit Dancer* is an action-adventure platformer video game; the 1994 *Brave* is a musical film; and the artist Ysabella Brave performs in genres including blues, jazz, rock, soul, R&B, and pop.
+  - *Initial Answer (`P_INIT`):* Fantasy adventure
+
+### Nguồn Retrieval đã trả về (5 chunks)
+
+**Chunk 1** — `doc_id`: `doc1890` | `title`: `Brave: The Search for Spirit Dancer` | `score`: `0.7103` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Brave: The Search for Spirit Dancer Brave: The Search for Spirit Dancer is a platformer video game of the action-adventure genre originally developed by VIS Entertainment for the PlayStation 2. It received an enhanced port for the Xbox 360 and Wii under the name . The game is set in a world of Native American mythology, it follows a young Native American boy named Brave embarking on a journey to save his tribe. Brave needs to find Spirit Dancer, a legendary shaman who disappeared a long time ago, to save his tribe from the evil Wendigo. The main game features
+~~~
+
+**Chunk 2** — `doc_id`: `doc1889` | `title`: `Brave: The Search for Spirit Dancer` | `score`: `0.7008` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+a diversity of levels, with Brave needing to make his way to the end of each level. Brave learns a number of attacks and skills as the player makes his way through the game. "Brave: The Search for Spirit Dancer" received "mixed" reviews according to video game review aggregator Metacritic. Brave: The Search for Spirit Dancer Brave: The Search for Spirit Dancer is a platformer video game of the action-adventure genre originally developed by VIS Entertainment for the PlayStation 2. It received an enhanced port for the Xbox 360 and Wii under the name . The game is set in
+~~~
+
+**Chunk 3** — `doc_id`: `doc1906` | `title`: `Brave (1994 film)` | `score`: `0.6720` | ✅ `[CHỨA ĐÁP ÁN]`
+~~~text
+entire "Brave" record minus "Paper Lies" and the final song "Made Again". On the recording, it is left ambiguous as to whether the main character commits suicide in the end. In the film, she does. Thus, "Made Again", which concludes the story on the record as a happy ending of sorts, is not included. On the back of the cover of the videocassette, the description reads as follows: On the bottom of the cover, the final lines are: ""Watch it loud with the lights off."" Brave (1994 film) Brave is a 1994 musical film directed by Richard Stanley and based
+~~~
+
+**Chunk 4** — `doc_id`: `doc1897` | `title`: `Ysabella Brave` | `score`: `0.6209` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+Frederick Levy, . Brave, during her career as a singer, has worked as a fraud analyst for Yahoo! and studied at San Jose State University. Brave was a finalist in the Miss Horrorfest 2006 contest and has had other show business experience throughout her life. Brave is a YouTube personality. She posted the first videos of herself singing on YouTube on July 14, 2006. Most of her songs are accompanied by prerecorded music tracks, but some are a cappella. Her singing genres include blues, jazz, the Great American Songbook, rock, soul, R&B, and pop music, amongst others, as well as
+~~~
+
+**Chunk 5** — `doc_id`: `doc1903` | `title`: `You Make Me Brave: Live at the Civic` | `score`: `0.6200` | ❌ `[KHÔNG CHỨA ĐÁP ÁN]`
+~~~text
+emotional influence the song has to offer, and takes it up a few notches. The title song, "You Make Me Brave," sounds and feels very, very personal. Jen said herself, "What was celebrated was what God was doing, not who was doing what. I really hope that people feel that the highlight is what the Lord is saying through the whole album versus who sang what, who did what, whose name is on what." He finally said, "All in all, this is what worship leaders want – solid, biblical, fresh songs that can speak to their people and have an
+~~~
+
+---

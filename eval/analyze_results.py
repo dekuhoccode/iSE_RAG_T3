@@ -9,8 +9,14 @@ from typing import Any
 
 try:
     from eval.metrics import calc_exact_match
+    from schema import format_chunk_text_with_title
 except ModuleNotFoundError:
-    from metrics import calc_exact_match
+    import sys as _sys
+    _parent = str(Path(__file__).resolve().parent.parent)
+    if _parent not in _sys.path:
+        _sys.path.insert(0, _parent)
+    from eval.metrics import calc_exact_match
+    from schema import format_chunk_text_with_title
 
 MAX_EXCEL_CELL_CHARS = 32000
 DEFAULT_TOP_CHUNKS_MAX_CHARS = 12000
@@ -311,7 +317,8 @@ def _format_top_retrieved_chunks(
         score = _safe_float(ch.get("score"), 0.0)
         is_gold = bool(ch.get("contains_answer", False))
         gold_tag = "GOLD" if is_gold else "non-gold"
-        raw_text = _sanitize_excel_text(ch.get("text") or "", max_chars=per_chunk_budget)
+        combined_text = format_chunk_text_with_title(ch.get("title"), str(ch.get("text") or ""))
+        raw_text = _sanitize_excel_text(combined_text, max_chars=per_chunk_budget)
         parts.append(f"[Rank {rank} | {doc_id} | score={score:.4f} | {gold_tag}]\n{raw_text}")
 
     combined = "\n\n---\n\n".join(parts)
@@ -336,7 +343,7 @@ def _resolve_has_gold_chunk(
             if bool(ch["contains_answer"]):
                 return True
         else:
-            text = str(ch.get("text") or "")
+            text = format_chunk_text_with_title(ch.get("title"), str(ch.get("text") or ""))
             if text and calc_exact_match(text, gt_value, gt_aliases) == 1:
                 return True
     return False

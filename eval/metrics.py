@@ -1,6 +1,12 @@
 import re
 import string
 
+from schema import format_chunk_text_with_title
+
+# Bổ sung các ký tự dấu câu/gạch nối Unicode phổ biến (en-dash, em-dash, ngoặc cong, dấu ba chấm...)
+_EXTRA_PUNCTUATION = frozenset("–—−‐‑‒―‘’“”‚„…·•«»")
+_ALL_PUNCTUATION = frozenset(string.punctuation) | _EXTRA_PUNCTUATION
+
 
 def calc_retrieval_metrics(
     retrieved_doc_ids: list[str],
@@ -48,13 +54,13 @@ def extract_answer(raw_response: str) -> str:
 
 
 def normalize_text(text: str) -> str:
-    """Chuẩn hóa văn bản: chữ thường, bỏ dấu câu, bỏ mạo từ (a, an, the) và khoảng trắng thừa."""
+    """Chuẩn hóa văn bản: chữ thường, bỏ dấu câu ASCII/Unicode, bỏ mạo từ (a, an, the) và khoảng trắng thừa."""
     if not text:
         return ""
 
-    # Đưa về chữ thường và thay dấu câu bằng khoảng trắng để giữ ranh giới từ
-    text = text.lower()
-    text = "".join(" " if ch in string.punctuation else ch for ch in text)
+    # Đưa về chữ thường, chuẩn hóa \xa0 và thay dấu câu (kể cả en-dash/em-dash) bằng khoảng trắng
+    text = text.replace("\xa0", " ").lower()
+    text = "".join(" " if ch in _ALL_PUNCTUATION else ch for ch in text)
 
     # Xóa các mạo từ tiếng Anh đứng độc lập
     text = re.sub(r"\b(a|an|the)\b", " ", text)
@@ -90,3 +96,14 @@ def calc_exact_match(
             return 1
 
     return 0
+
+
+def calc_chunk_contains_answer(
+    text: str,
+    ground_truth: str,
+    aliases: list[str],
+    title: str | None = None,
+) -> int:
+    """Kiểm tra một chunk (kèm tiêu đề nếu mang ngữ nghĩa) có chứa đáp án chuẩn/alias hay không."""
+    combined = format_chunk_text_with_title(title, text)
+    return calc_exact_match(combined, ground_truth, aliases)

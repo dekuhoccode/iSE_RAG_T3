@@ -7,7 +7,7 @@ from chunking import TextChunker
 from indexing import IndexStore
 from ingestion import load_corpus_documents
 from retrieval import RetrievalClient
-from schema import Chunk, EvalSample, load_eval_samples
+from schema import Chunk, EvalSample, format_chunk_text_with_title, load_eval_samples
 
 DATASET_CONFIGS: dict[str, dict[str, str]] = {
     "nq": {
@@ -42,14 +42,59 @@ DATASET_CONFIGS: dict[str, dict[str, str]] = {
     },
 }
 
+WIKI18_DATASET_CONFIGS: dict[str, dict[str, str]] = {
+    "nq": {
+        "display_name": "NQ",
+        "eval_path": "wiki18_benchmarks/nq/nq_100.json",
+        "corpus_dir": "wiki18_benchmarks/nq/corpus_100_md",
+    },
+    "triviaqa": {
+        "display_name": "TriviaQA",
+        "eval_path": "wiki18_benchmarks/triviaqa/triviaqa_100.json",
+        "corpus_dir": "wiki18_benchmarks/triviaqa/corpus_100_md",
+    },
+    "bioasq": {
+        "display_name": "BioASQ",
+        "eval_path": "wiki18_benchmarks/bioasq/bioasq_100.json",
+        "corpus_dir": "wiki18_benchmarks/bioasq/corpus_100_md",
+    },
+    "popqa": {
+        "display_name": "PopQA",
+        "eval_path": "wiki18_benchmarks/popqa/popqa_100.json",
+        "corpus_dir": "wiki18_benchmarks/popqa/corpus_100_md",
+    },
+}
 
-def get_dataset_config(dataset_name: str) -> dict[str, str]:
-    """Lấy cấu hình đường dẫn của từng benchmark theo tên dataset."""
+BENCHMARK_SUITES: dict[str, dict[str, dict[str, str]]] = {
+    "astute": DATASET_CONFIGS,
+    "wiki18": WIKI18_DATASET_CONFIGS,
+}
+
+
+def list_supported_datasets(suite: str = "astute") -> list[str]:
+    """Liệt kê tên các dataset hợp lệ thuộc một bộ benchmark (``astute`` hoặc ``wiki18``)."""
+    suite_key = suite.strip().lower()
+    if suite_key not in BENCHMARK_SUITES:
+        supported_suites = ", ".join(BENCHMARK_SUITES.keys())
+        raise ValueError(f"Benchmark suite '{suite}' không hợp lệ. Hỗ trợ: {supported_suites}")
+    return list(BENCHMARK_SUITES[suite_key].keys())
+
+
+def get_dataset_config(dataset_name: str, suite: str = "astute") -> dict[str, str]:
+    """Lấy cấu hình đường dẫn của từng benchmark theo tên dataset và bộ benchmark (``suite``)."""
+    suite_key = suite.strip().lower()
+    if suite_key not in BENCHMARK_SUITES:
+        supported_suites = ", ".join(BENCHMARK_SUITES.keys())
+        raise ValueError(f"Benchmark suite '{suite}' không hợp lệ. Hỗ trợ: {supported_suites}")
+
+    configs = BENCHMARK_SUITES[suite_key]
     key = dataset_name.strip().lower()
-    if key not in DATASET_CONFIGS:
-        supported = ", ".join(DATASET_CONFIGS.keys())
-        raise ValueError(f"Dataset '{dataset_name}' không hợp lệ. Hỗ trợ: {supported}")
-    return DATASET_CONFIGS[key]
+    if key not in configs:
+        supported = ", ".join(configs.keys())
+        raise ValueError(
+            f"Dataset '{dataset_name}' không hợp lệ cho suite '{suite_key}'. Hỗ trợ: {supported}"
+        )
+    return configs[key]
 
 
 def load_test_samples(
@@ -88,6 +133,7 @@ def load_vectors(
     batch_size: int = 20,
     request_delay: float = 0.0,
     resume: bool = True,
+    include_title: bool = True,
 ) -> np.ndarray:
     """Đọc vector từ IndexStore; nếu chưa có embed.npz thì gọi API embed có lưu checkpoint."""
     store = IndexStore(index_dir=index_dir)
@@ -123,7 +169,10 @@ def load_vectors(
             f"(batch_size={batch_size})..."
         )
 
-    texts = [c.text for c in chunks]
+    texts = [
+        format_chunk_text_with_title(c.title, c.text) if include_title else c.text
+        for c in chunks
+    ]
     for start in range(start_idx, len(texts), batch_size):
         batch = texts[start : start + batch_size]
         batch_embs = retrieval_client.ai_client.embed(

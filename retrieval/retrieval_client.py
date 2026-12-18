@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 
 from ai_client import BaseAIClient, VertexAIClient
-from schema import Chunk, RetrievedChunk
+from schema import Chunk, RetrievedChunk, format_chunk_text_with_title
 
 DEFAULT_BM25_K1: float = 1.5
 DEFAULT_BM25_B: float = 0.75
@@ -67,6 +67,7 @@ def normalize_legacy_retrieved_chunks(
         updated: RetrievedChunk = {
             "chunk_id": str(chunk["chunk_id"]),
             "doc_id": str(chunk["doc_id"]),
+            "title": str(chunk.get("title", "")),
             "text": str(chunk["text"]),
             "score": float(norm),
             "raw_score": float(raw),
@@ -113,6 +114,7 @@ def _format_top_k(
         {
             "chunk_id": chunks[i].chunk_id,
             "doc_id": chunks[i].doc_id,
+            "title": chunks[i].title,
             "text": chunks[i].text,
             "score": float(scores[i]),
             "raw_score": float(rank_by[i]),
@@ -143,7 +145,10 @@ class RetrievalClient:
     ) -> np.ndarray:
         """Đọc ma trận vector từ file .npz/.npy, mảng truyền vào, hoặc tự embed nếu chưa có."""
         if vectors is None:
-            raw = self.ai_client.embed([c.text for c in chunks], model=self.embedding_model)
+            raw = self.ai_client.embed(
+                [format_chunk_text_with_title(c.title, c.text) for c in chunks],
+                model=self.embedding_model,
+            )
             return np.asarray(raw, dtype=np.float32)
 
         if isinstance(vectors, (str, Path)):
@@ -170,7 +175,9 @@ class RetrievalClient:
         if n == 0:
             return [], 0.0
 
-        tokenized_docs = [_tokenize(c.text) for c in chunks]
+        tokenized_docs = [
+            _tokenize(format_chunk_text_with_title(c.title, c.text)) for c in chunks
+        ]
         doc_lens = [len(tokens) for tokens in tokenized_docs]
         avgdl = sum(doc_lens) / n or 1.0
 

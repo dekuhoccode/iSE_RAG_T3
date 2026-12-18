@@ -69,6 +69,63 @@ ANSWER_REFINEMENT_P_REFINE = (
     "Refined Answer:"
 )
 
+NO_RAG_PROMPT = (
+    "Answer the following question concisely and accurately.\n"
+    "Place only the concise final answer between <ANSWER> and </ANSWER> tags.\n\n"
+    "Question: {question}\n"
+    "Response:"
+)
+
+NAIVE_RAG_PROMPT = (
+    "Use the following context to answer the question concisely.\n"
+    "If the context does not contain the answer, say you do not know.\n"
+    "Place only the concise final answer between <ANSWER> and </ANSWER> tags.\n\n"
+    "Context:\n{context}\n\n"
+    "Question: {question}\n"
+    "Response:"
+)
+
+LLM_JUDGE_PROMPT = """
+You are an impartial evaluator. Evaluate the Prediction for the given Question using the Ground Truth and Retrieval Source.
+
+- faithfulness: score from 0.0 to 1.0 measuring whether the Prediction is supported by the Retrieval Source without hallucination.
+- correctness: score from 0.0 to 1.0 measuring whether the Prediction matches the Ground Truth.
+- reasons: brief explanation for both scores.
+
+Respond strictly in this format:
+<FAITHFULNESS>number between 0.0 and 1.0</FAITHFULNESS>
+<CORRECTNESS>number between 0.0 and 1.0</CORRECTNESS>
+<REASONS>your brief explanation</REASONS>
+
+Question: {question}
+Ground Truth: {ground_truth}
+Prediction: {prediction}
+Retrieval Source: {retrieval_source}
+"""
+
+
+def parse_llm_judge_output(raw_output: str) -> dict[str, float | str]:
+    """Giải mã thẻ ``<FAITHFULNESS>``, ``<CORRECTNESS>``, ``<REASONS>`` từ đầu ra Judge."""
+
+    def _extract(tag: str) -> str:
+        m = re.search(rf"<{tag}>(.*?)</{tag}>", raw_output or "", flags=re.DOTALL | re.IGNORECASE)
+        return m.group(1).strip() if m else ""
+
+    def _to_score(val: str) -> float:
+        if not val:
+            return 0.0
+        try:
+            return max(0.0, min(1.0, float(val)))
+        except (TypeError, ValueError):
+            m = re.search(r"([01](?:\.\d+)?)", val)
+            return max(0.0, min(1.0, float(m.group(1)))) if m else 0.0
+
+    return {
+        "faithfulness": _to_score(_extract("FAITHFULNESS")),
+        "correctness": _to_score(_extract("CORRECTNESS")),
+        "reasons": _extract("REASONS"),
+    }
+
 
 def _is_unknown_internal_passage(text: str) -> bool:
     """Return True if the LLM declined to generate an internal passage ('I don't know')."""
@@ -136,24 +193,12 @@ class GenerationClient:
 
     def no_rag_generation(self, query: str) -> str:
         """Sinh câu trả lời trực tiếp từ LLM (đặt đáp án trong thẻ <ANSWER>)."""
-        prompt = (
-            "Answer the following question concisely and accurately.\n"
-            "Place only the concise final answer between <ANSWER> and </ANSWER> tags.\n\n"
-            f"Question: {query}\n"
-            "Response:"
-        )
+        prompt = NO_RAG_PROMPT.format(question=query)
         return self.ai_client.generate(prompt=prompt, model=self.model)
 
     def naive_rag_generation(self, prompt: str, context: str) -> str:
         """Naive RAG: ghép trực tiếp ngữ cảnh truy xuất với câu hỏi (đặt đáp án trong thẻ <ANSWER>)."""
-        full_prompt = (
-            "Use the following context to answer the question concisely.\n"
-            "If the context does not contain the answer, say you do not know.\n"
-            "Place only the concise final answer between <ANSWER> and </ANSWER> tags.\n\n"
-            f"Context:\n{context}\n\n"
-            f"Question: {prompt}\n"
-            "Response:"
-        )
+        full_prompt = NAIVE_RAG_PROMPT.format(context=context, question=prompt)
         return self.ai_client.generate(prompt=full_prompt, model=self.model)
 
     def astute_generation(
@@ -164,7 +209,8 @@ class GenerationClient:
         m_hat: int = 1,
         temperature: float = 0.0,
         max_output_tokens: int = 1024,
-    ) -> str:
+        return_details: bool = False,
+    ) -> str | dict[str, str]:
         """Astute RAG Generation (Algorithm 1 & Appendix A, Wang et al., ACL 2025).
 
         Args:
@@ -247,6 +293,15 @@ class GenerationClient:
             )
 
         # Line 12: return a
+        if return_details:
+            details: dict[str, str] = {
+                "raw_output": answer,
+                "answer": _extract_answer_tag(answer),
+                "internal_passage": internal_passages[0] if internal_passages else "I don't know",
+            }
+            if t > 1:
+                details["consolidated_context"] = last_context
+            return details
         return answer
 
     def answer_refinement_generation(
@@ -255,7 +310,8 @@ class GenerationClient:
         context: str | list[str],
         temperature: float = 0.0,
         max_output_tokens: int = 1024,
-    ) -> str:
+        return_details: bool = False,
+    ) -> str | dict[str, str]:
         """Answer Refinement: sinh đáp án ban đầu từ kiến thức nội tại, sau đó xem xét lại với tài liệu truy xuất.
 
         Args:
@@ -283,6 +339,12 @@ class GenerationClient:
 
         # Nếu không có tài liệu truy xuất, trả về trực tiếp đáp án nội tại
         if not retrieved_context:
+            if return_details:
+                return {
+                    "raw_output": initial_response,
+                    "answer": _extract_answer_tag(initial_response),
+                    "initial_answer": _extract_answer_tag(initial_response) or "I don't know",
+                }
             return initial_response
 
         initial_answer = _extract_answer_tag(initial_response) or "I don't know"
@@ -302,6 +364,12 @@ class GenerationClient:
             )
             or ""
         )
+        if return_details:
+            return {
+                "raw_output": refined_response,
+                "answer": _extract_answer_tag(refined_response),
+                "initial_answer": initial_answer,
+            }
         return refined_response
 
     def llm_judge(
@@ -312,35 +380,13 @@ class GenerationClient:
         retrieval_source: str = "",
     ) -> dict[str, float | str]:
         """Dùng LLM chấm điểm faithfulness (0.0-1.0), correctness (0.0-1.0) và reasons."""
-        judge_prompt = f"""
-You are an impartial evaluator. Evaluate the Prediction for the given Question using the Ground Truth and Retrieval Source.
-
-- faithfulness: score from 0.0 to 1.0 measuring whether the Prediction is supported by the Retrieval Source without hallucination.
-- correctness: score from 0.0 to 1.0 measuring whether the Prediction matches the Ground Truth.
-- reasons: brief explanation for both scores.
-
-Respond strictly in this format:
-<FAITHFULNESS>number between 0.0 and 1.0</FAITHFULNESS>
-<CORRECTNESS>number between 0.0 and 1.0</CORRECTNESS>
-<REASONS>your brief explanation</REASONS>
-
-Question: {question}
-Ground Truth: {ground_truth}
-Prediction: {prediction}
-Retrieval Source: {retrieval_source}
-"""
+        judge_prompt = LLM_JUDGE_PROMPT.format(
+            question=question,
+            ground_truth=ground_truth,
+            prediction=prediction,
+            retrieval_source=retrieval_source,
+        )
         raw_output = self.ai_client.generate(
             prompt=judge_prompt, model=self.judge_model
         )
-
-        def _extract(tag: str) -> str:
-            m = re.search(rf"<{tag}>(.*?)</{tag}>", raw_output, flags=re.DOTALL | re.IGNORECASE)
-            return m.group(1).strip() if m else ""
-
-        faithfulness_str = _extract("FAITHFULNESS")
-        correctness_str = _extract("CORRECTNESS")
-        return {
-            "faithfulness": float(faithfulness_str) if faithfulness_str else 0.0,
-            "correctness": float(correctness_str) if correctness_str else 0.0,
-            "reasons": _extract("REASONS"),
-        }
+        return parse_llm_judge_output(raw_output)
