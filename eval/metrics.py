@@ -43,13 +43,13 @@ def extract_answer(raw_response: str) -> str:
         return ""
 
     cleaned = re.sub(r"<think>.*?</think>", "", raw_response, flags=re.DOTALL | re.IGNORECASE)
-    match = re.search(
-        r"<ANSWER>(.*?)</ANSWER>",
-        cleaned,
-        flags=re.DOTALL | re.IGNORECASE,
-    )
-    if match:
-        return match.group(1).strip()
+    matches = [
+        m.strip()
+        for m in re.findall(r"<ANSWER>(.*?)</ANSWER>", cleaned, flags=re.DOTALL | re.IGNORECASE)
+        if m.strip()
+    ]
+    if matches:
+        return matches[-1]
     return cleaned.strip()
 
 

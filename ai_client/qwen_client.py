@@ -53,6 +53,17 @@ class QwenAIClient(BaseAIClient):
     def _resolve_model(model: str) -> str:
         return _MODEL_ALIASES.get(model.strip().lower(), model)
 
+    def list_models(self) -> list[str]:
+        """Truy vấn danh sách model sẵn có trên endpoint OpenAI-compatible hiện tại."""
+        response = self.client.get("/models")
+        response.raise_for_status()
+        data = response.json()
+        return [
+            str(item.get("id") or "")
+            for item in (data.get("data") or [])
+            if isinstance(item, dict) and item.get("id")
+        ]
+
     def embed(
         self,
         texts: str | list[str],

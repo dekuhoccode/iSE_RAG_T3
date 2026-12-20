@@ -27,6 +27,7 @@ DATASET_DISPLAY_NAMES: dict[str, str] = {
     "nq": "NQ",
     "triviaqa": "TriviaQA",
     "bioasq": "BioASQ",
+    "bioasq_short": "BioASQ-Short",
     "popqa": "PopQA",
     "asqa": "ASQA",
     "rgb": "RGB",

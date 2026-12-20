@@ -38,7 +38,9 @@ ASTUTE_P_ANS = (
     "For each group of documents, propose a possible answer and assign a confidence score based on the credibility and agreement of the information.\n\n"
     "Step 3: Select the Final Answer\n"
     "After evaluating all groups, select the most accurate and well-supported answer.\n"
-    "Highlight your exact answer within <ANSWER> your answer </ANSWER>.\n\n"
+    "You MUST explicitly write out Step 1, Step 2, and Step 3 in order before providing the final answer.\n"
+    "If neither your own memory nor the external documents provide enough reliable information to answer the question, explicitly state 'I don't know' inside <ANSWER>...</ANSWER>.\n"
+    "Highlight your exact concise final answer within <ANSWER> your answer </ANSWER> at the very end.\n\n"
     "Initial Context: {context_init}\n"
     "{consolidated_context_line}"
     "Question: {question}\n"
@@ -77,8 +79,8 @@ NO_RAG_PROMPT = (
 )
 
 NAIVE_RAG_PROMPT = (
-    "Use the following context to answer the question concisely.\n"
-    "If the context does not contain the answer, say you do not know.\n"
+    "Use ONLY the following context to answer the question concisely. Do not use outside knowledge.\n"
+    "If the context does not contain enough information to answer the question, explicitly state 'I don't know'.\n"
     "Place only the concise final answer between <ANSWER> and </ANSWER> tags.\n\n"
     "Context:\n{context}\n\n"
     "Question: {question}\n"
@@ -128,16 +130,29 @@ def parse_llm_judge_output(raw_output: str) -> dict[str, float | str]:
 
 
 def _is_unknown_internal_passage(text: str) -> bool:
-    """Return True if the LLM declined to generate an internal passage ('I don't know')."""
+    """Return True if the LLM declined to generate an internal passage ('I don't know' or meta-refusal)."""
     cleaned = text.strip().strip("'\"").strip()
     if not cleaned:
         return True
     normalized = cleaned.lower().rstrip(".!")
     if normalized in {"i don't know", "i don\u2019t know", "i do not know"}:
         return True
-    return bool(
-        re.match(r"^i\s+(?:don['\u2019]t|do\s+not)\s+know(?:\s*[.,!;\n]|$)", cleaned, flags=re.IGNORECASE)
-    )
+    if re.match(r"^i\s+(?:don['\u2019]t|do\s+not)\s+know(?:\s*[.,!;\n]|$)", cleaned, flags=re.IGNORECASE):
+        return True
+    if re.search(
+        r"(?:^|\n)\s*\*{0,2}answer\*{0,2}\s*:\s*\*{0,2}\s*i\s+(?:don['\u2019]t|do\s+not)\s+know\b",
+        cleaned,
+        flags=re.IGNORECASE,
+    ):
+        return True
+    if len(cleaned) <= 450 and re.search(
+        r"(?:please\s+provide\s+the\s+document|require\s+the\s+title\s+or\s+a\s+description\s+of\s+the\s+specific\s+document|"
+        r"no\s+document\s+(?:was|has\s+been)\s+provided|cannot\s+provide\s+an?\s+(?:accurate\s+)?(?:document|answer)\s+without)",
+        cleaned,
+        flags=re.IGNORECASE,
+    ):
+        return True
+    return False
 
 
 def _format_astute_context(documents: list[str], sources: list[int]) -> str:
@@ -150,13 +165,17 @@ def _format_astute_context(documents: list[str], sources: list[int]) -> str:
 
 
 def _extract_answer_tag(text: str) -> str:
-    """Extract text inside <ANSWER>...</ANSWER> tags if present, ignoring <think> blocks."""
+    """Extract text inside <ANSWER>...</ANSWER> tags if present (last non-empty tag), ignoring <think> blocks."""
     if not text:
         return ""
     cleaned = re.sub(r"<think>.*?</think>", "", text, flags=re.DOTALL | re.IGNORECASE)
-    match = re.search(r"<ANSWER>(.*?)</ANSWER>", cleaned, flags=re.DOTALL | re.IGNORECASE)
-    if match:
-        return match.group(1).strip()
+    matches = [
+        m.strip()
+        for m in re.findall(r"<ANSWER>(.*?)</ANSWER>", cleaned, flags=re.DOTALL | re.IGNORECASE)
+        if m.strip()
+    ]
+    if matches:
+        return matches[-1]
     return cleaned.strip()
 
 
@@ -253,6 +272,7 @@ class GenerationClient:
         context_init = _format_astute_context(d_0, s_0)
 
         # Lines 4-11 (Sec. 4.3 & Sec. 4.4): Iterative consolidation and answer finalization
+        p_ans_max_tokens = max(max_output_tokens, 2048)
         if t > 1:
             last_context = context_init
             for _ in range(t - 1):
@@ -277,7 +297,7 @@ class GenerationClient:
                 prompt=p_ans_prompt,
                 model=self.model,
                 temperature=temperature,
-                max_output_tokens=max_output_tokens,
+                max_output_tokens=p_ans_max_tokens,
             )
         else:
             p_ans_prompt = ASTUTE_P_ANS.format(
@@ -289,7 +309,7 @@ class GenerationClient:
                 prompt=p_ans_prompt,
                 model=self.model,
                 temperature=temperature,
-                max_output_tokens=max_output_tokens,
+                max_output_tokens=p_ans_max_tokens,
             )
 
         # Line 12: return a

@@ -1,0 +1,69 @@
+{
+  "timestamp": "2026-12-20T06:16:35.421223+00:00",
+  "suite": "wiki18",
+  "datasets": [
+    "bioasq_short"
+  ],
+  "top_k": 5,
+  "selected_overall_retriever": "bm25",
+  "labeled_counts": {
+    "bioasq_short": 100
+  },
+  "overall_retrieval_summary": {
+    "bm25": {
+      "hit_rate": 1.0,
+      "precision": 0.8219999999999998,
+      "recall": 0.6246666666666667,
+      "hit_rate_labeled": 1.0,
+      "precision_labeled": 0.8219999999999998,
+      "recall_labeled": 0.6246666666666667
+    },
+    "dense": {
+      "hit_rate": 1.0,
+      "precision": 0.8819999999999999,
+      "recall": 0.5503333333333333,
+      "hit_rate_labeled": 1.0,
+      "precision_labeled": 0.8819999999999999,
+      "recall_labeled": 0.5503333333333333
+    },
+    "hybrid": {
+      "hit_rate": 1.0,
+      "precision": 0.8739999999999999,
+      "recall": 0.6051666666666666,
+      "hit_rate_labeled": 1.0,
+      "precision_labeled": 0.8739999999999999,
+      "recall_labeled": 0.6051666666666666
+    }
+  },
+  "retrieval_summary": {
+    "bioasq_short": {
+      "bm25": {
+        "hit_rate": 1.0,
+        "precision": 0.8219999999999998,
+        "recall": 0.6246666666666667,
+        "hit_rate_labeled": 1.0,
+        "precision_labeled": 0.8219999999999998,
+        "recall_labeled": 0.6246666666666667,
+        "labeled_count": 100
+      },
+      "dense": {
+        "hit_rate": 1.0,
+        "precision": 0.8819999999999999,
+        "recall": 0.5503333333333333,
+        "hit_rate_labeled": 1.0,
+        "precision_labeled": 0.8819999999999999,
+        "recall_labeled": 0.5503333333333333,
+        "labeled_count": 100
+      },
+      "hybrid": {
+        "hit_rate": 1.0,
+        "precision": 0.8739999999999999,
+        "recall": 0.6051666666666666,
+        "hit_rate_labeled": 1.0,
+        "precision_labeled": 0.8739999999999999,
+        "recall_labeled": 0.6051666666666666,
+        "labeled_count": 100
+      }
+    }
+  }
+}

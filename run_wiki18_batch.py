@@ -585,7 +585,7 @@ def build_wave2_final_requests(
                     question=q,
                 ),
                 temperature=0.0,
-                max_output_tokens=1024,
+                max_output_tokens=2048,
             )
         )
     return items

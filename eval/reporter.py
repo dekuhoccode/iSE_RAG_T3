@@ -5,7 +5,7 @@ from openpyxl import Workbook
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 
-from eval.loader import DATASET_CONFIGS
+from eval.loader import DATASET_CONFIGS, WIKI18_DATASET_CONFIGS
 
 RETRIEVER_LABELS: dict[str, str] = {
     "bm25": "BM25",
@@ -22,6 +22,8 @@ GENERATION_MODE_LABELS: dict[str, str] = {
 
 
 def _dataset_label(dataset_key: str) -> str:
+    if dataset_key in WIKI18_DATASET_CONFIGS:
+        return WIKI18_DATASET_CONFIGS[dataset_key]["display_name"]
     if dataset_key in DATASET_CONFIGS:
         return DATASET_CONFIGS[dataset_key]["display_name"]
     return dataset_key.upper()

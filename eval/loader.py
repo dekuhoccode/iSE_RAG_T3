@@ -58,6 +58,11 @@ WIKI18_DATASET_CONFIGS: dict[str, dict[str, str]] = {
         "eval_path": "wiki18_benchmarks/bioasq/bioasq_100.json",
         "corpus_dir": "wiki18_benchmarks/bioasq/corpus_100_md",
     },
+    "bioasq_short": {
+        "display_name": "BioASQ-Short",
+        "eval_path": "wiki18_benchmarks/bioasq_short/bioasq_short_100.json",
+        "corpus_dir": "wiki18_benchmarks/bioasq_short/corpus_100_md",
+    },
     "popqa": {
         "display_name": "PopQA",
         "eval_path": "wiki18_benchmarks/popqa/popqa_100.json",
