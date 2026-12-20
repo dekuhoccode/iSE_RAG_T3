@@ -1,0 +1,91 @@
+{
+  "timestamp": "2026-12-20T17:58:08.390040+00:00",
+  "run_started_local": "2026-12-21 00:50:50",
+  "run_finished_local": "2026-12-21 00:58:08",
+  "total_wall_minutes": 7.3,
+  "pipeline": "run_qwen_rag_benchmark.py",
+  "suite": "wiki18",
+  "datasets": [
+    "nq",
+    "triviaqa",
+    "bioasq_short",
+    "popqa"
+  ],
+  "modes": [
+    "no_rag",
+    "standard_rag",
+    "astute_rag"
+  ],
+  "model_requested": "qwen3-14b",
+  "model_resolved": "qwen3:14b",
+  "temperature": 0.0,
+  "concurrency": 12,
+  "top_k": 5,
+  "astute_t": 1,
+  "selected_retriever": "dense",
+  "retrieval_reused_from": "output 20 12 2026/shared_retrieval_400q",
+  "gemini_retrieval_parity": {
+    "checked": 400,
+    "matched": 400,
+    "mismatched": 0,
+    "mismatched_examples": [],
+    "status": "exact_match"
+  },
+  "judge": {
+    "mode": "batch",
+    "backend": "vertex_gcs",
+    "model": "gemini-3.8-flash",
+    "job_name": "projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064",
+    "total_requests": 1200,
+    "ok_count": 1200
+  },
+  "prompt_sha256": {
+    "no_rag": "1a1ae46a9e616e728c4e77d3d2f7354903f0f92e11f0b315063eaff56eaef240",
+    "standard_rag": "893092996bf7399e09e98eb92bb65c7a4f8ca2cfa143ec6ef7074715e0cae719",
+    "astute_p_gen": "557c4fc12592b3e9a12a7322d0ae318b0d282c6fd0fe895abb8c3266100e6782",
+    "astute_p_con": "4ccb80ffbe756d728dcbffff6ebbd9334b1d3e68404f40ef4f8a9880fca02d90",
+    "astute_p_ans": "0cf75f009998cb8a553219aaf72d21058cec0c89a200274d6e4454881206b119",
+    "llm_judge": "fa5454ce35ee4cf00344be9423aa31ba9a677f479be86c2fc5edb1e744b2cbe4"
+  },
+  "preflight": {
+    "base_url": "https://unpleased-drift-poking.ngrok-free.dev/v1",
+    "models_endpoint_ok": true,
+    "available_models": [
+      "qwen3:14b"
+    ],
+    "requested_model": "qwen3-14b",
+    "resolved_model": "qwen3:14b",
+    "model_returned": "qwen3:14b",
+    "ping_latency_sec": 1.4059,
+    "ping_finish_reason": "stop",
+    "ping_has_reasoning_content": false,
+    "ping_has_think_tag": false,
+    "ping_usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 10,
+      "total_tokens": 38
+    }
+  },
+  "prompts": {
+    "source_of_truth": "generation/generation_client.py",
+    "temperature_enforced": 0.0,
+    "standard_rag_requires_idk": true,
+    "astute_requires_step123_and_idk": true,
+    "sha256": {
+      "no_rag": "1a1ae46a9e616e728c4e77d3d2f7354903f0f92e11f0b315063eaff56eaef240",
+      "standard_rag": "893092996bf7399e09e98eb92bb65c7a4f8ca2cfa143ec6ef7074715e0cae719",
+      "astute_p_gen": "557c4fc12592b3e9a12a7322d0ae318b0d282c6fd0fe895abb8c3266100e6782",
+      "astute_p_con": "4ccb80ffbe756d728dcbffff6ebbd9334b1d3e68404f40ef4f8a9880fca02d90",
+      "astute_p_ans": "0cf75f009998cb8a553219aaf72d21058cec0c89a200274d6e4454881206b119",
+      "llm_judge": "fa5454ce35ee4cf00344be9423aa31ba9a677f479be86c2fc5edb1e744b2cbe4"
+    },
+    "templates": {
+      "no_rag": "Answer the following question concisely and accurately.\nPlace only the concise final answer between <ANSWER> and </ANSWER> tags.\n\nQuestion: {question}\nResponse:",
+      "standard_rag": "Use ONLY the following context to answer the question concisely. Do not use outside knowledge.\nIf the context does not contain enough information to answer the question, explicitly state 'I don't know'.\nPlace only the concise final answer between <ANSWER> and </ANSWER> tags.\n\nContext:\n{context}\n\nQuestion: {question}\nResponse:",
+      "astute_p_gen": "Generate a document that provides accurate and relevant information to answer the given question.\nIf the information is unclear or uncertain, explicitly state 'I don't know' to avoid any hallucinations.\n\nQuestion: {question} Document:",
+      "astute_p_con": "Task: Consolidate information from both your own memorized documents and externally retrieved documents in response to the given question.\n\n* For documents that provide consistent information, cluster them together and summarize the key details into a single, concise document.\n* For documents with conflicting information, separate them into distinct documents, ensuring each captures the unique perspective or data.\n* Exclude any information irrelevant to the query.\nFor each new document created, clearly indicate:\n* Whether the source was from memory or an external retrieval.\n* The original document numbers for transparency.\n\nInitial Context: {context_init}\nLast Context: {last_context}\nQuestion: {question}\nNew Context:",
+      "astute_p_ans": "Task: Answer a given question using the consolidated information from both your own memorized documents and externally retrieved documents.\n\nStep 1: Consolidate information\n* For documents that provide consistent information, cluster them together and summarize the key details into a single, concise document.\n* For documents with conflicting information, separate them into distinct documents, ensuring each captures the unique perspective or data.\n* Exclude any information irrelevant to the query.\nFor each new document created, clearly indicate:\n* Whether the source was from memory or an external retrieval.\n* The original document numbers for transparency.\n\nStep 2: Propose Answers and Assign Confidence\nFor each group of documents, propose a possible answer and assign a confidence score based on the credibility and agreement of the information.\n\nStep 3: Select the Final Answer\nAfter evaluating all groups, select the most accurate and well-supported answer.\nYou MUST explicitly write out Step 1, Step 2, and Step 3 in order before providing the final answer.\nIf neither your own memory nor the external documents provide enough reliable information to answer the question, explicitly state 'I don't know' inside <ANSWER>...</ANSWER>.\nHighlight your exact concise final answer within <ANSWER> your answer </ANSWER> at the very end.\n\nInitial Context: {context_init}\n{consolidated_context_line}Question: {question}\nAnswer:",
+      "llm_judge": "\nYou are an impartial evaluator. Evaluate the Prediction for the given Question using the Ground Truth and Retrieval Source.\n\n- faithfulness: score from 0.0 to 1.0 measuring whether the Prediction is supported by the Retrieval Source without hallucination.\n- correctness: score from 0.0 to 1.0 measuring whether the Prediction matches the Ground Truth.\n- reasons: brief explanation for both scores.\n\nRespond strictly in this format:\n<FAITHFULNESS>number between 0.0 and 1.0</FAITHFULNESS>\n<CORRECTNESS>number between 0.0 and 1.0</CORRECTNESS>\n<REASONS>your brief explanation</REASONS>\n\nQuestion: {question}\nGround Truth: {ground_truth}\nPrediction: {prediction}\nRetrieval Source: {retrieval_source}\n"
+    }
+  }
+}

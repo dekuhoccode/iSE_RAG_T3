@@ -1,0 +1,144 @@
+[2026-12-20 23:14:44]   [Output Dir] 'D:\Project\iSE_RAG_T3\outputs_benchmark\2026-12-20_23-14-44_qwen3-14b_400q_temp0'
+[2026-12-20 23:14:44] 
+==================== [STAGE 2: QWEN GENERATION] ====================
+  Model: qwen3:14b | Modes: no_rag, standard_rag, astute_rag | temp=0.0
+  Concurrency: 12 luồng đồng thời | max_tokens: default=1024, astute_ans=2048
+  Tiến độ resume: 0/400 câu | Cần chạy mới: 400 câu
+[2026-12-20 23:18:31]   [GEN  10/400 |   2.5%] nq           (nq_val_456) |  3.8m | ~22.70s/q hiệu dụng | ETA ~147.6m
+[2026-12-20 23:20:38]   [GEN  20/400 |   5.0%] nq           (nq_val_383) |  5.9m | ~17.70s/q hiệu dụng | ETA ~112.1m
+[2026-12-20 23:22:59]   [GEN  30/400 |   7.5%] nq           (nq_val_2298) |  8.2m | ~16.48s/q hiệu dụng | ETA ~101.6m
+[2026-12-20 23:24:57]   [GEN  40/400 |  10.0%] nq           (nq_val_3300) | 10.2m | ~15.31s/q hiệu dụng | ETA ~91.9m
+[2026-12-20 23:27:22]   [Retry 1/4] nq:nq_val_1839:astute_rag:p_ans -> ReadTimeout: The read operation timed out (chờ 2.3s)
+[2026-12-20 23:27:39]   [GEN  50/400 |  12.5%] nq           (nq_val_1138) | 12.9m | ~15.50s/q hiệu dụng | ETA ~90.4m
+[2026-12-20 23:30:21]   [GEN  60/400 |  15.0%] nq           (nq_val_396) | 15.6m | ~15.61s/q hiệu dụng | ETA ~88.5m
+[2026-12-20 23:33:27]   [GEN  70/400 |  17.5%] nq           (nq_val_284) | 18.7m | ~16.04s/q hiệu dụng | ETA ~88.2m
+[2026-12-20 23:35:19]   [GEN  80/400 |  20.0%] nq           (nq_val_787) | 20.6m | ~15.43s/q hiệu dụng | ETA ~82.3m
+[2026-12-20 23:35:33]   [Retry 1/4] nq:nq_val_2533:astute_rag:p_ans -> ReadTimeout: The read operation timed out (chờ 2.0s)
+[2026-12-20 23:38:16]   [GEN  90/400 |  22.5%] nq           (nq_val_2745) | 23.5m | ~15.68s/q hiệu dụng | ETA ~81.0m
+[2026-12-20 23:38:30]   [Retry 1/4] nq:nq_val_933:astute_rag:p_ans -> ReadTimeout: The read operation timed out (chờ 1.8s)
+[2026-12-20 23:40:42]   [GEN 100/400 |  25.0%] triviaqa     (qb_1253) | 26.0m | ~15.58s/q hiệu dụng | ETA ~77.9m
+[2026-12-20 23:42:35]   [GEN 110/400 |  27.5%] triviaqa     (qg_3452) | 27.8m | ~15.19s/q hiệu dụng | ETA ~73.4m
+[2026-12-20 23:43:46]   [GEN 120/400 |  30.0%] triviaqa     (qb_3065) | 29.0m | ~14.52s/q hiệu dụng | ETA ~67.7m
+[2026-12-20 23:45:40]   [GEN 130/400 |  32.5%] triviaqa     (bt_2951) | 30.9m | ~14.28s/q hiệu dụng | ETA ~64.2m
+[2026-12-20 23:48:04]   [GEN 140/400 |  35.0%] triviaqa     (odql_13214) | 33.3m | ~14.29s/q hiệu dụng | ETA ~61.9m
+[2026-12-20 23:49:45]   [GEN 150/400 |  37.5%] triviaqa     (wh_3836) | 35.0m | ~14.01s/q hiệu dụng | ETA ~58.4m
+[2026-12-20 23:51:31]   [GEN 160/400 |  40.0%] triviaqa     (bb_437) | 36.8m | ~13.79s/q hiệu dụng | ETA ~55.2m
+[2026-12-20 23:53:50]   [GEN 170/400 |  42.5%] triviaqa     (bb_5000) | 39.1m | ~13.80s/q hiệu dụng | ETA ~52.9m
+[2026-12-20 23:56:06]   [GEN 180/400 |  45.0%] triviaqa     (qz_3027) | 41.4m | ~13.79s/q hiệu dụng | ETA ~50.6m
+[2026-12-20 23:57:33]   [Retry 1/4] triviaqa:sfq_2455:astute_rag:p_ans -> ReadTimeout: The read operation timed out (chờ 1.7s)
+[2026-12-20 23:58:19]   [GEN 190/400 |  47.5%] triviaqa     (qw_5900) | 43.6m | ~13.76s/q hiệu dụng | ETA ~48.2m
+[2026-12-20 23:59:44]   [GEN 200/400 |  50.0%] triviaqa     (qw_14570) | 45.0m | ~13.50s/q hiệu dụng | ETA ~45.0m
+[2026-12-21 00:01:35]   [Retry 2/4] triviaqa:sfq_2455:astute_rag:p_ans -> ReadTimeout: The read operation timed out (chờ 3.3s)
+[2026-12-21 00:03:38]   [GEN 210/400 |  52.5%] bioasq_short (bioasq13b_67dedd6818b1e36f2e000061) | 48.9m | ~13.97s/q hiệu dụng | ETA ~44.2m
+[2026-12-21 00:05:39]   [Retry 3/4] triviaqa:sfq_2455:astute_rag:p_ans -> ReadTimeout: The read operation timed out (chờ 6.3s)
+[2026-12-21 00:06:14]   [GEN 220/400 |  55.0%] bioasq_short (bioasq13b_67cf3f6481b1027333000025) | 51.5m | ~14.05s/q hiệu dụng | ETA ~42.1m
+[2026-12-21 00:08:39]   [GEN 230/400 |  57.5%] bioasq_short (bioasq13b_67eaf29c18b1e36f2e0000e0) | 53.9m | ~14.07s/q hiệu dụng | ETA ~39.9m
+[2026-12-21 00:09:46]   [Retry 4/4] triviaqa:sfq_2455:astute_rag:p_ans -> ReadTimeout: The read operation timed out (chờ 12.6s)
+[2026-12-21 00:12:09]   [GEN 240/400 |  60.0%] bioasq_short (bioasq13b_67f6f18918b1e36f2e000101) | 57.4m | ~14.35s/q hiệu dụng | ETA ~38.3m
+[2026-12-21 00:13:58]   [GEN 249/400 |  62.3%] triviaqa     (sfq_2455) | 59.2m | ~14.27s/q hiệu dụng | ETA ~35.9m | LỖI=1
+[2026-12-21 00:14:20]   [GEN 250/400 |  62.5%] bioasq_short (bioasq13b_67fb046e18b1e36f2e00010c) | 59.6m | ~14.30s/q hiệu dụng | ETA ~35.8m | LỖI=1
+[2026-12-21 00:17:48]   [GEN 260/400 |  65.0%] bioasq_short (bioasq13b_67d6c10618b1e36f2e000027) | 63.1m | ~14.55s/q hiệu dụng | ETA ~34.0m | LỖI=1
+[2026-12-21 00:21:27]   [GEN 270/400 |  67.5%] bioasq_short (bioasq13b_67e6c2fa18b1e36f2e0000c8) | 66.7m | ~14.82s/q hiệu dụng | ETA ~32.1m | LỖI=1
+[2026-12-21 00:24:19]   [GEN 280/400 |  70.0%] bioasq_short (bioasq13b_67eb713518b1e36f2e0000ed) | 69.6m | ~14.91s/q hiệu dụng | ETA ~29.8m | LỖI=1
+[2026-12-21 00:27:58]   [GEN 290/400 |  72.5%] bioasq_short (bioasq13b_67fc20ee18b1e36f2e00012a) | 73.2m | ~15.15s/q hiệu dụng | ETA ~27.8m | LỖI=1
+[2026-12-21 00:30:40]   [GEN 300/400 |  75.0%] popqa        (popqa_1652383) | 75.9m | ~15.19s/q hiệu dụng | ETA ~25.3m | LỖI=1
+[2026-12-21 00:32:53]   [GEN 310/400 |  77.5%] popqa        (popqa_5407426) | 78.1m | ~15.12s/q hiệu dụng | ETA ~22.7m | LỖI=1
+[2026-12-21 00:34:15]   [Retry 1/4] popqa:popqa_3006731:astute_rag:p_ans -> ReadTimeout: The read operation timed out (chờ 1.9s)
+[2026-12-21 00:35:25]   [GEN 320/400 |  80.0%] popqa        (popqa_3538090) | 80.7m | ~15.13s/q hiệu dụng | ETA ~20.2m | LỖI=1
+[2026-12-21 00:37:04]   [GEN 330/400 |  82.5%] popqa        (popqa_1159774) | 82.3m | ~14.97s/q hiệu dụng | ETA ~17.5m | LỖI=1
+[2026-12-21 00:39:26]   [GEN 340/400 |  85.0%] popqa        (popqa_1948461) | 84.7m | ~14.95s/q hiệu dụng | ETA ~14.9m | LỖI=1
+[2026-12-21 00:41:41]   [GEN 350/400 |  87.5%] popqa        (popqa_510782) | 86.9m | ~14.90s/q hiệu dụng | ETA ~12.4m | LỖI=1
+[2026-12-21 00:43:23]   [GEN 360/400 |  90.0%] popqa        (popqa_5013941) | 88.6m | ~14.77s/q hiệu dụng | ETA ~ 9.8m | LỖI=1
+[2026-12-21 00:45:11]   [GEN 370/400 |  92.5%] popqa        (popqa_4635) | 90.4m | ~14.67s/q hiệu dụng | ETA ~ 7.3m | LỖI=1
+[2026-12-21 00:46:46]   [GEN 380/400 |  95.0%] popqa        (popqa_5919594) | 92.0m | ~14.53s/q hiệu dụng | ETA ~ 4.8m | LỖI=1
+[2026-12-21 00:49:00]   [GEN 390/400 |  97.5%] popqa        (popqa_4073090) | 94.3m | ~14.50s/q hiệu dụng | ETA ~ 2.4m | LỖI=1
+[2026-12-21 00:50:32]   [GEN 400/400 | 100.0%] popqa        (popqa_3562123) | 95.8m | ~14.37s/q hiệu dụng | ETA ~ 0.0m | LỖI=1
+[2026-12-21 00:50:33] [STAGE 2 CHƯA ĐỦ 100%] 400/400 câu (lỗi=1) | lưu tại 'outputs_benchmark\2026-12-20_23-14-44_qwen3-14b_400q_temp0\traces\unjudged_results.jsonl'.
+[2026-12-21 00:50:33] 
+[TẠM DỪNG] Generation chưa xong 100%. Chạy lại với:
+  python -u run_qwen_rag_benchmark.py --resume-dir "outputs_benchmark\2026-12-20_23-14-44_qwen3-14b_400q_temp0" --model qwen3-14b
+[2026-12-21 00:50:54]   [Output Dir] 'D:\Project\iSE_RAG_T3\outputs_benchmark\2026-12-20_23-14-44_qwen3-14b_400q_temp0'
+[2026-12-21 00:50:54] 
+==================== [STAGE 2: QWEN GENERATION] ====================
+  Model: qwen3:14b | Modes: no_rag, standard_rag, astute_rag | temp=0.0
+  Concurrency: 12 luồng đồng thời | max_tokens: default=1024, astute_ans=2048
+  Tiến độ resume: 399/400 câu | Cần chạy mới: 1 câu
+[2026-12-21 00:51:45]   [GEN 400/400 | 100.0%] triviaqa     (sfq_2455) |  0.8m | ~50.34s/q hiệu dụng | ETA ~ 0.0m
+[2026-12-21 00:51:45] [STAGE 2 HOÀN TẤT] 400/400 câu (lỗi=0) | lưu tại 'outputs_benchmark\2026-12-20_23-14-44_qwen3-14b_400q_temp0\traces\unjudged_results.jsonl'.
+[2026-12-21 00:51:45] 
+==================== [STAGE 3: LLM JUDGE (BATCH)] ====================
+  Judge model: gemini-3.8-flash | Tổng prompts cần chấm: 1200
+[2026-12-21 00:52:10]   [Judge Batch] Đã nộp Batch Job: projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064
+[2026-12-21 00:52:11]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_PENDING | elapsed=0.0 phút
+[2026-12-21 00:52:31]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_QUEUED | elapsed=0.4 phút
+[2026-12-21 00:52:52]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_QUEUED | elapsed=0.7 phút
+[2026-12-21 00:53:13]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_QUEUED | elapsed=1.1 phút
+[2026-12-21 00:53:34]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_RUNNING | elapsed=1.4 phút
+[2026-12-21 00:53:55]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_RUNNING | elapsed=1.7 phút
+[2026-12-21 00:54:15]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_RUNNING | elapsed=2.1 phút
+[2026-12-21 00:54:36]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_RUNNING | elapsed=2.4 phút
+[2026-12-21 00:54:57]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_RUNNING | elapsed=2.8 phút
+[2026-12-21 00:55:18]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_RUNNING | elapsed=3.1 phút
+[2026-12-21 00:55:38]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_RUNNING | elapsed=3.5 phút
+[2026-12-21 00:55:59]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_RUNNING | elapsed=3.8 phút
+[2026-12-21 00:56:20]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_RUNNING | elapsed=4.2 phút
+[2026-12-21 00:56:41]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_RUNNING | elapsed=4.5 phút
+[2026-12-21 00:57:01]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_RUNNING | elapsed=4.9 phút
+[2026-12-21 00:57:22]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_RUNNING | elapsed=5.2 phút
+[2026-12-21 00:57:43]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_RUNNING | elapsed=5.6 phút
+[2026-12-21 00:58:04]   [Batch Poll] projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064 | state=JOB_STATE_SUCCEEDED | elapsed=5.9 phút
+[2026-12-21 00:58:08]   [Judge Batch] Hoàn tất! Thành công 1200/1200 kết quả.
+[2026-12-21 00:58:14]   [Analysis EM == 1] Đã xuất 3 file Excel tại 'outputs_benchmark\2026-12-20_23-14-44_qwen3-14b_400q_temp0\analysis\by_exact_match'
+[2026-12-21 00:58:17]   [Analysis Correctness >= 0.8] Đã xuất 3 file Excel tại 'outputs_benchmark\2026-12-20_23-14-44_qwen3-14b_400q_temp0\analysis\by_correctness_0.8'
+[2026-12-21 00:58:17] 
+=== TỔNG HỢP KẾT QUẢ ĐÁNH GIÁ ===
+
+[NQ]
+  Retrieval:
+    - BM25     | Hit Rate: 0.43 | Precision: 0.15 | Recall: 0.29 | Labeled/70q: Hit=0.61, R=0.41
+    - Dense    | Hit Rate: 0.64 | Precision: 0.23 | Recall: 0.53 | Labeled/70q: Hit=0.91, R=0.76
+    - Hybrid   | Hit Rate: 0.53 | Precision: 0.20 | Recall: 0.41 | Labeled/70q: Hit=0.76, R=0.58
+  Generation:
+    - No RAG        | EM: 0.34 | Faithfulness: N/A | Correctness: 0.49
+    - Standard RAG  | EM: 0.44 | Faithfulness: 0.89 | Correctness: 0.57
+    - ASTUTE RAG    | EM: 0.54 | Faithfulness: 0.68 | Correctness: 0.63
+
+[TriviaQA]
+  Retrieval:
+    - BM25     | Hit Rate: 0.76 | Precision: 0.39 | Recall: 0.38 | Labeled/91q: Hit=0.84, R=0.42
+    - Dense    | Hit Rate: 0.90 | Precision: 0.51 | Recall: 0.58 | Labeled/91q: Hit=0.99, R=0.64
+    - Hybrid   | Hit Rate: 0.88 | Precision: 0.49 | Recall: 0.54 | Labeled/91q: Hit=0.97, R=0.60
+  Generation:
+    - No RAG        | EM: 0.66 | Faithfulness: N/A | Correctness: 0.68
+    - Standard RAG  | EM: 0.74 | Faithfulness: 0.97 | Correctness: 0.79
+    - ASTUTE RAG    | EM: 0.83 | Faithfulness: 0.80 | Correctness: 0.82
+
+[BioASQ-Short]
+  Retrieval:
+    - BM25     | Hit Rate: 1.00 | Precision: 0.82 | Recall: 0.62 | Labeled/100q: Hit=1.00, R=0.62
+    - Dense    | Hit Rate: 1.00 | Precision: 0.88 | Recall: 0.55 | Labeled/100q: Hit=1.00, R=0.55
+    - Hybrid   | Hit Rate: 1.00 | Precision: 0.87 | Recall: 0.61 | Labeled/100q: Hit=1.00, R=0.61
+  Generation:
+    - No RAG        | EM: 0.49 | Faithfulness: N/A | Correctness: 0.59
+    - Standard RAG  | EM: 0.74 | Faithfulness: 0.99 | Correctness: 0.86
+    - ASTUTE RAG    | EM: 0.60 | Faithfulness: 0.87 | Correctness: 0.89
+
+[PopQA]
+  Retrieval:
+    - BM25     | Hit Rate: 0.42 | Precision: 0.15 | Recall: 0.32 | Labeled/65q: Hit=0.65, R=0.49
+    - Dense    | Hit Rate: 0.58 | Precision: 0.21 | Recall: 0.51 | Labeled/65q: Hit=0.89, R=0.79
+    - Hybrid   | Hit Rate: 0.52 | Precision: 0.19 | Recall: 0.43 | Labeled/65q: Hit=0.80, R=0.66
+  Generation:
+    - No RAG        | EM: 0.29 | Faithfulness: N/A | Correctness: 0.32
+    - Standard RAG  | EM: 0.48 | Faithfulness: 0.96 | Correctness: 0.49
+    - ASTUTE RAG    | EM: 0.56 | Faithfulness: 0.81 | Correctness: 0.56
+[2026-12-21 00:58:17] 
+==================== [HOÀN TẤT BENCHMARK TRONG 7.3 PHÚT] ====================
+  Thư mục kết quả : D:\Project\iSE_RAG_T3\outputs_benchmark\2026-12-20_23-14-44_qwen3-14b_400q_temp0
+  - Báo cáo MD    : outputs_benchmark\2026-12-20_23-14-44_qwen3-14b_400q_temp0\README_SUMMARY.md
+  - Tổng hợp XLSX : outputs_benchmark\2026-12-20_23-14-44_qwen3-14b_400q_temp0\02_metrics_summary.xlsx
+  - Bảng từng câu : outputs_benchmark\2026-12-20_23-14-44_qwen3-14b_400q_temp0\03_per_question_table.xlsx
+  - Full JSON     : outputs_benchmark\2026-12-20_23-14-44_qwen3-14b_400q_temp0\fullresult.json
+  - Basic XLSX    : outputs_benchmark\2026-12-20_23-14-44_qwen3-14b_400q_temp0\basic_metrics.xlsx
+  - Dấu vết chạy  : outputs_benchmark\2026-12-20_23-14-44_qwen3-14b_400q_temp0\traces
+  - Phân tích lỗi : outputs_benchmark\2026-12-20_23-14-44_qwen3-14b_400q_temp0\analysis

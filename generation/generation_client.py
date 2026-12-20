@@ -210,15 +210,36 @@ class GenerationClient:
         self.model = model
         self.judge_model = judge_model
 
-    def no_rag_generation(self, query: str) -> str:
+    def no_rag_generation(
+        self,
+        query: str,
+        temperature: float | None = None,
+        max_output_tokens: int | None = None,
+    ) -> str:
         """Sinh câu trả lời trực tiếp từ LLM (đặt đáp án trong thẻ <ANSWER>)."""
         prompt = NO_RAG_PROMPT.format(question=query)
-        return self.ai_client.generate(prompt=prompt, model=self.model)
+        return self.ai_client.generate(
+            prompt=prompt,
+            model=self.model,
+            temperature=temperature,
+            max_output_tokens=max_output_tokens,
+        )
 
-    def naive_rag_generation(self, prompt: str, context: str) -> str:
+    def naive_rag_generation(
+        self,
+        prompt: str,
+        context: str,
+        temperature: float | None = None,
+        max_output_tokens: int | None = None,
+    ) -> str:
         """Naive RAG: ghép trực tiếp ngữ cảnh truy xuất với câu hỏi (đặt đáp án trong thẻ <ANSWER>)."""
         full_prompt = NAIVE_RAG_PROMPT.format(context=context, question=prompt)
-        return self.ai_client.generate(prompt=full_prompt, model=self.model)
+        return self.ai_client.generate(
+            prompt=full_prompt,
+            model=self.model,
+            temperature=temperature,
+            max_output_tokens=max_output_tokens,
+        )
 
     def astute_generation(
         self,

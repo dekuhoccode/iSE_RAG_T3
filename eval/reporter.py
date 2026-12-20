@@ -282,6 +282,8 @@ def export_evaluation_outputs(
     datasets: list[str],
     retrieval_summary: dict[str, dict[str, dict[str, float]]],
     generation_summary: dict[str, dict[str, dict[str, float | None]]],
+    retriever_keys: tuple[str, ...] = ("bm25", "dense", "hybrid"),
+    mode_keys: tuple[str, ...] = ("no_rag", "standard_rag", "answer_refinement", "astute_rag"),
 ) -> tuple[dict[str, Path], str]:
     """Xuất đồng bộ fullresult.json và basic_metrics.xlsx vào thư mục outputs/."""
     json_path = save_full_result(output_dir=output_dir, full_result=full_result)
@@ -290,10 +292,14 @@ def export_evaluation_outputs(
         datasets=datasets,
         retrieval_summary=retrieval_summary,
         generation_summary=generation_summary,
+        retriever_keys=retriever_keys,
+        mode_keys=mode_keys,
     )
     console_summary = build_console_summary(
         datasets=datasets,
         retrieval_summary=retrieval_summary,
         generation_summary=generation_summary,
+        retriever_keys=retriever_keys,
+        mode_keys=mode_keys,
     )
     return {"fullresult": json_path, "basic_metrics": excel_path}, console_summary

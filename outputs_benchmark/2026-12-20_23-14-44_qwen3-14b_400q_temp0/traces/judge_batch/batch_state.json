@@ -1,0 +1,12 @@
+{
+  "job_name": "projects/392987605130/locations/global/batchPredictionJobs/1557332738980184064",
+  "display_name": "rag-eval-qwen_judge_-44_qwen3-14b_400q_temp0",
+  "state": "JOB_STATE_SUCCEEDED",
+  "input_uri": "gs://my-first-rag-514304-rag-batch/qwen_benchmark_judge/qwen_judge_-44_qwen3-14b_400q_temp0/input.jsonl",
+  "output_uri_prefix": "gs://my-first-rag-514304-rag-batch/qwen_benchmark_judge/qwen_judge_-44_qwen3-14b_400q_temp0/output/",
+  "backend": "vertex_gcs",
+  "model": "gemini-3.8-flash",
+  "status": "completed",
+  "total_requests": 1200,
+  "ok_count": 1200
+}
