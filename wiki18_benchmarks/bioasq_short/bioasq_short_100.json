@@ -1,0 +1,5782 @@
+{
+  "Metadata": {
+    "name": "bioasq_short_100",
+    "created_at": "2026-12-20T04:33:24.967317+00:00",
+    "primary_source": "https://huggingface.co/datasets/ssswwwxxx/bioasq-13b-golden (official BioASQ Task 13B Golden Enriched)",
+    "secondary_verification_source": "https://huggingface.co/datasets/JJBauer/bioasq-14b (official training14b.json, split_13b=='test')",
+    "official_bioasq_portal": "https://participants-area.bioasq.org/datasets/",
+    "corpus_source": "EMBL-EBI Europe PMC REST API (official PubMed/MEDLINE mirror, queried by official BioASQ Task 13B PMIDs; NCBI eutils returned blocked HTML diagnostic from host IP)",
+    "raw_source_dump": "source_provenance/raw_bioasq_13b_factoid_yesno_177.json",
+    "raw_source_dump_sha256": "843950d60db90715fb3d220a949dbebee9abda8b119911b190881c84f9c36fad",
+    "dual_verification_stats": {
+      "exact_match_both_repos": 177
+    },
+    "old_bioasq_100_verified_in_bioasq14b": {
+      "matched": 100,
+      "total": 100,
+      "by_official_type": {
+        "summary": 29,
+        "factoid": 23,
+        "yesno": 29,
+        "list": 19
+      }
+    },
+    "selection_seed": 42,
+    "counts": {
+      "total_questions": 100,
+      "factoid": 60,
+      "yesno": 40,
+      "yesno_yes": 20,
+      "yesno_no": 20,
+      "total_corpus_docs": 1103,
+      "gold_docs": 603,
+      "distractor_docs": 500
+    },
+    "gold_doc_text_sources": {
+      "pubmed_full_abstract": 596,
+      "bioasq_verbatim_snippet_fallback": 7
+    },
+    "factoid_filter_stats_from_95": {
+      "eligible": 71,
+      "too_long_min_w_gt5": 16,
+      "no_literal_gold_match": 8
+    },
+    "batch_distribution": {
+      "factoid|13B1_golden.json": 12,
+      "factoid|13B2_golden.json": 19,
+      "factoid|13B3_golden.json": 14,
+      "factoid|13B4_golden.json": 15,
+      "yesno|13B1_golden.json": 6,
+      "yesno|13B2_golden.json": 10,
+      "yesno|13B3_golden.json": 8,
+      "yesno|13B4_golden.json": 16
+    }
+  },
+  "Data": [
+    {
+      "QuestionId": "bioasq13b_65f7741fc4010b4d78000027",
+      "BioASQId": "65f7741fc4010b4d78000027",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "What proportion of colorectal cancer cases are not assignable to any of the consensus molecular subtype (CMS) groups?",
+      "TargetDocIds": [
+        "doc0001",
+        "doc0002",
+        "doc0003"
+      ],
+      "DistractorDocIds": [
+        "doc0931",
+        "doc0661",
+        "doc0616",
+        "doc0983",
+        "doc0744"
+      ],
+      "Answer": {
+        "Value": "13%",
+        "NormalizedValue": "13",
+        "Aliases": [
+          "13%",
+          "13% mixed feature cases",
+          "about 13%"
+        ],
+        "NormalizedAliases": [
+          "13",
+          "13 mixed feature cases",
+          "about 13"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0001",
+        "doc0002",
+        "doc0003",
+        "doc0931",
+        "doc0661",
+        "doc0616",
+        "doc0983",
+        "doc0744"
+      ],
+      "RetrievalPrecision": 0.375,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/26457759/",
+        "https://pubmed.ncbi.nlm.nih.gov/27325016/",
+        "https://pubmed.ncbi.nlm.nih.gov/30563495/"
+      ],
+      "IdealAnswer": "Samples with mixed features (13%) possibly represent a transition phenotype or intratumoral heterogeneity."
+    },
+    {
+      "QuestionId": "bioasq13b_662154f0b9f8b89d7e000009",
+      "BioASQId": "662154f0b9f8b89d7e000009",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "What is the most appropriate systemic treatment for conversion therapy in colorectal cancer with potentially resectable liver metastasis?",
+      "TargetDocIds": [
+        "doc0004",
+        "doc0005",
+        "doc0006",
+        "doc0007",
+        "doc0008",
+        "doc0009",
+        "doc0010",
+        "doc0011"
+      ],
+      "DistractorDocIds": [
+        "doc0729",
+        "doc0718",
+        "doc0675",
+        "doc0981",
+        "doc0656"
+      ],
+      "Answer": {
+        "Value": "mFOLFOXIRI and Bevacizumab",
+        "NormalizedValue": "mfolfoxiri and bevacizumab",
+        "Aliases": [
+          "mFOLFOXIRI and Bevacizumab",
+          "FOLFIRINOX plus Bevacizumab",
+          "FOLFOXIRI plus bevacizumab",
+          "FOLFOXIRI+bevacizumab",
+          "FOLFOXIRI chemotherapy regimen",
+          "FOLFOXIRI-Bev regimen"
+        ],
+        "NormalizedAliases": [
+          "mfolfoxiri and bevacizumab",
+          "folfirinox plus bevacizumab",
+          "folfoxiri plus bevacizumab",
+          "folfoxiri bevacizumab",
+          "folfoxiri chemotherapy regimen",
+          "folfoxiri bev regimen"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0004",
+        "doc0005",
+        "doc0006",
+        "doc0007",
+        "doc0008",
+        "doc0009",
+        "doc0010",
+        "doc0011",
+        "doc0729",
+        "doc0718",
+        "doc0675",
+        "doc0981",
+        "doc0656"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/35280386/",
+        "https://pubmed.ncbi.nlm.nih.gov/37329889/",
+        "https://pubmed.ncbi.nlm.nih.gov/34992255/",
+        "https://pubmed.ncbi.nlm.nih.gov/28542671/",
+        "https://pubmed.ncbi.nlm.nih.gov/22425016/",
+        "https://pubmed.ncbi.nlm.nih.gov/24985058/",
+        "https://pubmed.ncbi.nlm.nih.gov/33189037/",
+        "https://pubmed.ncbi.nlm.nih.gov/30862134/"
+      ],
+      "IdealAnswer": "For patients with surgically unresectable metastatic colorectal cancer, FOLFOXIRI-Bev is associated with a significant overall response rate. Such an effective regimen leads to a probability of surgical conversion of distant metastases approaching 40%, with more than one-fourth of patients having an R0 resection. The combination of mFOLFOXIRI and bevacizumab increased the rate of clinical NED and showed a trend toward improved survival compared with mFOLFOXIRI alone or FOLFOX and bevacizumab."
+    },
+    {
+      "QuestionId": "bioasq13b_67d3434d18b1e36f2e000002",
+      "BioASQId": "67d3434d18b1e36f2e000002",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "Which biomedical challenge has been designed to facilitate interaction between biomedical experts and automated question-answering systems in order to promote COVID-19 research?",
+      "TargetDocIds": [
+        "doc0012"
+      ],
+      "DistractorDocIds": [
+        "doc0950",
+        "doc0983",
+        "doc1060",
+        "doc0883",
+        "doc0648"
+      ],
+      "Answer": {
+        "Value": "BioASQ Synergy",
+        "NormalizedValue": "bioasq synergy",
+        "Aliases": [
+          "BioASQ Synergy"
+        ],
+        "NormalizedAliases": [
+          "bioasq synergy"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0012",
+        "doc0950",
+        "doc0983",
+        "doc1060",
+        "doc0883",
+        "doc0648"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39180335/"
+      ],
+      "IdealAnswer": "BioASQ Synergy aims to facilitate the interaction between biomedical experts and automated question-answering systems."
+    },
+    {
+      "QuestionId": "bioasq13b_67d34fb318b1e36f2e000007",
+      "BioASQId": "67d34fb318b1e36f2e000007",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "Which role does AAAGG have in RFC1 repeat expansions?",
+      "TargetDocIds": [
+        "doc0013"
+      ],
+      "DistractorDocIds": [
+        "doc0906",
+        "doc0820",
+        "doc0620",
+        "doc0619",
+        "doc0651"
+      ],
+      "Answer": {
+        "Value": "Pathogenic",
+        "NormalizedValue": "pathogenic",
+        "Aliases": [
+          "Pathogenic",
+          "pathogenic",
+          "pathogenic when large (>500 repeats)"
+        ],
+        "NormalizedAliases": [
+          "pathogenic",
+          "pathogenic when large 500 repeats"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0013",
+        "doc0906",
+        "doc0820",
+        "doc0620",
+        "doc0619",
+        "doc0651"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/37450567/"
+      ],
+      "IdealAnswer": "While AAAAG, AAAGGG and AAGAG expansions appear to be benign, a pathogenic role was revealed for large AAAGG repeat configuration expansions."
+    },
+    {
+      "QuestionId": "bioasq13b_67d4354518b1e36f2e000010",
+      "BioASQId": "67d4354518b1e36f2e000010",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "Prevalence of Premenstrual Dysphoric Disorder",
+      "TargetDocIds": [
+        "doc0014",
+        "doc0015",
+        "doc0016",
+        "doc0017",
+        "doc0018",
+        "doc0019",
+        "doc0020",
+        "doc0021"
+      ],
+      "DistractorDocIds": [
+        "doc0715",
+        "doc0723",
+        "doc0862",
+        "doc0912",
+        "doc0617"
+      ],
+      "Answer": {
+        "Value": "2-8%",
+        "NormalizedValue": "2 8",
+        "Aliases": [
+          "2-8%"
+        ],
+        "NormalizedAliases": [
+          "2 8"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0014",
+        "doc0015",
+        "doc0016",
+        "doc0017",
+        "doc0018",
+        "doc0019",
+        "doc0020",
+        "doc0021",
+        "doc0715",
+        "doc0723",
+        "doc0862",
+        "doc0912",
+        "doc0617"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/33663193/",
+        "https://pubmed.ncbi.nlm.nih.gov/39403910/",
+        "https://pubmed.ncbi.nlm.nih.gov/12892987/",
+        "https://pubmed.ncbi.nlm.nih.gov/18366818/",
+        "https://pubmed.ncbi.nlm.nih.gov/33223711/",
+        "https://pubmed.ncbi.nlm.nih.gov/12768646/",
+        "https://pubmed.ncbi.nlm.nih.gov/38091917/",
+        "https://pubmed.ncbi.nlm.nih.gov/20172536/"
+      ],
+      "IdealAnswer": "Prevalence of premenstrual dysphoric disorder varies according the population study, affecting between 2-8% women of reproductive age."
+    },
+    {
+      "QuestionId": "bioasq13b_67d45d5818b1e36f2e000012",
+      "BioASQId": "67d45d5818b1e36f2e000012",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "In which population has it been described an association between the CUBN gene and T2DM genetic susceptibility?",
+      "TargetDocIds": [
+        "doc0022"
+      ],
+      "DistractorDocIds": [
+        "doc0891",
+        "doc0705",
+        "doc0970",
+        "doc0936",
+        "doc0963"
+      ],
+      "Answer": {
+        "Value": "Greek",
+        "NormalizedValue": "greek",
+        "Aliases": [
+          "Greek"
+        ],
+        "NormalizedAliases": [
+          "greek"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0022",
+        "doc0891",
+        "doc0705",
+        "doc0970",
+        "doc0936",
+        "doc0963"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/31770575/"
+      ],
+      "IdealAnswer": "In the Greek population"
+    },
+    {
+      "QuestionId": "bioasq13b_67d48f6c18b1e36f2e000017",
+      "BioASQId": "67d48f6c18b1e36f2e000017",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "Which computational method exists for prediction of transcriptional condensate-associated genomic regions?",
+      "TargetDocIds": [
+        "doc0023"
+      ],
+      "DistractorDocIds": [
+        "doc0883",
+        "doc0818",
+        "doc0716",
+        "doc0833",
+        "doc0905"
+      ],
+      "Answer": {
+        "Value": "SEGCOND",
+        "NormalizedValue": "segcond",
+        "Aliases": [
+          "SEGCOND",
+          "CondSigDetector",
+          "condsigdetector"
+        ],
+        "NormalizedAliases": [
+          "segcond",
+          "condsigdetector"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0023",
+        "doc0883",
+        "doc0818",
+        "doc0716",
+        "doc0833",
+        "doc0905"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/36394233/"
+      ],
+      "IdealAnswer": "SEGCOND is a computational framework aiming to highlight genomic regions involved in the formation of transcriptional condensates. SEGCOND is flexible in combining multiple genomic datasets related to enhancer activity and chromatin accessibility, to perform a genome segmentation. It then uses this segmentation for the detection of highly transcriptionally active regions of the genome."
+    },
+    {
+      "QuestionId": "bioasq13b_67d496ed18b1e36f2e000019",
+      "BioASQId": "67d496ed18b1e36f2e000019",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "What's the increase in CORE profiles in JASPAR 2024 compared to the previous version?",
+      "TargetDocIds": [
+        "doc0024"
+      ],
+      "DistractorDocIds": [
+        "doc0746",
+        "doc1018",
+        "doc1049",
+        "doc0607",
+        "doc0992"
+      ],
+      "Answer": {
+        "Value": "20%",
+        "NormalizedValue": "20",
+        "Aliases": [
+          "20%"
+        ],
+        "NormalizedAliases": [
+          "20"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0024",
+        "doc0746",
+        "doc1018",
+        "doc1049",
+        "doc0607",
+        "doc0992"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/37962376/"
+      ],
+      "IdealAnswer": "JASPAR (https://jaspar.elixir.no/) is a widely-used open-access database presenting manually curated high-quality and non-redundant DNA-binding profiles for transcription factors (TFs) across taxa. In JASPAR 2024, the CORE collection has expanded with 329 new profiles. Altogether, the JASPAR 2024 update provides a 20% increase in CORE profiles from the previous release."
+    },
+    {
+      "QuestionId": "bioasq13b_67d7506e18b1e36f2e00003f",
+      "BioASQId": "67d7506e18b1e36f2e00003f",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "What is the consensus binding site of the TEAD transcription factors?",
+      "TargetDocIds": [
+        "doc0025",
+        "doc0026",
+        "doc0027",
+        "doc0028",
+        "doc0029",
+        "doc0030",
+        "doc0031",
+        "doc0032"
+      ],
+      "DistractorDocIds": [
+        "doc1016",
+        "doc0685",
+        "doc0961",
+        "doc0820",
+        "doc0778"
+      ],
+      "Answer": {
+        "Value": "CATTCCT",
+        "NormalizedValue": "cattcct",
+        "Aliases": [
+          "CATTCCT",
+          "5'-CATTCCT-3'",
+          "MCAT element",
+          "5'-CATTCCA/T-3'",
+          "GGAATG",
+          "5′-GGAATG-3′",
+          "MCAT element (5'-CATTCCT-3')",
+          "M-CAT 5'-CATTCCT-3'",
+          "CATTCC"
+        ],
+        "NormalizedAliases": [
+          "cattcct",
+          "5 cattcct 3",
+          "mcat element",
+          "5 cattcca t 3",
+          "ggaatg",
+          "5′ ggaatg 3′",
+          "mcat element 5 cattcct 3",
+          "m cat 5 cattcct 3",
+          "cattcc"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0025",
+        "doc0026",
+        "doc0027",
+        "doc0028",
+        "doc0029",
+        "doc0030",
+        "doc0031",
+        "doc0032",
+        "doc1016",
+        "doc0685",
+        "doc0961",
+        "doc0820",
+        "doc0778"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/16267055/",
+        "https://pubmed.ncbi.nlm.nih.gov/28178271/",
+        "https://pubmed.ncbi.nlm.nih.gov/10975468/",
+        "https://pubmed.ncbi.nlm.nih.gov/21701496/",
+        "https://pubmed.ncbi.nlm.nih.gov/11313339/",
+        "https://pubmed.ncbi.nlm.nih.gov/17909009/",
+        "https://pubmed.ncbi.nlm.nih.gov/17085591/",
+        "https://pubmed.ncbi.nlm.nih.gov/24344135/"
+      ],
+      "IdealAnswer": "The TEAD family of transcription factors (TEAD1-4) bind the MCAT element in the regulatory elements of both growth-promoting and myogenic differentiation genes, which contains the canonical core motif 5'-CATTCCT-3'."
+    },
+    {
+      "QuestionId": "bioasq13b_67d751e418b1e36f2e000040",
+      "BioASQId": "67d751e418b1e36f2e000040",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "Which protein is silencing MIR139 in order to promote AML oncogenesis?",
+      "TargetDocIds": [
+        "doc0033"
+      ],
+      "DistractorDocIds": [
+        "doc0746",
+        "doc0683",
+        "doc0714",
+        "doc1094",
+        "doc0994"
+      ],
+      "Answer": {
+        "Value": "POLR2M",
+        "NormalizedValue": "polr2m",
+        "Aliases": [
+          "POLR2M",
+          "RNA Polymerase 2 Subunit M"
+        ],
+        "NormalizedAliases": [
+          "polr2m",
+          "rna polymerase 2 subunit m"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0033",
+        "doc0746",
+        "doc0683",
+        "doc0714",
+        "doc1094",
+        "doc0994"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/34741119/"
+      ],
+      "IdealAnswer": "The tumor suppressor MIR139 is silenced by POLR2M to promote AML oncogenesis."
+    },
+    {
+      "QuestionId": "bioasq13b_67d7fe2618b1e36f2e000044",
+      "BioASQId": "67d7fe2618b1e36f2e000044",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "Vector of zika virus.",
+      "TargetDocIds": [
+        "doc0034",
+        "doc0035",
+        "doc0036",
+        "doc0037",
+        "doc0038",
+        "doc0039",
+        "doc0040",
+        "doc0041"
+      ],
+      "DistractorDocIds": [
+        "doc0776",
+        "doc0656",
+        "doc0651",
+        "doc0798",
+        "doc0653"
+      ],
+      "Answer": {
+        "Value": "mosquitoes",
+        "NormalizedValue": "mosquitoes",
+        "Aliases": [
+          "mosquitoes",
+          "Aedes aegypti",
+          "Aedes albopictus"
+        ],
+        "NormalizedAliases": [
+          "mosquitoes",
+          "aedes aegypti",
+          "aedes albopictus"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0034",
+        "doc0035",
+        "doc0036",
+        "doc0037",
+        "doc0038",
+        "doc0039",
+        "doc0040",
+        "doc0041",
+        "doc0776",
+        "doc0656",
+        "doc0651",
+        "doc0798",
+        "doc0653"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38748732/",
+        "https://pubmed.ncbi.nlm.nih.gov/38729373/",
+        "https://pubmed.ncbi.nlm.nih.gov/32725867/",
+        "https://pubmed.ncbi.nlm.nih.gov/28719283/",
+        "https://pubmed.ncbi.nlm.nih.gov/39724646/",
+        "https://pubmed.ncbi.nlm.nih.gov/28430562/",
+        "https://pubmed.ncbi.nlm.nih.gov/28430564/",
+        "https://pubmed.ncbi.nlm.nih.gov/39740097/"
+      ],
+      "IdealAnswer": "Aedes aegypti and Aedes albopictus are the main vectors of Zika virus."
+    },
+    {
+      "QuestionId": "bioasq13b_67da0c0f18b1e36f2e000052",
+      "BioASQId": "67da0c0f18b1e36f2e000052",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "What is the most common EGFR mutation in glioblastoma multiforme?",
+      "TargetDocIds": [
+        "doc0042",
+        "doc0043",
+        "doc0044",
+        "doc0045",
+        "doc0046",
+        "doc0047",
+        "doc0048",
+        "doc0049"
+      ],
+      "DistractorDocIds": [
+        "doc0787",
+        "doc1037",
+        "doc0780",
+        "doc0913",
+        "doc0739"
+      ],
+      "Answer": {
+        "Value": "EGFRvIII",
+        "NormalizedValue": "egfrviii",
+        "Aliases": [
+          "EGFRvIII",
+          "Epidermal growth factor receptor variant type III",
+          "EGFRvIII mutation",
+          "EGFR variant III",
+          "egfrviii",
+          "EGFR type III",
+          "EGFR variant type III (EGFRvIII)",
+          "epidermal growth factor receptor variant type III (EGFRvIII)",
+          "EGFR variant III (vIII)",
+          "EGFR variant type III"
+        ],
+        "NormalizedAliases": [
+          "egfrviii",
+          "epidermal growth factor receptor variant type iii",
+          "egfrviii mutation",
+          "egfr variant iii",
+          "egfr type iii",
+          "egfr variant type iii egfrviii",
+          "epidermal growth factor receptor variant type iii egfrviii",
+          "egfr variant iii viii",
+          "egfr variant type iii"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0042",
+        "doc0043",
+        "doc0044",
+        "doc0045",
+        "doc0046",
+        "doc0047",
+        "doc0048",
+        "doc0049",
+        "doc0787",
+        "doc1037",
+        "doc0780",
+        "doc0913",
+        "doc0739"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/33283409/",
+        "https://pubmed.ncbi.nlm.nih.gov/25691693/",
+        "https://pubmed.ncbi.nlm.nih.gov/14583498/",
+        "https://pubmed.ncbi.nlm.nih.gov/21514294/",
+        "https://pubmed.ncbi.nlm.nih.gov/28583430/",
+        "https://pubmed.ncbi.nlm.nih.gov/19324552/",
+        "https://pubmed.ncbi.nlm.nih.gov/26455392/",
+        "https://pubmed.ncbi.nlm.nih.gov/18542056/"
+      ],
+      "IdealAnswer": "The epidermal growth factor receptor variant type III (EGFRvIII) is the most common mutation of EGFR in glioblastoma multiforme (GBM) and is found in approximately 25% of all GBMs. Intriguingly, EGFRvIII is mostly found in GFAP+ astrocytic tumour cells in the brain, suggesting connection of EGFRvIII to astrogenesis."
+    },
+    {
+      "QuestionId": "bioasq13b_67cf3f6481b1027333000025",
+      "BioASQId": "67cf3f6481b1027333000025",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "What is the indication for bromocriptine?",
+      "TargetDocIds": [
+        "doc0050",
+        "doc0051",
+        "doc0052",
+        "doc0053",
+        "doc0054",
+        "doc0055",
+        "doc0056",
+        "doc0057"
+      ],
+      "DistractorDocIds": [
+        "doc1017",
+        "doc0626",
+        "doc0977",
+        "doc0839",
+        "doc0878"
+      ],
+      "Answer": {
+        "Value": "prolactinomas",
+        "NormalizedValue": "prolactinomas",
+        "Aliases": [
+          "prolactinomas",
+          "Prolactinemia",
+          "Parkinsons",
+          "Diabetes"
+        ],
+        "NormalizedAliases": [
+          "prolactinomas",
+          "prolactinemia",
+          "parkinsons",
+          "diabetes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0050",
+        "doc0051",
+        "doc0052",
+        "doc0053",
+        "doc0054",
+        "doc0055",
+        "doc0056",
+        "doc0057",
+        "doc1017",
+        "doc0626",
+        "doc0977",
+        "doc0839",
+        "doc0878"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/25671924/",
+        "https://pubmed.ncbi.nlm.nih.gov/34218714/",
+        "https://pubmed.ncbi.nlm.nih.gov/21324816/",
+        "https://pubmed.ncbi.nlm.nih.gov/39684198/",
+        "https://pubmed.ncbi.nlm.nih.gov/27604463/",
+        "https://pubmed.ncbi.nlm.nih.gov/20977575/",
+        "https://pubmed.ncbi.nlm.nih.gov/9881903/",
+        "https://pubmed.ncbi.nlm.nih.gov/20332352/"
+      ],
+      "IdealAnswer": "Bromocriptine treatment is indicated in prolactinomas."
+    },
+    {
+      "QuestionId": "bioasq13b_67dedd6818b1e36f2e000061",
+      "BioASQId": "67dedd6818b1e36f2e000061",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Which ensemble machine-learning framework has been developed harnessing UK biobank data?",
+      "TargetDocIds": [
+        "doc0058"
+      ],
+      "DistractorDocIds": [
+        "doc0667",
+        "doc1102",
+        "doc1076",
+        "doc0797",
+        "doc0644"
+      ],
+      "Answer": {
+        "Value": "MILTON",
+        "NormalizedValue": "milton",
+        "Aliases": [
+          "MILTON",
+          "Machine learning with phenotype associations"
+        ],
+        "NormalizedAliases": [
+          "milton",
+          "machine learning with phenotype associations"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0058",
+        "doc0667",
+        "doc1102",
+        "doc1076",
+        "doc0797",
+        "doc0644"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39261665/"
+      ],
+      "IdealAnswer": "MILTON is an ensemble machine-learning framework utilizing a range of biomarkers to predict 3,213 diseases in the UK Biobank. Leveraging the UK Biobank's longitudinal health record data, MILTON predicts incident disease cases undiagnosed at time of recruitment, largely outperforming available polygenic risk scores."
+    },
+    {
+      "QuestionId": "bioasq13b_67dede2918b1e36f2e000062",
+      "BioASQId": "67dede2918b1e36f2e000062",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Which ensemble machine-learning framework has been developed for predicting druggability?",
+      "TargetDocIds": [
+        "doc0059"
+      ],
+      "DistractorDocIds": [
+        "doc0886",
+        "doc0754",
+        "doc1028",
+        "doc0925",
+        "doc0920"
+      ],
+      "Answer": {
+        "Value": "DrugnomeAI",
+        "NormalizedValue": "drugnomeai",
+        "Aliases": [
+          "DrugnomeAI"
+        ],
+        "NormalizedAliases": [
+          "drugnomeai"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0059",
+        "doc0886",
+        "doc0754",
+        "doc1028",
+        "doc0925",
+        "doc0920"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/36434048/"
+      ],
+      "IdealAnswer": "DrugnomeAI is an ensemble machine-learning framework for predicting druggability of candidate drug targets."
+    },
+    {
+      "QuestionId": "bioasq13b_67e08afd18b1e36f2e00006a",
+      "BioASQId": "67e08afd18b1e36f2e00006a",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Eptinezumab is a monclonal antibody direct againest what protein?",
+      "TargetDocIds": [
+        "doc0060",
+        "doc0061",
+        "doc0062",
+        "doc0063",
+        "doc0064",
+        "doc0065",
+        "doc0066",
+        "doc0067"
+      ],
+      "DistractorDocIds": [
+        "doc1057",
+        "doc1045",
+        "doc0789",
+        "doc0899",
+        "doc0702"
+      ],
+      "Answer": {
+        "Value": "calcitonin gene-related peptide (CGRP )",
+        "NormalizedValue": "calcitonin gene related peptide cgrp",
+        "Aliases": [
+          "calcitonin gene-related peptide (CGRP )"
+        ],
+        "NormalizedAliases": [
+          "calcitonin gene related peptide cgrp"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0060",
+        "doc0061",
+        "doc0062",
+        "doc0063",
+        "doc0064",
+        "doc0065",
+        "doc0066",
+        "doc0067",
+        "doc1057",
+        "doc1045",
+        "doc0789",
+        "doc0899",
+        "doc0702"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38755541/",
+        "https://pubmed.ncbi.nlm.nih.gov/38785386/",
+        "https://pubmed.ncbi.nlm.nih.gov/36856538/",
+        "https://pubmed.ncbi.nlm.nih.gov/32266704/",
+        "https://pubmed.ncbi.nlm.nih.gov/34759933/",
+        "https://pubmed.ncbi.nlm.nih.gov/38523607/",
+        "https://pubmed.ncbi.nlm.nih.gov/31840684/",
+        "https://pubmed.ncbi.nlm.nih.gov/34540516/"
+      ],
+      "IdealAnswer": "Eptinezumab is a monoclonal antibody that targets calcitonin gene-related peptide (CGRP mAb) and is used for migraine prophylaxis."
+    },
+    {
+      "QuestionId": "bioasq13b_67e133f118b1e36f2e00006f",
+      "BioASQId": "67e133f118b1e36f2e00006f",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Why is Calabash chalk consumed by pregnant women?",
+      "TargetDocIds": [
+        "doc0068",
+        "doc0069",
+        "doc0070",
+        "doc0071",
+        "doc0072"
+      ],
+      "DistractorDocIds": [
+        "doc0964",
+        "doc0639",
+        "doc0627",
+        "doc0942",
+        "doc0720"
+      ],
+      "Answer": {
+        "Value": "antiemetic",
+        "NormalizedValue": "antiemetic",
+        "Aliases": [
+          "antiemetic"
+        ],
+        "NormalizedAliases": [
+          "antiemetic"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0068",
+        "doc0069",
+        "doc0070",
+        "doc0071",
+        "doc0072",
+        "doc0964",
+        "doc0639",
+        "doc0627",
+        "doc0942",
+        "doc0720"
+      ],
+      "RetrievalPrecision": 0.5,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38544793/",
+        "https://pubmed.ncbi.nlm.nih.gov/30598913/",
+        "https://pubmed.ncbi.nlm.nih.gov/27263602/",
+        "https://pubmed.ncbi.nlm.nih.gov/22977372/",
+        "https://pubmed.ncbi.nlm.nih.gov/31489087/"
+      ],
+      "IdealAnswer": "Calabash chalk (Nzu) is a geophagic material, consumed by many pregnant women and breastfeeding mothers as remedy for morning sickness in most African countries."
+    },
+    {
+      "QuestionId": "bioasq13b_67e1356018b1e36f2e000070",
+      "BioASQId": "67e1356018b1e36f2e000070",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Where in the body would the  sublci and gyri be found?",
+      "TargetDocIds": [
+        "doc0073",
+        "doc0074",
+        "doc0075",
+        "doc0076",
+        "doc0077",
+        "doc0078",
+        "doc0079",
+        "doc0080"
+      ],
+      "DistractorDocIds": [
+        "doc0999",
+        "doc0752",
+        "doc0644",
+        "doc1041",
+        "doc0723"
+      ],
+      "Answer": {
+        "Value": "brain",
+        "NormalizedValue": "brain",
+        "Aliases": [
+          "brain"
+        ],
+        "NormalizedAliases": [
+          "brain"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0073",
+        "doc0074",
+        "doc0075",
+        "doc0076",
+        "doc0077",
+        "doc0078",
+        "doc0079",
+        "doc0080",
+        "doc0999",
+        "doc0752",
+        "doc0644",
+        "doc1041",
+        "doc0723"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/15088719/",
+        "https://pubmed.ncbi.nlm.nih.gov/30471211/",
+        "https://pubmed.ncbi.nlm.nih.gov/25092274/",
+        "https://pubmed.ncbi.nlm.nih.gov/30510504/",
+        "https://pubmed.ncbi.nlm.nih.gov/11414646/",
+        "https://pubmed.ncbi.nlm.nih.gov/1698050/",
+        "https://pubmed.ncbi.nlm.nih.gov/857567/",
+        "https://pubmed.ncbi.nlm.nih.gov/37402405/"
+      ],
+      "IdealAnswer": "The sulci and gyri are parts of the cerebral cortex in the brain."
+    },
+    {
+      "QuestionId": "bioasq13b_67e270d318b1e36f2e000075",
+      "BioASQId": "67e270d318b1e36f2e000075",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Most common infectious cause of congenital deafness.",
+      "TargetDocIds": [
+        "doc0081",
+        "doc0082",
+        "doc0083",
+        "doc0084",
+        "doc0085",
+        "doc0086",
+        "doc0087",
+        "doc0088"
+      ],
+      "DistractorDocIds": [
+        "doc1047",
+        "doc0655",
+        "doc0798",
+        "doc0746",
+        "doc0836"
+      ],
+      "Answer": {
+        "Value": "CMV infection during pregnancy",
+        "NormalizedValue": "cmv infection during pregnancy",
+        "Aliases": [
+          "CMV infection during pregnancy",
+          "rubella"
+        ],
+        "NormalizedAliases": [
+          "cmv infection during pregnancy",
+          "rubella"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0081",
+        "doc0082",
+        "doc0083",
+        "doc0084",
+        "doc0085",
+        "doc0086",
+        "doc0087",
+        "doc0088",
+        "doc1047",
+        "doc0655",
+        "doc0798",
+        "doc0746",
+        "doc0836"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/35276528/",
+        "https://pubmed.ncbi.nlm.nih.gov/9570657/",
+        "https://pubmed.ncbi.nlm.nih.gov/84910/",
+        "https://pubmed.ncbi.nlm.nih.gov/26647548/",
+        "https://pubmed.ncbi.nlm.nih.gov/7044773/",
+        "https://pubmed.ncbi.nlm.nih.gov/7640200/",
+        "https://pubmed.ncbi.nlm.nih.gov/37820202/",
+        "https://pubmed.ncbi.nlm.nih.gov/26661605/"
+      ],
+      "IdealAnswer": "CMV infection during pregnancy is the most common infectious agent for sensorineural hearing loss in babies."
+    },
+    {
+      "QuestionId": "bioasq13b_67e2944218b1e36f2e000083",
+      "BioASQId": "67e2944218b1e36f2e000083",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Which cytoscape application has been developed for the study of metabolic pathway evolution?",
+      "TargetDocIds": [
+        "doc0089"
+      ],
+      "DistractorDocIds": [
+        "doc0929",
+        "doc1031",
+        "doc0790",
+        "doc0687",
+        "doc0793"
+      ],
+      "Answer": {
+        "Value": "BioPAXViz",
+        "NormalizedValue": "biopaxviz",
+        "Aliases": [
+          "BioPAXViz"
+        ],
+        "NormalizedAliases": [
+          "biopaxviz"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0089",
+        "doc0929",
+        "doc1031",
+        "doc0790",
+        "doc0687",
+        "doc0793"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/28453679/"
+      ],
+      "IdealAnswer": "BioPAXViz is a cytoscape application for the visual exploration of metabolic pathway evolution."
+    },
+    {
+      "QuestionId": "bioasq13b_67e2cd8b18b1e36f2e000097",
+      "BioASQId": "67e2cd8b18b1e36f2e000097",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "What is the treatment for paracetamol intoxication?",
+      "TargetDocIds": [
+        "doc0090",
+        "doc0091",
+        "doc0092",
+        "doc0093",
+        "doc0094",
+        "doc0095",
+        "doc0096",
+        "doc0097"
+      ],
+      "DistractorDocIds": [
+        "doc0785",
+        "doc0711",
+        "doc0947",
+        "doc0740",
+        "doc0963"
+      ],
+      "Answer": {
+        "Value": "N-acetylcysteine",
+        "NormalizedValue": "n acetylcysteine",
+        "Aliases": [
+          "N-acetylcysteine",
+          "Activated charcoal",
+          "gastric lavage",
+          "Liver transplantation"
+        ],
+        "NormalizedAliases": [
+          "n acetylcysteine",
+          "activated charcoal",
+          "gastric lavage",
+          "liver transplantation"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0090",
+        "doc0091",
+        "doc0092",
+        "doc0093",
+        "doc0094",
+        "doc0095",
+        "doc0096",
+        "doc0097",
+        "doc0785",
+        "doc0711",
+        "doc0947",
+        "doc0740",
+        "doc0963"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/37247196/",
+        "https://pubmed.ncbi.nlm.nih.gov/24930458/",
+        "https://pubmed.ncbi.nlm.nih.gov/7491847/",
+        "https://pubmed.ncbi.nlm.nih.gov/7753607/",
+        "https://pubmed.ncbi.nlm.nih.gov/10434788/",
+        "https://pubmed.ncbi.nlm.nih.gov/39727662/",
+        "https://pubmed.ncbi.nlm.nih.gov/39598160/",
+        "https://pubmed.ncbi.nlm.nih.gov/38854233/"
+      ],
+      "IdealAnswer": "The treatment for paracetamol intoxication typically involves the administration of N-acetylcysteine (NAC), which acts as an antidote to the toxic effects of acetaminophen overdose. NAC replenishes glutathione levels, helping to detoxify harmful metabolites and prevent liver damage. The two-bag NAC regimen is a commonly used method to manage acetaminophen toxicity safely and effectively, consisting of an initial loading dose followed by two separate infusions to ensure proper detoxification and recovery."
+    },
+    {
+      "QuestionId": "bioasq13b_67e5712e18b1e36f2e0000b2",
+      "BioASQId": "67e5712e18b1e36f2e0000b2",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Plaques en Prairie Fauchée are specific to which disease?",
+      "TargetDocIds": [
+        "doc0098",
+        "doc0099"
+      ],
+      "DistractorDocIds": [
+        "doc1083",
+        "doc0953",
+        "doc0935",
+        "doc0640",
+        "doc0915"
+      ],
+      "Answer": {
+        "Value": "secondary syphilis",
+        "NormalizedValue": "secondary syphilis",
+        "Aliases": [
+          "secondary syphilis"
+        ],
+        "NormalizedAliases": [
+          "secondary syphilis"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0098",
+        "doc0099",
+        "doc1083",
+        "doc0953",
+        "doc0935",
+        "doc0640",
+        "doc0915"
+      ],
+      "RetrievalPrecision": 0.2857,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/33850722/",
+        "https://pubmed.ncbi.nlm.nih.gov/28785283/"
+      ],
+      "IdealAnswer": "Plaques en Prairie Fauchée are specific to secondary syphilis."
+    },
+    {
+      "QuestionId": "bioasq13b_67e6be3118b1e36f2e0000c3",
+      "BioASQId": "67e6be3118b1e36f2e0000c3",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "What disease can be treated with Fidanacogene elaparvovec?",
+      "TargetDocIds": [
+        "doc0100",
+        "doc0101",
+        "doc0102"
+      ],
+      "DistractorDocIds": [
+        "doc0929",
+        "doc0691",
+        "doc0877",
+        "doc0977",
+        "doc0729"
+      ],
+      "Answer": {
+        "Value": "haemophilia B",
+        "NormalizedValue": "haemophilia b",
+        "Aliases": [
+          "haemophilia B"
+        ],
+        "NormalizedAliases": [
+          "haemophilia b"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0100",
+        "doc0101",
+        "doc0102",
+        "doc0929",
+        "doc0691",
+        "doc0877",
+        "doc0977",
+        "doc0729"
+      ],
+      "RetrievalPrecision": 0.375,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38472707/",
+        "https://pubmed.ncbi.nlm.nih.gov/38863155/",
+        "https://pubmed.ncbi.nlm.nih.gov/39321362/"
+      ],
+      "IdealAnswer": "Fidanacogene elaparvovec is an adeno-associated viral (AAV) vector-based gene therapy for the treatment of haemophilia B."
+    },
+    {
+      "QuestionId": "bioasq13b_67e6bf8818b1e36f2e0000c5",
+      "BioASQId": "67e6bf8818b1e36f2e0000c5",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "What is the target of Zodasiran?",
+      "TargetDocIds": [
+        "doc0103"
+      ],
+      "DistractorDocIds": [
+        "doc0687",
+        "doc0840",
+        "doc0798",
+        "doc0742",
+        "doc1077"
+      ],
+      "Answer": {
+        "Value": "ANGPTL3",
+        "NormalizedValue": "angptl3",
+        "Aliases": [
+          "ANGPTL3"
+        ],
+        "NormalizedAliases": [
+          "angptl3"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0103",
+        "doc0687",
+        "doc0840",
+        "doc0798",
+        "doc0742",
+        "doc1077"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38809174/"
+      ],
+      "IdealAnswer": "Zodasiran is an RNA interference (RNAi) therapy targeting expression of ANGPTL3 in the liver."
+    },
+    {
+      "QuestionId": "bioasq13b_67e6c9d518b1e36f2e0000cd",
+      "BioASQId": "67e6c9d518b1e36f2e0000cd",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "How many individuals were selected for generation of whole-genome sequencing data in the Mexico City Prospective Study?",
+      "TargetDocIds": [
+        "doc0104"
+      ],
+      "DistractorDocIds": [
+        "doc0931",
+        "doc0956",
+        "doc0889",
+        "doc0716",
+        "doc0954"
+      ],
+      "Answer": {
+        "Value": "9,950",
+        "NormalizedValue": "9 950",
+        "Aliases": [
+          "9,950"
+        ],
+        "NormalizedAliases": [
+          "9 950"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0104",
+        "doc0931",
+        "doc0956",
+        "doc0889",
+        "doc0716",
+        "doc0954"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/37821707/"
+      ],
+      "IdealAnswer": "9,950 selected individuals."
+    },
+    {
+      "QuestionId": "bioasq13b_67e7db2918b1e36f2e0000d6",
+      "BioASQId": "67e7db2918b1e36f2e0000d6",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "What is currently the number of germline associations with clonal hematopoiesis in European-ancestry populations?",
+      "TargetDocIds": [
+        "doc0105"
+      ],
+      "DistractorDocIds": [
+        "doc0770",
+        "doc1035",
+        "doc0997",
+        "doc1001",
+        "doc0632"
+      ],
+      "Answer": {
+        "Value": "14",
+        "NormalizedValue": "14",
+        "Aliases": [
+          "14"
+        ],
+        "NormalizedAliases": [
+          "14"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0105",
+        "doc0770",
+        "doc1035",
+        "doc0997",
+        "doc1001",
+        "doc0632"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/35835912/"
+      ],
+      "IdealAnswer": "Clonal hematopoiesis (CH), the clonal expansion of a blood stem cell and its progeny driven by somatic driver mutations, affects over a third of people, yet remains poorly understood. By analyzing genetic data from 200,453 UK Biobank participants in order to map the landscape of inherited predisposition to CH, the number of germline associations with CH in European-ancestry populations has been determined to be 14."
+    },
+    {
+      "QuestionId": "bioasq13b_67e7df6118b1e36f2e0000d8",
+      "BioASQId": "67e7df6118b1e36f2e0000d8",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Which database serves as a catalogue of full-length 16S rRNA gene sequences from bacteria in wastewater treatment plants?",
+      "TargetDocIds": [
+        "doc0106"
+      ],
+      "DistractorDocIds": [
+        "doc0721",
+        "doc1024",
+        "doc0620",
+        "doc1016",
+        "doc0765"
+      ],
+      "Answer": {
+        "Value": "MiDAS 4",
+        "NormalizedValue": "midas 4",
+        "Aliases": [
+          "MiDAS 4"
+        ],
+        "NormalizedAliases": [
+          "midas 4"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0106",
+        "doc0721",
+        "doc1024",
+        "doc0620",
+        "doc1016",
+        "doc0765"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/35393411/"
+      ],
+      "IdealAnswer": "MiDAS 4 is a global catalogue of 5 million high-quality, full-length 16S rRNA gene sequences from 740 wastewater treatment plants (WWTPs)."
+    },
+    {
+      "QuestionId": "bioasq13b_67eaf29c18b1e36f2e0000e0",
+      "BioASQId": "67eaf29c18b1e36f2e0000e0",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "What mutation is found in about 50% of melanomas?",
+      "TargetDocIds": [
+        "doc0107",
+        "doc0108",
+        "doc0109",
+        "doc0110",
+        "doc0111",
+        "doc0112",
+        "doc0113",
+        "doc0114"
+      ],
+      "DistractorDocIds": [
+        "doc0809",
+        "doc0741",
+        "doc0637",
+        "doc0712",
+        "doc1071"
+      ],
+      "Answer": {
+        "Value": "BRAF V600E",
+        "NormalizedValue": "braf v600e",
+        "Aliases": [
+          "BRAF V600E",
+          "BRAF V600",
+          "BRAF c.1799T>A (p.V600E) mutation",
+          "BRAF c.1799T>A",
+          "BRAFV600E mutation",
+          "V600E mutation in the BRAF gene",
+          "(V600E)B-RAF mutation"
+        ],
+        "NormalizedAliases": [
+          "braf v600e",
+          "braf v600",
+          "braf c 1799t p v600e mutation",
+          "braf c 1799t",
+          "brafv600e mutation",
+          "v600e mutation in braf gene",
+          "v600e b raf mutation"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0107",
+        "doc0108",
+        "doc0109",
+        "doc0110",
+        "doc0111",
+        "doc0112",
+        "doc0113",
+        "doc0114",
+        "doc0809",
+        "doc0741",
+        "doc0637",
+        "doc0712",
+        "doc1071"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39015955/",
+        "https://pubmed.ncbi.nlm.nih.gov/38821628/",
+        "https://pubmed.ncbi.nlm.nih.gov/39099762/",
+        "https://pubmed.ncbi.nlm.nih.gov/26397052/",
+        "https://pubmed.ncbi.nlm.nih.gov/25351955/",
+        "https://pubmed.ncbi.nlm.nih.gov/39061208/",
+        "https://pubmed.ncbi.nlm.nih.gov/19158841/",
+        "https://pubmed.ncbi.nlm.nih.gov/28240681/"
+      ],
+      "IdealAnswer": "BRAF is one of multiple RAF proteins responsible for the activation of the MAPK cell signaling cascade involved in cell growth, differentiation, and survival. A hotspot BRAF V600E mutation, in exon 15, was determined to be a driver in approximately 50% of melanomas,  augmenting glycolysis and promoting macromolecular synthesis and proliferation. Prior to the development of targeted anti-BRAF therapies, this mutation was associated with accelerated clinical disease in the metastatic setting."
+    },
+    {
+      "QuestionId": "bioasq13b_67eb55f418b1e36f2e0000e7",
+      "BioASQId": "67eb55f418b1e36f2e0000e7",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "What is the most common genetic alteration in primary glioblastoma?",
+      "TargetDocIds": [
+        "doc0115",
+        "doc0116",
+        "doc0117",
+        "doc0118",
+        "doc0119",
+        "doc0120",
+        "doc0121",
+        "doc0122"
+      ],
+      "DistractorDocIds": [
+        "doc1086",
+        "doc0894",
+        "doc1052",
+        "doc0971",
+        "doc0765"
+      ],
+      "Answer": {
+        "Value": "EGFR amplification",
+        "NormalizedValue": "egfr amplification",
+        "Aliases": [
+          "EGFR amplification",
+          "EGFR overexpression",
+          "Epidermal growth factor receptor amplification",
+          "overexpression/amplification of the EGF receptor",
+          "Overexpression of EGFR",
+          "EGFR gene amplification"
+        ],
+        "NormalizedAliases": [
+          "egfr amplification",
+          "egfr overexpression",
+          "epidermal growth factor receptor amplification",
+          "overexpression amplification of egf receptor",
+          "overexpression of egfr",
+          "egfr gene amplification"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0115",
+        "doc0116",
+        "doc0117",
+        "doc0118",
+        "doc0119",
+        "doc0120",
+        "doc0121",
+        "doc0122",
+        "doc1086",
+        "doc0894",
+        "doc1052",
+        "doc0971",
+        "doc0765"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/20051017/",
+        "https://pubmed.ncbi.nlm.nih.gov/15822813/",
+        "https://pubmed.ncbi.nlm.nih.gov/10850866/",
+        "https://pubmed.ncbi.nlm.nih.gov/30569026/",
+        "https://pubmed.ncbi.nlm.nih.gov/17907599/",
+        "https://pubmed.ncbi.nlm.nih.gov/11550301/",
+        "https://pubmed.ncbi.nlm.nih.gov/22089350/",
+        "https://pubmed.ncbi.nlm.nih.gov/31751860/"
+      ],
+      "IdealAnswer": "Primary glioblastoma occurs mainly in older patients and arises de novo, without any clinical or histological evidence of a less malignant precursor lesion. Amplification and overexpression of the epidermal growth factor receptor (EGFR) gene is a hallmark of primary glioblastoma (45%), making it a prime target for therapy. These amplifications are frequently associated with oncogenic mutations in the extracellular domain."
+    },
+    {
+      "QuestionId": "bioasq13b_67eb817c18b1e36f2e0000f0",
+      "BioASQId": "67eb817c18b1e36f2e0000f0",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "What is the median survival time for glioblastoma patients with standard treatment?",
+      "TargetDocIds": [
+        "doc0123",
+        "doc0124",
+        "doc0125",
+        "doc0126",
+        "doc0127",
+        "doc0128",
+        "doc0129",
+        "doc0130"
+      ],
+      "DistractorDocIds": [
+        "doc0712",
+        "doc0939",
+        "doc0859",
+        "doc0806",
+        "doc1056"
+      ],
+      "Answer": {
+        "Value": "15 months",
+        "NormalizedValue": "15 months",
+        "Aliases": [
+          "15 months",
+          "12-15 months",
+          "12 to 15 months",
+          "14-16 months",
+          "14 to 15 months",
+          "14-15 months",
+          "14.5 months",
+          "14.6 months"
+        ],
+        "NormalizedAliases": [
+          "15 months",
+          "12 15 months",
+          "12 to 15 months",
+          "14 16 months",
+          "14 to 15 months",
+          "14 15 months",
+          "14 5 months",
+          "14 6 months"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0123",
+        "doc0124",
+        "doc0125",
+        "doc0126",
+        "doc0127",
+        "doc0128",
+        "doc0129",
+        "doc0130",
+        "doc0712",
+        "doc0939",
+        "doc0859",
+        "doc0806",
+        "doc1056"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/28286803/",
+        "https://pubmed.ncbi.nlm.nih.gov/22117160/",
+        "https://pubmed.ncbi.nlm.nih.gov/38891882/",
+        "https://pubmed.ncbi.nlm.nih.gov/33062270/",
+        "https://pubmed.ncbi.nlm.nih.gov/24469855/",
+        "https://pubmed.ncbi.nlm.nih.gov/30150597/",
+        "https://pubmed.ncbi.nlm.nih.gov/24105050/",
+        "https://pubmed.ncbi.nlm.nih.gov/37371674/"
+      ],
+      "IdealAnswer": "Glioblastoma is the most aggressive malignant brain tumor among all primary brain and central nervous system tumors. The current standard-of-care treatment paradigm includes maximal surgical resection and postoperative concurrent chemoradiotherapy and maintenance chemotherapy, with consideration of Tumor Treating Fields. However, the prognosis remains poor, with a median survival time of 12-15 months."
+    },
+    {
+      "QuestionId": "bioasq13b_67eb822e18b1e36f2e0000f1",
+      "BioASQId": "67eb822e18b1e36f2e0000f1",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "What is a characteristic family of enzymes that are responsible for DNA demethylation?",
+      "TargetDocIds": [
+        "doc0131",
+        "doc0132",
+        "doc0133",
+        "doc0134",
+        "doc0135",
+        "doc0136",
+        "doc0137",
+        "doc0138"
+      ],
+      "DistractorDocIds": [
+        "doc1072",
+        "doc0933",
+        "doc0838",
+        "doc0677",
+        "doc0739"
+      ],
+      "Answer": {
+        "Value": "Ten-eleven translocation (TET) family enzymes",
+        "NormalizedValue": "ten eleven translocation tet family enzymes",
+        "Aliases": [
+          "Ten-eleven translocation (TET) family enzymes",
+          "TET enzymes",
+          "ten-eleven translocation",
+          "Ten-eleven translocation (Tet) proteins",
+          "TET1/2/3",
+          "TETs 1, 2 and 3",
+          "ten-eleven translocation (TET) family of enzymes",
+          "TET"
+        ],
+        "NormalizedAliases": [
+          "ten eleven translocation tet family enzymes",
+          "tet enzymes",
+          "ten eleven translocation",
+          "ten eleven translocation tet proteins",
+          "tet1 2 3",
+          "tets 1 2 and 3",
+          "ten eleven translocation tet family of enzymes",
+          "tet"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0131",
+        "doc0132",
+        "doc0133",
+        "doc0134",
+        "doc0135",
+        "doc0136",
+        "doc0137",
+        "doc0138",
+        "doc1072",
+        "doc0933",
+        "doc0838",
+        "doc0677",
+        "doc0739"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/24153300/",
+        "https://pubmed.ncbi.nlm.nih.gov/25436545/",
+        "https://pubmed.ncbi.nlm.nih.gov/26932196/",
+        "https://pubmed.ncbi.nlm.nih.gov/39567688/",
+        "https://pubmed.ncbi.nlm.nih.gov/39426467/",
+        "https://pubmed.ncbi.nlm.nih.gov/39377353/",
+        "https://pubmed.ncbi.nlm.nih.gov/37349892/",
+        "https://pubmed.ncbi.nlm.nih.gov/35628470/"
+      ],
+      "IdealAnswer": "DNA methylation has a profound impact on genome stability, transcription, and development. Although enzymes that catalyze DNA methylation have been well characterized, those that are involved in methyl group removal have remained elusive, until recently. The transformative discovery that ten-eleven translocation (TET) family enzymes can oxidize 5-methylcytosine has greatly advanced our understanding of DNA demethylation. 5-Hydroxymethylcytosine is a key nexus in demethylation that can either be passively depleted through DNA replication or actively reverted to cytosine through iterative oxidation and thymine DNA glycosylase (TDG)-mediated base excision repair."
+    },
+    {
+      "QuestionId": "bioasq13b_67e296bc18b1e36f2e000085",
+      "BioASQId": "67e296bc18b1e36f2e000085",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "How many exomes did the largest whole-exome sequencing study of epilepsy to date involve?",
+      "TargetDocIds": [
+        "doc0139"
+      ],
+      "DistractorDocIds": [
+        "doc0675",
+        "doc0730",
+        "doc0985",
+        "doc0891",
+        "doc0879"
+      ],
+      "Answer": {
+        "Value": ">54,000 human exomes",
+        "NormalizedValue": "54 000 human exomes",
+        "Aliases": [
+          ">54,000 human exomes"
+        ],
+        "NormalizedAliases": [
+          "54 000 human exomes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0139",
+        "doc0675",
+        "doc0730",
+        "doc0985",
+        "doc0891",
+        "doc0879"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/36865150/"
+      ],
+      "IdealAnswer": "The largest whole-exome sequencing study of epilepsy to date involved >54,000 human exomes, comprising 20,979 deeply phenotyped patients from multiple genetic ancestry groups with diverse epilepsy subtypes and 33,444 controls in order to investigate rare variants that confer disease risk."
+    },
+    {
+      "QuestionId": "bioasq13b_67e4590e18b1e36f2e0000a9",
+      "BioASQId": "67e4590e18b1e36f2e0000a9",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "Westermark’s Sign is specific to which condition?",
+      "TargetDocIds": [
+        "doc0140",
+        "doc0141",
+        "doc0142",
+        "doc0143",
+        "doc0144",
+        "doc0145",
+        "doc0146",
+        "doc0147"
+      ],
+      "DistractorDocIds": [
+        "doc0738",
+        "doc0986",
+        "doc0903",
+        "doc0823",
+        "doc1063"
+      ],
+      "Answer": {
+        "Value": "pulmonary embolism",
+        "NormalizedValue": "pulmonary embolism",
+        "Aliases": [
+          "pulmonary embolism"
+        ],
+        "NormalizedAliases": [
+          "pulmonary embolism"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0140",
+        "doc0141",
+        "doc0142",
+        "doc0143",
+        "doc0144",
+        "doc0145",
+        "doc0146",
+        "doc0147",
+        "doc0738",
+        "doc0986",
+        "doc0903",
+        "doc0823",
+        "doc1063"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/36817570/",
+        "https://pubmed.ncbi.nlm.nih.gov/34437022/",
+        "https://pubmed.ncbi.nlm.nih.gov/27402385/",
+        "https://pubmed.ncbi.nlm.nih.gov/8578015/",
+        "https://pubmed.ncbi.nlm.nih.gov/8372182/",
+        "https://pubmed.ncbi.nlm.nih.gov/862407/",
+        "https://pubmed.ncbi.nlm.nih.gov/7813325/",
+        "https://pubmed.ncbi.nlm.nih.gov/8177965/"
+      ],
+      "IdealAnswer": "Westermark’s Sign is specific to pulmonary embolism."
+    },
+    {
+      "QuestionId": "bioasq13b_67e6bd0e18b1e36f2e0000c1",
+      "BioASQId": "67e6bd0e18b1e36f2e0000c1",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "Lenacapavir is tested in which disease?",
+      "TargetDocIds": [
+        "doc0148",
+        "doc0149",
+        "doc0150",
+        "doc0151",
+        "doc0152",
+        "doc0153",
+        "doc0154",
+        "doc0155"
+      ],
+      "DistractorDocIds": [
+        "doc0902",
+        "doc0808",
+        "doc0789",
+        "doc0716",
+        "doc0674"
+      ],
+      "Answer": {
+        "Value": "HIV",
+        "NormalizedValue": "hiv",
+        "Aliases": [
+          "HIV"
+        ],
+        "NormalizedAliases": [
+          "hiv"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0148",
+        "doc0149",
+        "doc0150",
+        "doc0151",
+        "doc0152",
+        "doc0153",
+        "doc0154",
+        "doc0155",
+        "doc0902",
+        "doc0808",
+        "doc0789",
+        "doc0716",
+        "doc0674"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39633537/",
+        "https://pubmed.ncbi.nlm.nih.gov/39741997/",
+        "https://pubmed.ncbi.nlm.nih.gov/39753965/",
+        "https://pubmed.ncbi.nlm.nih.gov/37138515/",
+        "https://pubmed.ncbi.nlm.nih.gov/34871187/",
+        "https://pubmed.ncbi.nlm.nih.gov/37067160/",
+        "https://pubmed.ncbi.nlm.nih.gov/37767713/",
+        "https://pubmed.ncbi.nlm.nih.gov/36272024/"
+      ],
+      "IdealAnswer": "Lenacapavir is used for HIV."
+    },
+    {
+      "QuestionId": "bioasq13b_67e6bed318b1e36f2e0000c4",
+      "BioASQId": "67e6bed318b1e36f2e0000c4",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "What is the target of axatilimab?",
+      "TargetDocIds": [
+        "doc0156",
+        "doc0157",
+        "doc0158",
+        "doc0159"
+      ],
+      "DistractorDocIds": [
+        "doc0864",
+        "doc0856",
+        "doc0650",
+        "doc0990",
+        "doc0628"
+      ],
+      "Answer": {
+        "Value": "colony-stimulating factor 1 receptor",
+        "NormalizedValue": "colony stimulating factor 1 receptor",
+        "Aliases": [
+          "colony-stimulating factor 1 receptor"
+        ],
+        "NormalizedAliases": [
+          "colony stimulating factor 1 receptor"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0156",
+        "doc0157",
+        "doc0158",
+        "doc0159",
+        "doc0864",
+        "doc0856",
+        "doc0650",
+        "doc0990",
+        "doc0628"
+      ],
+      "RetrievalPrecision": 0.4444,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39292927/",
+        "https://pubmed.ncbi.nlm.nih.gov/39551906/",
+        "https://pubmed.ncbi.nlm.nih.gov/39704205/",
+        "https://pubmed.ncbi.nlm.nih.gov/36459673/"
+      ],
+      "IdealAnswer": "Axatilimab, a high-affinity humanized immunoglobulin G4 monoclonal antibody against colony-stimulating factor 1 receptor (CSF-1R), is approved for the treatment of chronic graft-versus-host disease (cGVHD), and under investigation for idiopathic pulmonary fibrosis and solid tumors."
+    },
+    {
+      "QuestionId": "bioasq13b_67e6ce6e18b1e36f2e0000cf",
+      "BioASQId": "67e6ce6e18b1e36f2e0000cf",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "How many primary genetic associations were identified through pQTL mapping within the Pharma Proteomics Project?",
+      "TargetDocIds": [
+        "doc0160"
+      ],
+      "DistractorDocIds": [
+        "doc1044",
+        "doc0660",
+        "doc0682",
+        "doc0925",
+        "doc0685"
+      ],
+      "Answer": {
+        "Value": "14,287 primary genetic associations",
+        "NormalizedValue": "14 287 primary genetic associations",
+        "Aliases": [
+          "14,287 primary genetic associations"
+        ],
+        "NormalizedAliases": [
+          "14 287 primary genetic associations"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0160",
+        "doc1044",
+        "doc0660",
+        "doc0682",
+        "doc0925",
+        "doc0685"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/37794186/"
+      ],
+      "IdealAnswer": "Wiithin the Pharma Proteomics Project, comprehensive protein quantitative trait locus (pQTL) mapping of 2,923 proteins identifies 14,287 primary genetic associations, of which 81% are previously undescribed, alongside ancestry-specific pQTL mapping in non-European individuals."
+    },
+    {
+      "QuestionId": "bioasq13b_67e6d27518b1e36f2e0000d4",
+      "BioASQId": "67e6d27518b1e36f2e0000d4",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "What is the target of Zolbetuximab?",
+      "TargetDocIds": [
+        "doc0161",
+        "doc0162",
+        "doc0163",
+        "doc0164",
+        "doc0165",
+        "doc0166",
+        "doc0167",
+        "doc0168"
+      ],
+      "DistractorDocIds": [
+        "doc1009",
+        "doc0952",
+        "doc0820",
+        "doc0909",
+        "doc0636"
+      ],
+      "Answer": {
+        "Value": "Claudin18.2",
+        "NormalizedValue": "claudin18 2",
+        "Aliases": [
+          "Claudin18.2"
+        ],
+        "NormalizedAliases": [
+          "claudin18 2"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0161",
+        "doc0162",
+        "doc0163",
+        "doc0164",
+        "doc0165",
+        "doc0166",
+        "doc0167",
+        "doc0168",
+        "doc1009",
+        "doc0952",
+        "doc0820",
+        "doc0909",
+        "doc0636"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38188462/",
+        "https://pubmed.ncbi.nlm.nih.gov/38769225/",
+        "https://pubmed.ncbi.nlm.nih.gov/38843446/",
+        "https://pubmed.ncbi.nlm.nih.gov/37886169/",
+        "https://pubmed.ncbi.nlm.nih.gov/38277741/",
+        "https://pubmed.ncbi.nlm.nih.gov/38280174/",
+        "https://pubmed.ncbi.nlm.nih.gov/38388931/",
+        "https://pubmed.ncbi.nlm.nih.gov/38392051/"
+      ],
+      "IdealAnswer": "Zolbetuximab is antibody against Claudin18.2"
+    },
+    {
+      "QuestionId": "bioasq13b_67f6f18918b1e36f2e000101",
+      "BioASQId": "67f6f18918b1e36f2e000101",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "Where do infiltrating macrophages in GBM derive from?",
+      "TargetDocIds": [
+        "doc0169",
+        "doc0170",
+        "doc0171",
+        "doc0172",
+        "doc0173",
+        "doc0174",
+        "doc0175",
+        "doc0176"
+      ],
+      "DistractorDocIds": [
+        "doc0801",
+        "doc0799",
+        "doc0909",
+        "doc0843",
+        "doc0874"
+      ],
+      "Answer": {
+        "Value": "Bone marrow",
+        "NormalizedValue": "bone marrow",
+        "Aliases": [
+          "Bone marrow",
+          "bone marrow-derived monocytes",
+          "Bone marrow-derived macrophages"
+        ],
+        "NormalizedAliases": [
+          "bone marrow",
+          "bone marrow derived monocytes",
+          "bone marrow derived macrophages"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0169",
+        "doc0170",
+        "doc0171",
+        "doc0172",
+        "doc0173",
+        "doc0174",
+        "doc0175",
+        "doc0176",
+        "doc0801",
+        "doc0799",
+        "doc0909",
+        "doc0843",
+        "doc0874"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/33766119/",
+        "https://pubmed.ncbi.nlm.nih.gov/28235764/",
+        "https://pubmed.ncbi.nlm.nih.gov/37218976/",
+        "https://pubmed.ncbi.nlm.nih.gov/33853689/",
+        "https://pubmed.ncbi.nlm.nih.gov/36622331/",
+        "https://pubmed.ncbi.nlm.nih.gov/39156969/",
+        "https://pubmed.ncbi.nlm.nih.gov/36013403/",
+        "https://pubmed.ncbi.nlm.nih.gov/34065977/"
+      ],
+      "IdealAnswer": "In glioblastoma (GBM), tumor-associated macrophages (TAM) represent up to one-half of the cells of the tumor mass, including both infiltrating macrophages and resident brain microglia. Infiltrating macrophages are derived from the bone marrow and are recruited from the periphery early during GBM initiation, where they are localized preferentially to perivascular areas."
+    },
+    {
+      "QuestionId": "bioasq13b_67f6f20618b1e36f2e000103",
+      "BioASQId": "67f6f20618b1e36f2e000103",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "What chemokine is involved in recruiting myeloid-derived suppressor cells to GBM?",
+      "TargetDocIds": [
+        "doc0177",
+        "doc0178",
+        "doc0179",
+        "doc0180",
+        "doc0181",
+        "doc0182",
+        "doc0183",
+        "doc0184"
+      ],
+      "DistractorDocIds": [
+        "doc0732",
+        "doc1101",
+        "doc0887",
+        "doc1044",
+        "doc1086"
+      ],
+      "Answer": {
+        "Value": "CCL2",
+        "NormalizedValue": "ccl2",
+        "Aliases": [
+          "CCL2",
+          "CXCL12"
+        ],
+        "NormalizedAliases": [
+          "ccl2",
+          "cxcl12"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0177",
+        "doc0178",
+        "doc0179",
+        "doc0180",
+        "doc0181",
+        "doc0182",
+        "doc0183",
+        "doc0184",
+        "doc0732",
+        "doc1101",
+        "doc0887",
+        "doc1044",
+        "doc1086"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38360292/",
+        "https://pubmed.ncbi.nlm.nih.gov/31879345/",
+        "https://pubmed.ncbi.nlm.nih.gov/36685592/",
+        "https://pubmed.ncbi.nlm.nih.gov/34874922/",
+        "https://pubmed.ncbi.nlm.nih.gov/27530322/",
+        "https://pubmed.ncbi.nlm.nih.gov/38895268/",
+        "https://pubmed.ncbi.nlm.nih.gov/33571109/",
+        "https://pubmed.ncbi.nlm.nih.gov/30232521/"
+      ],
+      "IdealAnswer": "The limited therapeutic efficacy of checkpoint blockade immunotherapy against glioblastoma is closely related to the blood-brain barrier and tumor immunosuppressive microenvironment, where the latter is driven primarily by tumor-associated myeloid cells. Myeloid-derived suppressor cells (MDSCs), a subset of immunosuppressive myeloid-derived cells, are known to infiltrate the tumor microenvironment of GBM, where the CCL2-CCR2 axis has been shown to be important for this process and thus, presents as a promising approach for alleviating immunosuppression."
+    },
+    {
+      "QuestionId": "bioasq13b_67fb064318b1e36f2e00010d",
+      "BioASQId": "67fb064318b1e36f2e00010d",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "What are aptamers made of?",
+      "TargetDocIds": [
+        "doc0185",
+        "doc0186",
+        "doc0187",
+        "doc0188",
+        "doc0189",
+        "doc0190",
+        "doc0191",
+        "doc0192"
+      ],
+      "DistractorDocIds": [
+        "doc0609",
+        "doc0952",
+        "doc0973",
+        "doc0662",
+        "doc0953"
+      ],
+      "Answer": {
+        "Value": "nucleic acid",
+        "NormalizedValue": "nucleic acid",
+        "Aliases": [
+          "nucleic acid"
+        ],
+        "NormalizedAliases": [
+          "nucleic acid"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0185",
+        "doc0186",
+        "doc0187",
+        "doc0188",
+        "doc0189",
+        "doc0190",
+        "doc0191",
+        "doc0192",
+        "doc0609",
+        "doc0952",
+        "doc0973",
+        "doc0662",
+        "doc0953"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39585179/",
+        "https://pubmed.ncbi.nlm.nih.gov/39056626/",
+        "https://pubmed.ncbi.nlm.nih.gov/29050945/",
+        "https://pubmed.ncbi.nlm.nih.gov/20677985/",
+        "https://pubmed.ncbi.nlm.nih.gov/17251551/",
+        "https://pubmed.ncbi.nlm.nih.gov/25093706/",
+        "https://pubmed.ncbi.nlm.nih.gov/38270872/",
+        "https://pubmed.ncbi.nlm.nih.gov/30244458/"
+      ],
+      "IdealAnswer": "Aptamers are small, synthetic nucleic acids (DNA or RNA) that can bind to specific target molecules with high affinity and specificity"
+    },
+    {
+      "QuestionId": "bioasq13b_67fbee9818b1e36f2e000124",
+      "BioASQId": "67fbee9818b1e36f2e000124",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "What proportion of the cells in GBM are typically macrophages/microglia?",
+      "TargetDocIds": [
+        "doc0193",
+        "doc0194",
+        "doc0169",
+        "doc0195",
+        "doc0196",
+        "doc0197",
+        "doc0198",
+        "doc0199"
+      ],
+      "DistractorDocIds": [
+        "doc1057",
+        "doc0878",
+        "doc0988",
+        "doc0740",
+        "doc0997"
+      ],
+      "Answer": {
+        "Value": "30-50%",
+        "NormalizedValue": "30 50",
+        "Aliases": [
+          "30-50%",
+          "40%",
+          "up to 50%",
+          "30-40%"
+        ],
+        "NormalizedAliases": [
+          "30 50",
+          "40",
+          "up to 50",
+          "30 40"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0193",
+        "doc0194",
+        "doc0169",
+        "doc0195",
+        "doc0196",
+        "doc0197",
+        "doc0198",
+        "doc0199",
+        "doc1057",
+        "doc0878",
+        "doc0988",
+        "doc0740",
+        "doc0997"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/31679017/",
+        "https://pubmed.ncbi.nlm.nih.gov/37404077/",
+        "https://pubmed.ncbi.nlm.nih.gov/33766119/",
+        "https://pubmed.ncbi.nlm.nih.gov/33663953/",
+        "https://pubmed.ncbi.nlm.nih.gov/33177572/",
+        "https://pubmed.ncbi.nlm.nih.gov/29118089/",
+        "https://pubmed.ncbi.nlm.nih.gov/33917013/",
+        "https://pubmed.ncbi.nlm.nih.gov/35967394/"
+      ],
+      "IdealAnswer": "The GBM microenvironment consists of neoplastic and non-neoplastic cells. The most abundant non-neoplastic cells are those of the innate immune system, called tumor-associated macrophages (TAMs). TAMs constitute up to 30%-50% of the tumor mass and consist of both brain-resident microglia and bone marrow-derived myeloid cells from the periphery."
+    },
+    {
+      "QuestionId": "bioasq13b_67fc323818b1e36f2e00012d",
+      "BioASQId": "67fc323818b1e36f2e00012d",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "What is the term for when a structural rearrangement places an oncogene under the control of a foreign enhancer?",
+      "TargetDocIds": [
+        "doc0200",
+        "doc0201",
+        "doc0202",
+        "doc0203",
+        "doc0204",
+        "doc0205",
+        "doc0206",
+        "doc0207"
+      ],
+      "DistractorDocIds": [
+        "doc0932",
+        "doc0778",
+        "doc0661",
+        "doc0754",
+        "doc0826"
+      ],
+      "Answer": {
+        "Value": "Enhancer hijacking",
+        "NormalizedValue": "enhancer hijacking",
+        "Aliases": [
+          "Enhancer hijacking",
+          "Enhancer miswiring",
+          "Super-enhancer hijacking",
+          "ectopic enhancer hijacking",
+          "Hijacked enhancer-promoter loops"
+        ],
+        "NormalizedAliases": [
+          "enhancer hijacking",
+          "enhancer miswiring",
+          "super enhancer hijacking",
+          "ectopic enhancer hijacking",
+          "hijacked enhancer promoter loops"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0200",
+        "doc0201",
+        "doc0202",
+        "doc0203",
+        "doc0204",
+        "doc0205",
+        "doc0206",
+        "doc0207",
+        "doc0932",
+        "doc0778",
+        "doc0661",
+        "doc0754",
+        "doc0826"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/34092790/",
+        "https://pubmed.ncbi.nlm.nih.gov/36947815/",
+        "https://pubmed.ncbi.nlm.nih.gov/38328209/",
+        "https://pubmed.ncbi.nlm.nih.gov/39033128/",
+        "https://pubmed.ncbi.nlm.nih.gov/39187468/",
+        "https://pubmed.ncbi.nlm.nih.gov/33858773/",
+        "https://pubmed.ncbi.nlm.nih.gov/37001051/",
+        "https://pubmed.ncbi.nlm.nih.gov/39322849/"
+      ],
+      "IdealAnswer": "Recent work has shown that besides inducing fusion genes, structural variations (SVs) can also contribute to oncogenesis by disrupting the three-dimensional genome organization and dysregulating gene expression. At the chromatin-loop level, SVs can relocate enhancers or silencers from their original genomic loci to activate oncogenes or repress tumor suppressor genes. This phenomenon is called enhancer hijacking."
+    },
+    {
+      "QuestionId": "bioasq13b_67fc555a18b1e36f2e000131",
+      "BioASQId": "67fc555a18b1e36f2e000131",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "What organ is evaluated by Hysterosalpingography (HSG)?",
+      "TargetDocIds": [
+        "doc0208",
+        "doc0209",
+        "doc0210",
+        "doc0211",
+        "doc0212",
+        "doc0213",
+        "doc0214",
+        "doc0215"
+      ],
+      "DistractorDocIds": [
+        "doc0684",
+        "doc0836",
+        "doc0605",
+        "doc1092",
+        "doc0973"
+      ],
+      "Answer": {
+        "Value": "fallopian tubes",
+        "NormalizedValue": "fallopian tubes",
+        "Aliases": [
+          "fallopian tubes"
+        ],
+        "NormalizedAliases": [
+          "fallopian tubes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0208",
+        "doc0209",
+        "doc0210",
+        "doc0211",
+        "doc0212",
+        "doc0213",
+        "doc0214",
+        "doc0215",
+        "doc0684",
+        "doc0836",
+        "doc0605",
+        "doc1092",
+        "doc0973"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38913135/",
+        "https://pubmed.ncbi.nlm.nih.gov/26587523/",
+        "https://pubmed.ncbi.nlm.nih.gov/25848848/",
+        "https://pubmed.ncbi.nlm.nih.gov/16549607/",
+        "https://pubmed.ncbi.nlm.nih.gov/19632497/",
+        "https://pubmed.ncbi.nlm.nih.gov/38868446/",
+        "https://pubmed.ncbi.nlm.nih.gov/11534279/",
+        "https://pubmed.ncbi.nlm.nih.gov/39702139/"
+      ],
+      "IdealAnswer": "Hysterosalpingography (HSG) remains a valuable diagnostic tool in current clinical practice, offering crucial insights into endometrial cavity, fallopian tubes and the adjoining part of the pelvic peritoneal cavity."
+    },
+    {
+      "QuestionId": "bioasq13b_67fd5d6e18b1e36f2e000139",
+      "BioASQId": "67fd5d6e18b1e36f2e000139",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "What is a frequently lost chromosomal region in secondary glioblastoma?",
+      "TargetDocIds": [
+        "doc0216",
+        "doc0217",
+        "doc0218",
+        "doc0116",
+        "doc0219",
+        "doc0220",
+        "doc0117",
+        "doc0221"
+      ],
+      "DistractorDocIds": [
+        "doc1052",
+        "doc0972",
+        "doc0738",
+        "doc1101",
+        "doc0860"
+      ],
+      "Answer": {
+        "Value": "Chromosome 10q",
+        "NormalizedValue": "chromosome 10q",
+        "Aliases": [
+          "Chromosome 10q",
+          "10q",
+          "loss of chromosome 10q",
+          "LOH on 10q"
+        ],
+        "NormalizedAliases": [
+          "chromosome 10q",
+          "10q",
+          "loss of chromosome 10q",
+          "loh on 10q"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0216",
+        "doc0217",
+        "doc0218",
+        "doc0116",
+        "doc0219",
+        "doc0220",
+        "doc0117",
+        "doc0221",
+        "doc1052",
+        "doc0972",
+        "doc0738",
+        "doc1101",
+        "doc0860"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/10653004/",
+        "https://pubmed.ncbi.nlm.nih.gov/16242071/",
+        "https://pubmed.ncbi.nlm.nih.gov/12503074/",
+        "https://pubmed.ncbi.nlm.nih.gov/15822813/",
+        "https://pubmed.ncbi.nlm.nih.gov/8651304/",
+        "https://pubmed.ncbi.nlm.nih.gov/26223576/",
+        "https://pubmed.ncbi.nlm.nih.gov/10850866/",
+        "https://pubmed.ncbi.nlm.nih.gov/9885980/"
+      ],
+      "IdealAnswer": "Loss of heterozygosity (LOH) on chromosome 10 (LOH#10) is the most frequent genetic alteration in glioblastomas, in which several tumor suppressor genes, other than PTEN, have been identified. The majority (88%) of primary glioblastomas with LOH#10 show LOH at all informative markers, suggesting loss of the entire chromosome 10. In contrast, secondary glioblastomas with LOH#10 showed partial or complete loss of chromosome 10q but no loss of 10p. These results are in accordance with the view that LOH on 10q is a major factor in the evolution of glioblastoma multiform as the common phenotypic endpoint of both genetic pathways, whereas LOH on 10p is largely restricted to the primary glioblastoma."
+    },
+    {
+      "QuestionId": "bioasq13b_67fd7a0218b1e36f2e000141",
+      "BioASQId": "67fd7a0218b1e36f2e000141",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "What type of T cell memory subset is characterized by high CD45RO and CCR7 expression?",
+      "TargetDocIds": [
+        "doc0222",
+        "doc0223",
+        "doc0224",
+        "doc0225",
+        "doc0226",
+        "doc0227",
+        "doc0228",
+        "doc0229"
+      ],
+      "DistractorDocIds": [
+        "doc0994",
+        "doc0695",
+        "doc0863",
+        "doc1071",
+        "doc0658"
+      ],
+      "Answer": {
+        "Value": "T central memory",
+        "NormalizedValue": "t central memory",
+        "Aliases": [
+          "T central memory",
+          "central memory T cells",
+          "TCM",
+          "Central memory T lymphocytes",
+          "Central Memory T cells (TCM)",
+          "T central memory (TCM) cells"
+        ],
+        "NormalizedAliases": [
+          "t central memory",
+          "central memory t cells",
+          "tcm",
+          "central memory t lymphocytes",
+          "central memory t cells tcm",
+          "t central memory tcm cells"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0222",
+        "doc0223",
+        "doc0224",
+        "doc0225",
+        "doc0226",
+        "doc0227",
+        "doc0228",
+        "doc0229",
+        "doc0994",
+        "doc0695",
+        "doc0863",
+        "doc1071",
+        "doc0658"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39184818/",
+        "https://pubmed.ncbi.nlm.nih.gov/16837919/",
+        "https://pubmed.ncbi.nlm.nih.gov/24184558/",
+        "https://pubmed.ncbi.nlm.nih.gov/12576317/",
+        "https://pubmed.ncbi.nlm.nih.gov/25879774/",
+        "https://pubmed.ncbi.nlm.nih.gov/26275095/",
+        "https://pubmed.ncbi.nlm.nih.gov/16380447/",
+        "https://pubmed.ncbi.nlm.nih.gov/36097193/"
+      ],
+      "IdealAnswer": "Central memory T cells (TCM) are characterized by high CD45RO and CCR7 expression and are reported to develop after acute but not chronic infection."
+    },
+    {
+      "QuestionId": "bioasq13b_67cdc78381b102733300001a",
+      "BioASQId": "67cdc78381b102733300001a",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "What age group is commonly affected by biliary atresia?",
+      "TargetDocIds": [
+        "doc0230",
+        "doc0231",
+        "doc0232",
+        "doc0233",
+        "doc0234",
+        "doc0235",
+        "doc0236",
+        "doc0237"
+      ],
+      "DistractorDocIds": [
+        "doc1049",
+        "doc0924",
+        "doc0756",
+        "doc1034",
+        "doc0931"
+      ],
+      "Answer": {
+        "Value": "infants",
+        "NormalizedValue": "infants",
+        "Aliases": [
+          "infants",
+          "neonates",
+          "newborns",
+          "babies"
+        ],
+        "NormalizedAliases": [
+          "infants",
+          "neonates",
+          "newborns",
+          "babies"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0230",
+        "doc0231",
+        "doc0232",
+        "doc0233",
+        "doc0234",
+        "doc0235",
+        "doc0236",
+        "doc0237",
+        "doc1049",
+        "doc0924",
+        "doc0756",
+        "doc1034",
+        "doc0931"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39687604/",
+        "https://pubmed.ncbi.nlm.nih.gov/39667195/",
+        "https://pubmed.ncbi.nlm.nih.gov/39341941/",
+        "https://pubmed.ncbi.nlm.nih.gov/37442109/",
+        "https://pubmed.ncbi.nlm.nih.gov/2305321/",
+        "https://pubmed.ncbi.nlm.nih.gov/21819536/",
+        "https://pubmed.ncbi.nlm.nih.gov/12601939/",
+        "https://pubmed.ncbi.nlm.nih.gov/8005579/"
+      ],
+      "IdealAnswer": "The expression of nonsynonymous mutations results in the production of mutant proteins from tumor cells, namely tumor-specific antigens called neoantigens. Biliary atresia (BA) is the most common cause of the obstructive type of neonatal cholestasis that requires prompt surgical intervention."
+    },
+    {
+      "QuestionId": "bioasq13b_67e285b018b1e36f2e00007b",
+      "BioASQId": "67e285b018b1e36f2e00007b",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "What are the genetic variants in Turner syndrome?",
+      "TargetDocIds": [
+        "doc0238",
+        "doc0239",
+        "doc0240",
+        "doc0241",
+        "doc0242",
+        "doc0243",
+        "doc0244",
+        "doc0245"
+      ],
+      "DistractorDocIds": [
+        "doc0863",
+        "doc0915",
+        "doc0705",
+        "doc0682",
+        "doc0795"
+      ],
+      "Answer": {
+        "Value": "45,X karyotype or mosaicism patterns or structural abnormalities of the X chromosome",
+        "NormalizedValue": "45 x karyotype or mosaicism patterns or structural abnormalities of x chromosome",
+        "Aliases": [
+          "45,X karyotype or mosaicism patterns or structural abnormalities of the X chromosome",
+          "45,X/46,XX mosaicism"
+        ],
+        "NormalizedAliases": [
+          "45 x karyotype or mosaicism patterns or structural abnormalities of x chromosome",
+          "45 x 46 xx mosaicism"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0238",
+        "doc0239",
+        "doc0240",
+        "doc0241",
+        "doc0242",
+        "doc0243",
+        "doc0244",
+        "doc0245",
+        "doc0863",
+        "doc0915",
+        "doc0705",
+        "doc0682",
+        "doc0795"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39327963/",
+        "https://pubmed.ncbi.nlm.nih.gov/37705207/",
+        "https://pubmed.ncbi.nlm.nih.gov/33596986/",
+        "https://pubmed.ncbi.nlm.nih.gov/35223574/",
+        "https://pubmed.ncbi.nlm.nih.gov/36929416/",
+        "https://pubmed.ncbi.nlm.nih.gov/30281655/",
+        "https://pubmed.ncbi.nlm.nih.gov/30770620/",
+        "https://pubmed.ncbi.nlm.nih.gov/23743550/"
+      ],
+      "IdealAnswer": "Approximately 45% of patients have the 45,X karyotype and the rest have other variants of Turner syndrome, which are either mosaicism patterns or structural abnormalities of the X chromosome"
+    },
+    {
+      "QuestionId": "bioasq13b_67e5557c18b1e36f2e0000ac",
+      "BioASQId": "67e5557c18b1e36f2e0000ac",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "What is the target of fezolinetant?",
+      "TargetDocIds": [
+        "doc0246",
+        "doc0247",
+        "doc0248",
+        "doc0249",
+        "doc0250",
+        "doc0251",
+        "doc0252",
+        "doc0253"
+      ],
+      "DistractorDocIds": [
+        "doc0994",
+        "doc0686",
+        "doc0880",
+        "doc1092",
+        "doc1002"
+      ],
+      "Answer": {
+        "Value": "neurokinin 3 receptor",
+        "NormalizedValue": "neurokinin 3 receptor",
+        "Aliases": [
+          "neurokinin 3 receptor"
+        ],
+        "NormalizedAliases": [
+          "neurokinin 3 receptor"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0246",
+        "doc0247",
+        "doc0248",
+        "doc0249",
+        "doc0250",
+        "doc0251",
+        "doc0252",
+        "doc0253",
+        "doc0994",
+        "doc0686",
+        "doc0880",
+        "doc1092",
+        "doc1002"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38161058/",
+        "https://pubmed.ncbi.nlm.nih.gov/38818887/",
+        "https://pubmed.ncbi.nlm.nih.gov/38775925/",
+        "https://pubmed.ncbi.nlm.nih.gov/38016166/",
+        "https://pubmed.ncbi.nlm.nih.gov/37462862/",
+        "https://pubmed.ncbi.nlm.nih.gov/32102086/",
+        "https://pubmed.ncbi.nlm.nih.gov/37343519/",
+        "https://pubmed.ncbi.nlm.nih.gov/33724119/"
+      ],
+      "IdealAnswer": "Fezolinetant is a neurokinin 3 receptor antagonist that is approved for the treatment of vasomotor symptoms of menopause."
+    },
+    {
+      "QuestionId": "bioasq13b_67fb046e18b1e36f2e00010c",
+      "BioASQId": "67fb046e18b1e36f2e00010c",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "What is the gene target for  Zanidatamab?",
+      "TargetDocIds": [
+        "doc0254",
+        "doc0255",
+        "doc0256",
+        "doc0257",
+        "doc0258",
+        "doc0259",
+        "doc0260",
+        "doc0261"
+      ],
+      "DistractorDocIds": [
+        "doc1076",
+        "doc0875",
+        "doc1074",
+        "doc0604",
+        "doc0910"
+      ],
+      "Answer": {
+        "Value": "HER-2",
+        "NormalizedValue": "her 2",
+        "Aliases": [
+          "HER-2"
+        ],
+        "NormalizedAliases": [
+          "her 2"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0254",
+        "doc0255",
+        "doc0256",
+        "doc0257",
+        "doc0258",
+        "doc0259",
+        "doc0260",
+        "doc0261",
+        "doc1076",
+        "doc0875",
+        "doc1074",
+        "doc0604",
+        "doc0910"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/33894300/",
+        "https://pubmed.ncbi.nlm.nih.gov/38358339/",
+        "https://pubmed.ncbi.nlm.nih.gov/36914633/",
+        "https://pubmed.ncbi.nlm.nih.gov/36400106/",
+        "https://pubmed.ncbi.nlm.nih.gov/37276871/",
+        "https://pubmed.ncbi.nlm.nih.gov/34626563/",
+        "https://pubmed.ncbi.nlm.nih.gov/38266541/",
+        "https://pubmed.ncbi.nlm.nih.gov/38262242/"
+      ],
+      "IdealAnswer": "Zanidatamab is a bispecific human epidermal growth factor receptor 2 (HER2)-targeted antibody that has demonstrated antitumor activity in a broad range of HER2-amplified/expressing solid tumors"
+    },
+    {
+      "QuestionId": "bioasq13b_67fd5d6518b1e36f2e000138",
+      "BioASQId": "67fd5d6518b1e36f2e000138",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "What is a common chromosome-level gain in glioblastoma?",
+      "TargetDocIds": [
+        "doc0262",
+        "doc0263",
+        "doc0264",
+        "doc0265",
+        "doc0266",
+        "doc0267",
+        "doc0268",
+        "doc0269"
+      ],
+      "DistractorDocIds": [
+        "doc0769",
+        "doc0854",
+        "doc0613",
+        "doc0661",
+        "doc1079"
+      ],
+      "Answer": {
+        "Value": "Chromosome 7",
+        "NormalizedValue": "chromosome 7",
+        "Aliases": [
+          "Chromosome 7",
+          "Gain of chromosome 7",
+          "Trisomy 7",
+          "Chromosome 7 gain"
+        ],
+        "NormalizedAliases": [
+          "chromosome 7",
+          "gain of chromosome 7",
+          "trisomy 7",
+          "chromosome 7 gain"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0262",
+        "doc0263",
+        "doc0264",
+        "doc0265",
+        "doc0266",
+        "doc0267",
+        "doc0268",
+        "doc0269",
+        "doc0769",
+        "doc0854",
+        "doc0613",
+        "doc0661",
+        "doc1079"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39534304/",
+        "https://pubmed.ncbi.nlm.nih.gov/21884817/",
+        "https://pubmed.ncbi.nlm.nih.gov/8203461/",
+        "https://pubmed.ncbi.nlm.nih.gov/3335011/",
+        "https://pubmed.ncbi.nlm.nih.gov/15837741/",
+        "https://pubmed.ncbi.nlm.nih.gov/38285005/",
+        "https://pubmed.ncbi.nlm.nih.gov/29632085/",
+        "https://pubmed.ncbi.nlm.nih.gov/11701945/"
+      ],
+      "IdealAnswer": "Glioblastoma is the most common primary malignant brain tumor, with a very poor prognosis and short overall survival. It is characterized by high intra- and intertumoral heterogeneity, in terms of both the level of single-nucleotide variants, copy number alterations, and aneuploidy. From these chromosomal aberrations, gains of chromosome 7, with or without epidermal growth factor receptor (EGFR) amplification, and losses of chromosome 10 are the most frequent alterations."
+    },
+    {
+      "QuestionId": "bioasq13b_67fe5f0918b1e36f2e000144",
+      "BioASQId": "67fe5f0918b1e36f2e000144",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "What is the previous acronym for Metabolic Dysfunction-Associated Steatotic Liver Diasease  (MASLD)?",
+      "TargetDocIds": [
+        "doc0270",
+        "doc0271",
+        "doc0272",
+        "doc0273",
+        "doc0274",
+        "doc0275",
+        "doc0276",
+        "doc0277"
+      ],
+      "DistractorDocIds": [
+        "doc0789",
+        "doc1053",
+        "doc1029",
+        "doc1017",
+        "doc0761"
+      ],
+      "Answer": {
+        "Value": "NAFLD",
+        "NormalizedValue": "nafld",
+        "Aliases": [
+          "NAFLD",
+          "NASH",
+          "MASH"
+        ],
+        "NormalizedAliases": [
+          "nafld",
+          "nash",
+          "mash"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0270",
+        "doc0271",
+        "doc0272",
+        "doc0273",
+        "doc0274",
+        "doc0275",
+        "doc0276",
+        "doc0277",
+        "doc0789",
+        "doc1053",
+        "doc1029",
+        "doc1017",
+        "doc0761"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39352015/",
+        "https://pubmed.ncbi.nlm.nih.gov/38141808/",
+        "https://pubmed.ncbi.nlm.nih.gov/37634892/",
+        "https://pubmed.ncbi.nlm.nih.gov/39540675/",
+        "https://pubmed.ncbi.nlm.nih.gov/38429162/",
+        "https://pubmed.ncbi.nlm.nih.gov/39157862/",
+        "https://pubmed.ncbi.nlm.nih.gov/39260740/",
+        "https://pubmed.ncbi.nlm.nih.gov/39040926/"
+      ],
+      "IdealAnswer": "Nonalcoholic fatty liver disease (NAFLD), now renamed metabolic dysfunction-associated steatotic liver disease (MASLD"
+    },
+    {
+      "QuestionId": "bioasq13b_680a07a418b1e36f2e000148",
+      "BioASQId": "680a07a418b1e36f2e000148",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Which cells are the primary antigen-presenting cells?",
+      "TargetDocIds": [
+        "doc0278",
+        "doc0279",
+        "doc0280",
+        "doc0281",
+        "doc0282",
+        "doc0283",
+        "doc0284",
+        "doc0285"
+      ],
+      "DistractorDocIds": [
+        "doc0726",
+        "doc0633",
+        "doc0727",
+        "doc1053",
+        "doc0894"
+      ],
+      "Answer": {
+        "Value": "Dendritic cells",
+        "NormalizedValue": "dendritic cells",
+        "Aliases": [
+          "Dendritic cells",
+          "DCs",
+          "Dendritic",
+          "dendritic cells (DC)"
+        ],
+        "NormalizedAliases": [
+          "dendritic cells",
+          "dcs",
+          "dendritic",
+          "dendritic cells dc"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0278",
+        "doc0279",
+        "doc0280",
+        "doc0281",
+        "doc0282",
+        "doc0283",
+        "doc0284",
+        "doc0285",
+        "doc0726",
+        "doc0633",
+        "doc0727",
+        "doc1053",
+        "doc0894"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/30319969/",
+        "https://pubmed.ncbi.nlm.nih.gov/17823633/",
+        "https://pubmed.ncbi.nlm.nih.gov/9001569/",
+        "https://pubmed.ncbi.nlm.nih.gov/39734479/",
+        "https://pubmed.ncbi.nlm.nih.gov/1355605/",
+        "https://pubmed.ncbi.nlm.nih.gov/18615247/",
+        "https://pubmed.ncbi.nlm.nih.gov/9090785/",
+        "https://pubmed.ncbi.nlm.nih.gov/39754477/"
+      ],
+      "IdealAnswer": "Dendritic cells (DCs) are the primary antigen-presenting cells and play key roles in the orchestration of the innate and adaptive immune system. For example, they are involved in interactions with T cells, leading to the proliferation of TH1 or TH2 cell types."
+    },
+    {
+      "QuestionId": "bioasq13b_680a07ed18b1e36f2e000149",
+      "BioASQId": "680a07ed18b1e36f2e000149",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "What neurotransmitter is most associated with muscle activation?",
+      "TargetDocIds": [
+        "doc0286",
+        "doc0287",
+        "doc0288",
+        "doc0289",
+        "doc0290",
+        "doc0291",
+        "doc0292",
+        "doc0293"
+      ],
+      "DistractorDocIds": [
+        "doc1088",
+        "doc0644",
+        "doc0647",
+        "doc0978",
+        "doc0852"
+      ],
+      "Answer": {
+        "Value": "Acetylcholine",
+        "NormalizedValue": "acetylcholine",
+        "Aliases": [
+          "Acetylcholine",
+          "ACh",
+          "Acetylcholine (ACh)"
+        ],
+        "NormalizedAliases": [
+          "acetylcholine",
+          "ach",
+          "acetylcholine ach"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0286",
+        "doc0287",
+        "doc0288",
+        "doc0289",
+        "doc0290",
+        "doc0291",
+        "doc0292",
+        "doc0293",
+        "doc1088",
+        "doc0644",
+        "doc0647",
+        "doc0978",
+        "doc0852"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/19609303/",
+        "https://pubmed.ncbi.nlm.nih.gov/21747134/",
+        "https://pubmed.ncbi.nlm.nih.gov/37016047/",
+        "https://pubmed.ncbi.nlm.nih.gov/37913983/",
+        "https://pubmed.ncbi.nlm.nih.gov/31307607/",
+        "https://pubmed.ncbi.nlm.nih.gov/33343299/",
+        "https://pubmed.ncbi.nlm.nih.gov/38359767/",
+        "https://pubmed.ncbi.nlm.nih.gov/38203326/"
+      ],
+      "IdealAnswer": "Acetylcholine binds to nicotinic acetylcholine receptors (nAChRs), which are ligand-gated ion channels, and mediates excitatory neurotransmission and muscle activation."
+    },
+    {
+      "QuestionId": "bioasq13b_680a07f918b1e36f2e00014a",
+      "BioASQId": "680a07f918b1e36f2e00014a",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "What organelle is responsible for ATP production?",
+      "TargetDocIds": [
+        "doc0294",
+        "doc0295",
+        "doc0296",
+        "doc0297",
+        "doc0298",
+        "doc0299",
+        "doc0300",
+        "doc0301"
+      ],
+      "DistractorDocIds": [
+        "doc1021",
+        "doc0639",
+        "doc0993",
+        "doc0876",
+        "doc0996"
+      ],
+      "Answer": {
+        "Value": "Mitochondria",
+        "NormalizedValue": "mitochondria",
+        "Aliases": [
+          "Mitochondria",
+          "Mitochondrion"
+        ],
+        "NormalizedAliases": [
+          "mitochondria",
+          "mitochondrion"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0294",
+        "doc0295",
+        "doc0296",
+        "doc0297",
+        "doc0298",
+        "doc0299",
+        "doc0300",
+        "doc0301",
+        "doc1021",
+        "doc0639",
+        "doc0993",
+        "doc0876",
+        "doc0996"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32333953/",
+        "https://pubmed.ncbi.nlm.nih.gov/33435522/",
+        "https://pubmed.ncbi.nlm.nih.gov/28363600/",
+        "https://pubmed.ncbi.nlm.nih.gov/24338369/",
+        "https://pubmed.ncbi.nlm.nih.gov/39628681/",
+        "https://pubmed.ncbi.nlm.nih.gov/39596642/",
+        "https://pubmed.ncbi.nlm.nih.gov/39566165/",
+        "https://pubmed.ncbi.nlm.nih.gov/39674268/"
+      ],
+      "IdealAnswer": "Mitochondria are ubiquitous intracellular organelles found in almost all eukaryotes and involved in various aspects of cellular life, with a primary role in energy (i.e., ATP) production. Mitochondrial dysfunctions cause diverse diseases such as neurodegenerative disorders, cardiovascular disorders, metabolic disorders, and cancers, since dysfunctional mitochondria cannot provide the required energy to tissues with a high-energy demand such as the heart and brain, leading to a large spectrum of clinical phenotypes."
+    },
+    {
+      "QuestionId": "bioasq13b_680a21eb18b1e36f2e000150",
+      "BioASQId": "680a21eb18b1e36f2e000150",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "What glial cells are responsible for myelination in the CNS?",
+      "TargetDocIds": [
+        "doc0302",
+        "doc0303",
+        "doc0304",
+        "doc0305",
+        "doc0306",
+        "doc0307",
+        "doc0308",
+        "doc0309"
+      ],
+      "DistractorDocIds": [
+        "doc0668",
+        "doc0669",
+        "doc0941",
+        "doc0847",
+        "doc1088"
+      ],
+      "Answer": {
+        "Value": "Oligodendrocytes",
+        "NormalizedValue": "oligodendrocytes",
+        "Aliases": [
+          "Oligodendrocytes",
+          "Oligodendrocytes (OLs)",
+          "OLs",
+          "oligodendrocyte lineage cells",
+          "Oligodendroglial cells"
+        ],
+        "NormalizedAliases": [
+          "oligodendrocytes",
+          "oligodendrocytes ols",
+          "ols",
+          "oligodendrocyte lineage cells",
+          "oligodendroglial cells"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0302",
+        "doc0303",
+        "doc0304",
+        "doc0305",
+        "doc0306",
+        "doc0307",
+        "doc0308",
+        "doc0309",
+        "doc0668",
+        "doc0669",
+        "doc0941",
+        "doc0847",
+        "doc1088"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/34046407/",
+        "https://pubmed.ncbi.nlm.nih.gov/9061442/",
+        "https://pubmed.ncbi.nlm.nih.gov/35465398/",
+        "https://pubmed.ncbi.nlm.nih.gov/3066310/",
+        "https://pubmed.ncbi.nlm.nih.gov/22192173/",
+        "https://pubmed.ncbi.nlm.nih.gov/39061389/",
+        "https://pubmed.ncbi.nlm.nih.gov/39714111/",
+        "https://pubmed.ncbi.nlm.nih.gov/39566199/"
+      ],
+      "IdealAnswer": "In the vertebrate central nervous system (CNS), oligodendrocytes myelinate neuronal axons to increase conduction velocity and provide trophic support. However, myelination can be modified by local signaling at the axon-myelin interface, potentially adapting sheaths to support the metabolic needs and physiology of individual neurons. Thus, while oligodendrocytes are responsible for the synthesis of myelin in the CNS, other cell types such as microglia and astrocytes, can modify myelination."
+    },
+    {
+      "QuestionId": "bioasq13b_680d5e47353a4a2e6b000005",
+      "BioASQId": "680d5e47353a4a2e6b000005",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Is bronchiectasis a chronic or acute condition?",
+      "TargetDocIds": [
+        "doc0310",
+        "doc0311",
+        "doc0312",
+        "doc0313",
+        "doc0314",
+        "doc0315",
+        "doc0316",
+        "doc0317"
+      ],
+      "DistractorDocIds": [
+        "doc0885",
+        "doc0688",
+        "doc0739",
+        "doc0874",
+        "doc1050"
+      ],
+      "Answer": {
+        "Value": "Chronic",
+        "NormalizedValue": "chronic",
+        "Aliases": [
+          "Chronic"
+        ],
+        "NormalizedAliases": [
+          "chronic"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0310",
+        "doc0311",
+        "doc0312",
+        "doc0313",
+        "doc0314",
+        "doc0315",
+        "doc0316",
+        "doc0317",
+        "doc0885",
+        "doc0688",
+        "doc0739",
+        "doc0874",
+        "doc1050"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38676590/",
+        "https://pubmed.ncbi.nlm.nih.gov/38719503/",
+        "https://pubmed.ncbi.nlm.nih.gov/38271608/",
+        "https://pubmed.ncbi.nlm.nih.gov/32287909/",
+        "https://pubmed.ncbi.nlm.nih.gov/29602647/",
+        "https://pubmed.ncbi.nlm.nih.gov/33736539/",
+        "https://pubmed.ncbi.nlm.nih.gov/35543710/",
+        "https://pubmed.ncbi.nlm.nih.gov/33241711/"
+      ],
+      "IdealAnswer": "Bronchiectasis is a chronic inflammatory lung disease"
+    },
+    {
+      "QuestionId": "bioasq13b_680f4c63353a4a2e6b00000d",
+      "BioASQId": "680f4c63353a4a2e6b00000d",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "What is the pharmacological treatment of urinary schistosomiasis?",
+      "TargetDocIds": [
+        "doc0318",
+        "doc0319",
+        "doc0320",
+        "doc0321",
+        "doc0322",
+        "doc0323",
+        "doc0324",
+        "doc0325"
+      ],
+      "DistractorDocIds": [
+        "doc0914",
+        "doc0820",
+        "doc1097",
+        "doc0712",
+        "doc1079"
+      ],
+      "Answer": {
+        "Value": "Praziquantel",
+        "NormalizedValue": "praziquantel",
+        "Aliases": [
+          "Praziquantel",
+          "oxamquinine"
+        ],
+        "NormalizedAliases": [
+          "praziquantel",
+          "oxamquinine"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0318",
+        "doc0319",
+        "doc0320",
+        "doc0321",
+        "doc0322",
+        "doc0323",
+        "doc0324",
+        "doc0325",
+        "doc0914",
+        "doc0820",
+        "doc1097",
+        "doc0712",
+        "doc1079"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39749885/",
+        "https://pubmed.ncbi.nlm.nih.gov/38943214/",
+        "https://pubmed.ncbi.nlm.nih.gov/38212419/",
+        "https://pubmed.ncbi.nlm.nih.gov/36394218/",
+        "https://pubmed.ncbi.nlm.nih.gov/19493363/",
+        "https://pubmed.ncbi.nlm.nih.gov/25412105/",
+        "https://pubmed.ncbi.nlm.nih.gov/23265611/",
+        "https://pubmed.ncbi.nlm.nih.gov/27636542/"
+      ],
+      "IdealAnswer": "Praziquantel is the drug of choice for urinary schistosomiasis."
+    },
+    {
+      "QuestionId": "bioasq13b_6810cb23353a4a2e6b000012",
+      "BioASQId": "6810cb23353a4a2e6b000012",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Biopharmaceuticals for pediatric bronchiolitis.",
+      "TargetDocIds": [
+        "doc0326",
+        "doc0327",
+        "doc0328",
+        "doc0329",
+        "doc0330",
+        "doc0331",
+        "doc0332",
+        "doc0333"
+      ],
+      "DistractorDocIds": [
+        "doc0880",
+        "doc0990",
+        "doc0977",
+        "doc0957",
+        "doc0706"
+      ],
+      "Answer": {
+        "Value": "the monoclonal antibody palivizumab",
+        "NormalizedValue": "monoclonal antibody palivizumab",
+        "Aliases": [
+          "the monoclonal antibody palivizumab",
+          "nirsevimab"
+        ],
+        "NormalizedAliases": [
+          "monoclonal antibody palivizumab",
+          "nirsevimab"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0326",
+        "doc0327",
+        "doc0328",
+        "doc0329",
+        "doc0330",
+        "doc0331",
+        "doc0332",
+        "doc0333",
+        "doc0880",
+        "doc0990",
+        "doc0977",
+        "doc0957",
+        "doc0706"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38814297/",
+        "https://pubmed.ncbi.nlm.nih.gov/39079810/",
+        "https://pubmed.ncbi.nlm.nih.gov/39744803/",
+        "https://pubmed.ncbi.nlm.nih.gov/37743207/",
+        "https://pubmed.ncbi.nlm.nih.gov/38354016/",
+        "https://pubmed.ncbi.nlm.nih.gov/34937485/",
+        "https://pubmed.ncbi.nlm.nih.gov/39587878/",
+        "https://pubmed.ncbi.nlm.nih.gov/15693214/"
+      ],
+      "IdealAnswer": "Protection against severe RSV infection is achieved with the biologicals nirsevimab and palivizumab."
+    },
+    {
+      "QuestionId": "bioasq13b_6810db0a353a4a2e6b000014",
+      "BioASQId": "6810db0a353a4a2e6b000014",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "What is the cause of Fibromyalgia?",
+      "TargetDocIds": [
+        "doc0334",
+        "doc0335",
+        "doc0336",
+        "doc0337",
+        "doc0338",
+        "doc0339",
+        "doc0340",
+        "doc0341"
+      ],
+      "DistractorDocIds": [
+        "doc0969",
+        "doc0763",
+        "doc0808",
+        "doc0947",
+        "doc0936"
+      ],
+      "Answer": {
+        "Value": "unknown",
+        "NormalizedValue": "unknown",
+        "Aliases": [
+          "unknown"
+        ],
+        "NormalizedAliases": [
+          "unknown"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0334",
+        "doc0335",
+        "doc0336",
+        "doc0337",
+        "doc0338",
+        "doc0339",
+        "doc0340",
+        "doc0341",
+        "doc0969",
+        "doc0763",
+        "doc0808",
+        "doc0947",
+        "doc0936"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18191454/",
+        "https://pubmed.ncbi.nlm.nih.gov/15074033/",
+        "https://pubmed.ncbi.nlm.nih.gov/20505625/",
+        "https://pubmed.ncbi.nlm.nih.gov/17376601/",
+        "https://pubmed.ncbi.nlm.nih.gov/22811766/",
+        "https://pubmed.ncbi.nlm.nih.gov/27105483/",
+        "https://pubmed.ncbi.nlm.nih.gov/18852906/",
+        "https://pubmed.ncbi.nlm.nih.gov/25135147/"
+      ],
+      "IdealAnswer": "Fibromyalgia (FM) is a complex, chronic, widespread pain syndrome that can cause significant health and economic burden. Emerging evidence has shown that neuroinflammation is an underlying pathological mechanism in FM, but the actual cause is poorly understood and thus still unknown."
+    },
+    {
+      "QuestionId": "bioasq13b_6810fef8353a4a2e6b000016",
+      "BioASQId": "6810fef8353a4a2e6b000016",
+      "QuestionType": "factoid",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "What complication of pregnancy was treated with  Diethylstilbestrol",
+      "TargetDocIds": [
+        "doc0342",
+        "doc0343",
+        "doc0344",
+        "doc0345",
+        "doc0346",
+        "doc0347",
+        "doc0348",
+        "doc0349"
+      ],
+      "DistractorDocIds": [
+        "doc0795",
+        "doc0828",
+        "doc1064",
+        "doc0868",
+        "doc0835"
+      ],
+      "Answer": {
+        "Value": "preventing miscarriage",
+        "NormalizedValue": "preventing miscarriage",
+        "Aliases": [
+          "preventing miscarriage",
+          "prevention of miscarriage",
+          "miscarriage prevention"
+        ],
+        "NormalizedAliases": [
+          "preventing miscarriage",
+          "prevention of miscarriage",
+          "miscarriage prevention"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0342",
+        "doc0343",
+        "doc0344",
+        "doc0345",
+        "doc0346",
+        "doc0347",
+        "doc0348",
+        "doc0349",
+        "doc0795",
+        "doc0828",
+        "doc1064",
+        "doc0868",
+        "doc0835"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/23897597/",
+        "https://pubmed.ncbi.nlm.nih.gov/17766166/",
+        "https://pubmed.ncbi.nlm.nih.gov/15168959/",
+        "https://pubmed.ncbi.nlm.nih.gov/12861092/",
+        "https://pubmed.ncbi.nlm.nih.gov/30758926/",
+        "https://pubmed.ncbi.nlm.nih.gov/12215312/",
+        "https://pubmed.ncbi.nlm.nih.gov/28461243/",
+        "https://pubmed.ncbi.nlm.nih.gov/28098674/"
+      ],
+      "IdealAnswer": "Diethylstilbestrol (DES) is a potent estrogen mimic that was predominantly used from the 1940s to the 1970s by pregnant women in hopes of preventing miscarriage"
+    },
+    {
+      "QuestionId": "bioasq13b_662fc277187cba990d000013",
+      "BioASQId": "662fc277187cba990d000013",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "Does the consensus molecular subtype (CMS) classification for colorectal cancer any use in routine clinical practice?",
+      "TargetDocIds": [
+        "doc0350",
+        "doc0351",
+        "doc0352",
+        "doc0353",
+        "doc0354",
+        "doc0355",
+        "doc0356",
+        "doc0357"
+      ],
+      "DistractorDocIds": [
+        "doc0665",
+        "doc0730",
+        "doc0719",
+        "doc0636",
+        "doc0777"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0350",
+        "doc0351",
+        "doc0352",
+        "doc0353",
+        "doc0354",
+        "doc0355",
+        "doc0356",
+        "doc0357",
+        "doc0665",
+        "doc0730",
+        "doc0719",
+        "doc0636",
+        "doc0777"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/34909395/",
+        "https://pubmed.ncbi.nlm.nih.gov/36202996/",
+        "https://pubmed.ncbi.nlm.nih.gov/28825047/",
+        "https://pubmed.ncbi.nlm.nih.gov/36517022/",
+        "https://pubmed.ncbi.nlm.nih.gov/28505475/",
+        "https://pubmed.ncbi.nlm.nih.gov/36831448/",
+        "https://pubmed.ncbi.nlm.nih.gov/35780916/",
+        "https://pubmed.ncbi.nlm.nih.gov/30073926/"
+      ],
+      "IdealAnswer": "CMS classification is not used in daily practice / oncology routine care."
+    },
+    {
+      "QuestionId": "bioasq13b_66301d1d187cba990d000026",
+      "BioASQId": "66301d1d187cba990d000026",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "Are respiratory measurements correlated with disease severity in Duchenne Muscular Dystrophy?",
+      "TargetDocIds": [
+        "doc0358",
+        "doc0359",
+        "doc0360",
+        "doc0361",
+        "doc0362",
+        "doc0363",
+        "doc0364",
+        "doc0365"
+      ],
+      "DistractorDocIds": [
+        "doc0614",
+        "doc0905",
+        "doc0887",
+        "doc0721",
+        "doc0716"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0358",
+        "doc0359",
+        "doc0360",
+        "doc0361",
+        "doc0362",
+        "doc0363",
+        "doc0364",
+        "doc0365",
+        "doc0614",
+        "doc0905",
+        "doc0887",
+        "doc0721",
+        "doc0716"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/36596294/",
+        "https://pubmed.ncbi.nlm.nih.gov/9014949/",
+        "https://pubmed.ncbi.nlm.nih.gov/25755201/",
+        "https://pubmed.ncbi.nlm.nih.gov/29412787/",
+        "https://pubmed.ncbi.nlm.nih.gov/23836708/",
+        "https://pubmed.ncbi.nlm.nih.gov/37539841/",
+        "https://pubmed.ncbi.nlm.nih.gov/29437939/",
+        "https://pubmed.ncbi.nlm.nih.gov/36571207/"
+      ],
+      "IdealAnswer": "Yes, most respiratory measurements are correlated with disease severity in Duchenne Muscular Dystrophy."
+    },
+    {
+      "QuestionId": "bioasq13b_67cc89fa81b102733300000c",
+      "BioASQId": "67cc89fa81b102733300000c",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "Is the inactivation of the X chromsome linked to cognition?",
+      "TargetDocIds": [
+        "doc0366",
+        "doc0367",
+        "doc0368",
+        "doc0369",
+        "doc0370",
+        "doc0371",
+        "doc0372",
+        "doc0373"
+      ],
+      "DistractorDocIds": [
+        "doc0607",
+        "doc0640",
+        "doc0966",
+        "doc0927",
+        "doc0634"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0366",
+        "doc0367",
+        "doc0368",
+        "doc0369",
+        "doc0370",
+        "doc0371",
+        "doc0372",
+        "doc0373",
+        "doc0607",
+        "doc0640",
+        "doc0966",
+        "doc0927",
+        "doc0634"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/9192895/",
+        "https://pubmed.ncbi.nlm.nih.gov/36617879/",
+        "https://pubmed.ncbi.nlm.nih.gov/27870409/",
+        "https://pubmed.ncbi.nlm.nih.gov/8826443/",
+        "https://pubmed.ncbi.nlm.nih.gov/15809269/",
+        "https://pubmed.ncbi.nlm.nih.gov/16396323/",
+        "https://pubmed.ncbi.nlm.nih.gov/11415514/",
+        "https://pubmed.ncbi.nlm.nih.gov/10449653/"
+      ],
+      "IdealAnswer": "While each sex (XX and XY) harbors one active X due to X chromosome inactivation in females, some genes, such as Kdm6a, transcriptionally escape silencing in females-resulting in lower transcript levels in males. Males exhibit shorter life span and more cognitive deficits, in the absence of dementia, in aging human populations. In mammals, the X chromosome is enriched for neural genes and is a major source of biologic sex difference, in part, because males show decreased expression of select X factors (XY). While each sex (XX and XY) harbors one active X due to X chromosome inactivation in females, some genes, such as Kdm6a, transcriptionally escape silencing in females-resulting in lower transcript levels in males"
+    },
+    {
+      "QuestionId": "bioasq13b_67d4161318b1e36f2e00000a",
+      "BioASQId": "67d4161318b1e36f2e00000a",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "Does nucleosomal DNA have topological memory?",
+      "TargetDocIds": [
+        "doc0374"
+      ],
+      "DistractorDocIds": [
+        "doc0721",
+        "doc0638",
+        "doc1067",
+        "doc0620",
+        "doc1044"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0374",
+        "doc0721",
+        "doc0638",
+        "doc1067",
+        "doc0620",
+        "doc1044"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38806488/"
+      ],
+      "IdealAnswer": "Yes. Nucleosome DNA topology is imprinted by its native chromatin context and persists when the nucleosome is relocated."
+    },
+    {
+      "QuestionId": "bioasq13b_67d6b4e218b1e36f2e00001e",
+      "BioASQId": "67d6b4e218b1e36f2e00001e",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "Is childhood asthma more common in highly polluted areas?",
+      "TargetDocIds": [
+        "doc0375",
+        "doc0376",
+        "doc0377",
+        "doc0378",
+        "doc0379",
+        "doc0380",
+        "doc0381",
+        "doc0382"
+      ],
+      "DistractorDocIds": [
+        "doc0773",
+        "doc0640",
+        "doc0867",
+        "doc0725",
+        "doc0746"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0375",
+        "doc0376",
+        "doc0377",
+        "doc0378",
+        "doc0379",
+        "doc0380",
+        "doc0381",
+        "doc0382",
+        "doc0773",
+        "doc0640",
+        "doc0867",
+        "doc0725",
+        "doc0746"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/37458141/",
+        "https://pubmed.ncbi.nlm.nih.gov/38219897/",
+        "https://pubmed.ncbi.nlm.nih.gov/38416497/",
+        "https://pubmed.ncbi.nlm.nih.gov/38388489/",
+        "https://pubmed.ncbi.nlm.nih.gov/38387571/",
+        "https://pubmed.ncbi.nlm.nih.gov/19663041/",
+        "https://pubmed.ncbi.nlm.nih.gov/2919801/",
+        "https://pubmed.ncbi.nlm.nih.gov/11760369/"
+      ],
+      "IdealAnswer": "Yes, toxic substances in air contribute to childhood asthma incidence and prevalence."
+    },
+    {
+      "QuestionId": "bioasq13b_67d6c10618b1e36f2e000027",
+      "BioASQId": "67d6c10618b1e36f2e000027",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B1_golden.json",
+      "Question": "Is the use of surfactant restricted to neonatology?",
+      "TargetDocIds": [
+        "doc0383",
+        "doc0384",
+        "doc0385",
+        "doc0386",
+        "doc0387"
+      ],
+      "DistractorDocIds": [
+        "doc0946",
+        "doc0852",
+        "doc0713",
+        "doc0880",
+        "doc0671"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0383",
+        "doc0384",
+        "doc0385",
+        "doc0386",
+        "doc0387",
+        "doc0946",
+        "doc0852",
+        "doc0713",
+        "doc0880",
+        "doc0671"
+      ],
+      "RetrievalPrecision": 0.5,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32566323/",
+        "https://pubmed.ncbi.nlm.nih.gov/17978790/",
+        "https://pubmed.ncbi.nlm.nih.gov/17013236/",
+        "https://pubmed.ncbi.nlm.nih.gov/2684594/",
+        "https://pubmed.ncbi.nlm.nih.gov/38444695/"
+      ],
+      "IdealAnswer": "While the use of surfactant is not confined solely to neonatology, its benefit is clearly established in newborns with respiratory distress syndrome. In adult patients, evidence consistently shows no survival benefit, and surfactant therapy is generally considered as a last resort rather than routine practice. In the pediatric population, although surfactant has been evaluated for acute lung injury, its role remains unclear and is not as definitive as in neonatal care. Overall, current evidence supports the standard application of surfactant in neonates, while its use in non-neonatal populations remains experimental and limited to specific cases where other treatments have failed."
+    },
+    {
+      "QuestionId": "bioasq13b_67dc41a618b1e36f2e000059",
+      "BioASQId": "67dc41a618b1e36f2e000059",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Does loss of the tumour suppressor LKB1/STK11 contribute to cancer resistance?",
+      "TargetDocIds": [
+        "doc0388"
+      ],
+      "DistractorDocIds": [
+        "doc0974",
+        "doc1082",
+        "doc1055",
+        "doc0896",
+        "doc0899"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0388",
+        "doc0974",
+        "doc1082",
+        "doc1055",
+        "doc0896",
+        "doc0899"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39048991/"
+      ],
+      "IdealAnswer": "No. Loss of the tumour suppressor LKB1/STK11 uncovers a leptin-mediated sensitivity mechanism to mitochondrial uncouplers for targeted cancer therapy."
+    },
+    {
+      "QuestionId": "bioasq13b_67ded55318b1e36f2e00005f",
+      "BioASQId": "67ded55318b1e36f2e00005f",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Is botulism toxin A used to treat arthritis?",
+      "TargetDocIds": [
+        "doc0389",
+        "doc0390",
+        "doc0391",
+        "doc0392",
+        "doc0393",
+        "doc0394",
+        "doc0395",
+        "doc0396"
+      ],
+      "DistractorDocIds": [
+        "doc0846",
+        "doc0728",
+        "doc1005",
+        "doc1017",
+        "doc0812"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0389",
+        "doc0390",
+        "doc0391",
+        "doc0392",
+        "doc0393",
+        "doc0394",
+        "doc0395",
+        "doc0396",
+        "doc0846",
+        "doc0728",
+        "doc1005",
+        "doc1017",
+        "doc0812"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/20585713/",
+        "https://pubmed.ncbi.nlm.nih.gov/23974310/",
+        "https://pubmed.ncbi.nlm.nih.gov/36674999/",
+        "https://pubmed.ncbi.nlm.nih.gov/36633823/",
+        "https://pubmed.ncbi.nlm.nih.gov/35421437/",
+        "https://pubmed.ncbi.nlm.nih.gov/37104199/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640812/",
+        "https://pubmed.ncbi.nlm.nih.gov/38401692/"
+      ],
+      "IdealAnswer": "yes, Arthritis can be treated with Botox."
+    },
+    {
+      "QuestionId": "bioasq13b_67df18f518b1e36f2e000064",
+      "BioASQId": "67df18f518b1e36f2e000064",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Is MAP3K15 associated with obesity?",
+      "TargetDocIds": [
+        "doc0397"
+      ],
+      "DistractorDocIds": [
+        "doc0701",
+        "doc0652",
+        "doc0653",
+        "doc0941",
+        "doc0824"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0397",
+        "doc0701",
+        "doc0652",
+        "doc0653",
+        "doc0941",
+        "doc0824"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/36383675/"
+      ],
+      "IdealAnswer": "No. Human genetics uncovered MAP3K15 as an obesity-independent therapeutic target for diabetes."
+    },
+    {
+      "QuestionId": "bioasq13b_67e2d99318b1e36f2e00009e",
+      "BioASQId": "67e2d99318b1e36f2e00009e",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Do CNVs contribute to the genetic architecture of familial generalized and focal epilepsies?",
+      "TargetDocIds": [
+        "doc0398"
+      ],
+      "DistractorDocIds": [
+        "doc0785",
+        "doc0820",
+        "doc0814",
+        "doc0843",
+        "doc1046"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0398",
+        "doc0785",
+        "doc0820",
+        "doc0814",
+        "doc0843",
+        "doc1046"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38101940/"
+      ],
+      "IdealAnswer": "Yes. CNVs contribute to the complex genetic architecture of familial generalized and focal epilepsies, supporting the role for clinical testing in affected individuals."
+    },
+    {
+      "QuestionId": "bioasq13b_67e4165d18b1e36f2e0000a6",
+      "BioASQId": "67e4165d18b1e36f2e0000a6",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Are biologicals safe during pregnancy?",
+      "TargetDocIds": [
+        "doc0399",
+        "doc0400",
+        "doc0401",
+        "doc0402",
+        "doc0403",
+        "doc0404",
+        "doc0405",
+        "doc0406"
+      ],
+      "DistractorDocIds": [
+        "doc0977",
+        "doc0631",
+        "doc0948",
+        "doc0938",
+        "doc0934"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0399",
+        "doc0400",
+        "doc0401",
+        "doc0402",
+        "doc0403",
+        "doc0404",
+        "doc0405",
+        "doc0406",
+        "doc0977",
+        "doc0631",
+        "doc0948",
+        "doc0938",
+        "doc0934"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/24407486/",
+        "https://pubmed.ncbi.nlm.nih.gov/37262303/",
+        "https://pubmed.ncbi.nlm.nih.gov/39141986/",
+        "https://pubmed.ncbi.nlm.nih.gov/25829190/",
+        "https://pubmed.ncbi.nlm.nih.gov/24840548/",
+        "https://pubmed.ncbi.nlm.nih.gov/34158835/",
+        "https://pubmed.ncbi.nlm.nih.gov/31692017/",
+        "https://pubmed.ncbi.nlm.nih.gov/26129693/"
+      ],
+      "IdealAnswer": "Although more studies are required, the literature reports no higher incidence of neonatal problems with the maternal use of biologicals."
+    },
+    {
+      "QuestionId": "bioasq13b_67e6c2fa18b1e36f2e0000c8",
+      "BioASQId": "67e6c2fa18b1e36f2e0000c8",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Can gepotidacin be used for meningitis?",
+      "TargetDocIds": [
+        "doc0407",
+        "doc0408",
+        "doc0409",
+        "doc0410",
+        "doc0411",
+        "doc0412",
+        "doc0413",
+        "doc0414"
+      ],
+      "DistractorDocIds": [
+        "doc0654",
+        "doc0635",
+        "doc0810",
+        "doc0976",
+        "doc0777"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0407",
+        "doc0408",
+        "doc0409",
+        "doc0410",
+        "doc0411",
+        "doc0412",
+        "doc0413",
+        "doc0414",
+        "doc0654",
+        "doc0635",
+        "doc0810",
+        "doc0976",
+        "doc0777"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38342126/",
+        "https://pubmed.ncbi.nlm.nih.gov/39004438/",
+        "https://pubmed.ncbi.nlm.nih.gov/36883591/",
+        "https://pubmed.ncbi.nlm.nih.gov/29358297/",
+        "https://pubmed.ncbi.nlm.nih.gov/36411033/",
+        "https://pubmed.ncbi.nlm.nih.gov/28483959/",
+        "https://pubmed.ncbi.nlm.nih.gov/36271314/",
+        "https://pubmed.ncbi.nlm.nih.gov/30249694/"
+      ],
+      "IdealAnswer": "No. Gepotidacin is approved for urinary tract infections."
+    },
+    {
+      "QuestionId": "bioasq13b_67e6d06918b1e36f2e0000d2",
+      "BioASQId": "67e6d06918b1e36f2e0000d2",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Can Galcanezumab be used for Vestibular Migraine?",
+      "TargetDocIds": [
+        "doc0415",
+        "doc0416"
+      ],
+      "DistractorDocIds": [
+        "doc1013",
+        "doc1045",
+        "doc0659",
+        "doc0731",
+        "doc0702"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0415",
+        "doc0416",
+        "doc1013",
+        "doc1045",
+        "doc0659",
+        "doc0731",
+        "doc0702"
+      ],
+      "RetrievalPrecision": 0.2857,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/36946234/",
+        "https://pubmed.ncbi.nlm.nih.gov/39344988/"
+      ],
+      "IdealAnswer": "Yes. In a small trial Galcanezumab was effective for Vestibular Migraine."
+    },
+    {
+      "QuestionId": "bioasq13b_67e94f4418b1e36f2e0000dc",
+      "BioASQId": "67e94f4418b1e36f2e0000dc",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Is Ameloblastoma a malignant type of cancer?",
+      "TargetDocIds": [
+        "doc0417",
+        "doc0418",
+        "doc0419",
+        "doc0420",
+        "doc0421",
+        "doc0422",
+        "doc0423",
+        "doc0424"
+      ],
+      "DistractorDocIds": [
+        "doc0701",
+        "doc0878",
+        "doc0833",
+        "doc0675",
+        "doc0820"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0417",
+        "doc0418",
+        "doc0419",
+        "doc0420",
+        "doc0421",
+        "doc0422",
+        "doc0423",
+        "doc0424",
+        "doc0701",
+        "doc0878",
+        "doc0833",
+        "doc0675",
+        "doc0820"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39444727/",
+        "https://pubmed.ncbi.nlm.nih.gov/37691573/",
+        "https://pubmed.ncbi.nlm.nih.gov/38304511/",
+        "https://pubmed.ncbi.nlm.nih.gov/21112523/",
+        "https://pubmed.ncbi.nlm.nih.gov/23120181/",
+        "https://pubmed.ncbi.nlm.nih.gov/39268316/",
+        "https://pubmed.ncbi.nlm.nih.gov/39321125/",
+        "https://pubmed.ncbi.nlm.nih.gov/39739058/"
+      ],
+      "IdealAnswer": "Ameloblastoma is the most common and highly invasive benign odontogenic tumor."
+    },
+    {
+      "QuestionId": "bioasq13b_67eb6ea518b1e36f2e0000e9",
+      "BioASQId": "67eb6ea518b1e36f2e0000e9",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Can melanoma occur in areas not exposed to sunlight?",
+      "TargetDocIds": [
+        "doc0425",
+        "doc0426",
+        "doc0427",
+        "doc0428",
+        "doc0429",
+        "doc0430",
+        "doc0431",
+        "doc0432"
+      ],
+      "DistractorDocIds": [
+        "doc0697",
+        "doc0746",
+        "doc0840",
+        "doc0731",
+        "doc1051"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0425",
+        "doc0426",
+        "doc0427",
+        "doc0428",
+        "doc0429",
+        "doc0430",
+        "doc0431",
+        "doc0432",
+        "doc0697",
+        "doc0746",
+        "doc0840",
+        "doc0731",
+        "doc1051"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/25207377/",
+        "https://pubmed.ncbi.nlm.nih.gov/21995584/",
+        "https://pubmed.ncbi.nlm.nih.gov/39633592/",
+        "https://pubmed.ncbi.nlm.nih.gov/39399030/",
+        "https://pubmed.ncbi.nlm.nih.gov/20359907/",
+        "https://pubmed.ncbi.nlm.nih.gov/19255768/",
+        "https://pubmed.ncbi.nlm.nih.gov/9121185/",
+        "https://pubmed.ncbi.nlm.nih.gov/18768658/"
+      ],
+      "IdealAnswer": "Malignant melanoma is a tumor that arises from melanocytes and the main environmental risk factor is exposure to solar radiation. However, melanomas may arise also on non-sun-exposed with a percentage up to 10%. Acral lentiginous melanoma, mucosal melanoma (in the oral cavities, nasal sinuses, genital tract, and rectum,) and uveal melanoma are all on non-sun-exposed tissues."
+    },
+    {
+      "QuestionId": "bioasq13b_67eb713518b1e36f2e0000ed",
+      "BioASQId": "67eb713518b1e36f2e0000ed",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B2_golden.json",
+      "Question": "Does MGMT (O6-methylguanine-DNA methyltransferase) promoter methylation predict a better response to temozolomide?",
+      "TargetDocIds": [
+        "doc0433",
+        "doc0434",
+        "doc0435",
+        "doc0436",
+        "doc0437",
+        "doc0438",
+        "doc0439",
+        "doc0440"
+      ],
+      "DistractorDocIds": [
+        "doc1076",
+        "doc0642",
+        "doc0830",
+        "doc1017",
+        "doc1045"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0433",
+        "doc0434",
+        "doc0435",
+        "doc0436",
+        "doc0437",
+        "doc0438",
+        "doc0439",
+        "doc0440",
+        "doc1076",
+        "doc0642",
+        "doc0830",
+        "doc1017",
+        "doc1045"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/36604366/",
+        "https://pubmed.ncbi.nlm.nih.gov/25588856/",
+        "https://pubmed.ncbi.nlm.nih.gov/35927323/",
+        "https://pubmed.ncbi.nlm.nih.gov/16609952/",
+        "https://pubmed.ncbi.nlm.nih.gov/21968944/",
+        "https://pubmed.ncbi.nlm.nih.gov/38288307/",
+        "https://pubmed.ncbi.nlm.nih.gov/38611052/",
+        "https://pubmed.ncbi.nlm.nih.gov/38448295/"
+      ],
+      "IdealAnswer": "The standard treatment for GBM consists of surgical resection followed by concurrent chemoradiotherapy and adjuvant temozolomide. O-6-methylguanine-DNA methyltransferase (MGMT) promoter methylation status is an important predictive biomarker of response to temozolomide treatment and of favorable outcomes in terms of overall survival and progression-free survival. At present, the only reliable way to determine MGMT promoter methylation status is through the analysis of tumor tissues. However, identifying the MGMT methylation status using molecular techniques remains challenging due to technical limitations, such as the inability to obtain tumor specimens, high prices for detection, and the high complexity of intralesional heterogeneity."
+    },
+    {
+      "QuestionId": "bioasq13b_67daf71018b1e36f2e000057",
+      "BioASQId": "67daf71018b1e36f2e000057",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "Is pollinosis another name for allergies to tree or grass pollen?",
+      "TargetDocIds": [
+        "doc0441",
+        "doc0442",
+        "doc0443",
+        "doc0444",
+        "doc0445",
+        "doc0446",
+        "doc0447",
+        "doc0448"
+      ],
+      "DistractorDocIds": [
+        "doc1042",
+        "doc0885",
+        "doc0654",
+        "doc0629",
+        "doc0937"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0441",
+        "doc0442",
+        "doc0443",
+        "doc0444",
+        "doc0445",
+        "doc0446",
+        "doc0447",
+        "doc0448",
+        "doc1042",
+        "doc0885",
+        "doc0654",
+        "doc0629",
+        "doc0937"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38284920/",
+        "https://pubmed.ncbi.nlm.nih.gov/38032451/",
+        "https://pubmed.ncbi.nlm.nih.gov/39273868/",
+        "https://pubmed.ncbi.nlm.nih.gov/9227797/",
+        "https://pubmed.ncbi.nlm.nih.gov/17143438/",
+        "https://pubmed.ncbi.nlm.nih.gov/7738699/",
+        "https://pubmed.ncbi.nlm.nih.gov/33210791/",
+        "https://pubmed.ncbi.nlm.nih.gov/8857110/"
+      ],
+      "IdealAnswer": "Grasses and tree produce large amounts of pollen and are among the main causes of pollinosis otherise j=known as allergic rhinitis worldwide."
+    },
+    {
+      "QuestionId": "bioasq13b_67e573f418b1e36f2e0000b4",
+      "BioASQId": "67e573f418b1e36f2e0000b4",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "Is Infigratinib effective for Achondroplasia?",
+      "TargetDocIds": [
+        "doc0449",
+        "doc0450"
+      ],
+      "DistractorDocIds": [
+        "doc0880",
+        "doc1032",
+        "doc0611",
+        "doc1100",
+        "doc0651"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0449",
+        "doc0450",
+        "doc0880",
+        "doc1032",
+        "doc0611",
+        "doc1100",
+        "doc0651"
+      ],
+      "RetrievalPrecision": 0.2857,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39555818/",
+        "https://pubmed.ncbi.nlm.nih.gov/35342457/"
+      ],
+      "IdealAnswer": "Infigratinib is effective for Achondroplasia in clinical trial."
+    },
+    {
+      "QuestionId": "bioasq13b_67e6c0f618b1e36f2e0000c7",
+      "BioASQId": "67e6c0f618b1e36f2e0000c7",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "Can Fasudil be used for subarachnoid haemorrhage?",
+      "TargetDocIds": [
+        "doc0451",
+        "doc0452",
+        "doc0453",
+        "doc0454",
+        "doc0455",
+        "doc0456",
+        "doc0457",
+        "doc0458"
+      ],
+      "DistractorDocIds": [
+        "doc1078",
+        "doc0989",
+        "doc1038",
+        "doc0725",
+        "doc0689"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0451",
+        "doc0452",
+        "doc0453",
+        "doc0454",
+        "doc0455",
+        "doc0456",
+        "doc0457",
+        "doc0458",
+        "doc1078",
+        "doc0989",
+        "doc1038",
+        "doc0725",
+        "doc0689"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38416402/",
+        "https://pubmed.ncbi.nlm.nih.gov/38419648/",
+        "https://pubmed.ncbi.nlm.nih.gov/38243987/",
+        "https://pubmed.ncbi.nlm.nih.gov/39424560/",
+        "https://pubmed.ncbi.nlm.nih.gov/10063353/",
+        "https://pubmed.ncbi.nlm.nih.gov/25366640/",
+        "https://pubmed.ncbi.nlm.nih.gov/25366618/",
+        "https://pubmed.ncbi.nlm.nih.gov/16998274/"
+      ],
+      "IdealAnswer": "Yes. In Japan, Fasudil has been approved for the treatment of subarachnoid haemorrhage since 1995 and shows a favourable safety profile."
+    },
+    {
+      "QuestionId": "bioasq13b_67e6cd6a18b1e36f2e0000ce",
+      "BioASQId": "67e6cd6a18b1e36f2e0000ce",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "Is Luvadaxistat effective for Friedreich's Ataxia?",
+      "TargetDocIds": [
+        "doc0459"
+      ],
+      "DistractorDocIds": [
+        "doc0812",
+        "doc0852",
+        "doc0850",
+        "doc0713",
+        "doc1046"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0459",
+        "doc0812",
+        "doc0852",
+        "doc0850",
+        "doc0713",
+        "doc1046"
+      ],
+      "RetrievalPrecision": 0.1667,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/34018342/"
+      ],
+      "IdealAnswer": "No. Luvadaxistat was not effective for Friedreich's Ataxia in a clinical trial."
+    },
+    {
+      "QuestionId": "bioasq13b_67ed4c9018b1e36f2e0000f5",
+      "BioASQId": "67ed4c9018b1e36f2e0000f5",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "Is there any DNA vaccine approved for use in humans?",
+      "TargetDocIds": [
+        "doc0460",
+        "doc0461",
+        "doc0462",
+        "doc0463",
+        "doc0464",
+        "doc0465",
+        "doc0466",
+        "doc0467"
+      ],
+      "DistractorDocIds": [
+        "doc0809",
+        "doc1066",
+        "doc0634",
+        "doc0688",
+        "doc0798"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0460",
+        "doc0461",
+        "doc0462",
+        "doc0463",
+        "doc0464",
+        "doc0465",
+        "doc0466",
+        "doc0467",
+        "doc0809",
+        "doc1066",
+        "doc0634",
+        "doc0688",
+        "doc0798"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38361919/",
+        "https://pubmed.ncbi.nlm.nih.gov/32827145/",
+        "https://pubmed.ncbi.nlm.nih.gov/21107792/",
+        "https://pubmed.ncbi.nlm.nih.gov/38187094/",
+        "https://pubmed.ncbi.nlm.nih.gov/37111593/",
+        "https://pubmed.ncbi.nlm.nih.gov/29570602/",
+        "https://pubmed.ncbi.nlm.nih.gov/21180650/",
+        "https://pubmed.ncbi.nlm.nih.gov/24510835/"
+      ],
+      "IdealAnswer": "No DNA vaccines have been currently approved for human use against disease."
+    },
+    {
+      "QuestionId": "bioasq13b_67ed650c18b1e36f2e0000fe",
+      "BioASQId": "67ed650c18b1e36f2e0000fe",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "Has any single infectious agent been identified as the cause of irritable bowel syndrome?",
+      "TargetDocIds": [
+        "doc0468",
+        "doc0469",
+        "doc0470",
+        "doc0471",
+        "doc0472",
+        "doc0473",
+        "doc0474",
+        "doc0475"
+      ],
+      "DistractorDocIds": [
+        "doc0605",
+        "doc0803",
+        "doc0739",
+        "doc1078",
+        "doc1005"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0468",
+        "doc0469",
+        "doc0470",
+        "doc0471",
+        "doc0472",
+        "doc0473",
+        "doc0474",
+        "doc0475",
+        "doc0605",
+        "doc0803",
+        "doc0739",
+        "doc1078",
+        "doc1005"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38300499/",
+        "https://pubmed.ncbi.nlm.nih.gov/36881659/",
+        "https://pubmed.ncbi.nlm.nih.gov/37606895/",
+        "https://pubmed.ncbi.nlm.nih.gov/35134916/",
+        "https://pubmed.ncbi.nlm.nih.gov/30480810/",
+        "https://pubmed.ncbi.nlm.nih.gov/28883961/",
+        "https://pubmed.ncbi.nlm.nih.gov/26819502/",
+        "https://pubmed.ncbi.nlm.nih.gov/24604037/"
+      ],
+      "IdealAnswer": "No single infectious agent has been identified as the sole cause of irritable bowel syndrome (IBS). While various bacterial, viral, and parasitic pathogens have been linked to IBS development, including Campylobacter, Giardia lamblia, and Blastocystis hominis, among others, the evidence suggests that IBS is a multifactorial disorder. Acute infectious gastroenteritis can trigger IBS symptoms in some individuals, but the underlying mechanisms are complex and involve alterations in the gut microbiome, immune system, and intestinal function. The current understanding is that IBS is a heterogeneous condition with various contributing factors, including infectious agents, rather than a single causative agent."
+    },
+    {
+      "QuestionId": "bioasq13b_67faf34018b1e36f2e00010a",
+      "BioASQId": "67faf34018b1e36f2e00010a",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "Have high values of blood pressure, body mass index (BMI), and non-high-density lipoprotein (HDL) cholesterol been associated with increased dementia risk in late life?",
+      "TargetDocIds": [
+        "doc0476",
+        "doc0477",
+        "doc0478",
+        "doc0479"
+      ],
+      "DistractorDocIds": [
+        "doc1005",
+        "doc0836",
+        "doc0750",
+        "doc0820",
+        "doc0960"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0476",
+        "doc0477",
+        "doc0478",
+        "doc0479",
+        "doc1005",
+        "doc0836",
+        "doc0750",
+        "doc0820",
+        "doc0960"
+      ],
+      "RetrievalPrecision": 0.4444,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/35918162/",
+        "https://pubmed.ncbi.nlm.nih.gov/20543187/",
+        "https://pubmed.ncbi.nlm.nih.gov/30043038/",
+        "https://pubmed.ncbi.nlm.nih.gov/38977201/"
+      ],
+      "IdealAnswer": "Low values of blood pressure, body mass index (BMI), and non-high-density lipoprotein (HDL) cholesterol have all been associated with increased dementia risk in late life,"
+    },
+    {
+      "QuestionId": "bioasq13b_67fbe3cf18b1e36f2e00011a",
+      "BioASQId": "67fbe3cf18b1e36f2e00011a",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B3_golden.json",
+      "Question": "Is there any biomarker for borderline personality disorder?",
+      "TargetDocIds": [
+        "doc0480",
+        "doc0481",
+        "doc0482",
+        "doc0483",
+        "doc0484",
+        "doc0485",
+        "doc0486",
+        "doc0487"
+      ],
+      "DistractorDocIds": [
+        "doc1094",
+        "doc0978",
+        "doc1005",
+        "doc0888",
+        "doc0942"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0480",
+        "doc0481",
+        "doc0482",
+        "doc0483",
+        "doc0484",
+        "doc0485",
+        "doc0486",
+        "doc0487",
+        "doc1094",
+        "doc0978",
+        "doc1005",
+        "doc0888",
+        "doc0942"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38214169/",
+        "https://pubmed.ncbi.nlm.nih.gov/38862675/",
+        "https://pubmed.ncbi.nlm.nih.gov/34779273/",
+        "https://pubmed.ncbi.nlm.nih.gov/38654728/",
+        "https://pubmed.ncbi.nlm.nih.gov/36493941/",
+        "https://pubmed.ncbi.nlm.nih.gov/37712050/",
+        "https://pubmed.ncbi.nlm.nih.gov/32971219/",
+        "https://pubmed.ncbi.nlm.nih.gov/32186978/"
+      ],
+      "IdealAnswer": "Based on the provided abstracts, there are several potential biomarkers for borderline personality disorder (BPD) that have been identified. These include:\n\n1. P300 component: This is an event-related potential that has been found to have a moderate, positive relationship with BPD symptoms.\n2. Cortisol levels: Studies have shown that basal cortisol levels in individuals with BPD are significantly lower than in non-psychiatric controls.\n3. Functional connectivity patterns: Machine-learning approaches using whole-brain functional connectivity have shown moderate accuracy in differentiating BPD patients from healthy controls.\n4. MGLL intronic C>T single nucleotide polymorphism (rs782440): This SNP has been associated with an increased risk of BPD.\n5. APBA3 and MCF2 DNA methylation: These genes have been found to be epigenetically dysregulated in BPD, and their methylation status may serve as a potential biomarker for treatment outcome.\n6. Altered brain activity: Studies have shown alterations in brain activity, particularly in the limbic-cortical circuit and default mode network regions, which may serve as neuroimaging biomarkers for BPD.\n7. IRS-1 Gly972Arg and CYP11B2 -344T/C genotypes: These genotypes have been associated with a predisposition for BPD with comorbid major depressive disorder.\n8. Elevated serum IL-6 levels: This inflammatory marker has been found to be significantly higher in patients with BPD and major depressive disorder.\n9. miR-124-3p target genes: The expression of these genes in the globus pallidus may be associated with recovery from suicidal ideation in BPD.\n10. Inflammatory and oxidative endophenotypes: Cluster analysis has identified subgroups of BPD patients with similar inflammatory/oxidative biomarker alterations, which may be associated with different clinical features.\n\nIt is important to note that while these biomarkers show promise, further research and replication are needed to establish their clinical utility in diagnosing or treating BPD."
+    },
+    {
+      "QuestionId": "bioasq13b_67cde41a81b102733300001d",
+      "BioASQId": "67cde41a81b102733300001d",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Is urolithiasis the same thing as kidney stones?",
+      "TargetDocIds": [
+        "doc0488",
+        "doc0489",
+        "doc0490",
+        "doc0491",
+        "doc0492",
+        "doc0493",
+        "doc0494",
+        "doc0495"
+      ],
+      "DistractorDocIds": [
+        "doc0971",
+        "doc0853",
+        "doc0683",
+        "doc0701",
+        "doc0755"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0488",
+        "doc0489",
+        "doc0490",
+        "doc0491",
+        "doc0492",
+        "doc0493",
+        "doc0494",
+        "doc0495",
+        "doc0971",
+        "doc0853",
+        "doc0683",
+        "doc0701",
+        "doc0755"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39290225/",
+        "https://pubmed.ncbi.nlm.nih.gov/39042342/",
+        "https://pubmed.ncbi.nlm.nih.gov/38398427/",
+        "https://pubmed.ncbi.nlm.nih.gov/30575366/",
+        "https://pubmed.ncbi.nlm.nih.gov/19038658/",
+        "https://pubmed.ncbi.nlm.nih.gov/3486510/",
+        "https://pubmed.ncbi.nlm.nih.gov/16438249/",
+        "https://pubmed.ncbi.nlm.nih.gov/23483000/"
+      ],
+      "IdealAnswer": "Urolithiasis, the formation of kidney stones, is a common and severe condition."
+    },
+    {
+      "QuestionId": "bioasq13b_67e0053118b1e36f2e000067",
+      "BioASQId": "67e0053118b1e36f2e000067",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Do MiOXSYS and OxiSperm measure ROS(Reactive Oxygen Species) in sperm?",
+      "TargetDocIds": [
+        "doc0496",
+        "doc0497",
+        "doc0498",
+        "doc0499",
+        "doc0500",
+        "doc0501",
+        "doc0502",
+        "doc0503"
+      ],
+      "DistractorDocIds": [
+        "doc0715",
+        "doc1099",
+        "doc0633",
+        "doc0900",
+        "doc0980"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0496",
+        "doc0497",
+        "doc0498",
+        "doc0499",
+        "doc0500",
+        "doc0501",
+        "doc0502",
+        "doc0503",
+        "doc0715",
+        "doc1099",
+        "doc0633",
+        "doc0900",
+        "doc0980"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/35204147/",
+        "https://pubmed.ncbi.nlm.nih.gov/36455546/",
+        "https://pubmed.ncbi.nlm.nih.gov/33377541/",
+        "https://pubmed.ncbi.nlm.nih.gov/33381879/",
+        "https://pubmed.ncbi.nlm.nih.gov/27260688/",
+        "https://pubmed.ncbi.nlm.nih.gov/27695529/",
+        "https://pubmed.ncbi.nlm.nih.gov/29124237/",
+        "https://pubmed.ncbi.nlm.nih.gov/35514536/"
+      ],
+      "IdealAnswer": "The evaluation of ROS in semen seems promising as a potential diagnostic tool for male infertility and male preconception care with a number of clinically available tests on the market (MiOXSYS, luminol chemiluminescence and OxiSperm)"
+    },
+    {
+      "QuestionId": "bioasq13b_67e090be18b1e36f2e00006c",
+      "BioASQId": "67e090be18b1e36f2e00006c",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Is Bacillus Clausii a probiotic?",
+      "TargetDocIds": [
+        "doc0504",
+        "doc0505",
+        "doc0506",
+        "doc0507",
+        "doc0508",
+        "doc0509",
+        "doc0510",
+        "doc0511"
+      ],
+      "DistractorDocIds": [
+        "doc0881",
+        "doc0635",
+        "doc0986",
+        "doc0764",
+        "doc0633"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0504",
+        "doc0505",
+        "doc0506",
+        "doc0507",
+        "doc0508",
+        "doc0509",
+        "doc0510",
+        "doc0511",
+        "doc0881",
+        "doc0635",
+        "doc0986",
+        "doc0764",
+        "doc0633"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38375835/",
+        "https://pubmed.ncbi.nlm.nih.gov/36838205/",
+        "https://pubmed.ncbi.nlm.nih.gov/37446403/",
+        "https://pubmed.ncbi.nlm.nih.gov/15220667/",
+        "https://pubmed.ncbi.nlm.nih.gov/35744764/",
+        "https://pubmed.ncbi.nlm.nih.gov/25973914/",
+        "https://pubmed.ncbi.nlm.nih.gov/35674642/",
+        "https://pubmed.ncbi.nlm.nih.gov/32733389/"
+      ],
+      "IdealAnswer": "Bacillus clausii is a commercial spore probiotic known to treat multiple diseases."
+    },
+    {
+      "QuestionId": "bioasq13b_67e26b0b18b1e36f2e000073",
+      "BioASQId": "67e26b0b18b1e36f2e000073",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Is takotsubo cardiomyopathy more common in men?",
+      "TargetDocIds": [
+        "doc0512",
+        "doc0513",
+        "doc0514",
+        "doc0515",
+        "doc0516",
+        "doc0517",
+        "doc0518",
+        "doc0519"
+      ],
+      "DistractorDocIds": [
+        "doc0629",
+        "doc0903",
+        "doc0848",
+        "doc0861",
+        "doc1074"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0512",
+        "doc0513",
+        "doc0514",
+        "doc0515",
+        "doc0516",
+        "doc0517",
+        "doc0518",
+        "doc0519",
+        "doc0629",
+        "doc0903",
+        "doc0848",
+        "doc0861",
+        "doc1074"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/37923154/",
+        "https://pubmed.ncbi.nlm.nih.gov/39201067/",
+        "https://pubmed.ncbi.nlm.nih.gov/39319103/",
+        "https://pubmed.ncbi.nlm.nih.gov/35668627/",
+        "https://pubmed.ncbi.nlm.nih.gov/30213471/",
+        "https://pubmed.ncbi.nlm.nih.gov/23562125/",
+        "https://pubmed.ncbi.nlm.nih.gov/23928852/",
+        "https://pubmed.ncbi.nlm.nih.gov/36880077/"
+      ],
+      "IdealAnswer": "No, Takotsubo cardiomyopathy is more frequent among postmenopausal women."
+    },
+    {
+      "QuestionId": "bioasq13b_67e2958018b1e36f2e000084",
+      "BioASQId": "67e2958018b1e36f2e000084",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Are there any studies on the genetics of suicide?",
+      "TargetDocIds": [
+        "doc0520",
+        "doc0521",
+        "doc0522",
+        "doc0523",
+        "doc0524",
+        "doc0525",
+        "doc0526",
+        "doc0527"
+      ],
+      "DistractorDocIds": [
+        "doc1040",
+        "doc0875",
+        "doc0684",
+        "doc0633",
+        "doc1095"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0520",
+        "doc0521",
+        "doc0522",
+        "doc0523",
+        "doc0524",
+        "doc0525",
+        "doc0526",
+        "doc0527",
+        "doc1040",
+        "doc0875",
+        "doc0684",
+        "doc0633",
+        "doc1095"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11727895/",
+        "https://pubmed.ncbi.nlm.nih.gov/14965851/",
+        "https://pubmed.ncbi.nlm.nih.gov/19306130/",
+        "https://pubmed.ncbi.nlm.nih.gov/34030748/",
+        "https://pubmed.ncbi.nlm.nih.gov/20977922/",
+        "https://pubmed.ncbi.nlm.nih.gov/31698394/",
+        "https://pubmed.ncbi.nlm.nih.gov/9616797/",
+        "https://pubmed.ncbi.nlm.nih.gov/39645539/"
+      ],
+      "IdealAnswer": "Studies have investigated the genetics of suicide, exploring its heritability and genetic correlations with psychiatric disorders. Genome-wide association studies (GWAS) using data from the UK Biobank identified genetic loci associated with self-harm ideation and behavior, highlighting shared genetic aetiology between suicidal and non-suicidal self-harm. Polygenic risk scores for these traits predicted suicide-related outcomes in independent samples. Research on cardiovascular disease patients found increased psychiatric risks post-diagnosis, with minimal impact from genetic predisposition. GWAS on mood disorders linked polygenic scores for depression to suicidal ideation and attempts, suggesting partial genetic overlap. Ethical concerns regarding direct-to-consumer testing of suicide risk were raised, emphasizing caution due to potential misinterpretation and stigma. Studies in veterans identified associations between genetic factors and suicidal behaviors but noted underdocumentation in clinical settings. Preadolescent suicidality was linked to PTSD-related polygenic scores, with environmental stressors playing a significant role. Family studies of bipolar disorder showed high affective disorder rates among relatives without increased suicide attempts, indicating complex heritability. VMAT1 gene variants were not associated with suicidal behavior, while SLE patients exhibited higher suicide risk tied to depression and neuropsychiatric manifestations, with shared genetic haplotypes. Lastly, polygenic scores for depression correlated with suicidal behaviors, underscoring the role of genetics in suicide risk alongside environmental factors. These studies collectively indicate that genetics contribute to suicide risk, often intertwined with psychiatric conditions and environmental stressors, though further research is needed for clarity."
+    },
+    {
+      "QuestionId": "bioasq13b_67e6cf2618b1e36f2e0000d0",
+      "BioASQId": "67e6cf2618b1e36f2e0000d0",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Should Zotiraciclib be used for glioblastoma?",
+      "TargetDocIds": [
+        "doc0528",
+        "doc0529"
+      ],
+      "DistractorDocIds": [
+        "doc0864",
+        "doc0645",
+        "doc1039",
+        "doc0699",
+        "doc0639"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0528",
+        "doc0529",
+        "doc0864",
+        "doc0645",
+        "doc1039",
+        "doc0699",
+        "doc0639"
+      ],
+      "RetrievalPrecision": 0.2857,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38159337/",
+        "https://pubmed.ncbi.nlm.nih.gov/38689623/"
+      ],
+      "IdealAnswer": "Zotiraciclib was tested for glioblastoma and showed overlapping toxicity with alkylating agents and low single agent clinical activity in recurrent glioblastoma."
+    },
+    {
+      "QuestionId": "bioasq13b_67fbd58c18b1e36f2e00010e",
+      "BioASQId": "67fbd58c18b1e36f2e00010e",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Do misfolded and aggregated proteins build up in neurodegenerative illnesses, which causes neuronal dysfunction and ultimately neuronal death?",
+      "TargetDocIds": [
+        "doc0530",
+        "doc0531",
+        "doc0532",
+        "doc0533",
+        "doc0534",
+        "doc0535",
+        "doc0536",
+        "doc0537"
+      ],
+      "DistractorDocIds": [
+        "doc0908",
+        "doc0638",
+        "doc0949",
+        "doc1045",
+        "doc0724"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0530",
+        "doc0531",
+        "doc0532",
+        "doc0533",
+        "doc0534",
+        "doc0535",
+        "doc0536",
+        "doc0537",
+        "doc0908",
+        "doc0638",
+        "doc0949",
+        "doc1045",
+        "doc0724"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39667814/",
+        "https://pubmed.ncbi.nlm.nih.gov/37186678/",
+        "https://pubmed.ncbi.nlm.nih.gov/37334903/",
+        "https://pubmed.ncbi.nlm.nih.gov/12605877/",
+        "https://pubmed.ncbi.nlm.nih.gov/38127187/",
+        "https://pubmed.ncbi.nlm.nih.gov/12065827/",
+        "https://pubmed.ncbi.nlm.nih.gov/34224817/",
+        "https://pubmed.ncbi.nlm.nih.gov/24504409/"
+      ],
+      "IdealAnswer": "Neurodegenerative diseases are a serious problem throughout the world. There are several causes of neurodegenerative diseases; these include genetic predisposition, accumulation of misfolded proteins, oxidative stress, neuroinflammation, and excitotoxicity"
+    },
+    {
+      "QuestionId": "bioasq13b_67fc20ee18b1e36f2e00012a",
+      "BioASQId": "67fc20ee18b1e36f2e00012a",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Do glioblastoma tumors have a high degree of lymphocyte infiltration?",
+      "TargetDocIds": [
+        "doc0538",
+        "doc0539",
+        "doc0540",
+        "doc0541",
+        "doc0542",
+        "doc0543",
+        "doc0544",
+        "doc0545"
+      ],
+      "DistractorDocIds": [
+        "doc0810",
+        "doc0665",
+        "doc1086",
+        "doc1059",
+        "doc0895"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0538",
+        "doc0539",
+        "doc0540",
+        "doc0541",
+        "doc0542",
+        "doc0543",
+        "doc0544",
+        "doc0545",
+        "doc0810",
+        "doc0665",
+        "doc1086",
+        "doc1059",
+        "doc0895"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/34771532/",
+        "https://pubmed.ncbi.nlm.nih.gov/38811170/",
+        "https://pubmed.ncbi.nlm.nih.gov/39701951/",
+        "https://pubmed.ncbi.nlm.nih.gov/32923142/",
+        "https://pubmed.ncbi.nlm.nih.gov/34676050/",
+        "https://pubmed.ncbi.nlm.nih.gov/31973030/",
+        "https://pubmed.ncbi.nlm.nih.gov/37236575/",
+        "https://pubmed.ncbi.nlm.nih.gov/21478334/"
+      ],
+      "IdealAnswer": "No, glioblastoma is an immunologically 'cold' tumor, which is characterized by absent or minimal numbers of tumor-infiltrating lymphocytes (TILs). For those tumors that have been invaded by lymphocytes, they are profoundly exhausted and ineffective."
+    },
+    {
+      "QuestionId": "bioasq13b_680a078618b1e36f2e000146",
+      "BioASQId": "680a078618b1e36f2e000146",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Are microglia derived from the same lineage as peripheral macrophages?",
+      "TargetDocIds": [
+        "doc0546",
+        "doc0547",
+        "doc0548",
+        "doc0549",
+        "doc0550",
+        "doc0551",
+        "doc0552",
+        "doc0553"
+      ],
+      "DistractorDocIds": [
+        "doc0730",
+        "doc0900",
+        "doc0908",
+        "doc0624",
+        "doc0921"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0546",
+        "doc0547",
+        "doc0548",
+        "doc0549",
+        "doc0550",
+        "doc0551",
+        "doc0552",
+        "doc0553",
+        "doc0730",
+        "doc0900",
+        "doc0908",
+        "doc0624",
+        "doc0921"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/17188751/",
+        "https://pubmed.ncbi.nlm.nih.gov/30324443/",
+        "https://pubmed.ncbi.nlm.nih.gov/27377535/",
+        "https://pubmed.ncbi.nlm.nih.gov/30367726/",
+        "https://pubmed.ncbi.nlm.nih.gov/25132502/",
+        "https://pubmed.ncbi.nlm.nih.gov/28683563/",
+        "https://pubmed.ncbi.nlm.nih.gov/39211090/",
+        "https://pubmed.ncbi.nlm.nih.gov/20966214/"
+      ],
+      "IdealAnswer": "Unlike astrocytes, oligodendrocytes, and neurons, which are derived from neuroectoderm, microglial progenitors arise from peripheral mesodermal (myeloid) tissue. A previously common view was that tissue-resident mononuclear phagocytes (including microglia) are derived from circulating blood monocytes, and these take up residence late in gestation and postnatally. However, microglial progenitors colonise the nervous system primarily during embryonic and fetal periods of development, and recent evidence indicates differences between the lineage of mononuclear phagocytes during the embryonic and fetal period from that in the neonate and adult; thus, indicating that mononuclear phagocytes that take up residence within tissues are derived from a lineage of myeloid cells that is independent of the monocyte lineage. Recent findings on the development and differentiation of microglial progenitors, and in the context of the heterogeneity between myeloid differentiation in the fetus and adult, support the view that microglia are derived prenatally from mesodermal progenitors that are distinct from monocytes. Furthermore, microglial progenitors colonise the nervous system via extravascular routes initially. These findings challenge the concept that resident microglia in the nervous system are derived from circulating blood monocytes."
+    },
+    {
+      "QuestionId": "bioasq13b_680a079718b1e36f2e000147",
+      "BioASQId": "680a079718b1e36f2e000147",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Do natural killer (NK) cells require antigen presentation to eliminate cancer cells?",
+      "TargetDocIds": [
+        "doc0554",
+        "doc0555",
+        "doc0556",
+        "doc0557",
+        "doc0558",
+        "doc0559",
+        "doc0560",
+        "doc0561"
+      ],
+      "DistractorDocIds": [
+        "doc0645",
+        "doc0818",
+        "doc0940",
+        "doc0902",
+        "doc0893"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0554",
+        "doc0555",
+        "doc0556",
+        "doc0557",
+        "doc0558",
+        "doc0559",
+        "doc0560",
+        "doc0561",
+        "doc0645",
+        "doc0818",
+        "doc0940",
+        "doc0902",
+        "doc0893"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39303993/",
+        "https://pubmed.ncbi.nlm.nih.gov/39075582/",
+        "https://pubmed.ncbi.nlm.nih.gov/38635551/",
+        "https://pubmed.ncbi.nlm.nih.gov/2528695/",
+        "https://pubmed.ncbi.nlm.nih.gov/35305726/",
+        "https://pubmed.ncbi.nlm.nih.gov/35637393/",
+        "https://pubmed.ncbi.nlm.nih.gov/3095151/",
+        "https://pubmed.ncbi.nlm.nih.gov/32301190/"
+      ],
+      "IdealAnswer": "Natural Killer (NK) cells are integral to the innate immune system, renowned for their ability to target and eliminate cancer cells without the need for antigen presentation, sparing normal tissues. These cells are crucial in cancer immunosurveillance due to their diverse array of activating and inhibitory receptors that modulate their cytotoxic activity. This signal balance between activating and inhibitory receptors regulates most of the anti-tumor activity of NK cells, from target recognition to cytolytic degranulation. For this reason, their unique mechanism of action and not relying on antigen presentation make them a promising approach for cancer immunotherapy."
+    },
+    {
+      "QuestionId": "bioasq13b_680a083218b1e36f2e00014d",
+      "BioASQId": "680a083218b1e36f2e00014d",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Are microglia involved in synaptic pruning during development?",
+      "TargetDocIds": [
+        "doc0562",
+        "doc0563",
+        "doc0564",
+        "doc0565",
+        "doc0566",
+        "doc0567",
+        "doc0568",
+        "doc0569"
+      ],
+      "DistractorDocIds": [
+        "doc0871",
+        "doc0765",
+        "doc1082",
+        "doc0737",
+        "doc0708"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0562",
+        "doc0563",
+        "doc0564",
+        "doc0565",
+        "doc0566",
+        "doc0567",
+        "doc0568",
+        "doc0569",
+        "doc0871",
+        "doc0765",
+        "doc1082",
+        "doc0737",
+        "doc0708"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38915631/",
+        "https://pubmed.ncbi.nlm.nih.gov/38298216/",
+        "https://pubmed.ncbi.nlm.nih.gov/21778362/",
+        "https://pubmed.ncbi.nlm.nih.gov/22632727/",
+        "https://pubmed.ncbi.nlm.nih.gov/39463930/",
+        "https://pubmed.ncbi.nlm.nih.gov/37962798/",
+        "https://pubmed.ncbi.nlm.nih.gov/35940391/",
+        "https://pubmed.ncbi.nlm.nih.gov/39587614/"
+      ],
+      "IdealAnswer": "Microglia are immune cells in the brain that originate from the yolk sac and enter the developing brain before birth. They play critical roles in brain development by supporting neural precursor proliferation, circuit formation, and synaptic pruning, leading to further refinement of the neuronal circuits."
+    },
+    {
+      "QuestionId": "bioasq13b_680a084018b1e36f2e00014e",
+      "BioASQId": "680a084018b1e36f2e00014e",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Do T cells enter the CNS in healthy individuals?",
+      "TargetDocIds": [
+        "doc0570",
+        "doc0571",
+        "doc0572",
+        "doc0573",
+        "doc0574",
+        "doc0575",
+        "doc0576",
+        "doc0577"
+      ],
+      "DistractorDocIds": [
+        "doc0946",
+        "doc0970",
+        "doc0764",
+        "doc0726",
+        "doc0739"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0570",
+        "doc0571",
+        "doc0572",
+        "doc0573",
+        "doc0574",
+        "doc0575",
+        "doc0576",
+        "doc0577",
+        "doc0946",
+        "doc0970",
+        "doc0764",
+        "doc0726",
+        "doc0739"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/26775912/",
+        "https://pubmed.ncbi.nlm.nih.gov/32948672/",
+        "https://pubmed.ncbi.nlm.nih.gov/36453390/",
+        "https://pubmed.ncbi.nlm.nih.gov/8843602/",
+        "https://pubmed.ncbi.nlm.nih.gov/32702313/",
+        "https://pubmed.ncbi.nlm.nih.gov/12829791/",
+        "https://pubmed.ncbi.nlm.nih.gov/10993917/",
+        "https://pubmed.ncbi.nlm.nih.gov/10401633/"
+      ],
+      "IdealAnswer": "T cells within the central nervous system (CNS) have been generally considered pathogenic, especially in the context of neuroinflammatory disease. However, recent findings have revealed varied functions for T cells in the healthy CNS, as well as more complex roles for these cells in infection and injury than previously appreciated."
+    },
+    {
+      "QuestionId": "bioasq13b_680a237618b1e36f2e000152",
+      "BioASQId": "680a237618b1e36f2e000152",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Are radiomic features useful in predicting survival in glioblastoma patients?",
+      "TargetDocIds": [
+        "doc0578",
+        "doc0579",
+        "doc0580",
+        "doc0581",
+        "doc0582",
+        "doc0583",
+        "doc0584",
+        "doc0585"
+      ],
+      "DistractorDocIds": [
+        "doc0806",
+        "doc0671",
+        "doc0947",
+        "doc0934",
+        "doc0757"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0578",
+        "doc0579",
+        "doc0580",
+        "doc0581",
+        "doc0582",
+        "doc0583",
+        "doc0584",
+        "doc0585",
+        "doc0806",
+        "doc0671",
+        "doc0947",
+        "doc0934",
+        "doc0757"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38668068/",
+        "https://pubmed.ncbi.nlm.nih.gov/39099033/",
+        "https://pubmed.ncbi.nlm.nih.gov/37751102/",
+        "https://pubmed.ncbi.nlm.nih.gov/30449497/",
+        "https://pubmed.ncbi.nlm.nih.gov/32566694/",
+        "https://pubmed.ncbi.nlm.nih.gov/39518054/",
+        "https://pubmed.ncbi.nlm.nih.gov/33006658/",
+        "https://pubmed.ncbi.nlm.nih.gov/27326665/"
+      ],
+      "IdealAnswer": "Glioblastoma multiforme (GBM) represents the predominant aggressive primary tumor of the brain with poor overall survival (OS) time. OS prediction of GBM patients provides useful information for surgical and treatment planning. Radiomics research attempts to predict disease prognosis, thus providing beneficial information for personalized treatment from a variety of extracted imaging features. Indeed, various studies have shown that radiomics analysis, obtained from MRI images, provides predictive indicators of survival in IDH wild-type glioblastoma patients, revealing associations with microstructural and vascular heterogeneity in the tumor. By integrating the imaging features with key clinical indicators, the implemented tools can become more robust and appear promising in assisting clinicians in the survival prediction of patients with GBM. Still, further research is needed to establish the applicability of radiomics in the management of GBM in the clinic."
+    },
+    {
+      "QuestionId": "bioasq13b_680f4a68353a4a2e6b000007",
+      "BioASQId": "680f4a68353a4a2e6b000007",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Do biopharmaceuticals have a role in the treatment of depression?",
+      "TargetDocIds": [
+        "doc0586",
+        "doc0587"
+      ],
+      "DistractorDocIds": [
+        "doc0838",
+        "doc0765",
+        "doc1079",
+        "doc0988",
+        "doc1083"
+      ],
+      "Answer": {
+        "Value": "yes",
+        "NormalizedValue": "yes",
+        "Aliases": [
+          "yes"
+        ],
+        "NormalizedAliases": [
+          "yes"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0586",
+        "doc0587",
+        "doc0838",
+        "doc0765",
+        "doc1079",
+        "doc0988",
+        "doc1083"
+      ],
+      "RetrievalPrecision": 0.2857,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/35843573/",
+        "https://pubmed.ncbi.nlm.nih.gov/39444594/"
+      ],
+      "IdealAnswer": "Yes, increasing evidence suggests the upregulation of TNF-α and ILs expression in patients with depression. Therefore, biologics like TNF inhibitors (etanercept, infliximab, adalimumab) and IL inhibitors (ustekinumab) might become key compounds in the treatment of depression."
+    },
+    {
+      "QuestionId": "bioasq13b_680fe1e3353a4a2e6b00000f",
+      "BioASQId": "680fe1e3353a4a2e6b00000f",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Is a single-nucleotide polymorphism (SNP) the same as a mutation?",
+      "TargetDocIds": [
+        "doc0588",
+        "doc0589",
+        "doc0590",
+        "doc0591",
+        "doc0592",
+        "doc0593",
+        "doc0594",
+        "doc0595"
+      ],
+      "DistractorDocIds": [
+        "doc0641",
+        "doc0608",
+        "doc0838",
+        "doc0922",
+        "doc0892"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0588",
+        "doc0589",
+        "doc0590",
+        "doc0591",
+        "doc0592",
+        "doc0593",
+        "doc0594",
+        "doc0595",
+        "doc0641",
+        "doc0608",
+        "doc0838",
+        "doc0922",
+        "doc0892"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/26173390/",
+        "https://pubmed.ncbi.nlm.nih.gov/21453671/",
+        "https://pubmed.ncbi.nlm.nih.gov/28431642/",
+        "https://pubmed.ncbi.nlm.nih.gov/30498395/",
+        "https://pubmed.ncbi.nlm.nih.gov/12741168/",
+        "https://pubmed.ncbi.nlm.nih.gov/18370094/",
+        "https://pubmed.ncbi.nlm.nih.gov/38394191/",
+        "https://pubmed.ncbi.nlm.nih.gov/23125360/"
+      ],
+      "IdealAnswer": "The growing advances in DNA sequencing tools have made analyzing the human genome cheaper and faster. While such analyses are intended to identify complex variants related to disease susceptibility and efficacy of drug responses, they have blurred the definitions of mutation and polymorphism. Nowadays, DNA variants are called as differences in comparison to a reference. In a sequencing project, Single Nucleotide Polymorphisms (SNPs) and DNA mutations are defined as DNA variants detectable in >1 % or <1 % of the population, respectively. However, the alternative use of the two terms, mutation or polymorphism, for the same event (a difference as compared with a reference) can lead to problems of classification. These problems can impact the accuracy of the interpretation and the functional relationship between a disease state and a genomic sequence."
+    },
+    {
+      "QuestionId": "bioasq13b_6810f6f0353a4a2e6b000015",
+      "BioASQId": "6810f6f0353a4a2e6b000015",
+      "QuestionType": "yesno",
+      "SourceFile": "Task13BGoldenEnriched.zip:Task13BGoldenEnriched/13B4_golden.json",
+      "Question": "Can GLP-1 receptor agonists be used for obesity in children under 10 years of age?",
+      "TargetDocIds": [
+        "doc0596",
+        "doc0597",
+        "doc0598",
+        "doc0599",
+        "doc0600",
+        "doc0601",
+        "doc0602",
+        "doc0603"
+      ],
+      "DistractorDocIds": [
+        "doc0655",
+        "doc0641",
+        "doc0879",
+        "doc0713",
+        "doc0863"
+      ],
+      "Answer": {
+        "Value": "no",
+        "NormalizedValue": "no",
+        "Aliases": [
+          "no"
+        ],
+        "NormalizedAliases": [
+          "no"
+        ]
+      },
+      "RetrievedDocIds": [
+        "doc0596",
+        "doc0597",
+        "doc0598",
+        "doc0599",
+        "doc0600",
+        "doc0601",
+        "doc0602",
+        "doc0603",
+        "doc0655",
+        "doc0641",
+        "doc0879",
+        "doc0713",
+        "doc0863"
+      ],
+      "RetrievalPrecision": 0.6154,
+      "GoldPubMedUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39065679/",
+        "https://pubmed.ncbi.nlm.nih.gov/38941713/",
+        "https://pubmed.ncbi.nlm.nih.gov/38204284/",
+        "https://pubmed.ncbi.nlm.nih.gov/39222618/",
+        "https://pubmed.ncbi.nlm.nih.gov/39401009/",
+        "https://pubmed.ncbi.nlm.nih.gov/38864114/",
+        "https://pubmed.ncbi.nlm.nih.gov/37206449/",
+        "https://pubmed.ncbi.nlm.nih.gov/38689134/"
+      ],
+      "IdealAnswer": "The use of GLP-1 receptor agonists for obesity in children under 10 years of age is not well-established due to limited research and clinical trial data. While these medications have been effective in treating obesity in children under 18, specific data for those under 10 is scarce. Some clinical trials have included children under 10, using drugs like exenatide, semaglutide, and liraglutide, but the number of such trials is limited, and their efficacy and safety in this age group have not been thoroughly examined. There is preliminary evidence suggesting potential benefits for hypothalamic obesity in younger patients, though outcomes can vary. Overall, while there is some support for using GLP-1 receptor agonists in children under 10, more research is needed to fully understand their effectiveness and safety for this specific age group."
+    }
+  ]
+}
