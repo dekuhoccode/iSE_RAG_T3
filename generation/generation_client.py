@@ -1,6 +1,12 @@
 import re
 
-from ai_client import BaseAIClient, VertexAIClient
+from ai_client import (
+    BaseAIClient,
+    DEFAULT_GEN_MODEL,
+    DEFAULT_JUDGE_MODEL,
+    VertexAIClient,
+    get_configured_model,
+)
 
 # Verbatim prompt templates from Appendix A of:
 # "ASTUTE RAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts
@@ -203,22 +209,32 @@ class GenerationClient:
     def __init__(
         self,
         ai_client: BaseAIClient | None = None,
-        model: str = "gemini-3.1-flash-lite",
-        judge_model: str = "gemini-3.8-flash",
+        model: str | None = None,
+        judge_model: str | None = None,
+        judge_ai_client: BaseAIClient | None = None,
     ) -> None:
-        self.ai_client = ai_client or VertexAIClient()
-        self.model = model
-        self.judge_model = judge_model
+        self.ai_client = ai_client or VertexAIClient(role="gen")
+        self.judge_ai_client = judge_ai_client
+        self.model = model or get_configured_model("GEMINI_GEN_MODEL", DEFAULT_GEN_MODEL)
+        self.judge_model = judge_model or get_configured_model(
+            "GEMINI_JUDGE_MODEL", DEFAULT_JUDGE_MODEL
+        )
 
-    def no_rag_generation(self, query: str) -> str:
+    def no_rag_generation(self, query: str, temperature: float = 0.0) -> str:
         """Sinh câu trả lời trực tiếp từ LLM (đặt đáp án trong thẻ <ANSWER>)."""
         prompt = NO_RAG_PROMPT.format(question=query)
-        return self.ai_client.generate(prompt=prompt, model=self.model)
+        return self.ai_client.generate(
+            prompt=prompt, model=self.model, temperature=temperature
+        )
 
-    def naive_rag_generation(self, prompt: str, context: str) -> str:
+    def naive_rag_generation(
+        self, prompt: str, context: str, temperature: float = 0.0
+    ) -> str:
         """Naive RAG: ghép trực tiếp ngữ cảnh truy xuất với câu hỏi (đặt đáp án trong thẻ <ANSWER>)."""
         full_prompt = NAIVE_RAG_PROMPT.format(context=context, question=prompt)
-        return self.ai_client.generate(prompt=full_prompt, model=self.model)
+        return self.ai_client.generate(
+            prompt=full_prompt, model=self.model, temperature=temperature
+        )
 
     def astute_generation(
         self,
@@ -398,6 +414,7 @@ class GenerationClient:
         prediction: str,
         ground_truth: str,
         retrieval_source: str = "",
+        temperature: float = 0.0,
     ) -> dict[str, float | str]:
         """Dùng LLM chấm điểm faithfulness (0.0-1.0), correctness (0.0-1.0) và reasons."""
         judge_prompt = LLM_JUDGE_PROMPT.format(
@@ -406,7 +423,10 @@ class GenerationClient:
             prediction=prediction,
             retrieval_source=retrieval_source,
         )
-        raw_output = self.ai_client.generate(
-            prompt=judge_prompt, model=self.judge_model
+        client = self.judge_ai_client or self.ai_client
+        raw_output = client.generate(
+            prompt=judge_prompt,
+            model=self.judge_model,
+            temperature=temperature,
         )
         return parse_llm_judge_output(raw_output)

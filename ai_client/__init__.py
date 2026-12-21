@@ -18,13 +18,24 @@ from .rate_limiter import (
     configure_global_vertex_limiter,
     get_global_vertex_limiter,
 )
-from .vertex_client import VertexAIClient
+from .vertex_client import (
+    DEFAULT_EMBEDDING_MODEL,
+    DEFAULT_GEN_MODEL,
+    DEFAULT_JUDGE_MODEL,
+    GeminiAIClient,
+    VertexAIClient,
+    get_configured_model,
+)
 
 __all__ = [
     "BaseAIClient",
     "BatchItemResult",
     "BatchRequestItem",
+    "DEFAULT_EMBEDDING_MODEL",
+    "DEFAULT_GEN_MODEL",
+    "DEFAULT_JUDGE_MODEL",
     "FatalAPIError",
+    "GeminiAIClient",
     "GeminiBatchClient",
     "QwenAIClient",
     "RateLimitConfig",
@@ -35,6 +46,7 @@ __all__ = [
     "build_batch_jsonl_line",
     "classify_vertex_error",
     "configure_global_vertex_limiter",
+    "get_configured_model",
     "get_global_vertex_limiter",
     "parse_batch_output_jsonl",
     "write_batch_input_jsonl",

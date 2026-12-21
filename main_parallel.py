@@ -17,7 +17,7 @@ from typing import Callable, TypeVar
 
 import numpy as np
 
-from ai_client import QwenAIClient, VertexAIClient
+from ai_client import QwenAIClient, VertexAIClient, get_configured_model
 from eval.loader import get_dataset_config, load_chunks, load_test_samples
 from eval.metrics import calc_exact_match, calc_retrieval_metrics, extract_answer
 from eval.reporter import (
@@ -46,9 +46,9 @@ GENERATION_MODES = ("no_rag", "standard_rag", "answer_refinement", "astute_rag")
 
 DEFAULT_QWEN_OUTPUT_DIR = "output qwen 12 12 2026"
 DEFAULT_GEMINI_OUTPUT_DIR = "output gemini 13 12 2026"
-DEFAULT_GEMINI_MODEL = "gemini-3.1-flash-lite"
-DEFAULT_JUDGE_MODEL = "gemini-3.8-flash"
-DEFAULT_EMBEDDING_MODEL = "gemini-embedding-001"
+DEFAULT_GEMINI_MODEL = get_configured_model("GEMINI_GEN_MODEL", "gemini-2.5-flash-lite")
+DEFAULT_JUDGE_MODEL = get_configured_model("GEMINI_JUDGE_MODEL", "gemini-3.8-flash")
+DEFAULT_EMBEDDING_MODEL = get_configured_model("GEMINI_EMBEDDING_MODEL", "gemini-embedding-001")
 
 T = TypeVar("T")
 
@@ -257,12 +257,16 @@ class _ThreadLocalClients:
     def __init__(self) -> None:
         self._local = threading.local()
 
-    def get_vertex(self) -> VertexAIClient:
-        client = getattr(self._local, "vertex", None)
-        if client is None:
-            client = VertexAIClient()
-            self._local.vertex = client
-        return client
+    def get_vertex(self, role: str = "gen") -> VertexAIClient:
+        clients: dict[str, VertexAIClient] | None = getattr(
+            self._local, "vertex_clients", None
+        )
+        if clients is None:
+            clients = {}
+            self._local.vertex_clients = clients
+        if role not in clients:
+            clients[role] = VertexAIClient(role=role)
+        return clients[role]
 
     def get_qwen(self) -> QwenAIClient:
         client = getattr(self._local, "qwen", None)
@@ -271,17 +275,23 @@ class _ThreadLocalClients:
             self._local.qwen = client
         return client
 
-    def get_generation_client(self, backend: str, model: str, judge_model: str) -> GenerationClient:
-        cache: dict[tuple[str, str, str], GenerationClient] = getattr(
+    def get_generation_client(
+        self,
+        backend: str,
+        model: str,
+        judge_model: str,
+        role: str = "gen",
+    ) -> GenerationClient:
+        cache: dict[tuple[str, str, str, str], GenerationClient] = getattr(
             self._local, "gen_clients", None
         )
         if cache is None:
             cache = {}
             self._local.gen_clients = cache
 
-        key = (backend, model, judge_model)
+        key = (backend, model, judge_model, role)
         if key not in cache:
-            ai_client = self.get_qwen() if backend == "qwen" else self.get_vertex()
+            ai_client = self.get_qwen() if backend == "qwen" else self.get_vertex(role=role)
             cache[key] = GenerationClient(
                 ai_client=ai_client,
                 model=model,
@@ -689,7 +699,7 @@ def _embed_texts_parallel(
 
     def _run_batch(batch_idx: int, batch_texts: list[str]) -> tuple[int, list[list[float]]]:
         embs = _call_with_retry(
-            lambda: tl_clients.get_vertex().embed(batch_texts, model=embedding_model),
+            lambda: tl_clients.get_vertex(role="embed").embed(batch_texts, model=embedding_model),
             max_retries=max_retries,
             label=f"{label} batch {batch_idx + 1}/{len(batches)}",
         )
@@ -1211,6 +1221,7 @@ def evaluate_branch_on_dataset(
                 backend=judge_backend,
                 model=judge_model_name,
                 judge_model=judge_model_name,
+                role="judge",
             )
             judge_res, judge_failed = judge_answer_safely(
                 question=tracker.sample.question,
@@ -1258,6 +1269,7 @@ def evaluate_branch_on_dataset(
                 backend=branch.backend,
                 model=branch.model,
                 judge_model=judge_model_name,
+                role="gen",
             )
 
             def _invoke() -> str | dict:

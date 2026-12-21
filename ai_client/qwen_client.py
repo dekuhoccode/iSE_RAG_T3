@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 
 import httpx
@@ -7,6 +8,11 @@ from .base import BaseAIClient
 _MODEL_ALIASES: dict[str, str] = {
     "qwen3-8b": "qwen3:8b",
     "qwen3:8b": "qwen3:8b",
+    "qwen3-14b": "qwen3-14b",
+    "qwen3:14b": "qwen3-14b",
+    "qwen 3:14b": "qwen3-14b",
+    "qwen 3 : 14b": "qwen3-14b",
+    "qwen 3-14b": "qwen3-14b",
 }
 
 
@@ -22,23 +28,66 @@ def _load_env(env_path: str = ".env") -> dict[str, str]:
     return env
 
 
-class QwenAIClient(BaseAIClient):
-    """AI client gọi Qwen3-8B qua OpenAI-compatible API endpoint."""
+def _resolve_qwen_model(model: str) -> str:
+    return _MODEL_ALIASES.get(model.strip().lower(), model.strip())
 
-    DEFAULT_MODEL = "qwen3:8b"
+
+def _get_configured_qwen_model(
+    env_path: str = ".env", fallback: str = "qwen3-14b"
+) -> str:
+    raw = os.environ.get("QWEN_MODEL") or _load_env(env_path).get("QWEN_MODEL", "") or fallback
+    return _resolve_qwen_model(raw)
+
+
+def _get_configured_qwen_temperature(
+    env_path: str = ".env", fallback: float = 0.0
+) -> float:
+    raw = (
+        os.environ.get("QWEN_TEMPERATURE")
+        or _load_env(env_path).get("QWEN_TEMPERATURE", "")
+    ).strip()
+    return float(raw) if raw else fallback
+
+
+class QwenAIClient(BaseAIClient):
+    """AI client gọi Qwen (mặc định qwen3-14b) qua OpenAI-compatible API endpoint."""
+
+    DEFAULT_MODEL: str = _get_configured_qwen_model(".env", "qwen3-14b")
+    DEFAULT_TEMPERATURE: float = _get_configured_qwen_temperature(".env", 0.0)
 
     def __init__(
         self,
         api_key: str | None = None,
         base_url: str | None = None,
-        default_model: str = DEFAULT_MODEL,
+        default_model: str | None = None,
+        default_temperature: float | None = None,
         timeout: float = 120.0,
         env_path: str = ".env",
     ) -> None:
         env = _load_env(env_path)
-        self.api_key = api_key or env["QWEN_API_KEY"]
-        self.base_url = (base_url or env["QWEN_BASE_URL"]).rstrip("/")
-        self.default_model = self._resolve_model(default_model)
+        self.api_key = (
+            api_key or os.environ.get("QWEN_API_KEY") or env["QWEN_API_KEY"]
+        ).strip()
+        self.base_url = (
+            (base_url or os.environ.get("QWEN_BASE_URL") or env["QWEN_BASE_URL"])
+            .strip()
+            .rstrip("/")
+        )
+        resolved_model = (
+            default_model
+            or os.environ.get("QWEN_MODEL")
+            or env.get("QWEN_MODEL")
+            or self.DEFAULT_MODEL
+        )
+        self.default_model = self._resolve_model(resolved_model)
+        raw_temp = (
+            os.environ.get("QWEN_TEMPERATURE") or env.get("QWEN_TEMPERATURE", "")
+        ).strip()
+        self.default_temperature = (
+            float(default_temperature)
+            if default_temperature is not None
+            else (float(raw_temp) if raw_temp else self.DEFAULT_TEMPERATURE)
+        )
         self.client = httpx.Client(
             base_url=self.base_url,
             headers={
@@ -51,7 +100,7 @@ class QwenAIClient(BaseAIClient):
 
     @staticmethod
     def _resolve_model(model: str) -> str:
-        return _MODEL_ALIASES.get(model.strip().lower(), model)
+        return _resolve_qwen_model(model)
 
     def list_models(self) -> list[str]:
         """Truy vấn danh sách model sẵn có trên endpoint OpenAI-compatible hiện tại."""
@@ -67,13 +116,13 @@ class QwenAIClient(BaseAIClient):
     def embed(
         self,
         texts: str | list[str],
-        model: str = DEFAULT_MODEL,
+        model: str | None = None,
     ) -> list[list[float]]:
         inputs = [texts] if isinstance(texts, str) else list(texts)
         response = self.client.post(
             "/embeddings",
             json={
-                "model": self._resolve_model(model),
+                "model": self._resolve_model(model or self.default_model),
                 "input": inputs,
             },
         )
@@ -88,16 +137,19 @@ class QwenAIClient(BaseAIClient):
     def generate(
         self,
         prompt: str,
-        model: str = DEFAULT_MODEL,
+        model: str | None = None,
         temperature: float | None = None,
         max_output_tokens: int | None = None,
     ) -> str:
         payload: dict[str, object] = {
-            "model": self._resolve_model(model),
+            "model": self._resolve_model(model or self.default_model),
             "messages": [{"role": "user", "content": prompt}],
         }
-        if temperature is not None:
-            payload["temperature"] = temperature
+        effective_temp = (
+            self.default_temperature if temperature is None else temperature
+        )
+        if effective_temp is not None:
+            payload["temperature"] = effective_temp
         if max_output_tokens is not None:
             payload["max_tokens"] = max_output_tokens
 

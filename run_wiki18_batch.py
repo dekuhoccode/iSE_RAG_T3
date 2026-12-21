@@ -173,12 +173,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     # --- Cấu hình Batch Backend ---
     parser.add_argument(
         "--batch-backend",
-        default="vertex_gcs",
+        default="gemini_api",
         choices=["vertex_gcs", "gemini_api"],
         help=(
-            "Backend Batch Inference (mặc định: 'vertex_gcs'): "
-            "'vertex_gcs' = Vertex AI Batch (xác thực gcloud CLI ADC + GCS bucket gs://...); "
-            "'gemini_api' = Gemini Developer API (xác thực GEMINI_API_KEY AI Studio, không cần GCS)."
+            "Backend Batch Inference (mặc định: 'gemini_api'): "
+            "'gemini_api' = Gemini Developer API (Google AI Studio, tách key GEMINI_GEN_API_KEY / GEMINI_JUDGE_API_KEY); "
+            "'vertex_gcs' = Vertex AI Batch (xác thực gcloud CLI ADC + GCS bucket gs://...)."
         ),
     )
     parser.add_argument(
@@ -460,12 +460,14 @@ def build_wave1_requests(bundles: list[QuestionContextBundle]) -> list[BatchRequ
             BatchRequestItem(
                 key=make_req_key(ds, qid, "no_rag"),
                 prompt=build_no_rag_prompt(q),
+                temperature=0.0,
             )
         )
         items.append(
             BatchRequestItem(
                 key=make_req_key(ds, qid, "standard_rag"),
                 prompt=build_standard_rag_prompt(q, b.standard_context),
+                temperature=0.0,
             )
         )
         items.append(
@@ -756,6 +758,7 @@ def build_wave3_judge_requests(
                         ground_truth=b.judge_gt,
                         retrieval_source="" if is_no_rag else b.retrieval_source,
                     ),
+                    temperature=0.0,
                 )
             )
     return items
@@ -798,6 +801,7 @@ def build_combined_judge_requests(
                             ground_truth=judge_gt,
                             retrieval_source="" if is_no_rag else ret_src,
                         ),
+                        temperature=0.0,
                     )
                 )
     return items
@@ -1822,7 +1826,16 @@ def run_batch_dry_run(datasets: list[str], branches: list[str], args: argparse.N
         f"\n==================== [BATCH DRY-RUN | suite={args.suite} | phase={args.phase} | "
         f"branches={','.join(branches)} | backend={args.batch_backend}] ===================="
     )
-    if args.batch_backend == "vertex_gcs":
+    if args.batch_backend == "gemini_api":
+        from ai_client.vertex_client import _load_env, _resolve_ai_studio_api_key
+
+        env = _load_env(".env")
+        has_gen = "ĐÃ KHAI BÁO" if _resolve_ai_studio_api_key("gen", env) else "CHƯA KHAI BÁO"
+        has_judge = "ĐÃ KHAI BÁO" if _resolve_ai_studio_api_key("judge", env) else "CHƯA KHAI BÁO"
+        log(
+            f"  [Check gemini_api] GEMINI_GEN_API_KEY={has_gen} | GEMINI_JUDGE_API_KEY={has_judge}"
+        )
+    elif args.batch_backend == "vertex_gcs":
         from ai_client.vertex_client import _load_env
 
         env = _load_env(".env")
@@ -1920,27 +1933,34 @@ def main(argv: list[str] | None = None) -> None:
     if hasattr(signal, "SIGTERM"):
         signal.signal(signal.SIGTERM, _handle_signal)
 
-    batch_client = GeminiBatchClient(
-        backend=args.batch_backend,
-        gcs_bucket=args.gcs_bucket,
-        gcs_prefix=args.gcs_prefix,
-        project=args.project,
-        location=args.location,
-        rate_limiter=embed_limiter,
-    )
+    def _make_batch_client(role: str) -> GeminiBatchClient:
+        return GeminiBatchClient(
+            backend=args.batch_backend,
+            gcs_bucket=args.gcs_bucket,
+            gcs_prefix=args.gcs_prefix,
+            project=args.project,
+            location=args.location,
+            rate_limiter=embed_limiter,
+            role=role,
+        )
 
     # Nếu chỉ chạy --phase judge: đọc thẳng unjudged_results.jsonl của các nhánh rồi chấm 1 thể
     if args.phase == "judge":
+        judge_batch_client = _make_batch_client("judge")
         run_combined_judge_phase(
             branches=branches,
             datasets=datasets,
             branch_dirs=branch_dirs,
             shared_root=shared_root,
-            batch_client=batch_client,
+            batch_client=judge_batch_client,
             stop_event=stop_event,
             args=args,
         )
         return
+
+    embed_batch_client = _make_batch_client("embed")
+    gen_batch_client = _make_batch_client("gen") if "gemini" in branches else None
+    judge_batch_client = _make_batch_client("judge") if args.phase == "all" else None
 
     # ---------------- STAGE 1: SHARED RETRIEVAL ----------------
     t0 = time.perf_counter()
@@ -1954,7 +1974,7 @@ def main(argv: list[str] | None = None) -> None:
                 prepare_dataset_for_batch(
                     dataset_name=ds,
                     branch_output_dirs=active_dirs,
-                    batch_client=batch_client,
+                    batch_client=embed_batch_client,
                     vertex_limiter=embed_limiter,
                     args=args,
                 )
@@ -2023,10 +2043,11 @@ def main(argv: list[str] | None = None) -> None:
     def _run_branch_gen(b_name: str) -> tuple[str, str]:
         try:
             if b_name == "gemini":
+                assert gen_batch_client is not None
                 _, st = run_gemini_generation_branch(
                     prepared_datasets=prepared_datasets,
                     bundles=bundles,
-                    batch_client=batch_client,
+                    batch_client=gen_batch_client,
                     output_dir=branch_dirs["gemini"],
                     stop_event=stop_event,
                     args=args,
@@ -2071,12 +2092,13 @@ def main(argv: list[str] | None = None) -> None:
         return
 
     # ---------------- STAGE 3: COMBINED JUDGE BATCH (chỉ khi --phase all) ----------------
+    assert judge_batch_client is not None
     run_combined_judge_phase(
         branches=branches,
         datasets=datasets,
         branch_dirs=branch_dirs,
         shared_root=shared_root,
-        batch_client=batch_client,
+        batch_client=judge_batch_client,
         stop_event=stop_event,
         args=args,
     )

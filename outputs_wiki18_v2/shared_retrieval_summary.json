@@ -1,0 +1,162 @@
+{
+  "timestamp": "2026-12-20T16:59:58.373751+00:00",
+  "suite": "wiki18",
+  "datasets": [
+    "nq",
+    "bioasq_short",
+    "popqa",
+    "triviaqa"
+  ],
+  "top_k": 5,
+  "selected_overall_retriever": "dense",
+  "labeled_counts": {
+    "nq": 70,
+    "bioasq_short": 100,
+    "popqa": 65,
+    "triviaqa": 91
+  },
+  "overall_retrieval_summary": {
+    "bm25": {
+      "hit_rate": 0.6525,
+      "precision": 0.3785,
+      "recall": 0.40282938358296333,
+      "hit_rate_labeled": 0.7739010989010989,
+      "precision_labeled": 0.42473076923076925,
+      "recall_labeled": 0.48582229924518905
+    },
+    "dense": {
+      "hit_rate": 0.78,
+      "precision": 0.456,
+      "recall": 0.5453234693582991,
+      "hit_rate_labeled": 0.9489010989010989,
+      "precision_labeled": 0.5209395604395605,
+      "recall_labeled": 0.6861302951259871
+    },
+    "hybrid": {
+      "hit_rate": 0.7325,
+      "precision": 0.43550000000000005,
+      "recall": 0.49566745278500307,
+      "hit_rate_labeled": 0.881043956043956,
+      "precision_labeled": 0.4935549450549451,
+      "recall_labeled": 0.610394767581636
+    }
+  },
+  "retrieval_summary": {
+    "nq": {
+      "bm25": {
+        "hit_rate": 0.43,
+        "precision": 0.14800000000000002,
+        "recall": 0.28601190476190474,
+        "hit_rate_labeled": 0.6142857142857143,
+        "precision_labeled": 0.21142857142857144,
+        "recall_labeled": 0.40858843537414963,
+        "labeled_count": 70
+      },
+      "dense": {
+        "hit_rate": 0.64,
+        "precision": 0.228,
+        "recall": 0.5327023809523809,
+        "hit_rate_labeled": 0.9142857142857143,
+        "precision_labeled": 0.32571428571428573,
+        "recall_labeled": 0.7610034013605441,
+        "labeled_count": 70
+      },
+      "hybrid": {
+        "hit_rate": 0.53,
+        "precision": 0.196,
+        "recall": 0.4074404761904762,
+        "hit_rate_labeled": 0.7571428571428571,
+        "precision_labeled": 0.28,
+        "recall_labeled": 0.5820578231292517,
+        "labeled_count": 70
+      }
+    },
+    "bioasq_short": {
+      "bm25": {
+        "hit_rate": 1.0,
+        "precision": 0.8220000000000001,
+        "recall": 0.6246666666666667,
+        "hit_rate_labeled": 1.0,
+        "precision_labeled": 0.8220000000000001,
+        "recall_labeled": 0.6246666666666667,
+        "labeled_count": 100
+      },
+      "dense": {
+        "hit_rate": 1.0,
+        "precision": 0.882,
+        "recall": 0.5503333333333333,
+        "hit_rate_labeled": 1.0,
+        "precision_labeled": 0.882,
+        "recall_labeled": 0.5503333333333333,
+        "labeled_count": 100
+      },
+      "hybrid": {
+        "hit_rate": 1.0,
+        "precision": 0.8740000000000001,
+        "recall": 0.6051666666666666,
+        "hit_rate_labeled": 1.0,
+        "precision_labeled": 0.8740000000000001,
+        "recall_labeled": 0.6051666666666666,
+        "labeled_count": 100
+      }
+    },
+    "popqa": {
+      "bm25": {
+        "hit_rate": 0.42,
+        "precision": 0.154,
+        "recall": 0.31873015873015875,
+        "hit_rate_labeled": 0.6461538461538462,
+        "precision_labeled": 0.23692307692307693,
+        "recall_labeled": 0.4903540903540904,
+        "labeled_count": 65
+      },
+      "dense": {
+        "hit_rate": 0.58,
+        "precision": 0.20800000000000002,
+        "recall": 0.5148492063492064,
+        "hit_rate_labeled": 0.8923076923076924,
+        "precision_labeled": 0.32,
+        "recall_labeled": 0.7920757020757021,
+        "labeled_count": 65
+      },
+      "hybrid": {
+        "hit_rate": 0.52,
+        "precision": 0.18600000000000003,
+        "recall": 0.4285,
+        "hit_rate_labeled": 0.8,
+        "precision_labeled": 0.2861538461538462,
+        "recall_labeled": 0.6592307692307693,
+        "labeled_count": 65
+      }
+    },
+    "triviaqa": {
+      "bm25": {
+        "hit_rate": 0.76,
+        "precision": 0.39,
+        "recall": 0.38190880417312306,
+        "hit_rate_labeled": 0.8351648351648352,
+        "precision_labeled": 0.42857142857142855,
+        "recall_labeled": 0.41968000458584953,
+        "labeled_count": 91
+      },
+      "dense": {
+        "hit_rate": 0.9,
+        "precision": 0.506,
+        "recall": 0.5834089567982756,
+        "hit_rate_labeled": 0.989010989010989,
+        "precision_labeled": 0.5560439560439561,
+        "recall_labeled": 0.6411087437343689,
+        "labeled_count": 91
+      },
+      "hybrid": {
+        "hit_rate": 0.88,
+        "precision": 0.486,
+        "recall": 0.5415626682828695,
+        "hit_rate_labeled": 0.967032967032967,
+        "precision_labeled": 0.5340659340659341,
+        "recall_labeled": 0.5951238112998566,
+        "labeled_count": 91
+      }
+    }
+  }
+}

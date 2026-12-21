@@ -1,0 +1,246 @@
+{
+  "timestamp": "2026-12-21T06:40:50.185102+00:00",
+  "suite": "wiki18",
+  "datasets": [
+    "nq",
+    "bioasq_short",
+    "popqa",
+    "triviaqa"
+  ],
+  "context_mode": "oracle_gold",
+  "max_k": 5,
+  "selected_overall_retriever": "oracle_gold",
+  "labeled_counts": {
+    "nq": 70,
+    "bioasq_short": 100,
+    "popqa": 65,
+    "triviaqa": 91
+  },
+  "dataset_stats": {
+    "nq": {
+      "display_name": "NQ",
+      "total_original": 100,
+      "kept_count": 70,
+      "filtered_out_count": 30,
+      "yesno_count": 0,
+      "non_yesno_count": 70,
+      "non_yesno_literal_answer_hits": 70,
+      "literal_answer_hits": 70,
+      "avg_selected_chunks": 2.271,
+      "avg_gold_pool_chunks": 2.471,
+      "strategy_counts": {
+        "all_gold_fit": 63,
+        "answer_priority_bm25_top_k": 7
+      }
+    },
+    "bioasq_short": {
+      "display_name": "BioASQ-Short",
+      "total_original": 100,
+      "kept_count": 100,
+      "filtered_out_count": 0,
+      "yesno_count": 40,
+      "non_yesno_count": 60,
+      "non_yesno_literal_answer_hits": 60,
+      "literal_answer_hits": 68,
+      "avg_selected_chunks": 4.53,
+      "avg_gold_pool_chunks": 17.3,
+      "strategy_counts": {
+        "answer_priority_bm25_top_k": 44,
+        "all_gold_fit": 21,
+        "bm25_top_k_yesno": 35
+      }
+    },
+    "popqa": {
+      "display_name": "PopQA",
+      "total_original": 100,
+      "kept_count": 65,
+      "filtered_out_count": 35,
+      "yesno_count": 0,
+      "non_yesno_count": 65,
+      "non_yesno_literal_answer_hits": 65,
+      "literal_answer_hits": 65,
+      "avg_selected_chunks": 2.015,
+      "avg_gold_pool_chunks": 2.508,
+      "strategy_counts": {
+        "all_gold_fit": 58,
+        "answer_priority_bm25_top_k": 7
+      }
+    },
+    "triviaqa": {
+      "display_name": "TriviaQA",
+      "total_original": 100,
+      "kept_count": 91,
+      "filtered_out_count": 9,
+      "yesno_count": 0,
+      "non_yesno_count": 91,
+      "non_yesno_literal_answer_hits": 91,
+      "literal_answer_hits": 91,
+      "avg_selected_chunks": 3.56,
+      "avg_gold_pool_chunks": 6.231,
+      "strategy_counts": {
+        "all_gold_fit": 50,
+        "answer_priority_bm25_top_k": 41
+      }
+    }
+  },
+  "filtered_out_question_ids": {
+    "nq": [
+      "nq_val_3016",
+      "nq_val_2771",
+      "nq_val_2233",
+      "nq_val_356",
+      "nq_val_2418",
+      "nq_val_130",
+      "nq_val_122",
+      "nq_val_2298",
+      "nq_val_2661",
+      "nq_val_2232",
+      "nq_val_1839",
+      "nq_val_3560",
+      "nq_val_26",
+      "nq_val_3108",
+      "nq_val_1138",
+      "nq_val_636",
+      "nq_val_881",
+      "nq_val_418",
+      "nq_val_396",
+      "nq_val_1083",
+      "nq_val_511",
+      "nq_val_284",
+      "nq_val_3166",
+      "nq_val_1185",
+      "nq_val_326",
+      "nq_val_3503",
+      "nq_val_3416",
+      "nq_val_1516",
+      "nq_val_1455",
+      "nq_val_858"
+    ],
+    "bioasq_short": [],
+    "popqa": [
+      "popqa_1652383",
+      "popqa_4402885",
+      "popqa_3856137",
+      "popqa_1694258",
+      "popqa_4086375",
+      "popqa_4768224",
+      "popqa_5035834",
+      "popqa_1934027",
+      "popqa_1159774",
+      "popqa_6312438",
+      "popqa_4979670",
+      "popqa_1474135",
+      "popqa_3731527",
+      "popqa_5951309",
+      "popqa_1503852",
+      "popqa_5163170",
+      "popqa_2949028",
+      "popqa_2284612",
+      "popqa_6404309",
+      "popqa_3064924",
+      "popqa_4549803",
+      "popqa_5483068",
+      "popqa_5013941",
+      "popqa_285184",
+      "popqa_6271105",
+      "popqa_5919594",
+      "popqa_5047005",
+      "popqa_2149779",
+      "popqa_4115134",
+      "popqa_4073090",
+      "popqa_442362",
+      "popqa_6250382",
+      "popqa_1353084",
+      "popqa_3544134",
+      "popqa_3956256"
+    ],
+    "triviaqa": [
+      "qb_3703",
+      "qb_3065",
+      "jp_4251",
+      "qb_9823",
+      "bb_7402",
+      "sfq_20110",
+      "bb_5000",
+      "qw_6697",
+      "odql_12549"
+    ]
+  },
+  "overall_retrieval_summary": {
+    "oracle_gold": {
+      "hit_rate": 1.0,
+      "precision": 1.0,
+      "recall": 0.8404930626778707,
+      "hit_rate_labeled": 1.0,
+      "precision_labeled": 1.0,
+      "recall_labeled": 0.8404930626778707,
+      "literal_answer_rate": 0.92
+    }
+  },
+  "retrieval_summary": {
+    "nq": {
+      "oracle_gold": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 0.9722789115646259,
+        "hit_rate_labeled": 1.0,
+        "precision_labeled": 1.0,
+        "recall_labeled": 0.9722789115646259,
+        "labeled_count": 70,
+        "total_original": 100,
+        "filtered_out_count": 30,
+        "literal_answer_rate": 1.0,
+        "avg_selected_chunks": 2.2714285714285714,
+        "avg_gold_pool_chunks": 2.4714285714285715
+      }
+    },
+    "bioasq_short": {
+      "oracle_gold": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 0.6517499999999999,
+        "hit_rate_labeled": 1.0,
+        "precision_labeled": 1.0,
+        "recall_labeled": 0.6517499999999999,
+        "labeled_count": 100,
+        "total_original": 100,
+        "filtered_out_count": 0,
+        "literal_answer_rate": 0.68,
+        "avg_selected_chunks": 4.53,
+        "avg_gold_pool_chunks": 17.3
+      }
+    },
+    "popqa": {
+      "oracle_gold": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 0.9528083028083029,
+        "hit_rate_labeled": 1.0,
+        "precision_labeled": 1.0,
+        "recall_labeled": 0.9528083028083029,
+        "labeled_count": 65,
+        "total_original": 100,
+        "filtered_out_count": 35,
+        "literal_answer_rate": 1.0,
+        "avg_selected_chunks": 2.0153846153846153,
+        "avg_gold_pool_chunks": 2.5076923076923077
+      }
+    },
+    "triviaqa": {
+      "oracle_gold": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 0.7851350363385542,
+        "hit_rate_labeled": 1.0,
+        "precision_labeled": 1.0,
+        "recall_labeled": 0.7851350363385542,
+        "labeled_count": 91,
+        "total_original": 100,
+        "filtered_out_count": 9,
+        "literal_answer_rate": 1.0,
+        "avg_selected_chunks": 3.5604395604395602,
+        "avg_gold_pool_chunks": 6.230769230769231
+      }
+    }
+  }
+}

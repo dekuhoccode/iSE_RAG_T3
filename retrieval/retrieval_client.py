@@ -131,7 +131,7 @@ class RetrievalClient:
         ai_client: BaseAIClient | None = None,
         embedding_model: str = "gemini-embedding-001",
     ) -> None:
-        self.ai_client = ai_client or VertexAIClient()
+        self.ai_client = ai_client or VertexAIClient(role="embed")
         self.embedding_model = embedding_model
 
     def embed_text(self, text: str) -> list[float]:

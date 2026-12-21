@@ -95,25 +95,25 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--ai-backend",
-        default="qwen",
-        choices=["vertex", "qwen"],
-        help="Backend AI sử dụng cho Generation (mặc định: qwen).",
+        default="gemini",
+        choices=["gemini", "vertex", "qwen"],
+        help="Backend AI sử dụng cho Generation (mặc định: gemini qua Google AI Studio).",
     )
     parser.add_argument(
         "--judge-backend",
-        default="vertex",
-        choices=["vertex", "qwen"],
-        help="Backend AI sử dụng cho LLM Judge (mặc định: vertex).",
+        default="gemini",
+        choices=["gemini", "vertex", "qwen"],
+        help="Backend AI sử dụng cho LLM Judge (mặc định: gemini qua Google AI Studio).",
     )
     parser.add_argument(
         "--model",
         default=None,
-        help="Tên model sinh câu trả lời (mặc định theo GenerationClient hoặc qwen3:8b).",
+        help="Tên model sinh câu trả lời (mặc định: gemini-2.5-flash-lite / GEMINI_GEN_MODEL hoặc QWEN_MODEL / qwen3-14b).",
     )
     parser.add_argument(
         "--judge-model",
-        default="gemini-3.8-flash",
-        help="Tên model dùng cho LLM Judge (mặc định: gemini-3.8-flash).",
+        default=None,
+        help="Tên model dùng cho LLM Judge (mặc định: gemini-3.8-flash / GEMINI_JUDGE_MODEL hoặc QWEN_MODEL / qwen3-14b).",
     )
     parser.add_argument(
         "--embedding-model",
@@ -380,37 +380,44 @@ def create_clients(
     args: argparse.Namespace,
 ) -> tuple[RetrievalClient, GenerationClient, GenerationClient]:
     """Khởi tạo RetrievalClient, GenerationClient (sinh câu trả lời) và JudgeClient."""
-    from ai_client import QwenAIClient, VertexAIClient
+    from ai_client import (
+        DEFAULT_GEN_MODEL,
+        DEFAULT_JUDGE_MODEL,
+        QwenAIClient,
+        VertexAIClient,
+        get_configured_model,
+    )
     from generation import GenerationClient
     from retrieval import RetrievalClient
 
-    vertex_client = VertexAIClient()
+    embed_ai_client = VertexAIClient(role="embed")
     qwen_client = QwenAIClient() if ("qwen" in (args.ai_backend, args.judge_backend)) else None
 
     if args.ai_backend == "qwen":
         gen_ai_client = qwen_client
         model_name = args.model or QwenAIClient.DEFAULT_MODEL
     else:
-        gen_ai_client = vertex_client
-        model_name = args.model or "gemini-3.1-flash-lite"
+        gen_ai_client = VertexAIClient(role="gen")
+        model_name = args.model or get_configured_model("GEMINI_GEN_MODEL", DEFAULT_GEN_MODEL)
 
     if args.judge_backend == "qwen":
         judge_ai_client = qwen_client
-        judge_model_name = (
-            args.judge_model if args.judge_model != "gemini-3.8-flash" else QwenAIClient.DEFAULT_MODEL
-        )
+        judge_model_name = args.judge_model or QwenAIClient.DEFAULT_MODEL
     else:
-        judge_ai_client = vertex_client
-        judge_model_name = args.judge_model
+        judge_ai_client = VertexAIClient(role="judge")
+        judge_model_name = args.judge_model or get_configured_model(
+            "GEMINI_JUDGE_MODEL", DEFAULT_JUDGE_MODEL
+        )
 
     retrieval_client = RetrievalClient(
-        ai_client=vertex_client,
+        ai_client=embed_ai_client,
         embedding_model=args.embedding_model,
     )
     gen_client = GenerationClient(
         ai_client=gen_ai_client,
         model=model_name,
         judge_model=judge_model_name,
+        judge_ai_client=judge_ai_client,
     )
     judge_client = GenerationClient(
         ai_client=judge_ai_client,

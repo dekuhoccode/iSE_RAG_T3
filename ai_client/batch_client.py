@@ -11,7 +11,12 @@ from google import genai
 from google.genai import types
 
 from .rate_limiter import VertexRateLimiter, get_global_vertex_limiter
-from .vertex_client import _load_env
+from .vertex_client import (
+    VALID_ROLES,
+    _load_env,
+    _missing_key_message,
+    _resolve_ai_studio_api_key,
+)
 
 TERMINAL_JOB_STATES: frozenset[str] = frozenset(
     {
@@ -214,7 +219,7 @@ class GeminiBatchClient:
 
     def __init__(
         self,
-        backend: str = "vertex_gcs",
+        backend: str = "gemini_api",
         gcs_bucket: str | None = None,
         gcs_prefix: str = "wiki18_batch",
         project: str | None = None,
@@ -223,10 +228,18 @@ class GeminiBatchClient:
         env_path: str = ".env",
         rate_limiter: VertexRateLimiter | None = None,
         timeout_seconds: float = 120.0,
+        role: str = "gen",
     ) -> None:
         self.backend = backend.strip().lower()
         if self.backend not in ("vertex_gcs", "gemini_api"):
             raise ValueError("backend phải là 'vertex_gcs' hoặc 'gemini_api'")
+
+        normalized_role = role.strip().lower()
+        if normalized_role not in VALID_ROLES:
+            raise ValueError(
+                f"role không hợp lệ: '{role}'. Chỉ chấp nhận: {sorted(VALID_ROLES)}."
+            )
+        self.role = normalized_role
 
         env = _load_env(env_path)
         self._rate_limiter = rate_limiter
@@ -287,19 +300,11 @@ class GeminiBatchClient:
             self.project = ""
             self.location = ""
             self.gcs_bucket = ""
-            self.api_key = (
-                api_key
-                or os.environ.get("GEMINI_API_KEY")
-                or os.environ.get("GOOGLE_API_KEY")
-                or env.get("GEMINI_API_KEY")
-                or env.get("GOOGLE_API_KEY")
-                or ""
-            ).strip()
+            self.api_key = _resolve_ai_studio_api_key(
+                self.role, env, explicit_api_key=api_key
+            )
             if not self.api_key:
-                raise ValueError(
-                    "Thiếu GEMINI_API_KEY (Google AI Studio) cho gemini_api. "
-                    "Hãy đặt GEMINI_API_KEY trong .env hoặc biến môi trường."
-                )
+                raise ValueError(_missing_key_message(self.role))
             self.client = genai.Client(
                 vertexai=False,
                 api_key=self.api_key,

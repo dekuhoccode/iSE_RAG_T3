@@ -24,6 +24,7 @@ from ai_client import (
     VertexAIClient,
     VertexRateLimiter,
     configure_global_vertex_limiter,
+    get_configured_model,
 )
 from eval.analyze_results import run_offline_analysis
 from eval.loader import (
@@ -63,9 +64,9 @@ DEFAULT_QWEN_OUTPUT_DIR = "outputs_wiki18/qwen"
 DEFAULT_GEMINI_OUTPUT_DIR = "outputs_wiki18/gemini"
 DEFAULT_INDEX_ROOT = "storage_wiki18"
 
-DEFAULT_GEMINI_MODEL = "gemini-3.1-flash-lite"
-DEFAULT_VERTEX_JUDGE_MODEL = "gemini-3.8-flash"
-DEFAULT_EMBEDDING_MODEL = "gemini-embedding-001"
+DEFAULT_GEMINI_MODEL = get_configured_model("GEMINI_GEN_MODEL", "gemini-2.5-flash-lite")
+DEFAULT_VERTEX_JUDGE_MODEL = get_configured_model("GEMINI_JUDGE_MODEL", "gemini-3.8-flash")
+DEFAULT_EMBEDDING_MODEL = get_configured_model("GEMINI_EMBEDDING_MODEL", "gemini-embedding-001")
 
 # Ngưỡng mặc định bảo vệ GCP project khỏi bị flag/suspend do bắn burst quá nhanh
 DEFAULT_VERTEX_RPM = 15.0
@@ -187,19 +188,20 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--judge-policy",
         default="same",
-        choices=["same", "vertex", "qwen"],
+        choices=["same", "gemini", "vertex", "qwen"],
         help=(
             "Chính sách chọn backend cho LLM Judge (mặc định: 'same'): "
-            "'same' = Gemini dùng Vertex Judge, Qwen dùng Qwen Judge (giảm 50%% Vertex calls và "
-            "tránh dùng Vertex AI chấm điểm hàng loạt model bên thứ 3); "
-            "'vertex' = dùng chung Vertex Judge cho mọi nhánh; "
-            "'qwen' = dùng Qwen Judge cho mọi nhánh (0 call Vertex cho Judge)."
+            "'same' = Gemini dùng Gemini/Vertex Judge (key GEMINI_JUDGE_API_KEY), Qwen dùng Qwen Judge; "
+            "'gemini' / 'vertex' = dùng chung Gemini Judge (Google AI Studio / Vertex AI) cho mọi nhánh; "
+            "'qwen' = dùng Qwen Judge cho mọi nhánh."
         ),
     )
     parser.add_argument(
         "--vertex-judge-model",
+        "--judge-model",
+        dest="vertex_judge_model",
         default=DEFAULT_VERTEX_JUDGE_MODEL,
-        help=f"Tên model Judge trên Vertex AI (mặc định: {DEFAULT_VERTEX_JUDGE_MODEL}).",
+        help=f"Tên model Judge trên Google AI Studio / Vertex AI (mặc định: {DEFAULT_VERTEX_JUDGE_MODEL}).",
     )
     parser.add_argument(
         "--qwen-judge-model",
@@ -410,15 +412,20 @@ class _ThreadLocalClients:
         self._vertex_limiter = vertex_limiter
         self._vertex_timeout = vertex_timeout
 
-    def get_vertex(self) -> VertexAIClient:
-        client = getattr(self._local, "vertex", None)
-        if client is None:
-            client = VertexAIClient(
+    def get_vertex(self, role: str = "gen") -> VertexAIClient:
+        clients: dict[str, VertexAIClient] | None = getattr(
+            self._local, "vertex_clients", None
+        )
+        if clients is None:
+            clients = {}
+            self._local.vertex_clients = clients
+        if role not in clients:
+            clients[role] = VertexAIClient(
+                role=role,
                 rate_limiter=self._vertex_limiter,
                 timeout_seconds=self._vertex_timeout,
             )
-            self._local.vertex = client
-        return client
+        return clients[role]
 
     def get_qwen(self) -> QwenAIClient:
         client = getattr(self._local, "qwen", None)
@@ -428,18 +435,22 @@ class _ThreadLocalClients:
         return client
 
     def get_generation_client(
-        self, backend: str, model: str, judge_model: str
+        self,
+        backend: str,
+        model: str,
+        judge_model: str,
+        role: str = "gen",
     ) -> GenerationClient:
-        cache: dict[tuple[str, str, str], GenerationClient] | None = getattr(
+        cache: dict[tuple[str, str, str, str], GenerationClient] | None = getattr(
             self._local, "gen_clients", None
         )
         if cache is None:
             cache = {}
             self._local.gen_clients = cache
 
-        key = (backend, model, judge_model)
+        key = (backend, model, judge_model, role)
         if key not in cache:
-            ai_client = self.get_qwen() if backend == "qwen" else self.get_vertex()
+            ai_client = self.get_qwen() if backend == "qwen" else self.get_vertex(role=role)
             cache[key] = GenerationClient(
                 ai_client=ai_client,
                 model=model,
@@ -801,7 +812,7 @@ def _embed_batches_with_checkpoints(
 
     def _run_batch(batch_idx: int, batch_texts: list[str]) -> tuple[int, list[list[float]]]:
         embs = _call_backend_with_retry(
-            fn=lambda: tl_clients.get_vertex().embed(batch_texts, model=embedding_model),
+            fn=lambda: tl_clients.get_vertex(role="embed").embed(batch_texts, model=embedding_model),
             backend="vertex",
             vertex_limiter=vertex_limiter,
             kind="embed",
@@ -1455,6 +1466,7 @@ def evaluate_branch_on_dataset(
                 backend=branch.judge_backend,
                 model=branch.judge_model,
                 judge_model=branch.judge_model,
+                role="judge",
             )
             try:
                 judge_res, judge_failed = judge_answer_safely(
@@ -1512,6 +1524,7 @@ def evaluate_branch_on_dataset(
                 backend=branch.backend,
                 model=branch.model,
                 judge_model=branch.judge_model,
+                role="gen",
             )
 
             def _invoke() -> str | dict:
