@@ -1,0 +1,91 @@
+{
+  "assembled_at_local": "2026-12-21 16:01:39",
+  "output_dir": "d:\\Project\\iSE_RAG_T3\\outputs_benchmark\\2026-12-21_16-01-39_gemini-3.1-flash-lite_400q_merged",
+  "total_questions": 400,
+  "total_generation_calls_traced": 2400,
+  "counts_by_dataset": {
+    "nq": 100,
+    "triviaqa": 100,
+    "bioasq_short": 100,
+    "popqa": 100
+  },
+  "counts_by_source_run": {
+    "19_12_2026_wiki18_300q": 300,
+    "20_12_2026_bioasq_short_dense_100q": 100
+  },
+  "parity_vs_qwen3_14b": {
+    "checked": 400,
+    "matched": 400,
+    "mismatched": 0,
+    "mismatched_examples": [],
+    "status": "exact_match"
+  },
+  "sources": {
+    "part_1_300q": {
+      "datasets": [
+        "nq",
+        "triviaqa",
+        "popqa"
+      ],
+      "count": 300,
+      "fullresult_path": "output 19 12 2026/gemini/fullresult.json",
+      "fullresult_sha256": "3e0a410c178ef74f0ed574ec625a26aafca996714510104ff5197d06ce41925e",
+      "run_timestamp_utc": "2026-12-18T19:05:53.693749+00:00",
+      "generation_wave1_job": "projects/392987605130/locations/global/batchPredictionJobs/5184363213780680704",
+      "generation_wave2_job": "projects/392987605130/locations/global/batchPredictionJobs/6166710882500870144",
+      "judge_wave3_job": "projects/392987605130/locations/global/batchPredictionJobs/397247916118376448",
+      "generation_config_by_step": {
+        "no_rag": "default (Vertex API default)",
+        "standard_rag": "default (Vertex API default)",
+        "ar_init": {
+          "temperature": 0.0,
+          "maxOutputTokens": 1024
+        },
+        "ar_refine": {
+          "temperature": 0.0,
+          "maxOutputTokens": 1024
+        },
+        "astute_gen": {
+          "temperature": 0.0,
+          "maxOutputTokens": 1024
+        },
+        "astute_ans": {
+          "temperature": 0.0,
+          "maxOutputTokens": 1024
+        }
+      }
+    },
+    "part_2_100q": {
+      "datasets": [
+        "bioasq_short"
+      ],
+      "count": 100,
+      "fullresult_path": "output 20 12 2026/runs/gemini_bioasq_short_dense_100q/fullresult.json",
+      "fullresult_sha256": "e40de504151a6d2da015509511c687a96de4d1084c80829e33729beb1762a6bb",
+      "run_timestamp_utc": "2026-12-20T06:52:06.544216+00:00",
+      "generation_wave1_job": "projects/392987605130/locations/global/batchPredictionJobs/9192971502419443712",
+      "generation_wave2_job": "projects/392987605130/locations/global/batchPredictionJobs/5024890047288049664",
+      "judge_wave3_job": "projects/392987605130/locations/global/batchPredictionJobs/269088840784805888",
+      "generation_config_by_step": {
+        "no_rag": "default (Vertex API default)",
+        "standard_rag": "default (Vertex API default)",
+        "ar_init": {
+          "temperature": 0.0,
+          "maxOutputTokens": 1024
+        },
+        "ar_refine": {
+          "temperature": 0.0,
+          "maxOutputTokens": 1024
+        },
+        "astute_gen": {
+          "temperature": 0.0,
+          "maxOutputTokens": 1024
+        },
+        "astute_ans": {
+          "temperature": 0.0,
+          "maxOutputTokens": 2048
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "timestamp": "2026-12-21T09:01:39.337319+00:00",
+  "assembled_local": "2026-12-21 16:01:39",
+  "pipeline": "merged_from_verified_gemini_runs (run_wiki18_batch.py)",
+  "suite": "wiki18",
+  "branch": "gemini",
+  "datasets": [
+    "nq",
+    "triviaqa",
+    "bioasq_short",
+    "popqa"
+  ],
+  "modes": [
+    "no_rag",
+    "standard_rag",
+    "answer_refinement",
+    "astute_rag"
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "judge_model": "gemini-3.8-flash",
+  "embedding_model": "gemini-embedding-001",
+  "title_aware": true,
+  "top_k": 5,
+  "astute_t": 1,
+  "selected_retriever": "dense",
+  "labeled_counts": {
+    "nq": 70,
+    "triviaqa": 91,
+    "bioasq_short": 100,
+    "popqa": 65
+  },
+  "retrieval_source": "output 20 12 2026/shared_retrieval_400q",
+  "parity_vs_qwen3_14b": {
+    "checked": 400,
+    "matched": 400,
+    "mismatched": 0,
+    "mismatched_examples": [],
+    "status": "exact_match"
+  },
+  "sources": {
+    "part_1_300q": {
+      "datasets": [
+        "nq",
+        "triviaqa",
+        "popqa"
+      ],
+      "count": 300,
+      "fullresult_path": "output 19 12 2026/gemini/fullresult.json",
+      "fullresult_sha256": "3e0a410c178ef74f0ed574ec625a26aafca996714510104ff5197d06ce41925e",
+      "run_timestamp_utc": "2026-12-18T19:05:53.693749+00:00",
+      "generation_wave1_job": "projects/392987605130/locations/global/batchPredictionJobs/5184363213780680704",
+      "generation_wave2_job": "projects/392987605130/locations/global/batchPredictionJobs/6166710882500870144",
+      "judge_wave3_job": "projects/392987605130/locations/global/batchPredictionJobs/397247916118376448",
+      "generation_config_by_step": {
+        "no_rag": "default (Vertex API default)",
+        "standard_rag": "default (Vertex API default)",
+        "ar_init": {
+          "temperature": 0.0,
+          "maxOutputTokens": 1024
+        },
+        "ar_refine": {
+          "temperature": 0.0,
+          "maxOutputTokens": 1024
+        },
+        "astute_gen": {
+          "temperature": 0.0,
+          "maxOutputTokens": 1024
+        },
+        "astute_ans": {
+          "temperature": 0.0,
+          "maxOutputTokens": 1024
+        }
+      }
+    },
+    "part_2_100q": {
+      "datasets": [
+        "bioasq_short"
+      ],
+      "count": 100,
+      "fullresult_path": "output 20 12 2026/runs/gemini_bioasq_short_dense_100q/fullresult.json",
+      "fullresult_sha256": "e40de504151a6d2da015509511c687a96de4d1084c80829e33729beb1762a6bb",
+      "run_timestamp_utc": "2026-12-20T06:52:06.544216+00:00",
+      "generation_wave1_job": "projects/392987605130/locations/global/batchPredictionJobs/9192971502419443712",
+      "generation_wave2_job": "projects/392987605130/locations/global/batchPredictionJobs/5024890047288049664",
+      "judge_wave3_job": "projects/392987605130/locations/global/batchPredictionJobs/269088840784805888",
+      "generation_config_by_step": {
+        "no_rag": "default (Vertex API default)",
+        "standard_rag": "default (Vertex API default)",
+        "ar_init": {
+          "temperature": 0.0,
+          "maxOutputTokens": 1024
+        },
+        "ar_refine": {
+          "temperature": 0.0,
+          "maxOutputTokens": 1024
+        },
+        "astute_gen": {
+          "temperature": 0.0,
+          "maxOutputTokens": 1024
+        },
+        "astute_ans": {
+          "temperature": 0.0,
+          "maxOutputTokens": 2048
+        }
+      }
+    }
+  },
+  "judge": {
+    "mode": "batch",
+    "backend": "vertex_gcs",
+    "model": "gemini-3.8-flash",
+    "total_requests": 1600,
+    "ok_count": 1600,
+    "jobs": [
+      {
+        "scope": "nq, triviaqa, popqa (300q x 4 modes = 1200 judged inside 3200 combined job)",
+        "job_name": "projects/392987605130/locations/global/batchPredictionJobs/397247916118376448"
+      },
+      {
+        "scope": "bioasq_short (100q x 4 modes = 400)",
+        "job_name": "projects/392987605130/locations/global/batchPredictionJobs/269088840784805888"
+      }
+    ]
+  },
+  "prompts": {
+    "note": "NQ, TriviaQA, PopQA (300q) chạy ngày 19/12/2026; BioASQ-Short (100q, Dense) chạy ngày 20/12/2026 với prompt NAIVE_RAG_PROMPT và ASTUTE_P_ANS đã siết rõ yêu cầu IDK & đủ Step 1->2->3 (maxOutputTokens=2048 cho ASTUTE_P_ANS).",
+    "run_19_12_2026_300q": {
+      "sha256": {
+        "ar_init": "215d8dc13ed1fd296de8f0c392d3c712dfcccfdfe41685ec25caeac94885bd47",
+        "ar_refine": "a7a0d04d73ebcc60468b02d6ed797209a4615ef78e4607ce537cc796f319551c",
+        "astute_ans": "52634a3448ad2bfdbad0f9bdc6585c9f1a241b74263c7510dbd6d0b6fadd30c1",
+        "astute_gen": "557c4fc12592b3e9a12a7322d0ae318b0d282c6fd0fe895abb8c3266100e6782",
+        "no_rag": "1a1ae46a9e616e728c4e77d3d2f7354903f0f92e11f0b315063eaff56eaef240",
+        "standard_rag": "b7c2b43fed0db082ff6888fb068148119f92553b8640b9859f2afb479e3da677"
+      },
+      "templates": {
+        "ar_init": "Answer the following question concisely and accurately using only your own internal knowledge.\nIf you do not know the answer, explicitly state 'I don't know'.\nPlace only the concise final answer between <ANSWER> and </ANSWER> tags.\n\nQuestion: {question}\nAnswer:",
+        "ar_refine": "Task: Reconsider your initial answer to the given question using the externally retrieved documents below.\n\nInstructions:\n* Evaluate whether the retrieved documents provide relevant and reliable evidence for the question.\n* Note that retrieved documents may be helpful and accurate, or they may be irrelevant, incomplete, or misleading.\n* Revise your initial answer if the retrieved documents provide credible evidence that corrects or improves it.\n* Keep your initial answer if the retrieved documents are irrelevant, unhelpful, or conflict unreliably with your knowledge.\n* Briefly explain whether you keep or revise your initial answer, then place only the concise final answer inside a single <ANSWER> and </ANSWER> tag pair.\n\nQuestion: {question}\n\nInitial Answer (from your own knowledge): {initial_answer}\n\nRetrieved Documents:\n{retrieved_context}\n\nRefined Answer:",
+        "astute_ans": "Task: Answer a given question using the consolidated information from both your own memorized documents and externally retrieved documents.\n\nStep 1: Consolidate information\n* For documents that provide consistent information, cluster them together and summarize the key details into a single, concise document.\n* For documents with conflicting information, separate them into distinct documents, ensuring each captures the unique perspective or data.\n* Exclude any information irrelevant to the query.\nFor each new document created, clearly indicate:\n* Whether the source was from memory or an external retrieval.\n* The original document numbers for transparency.\n\nStep 2: Propose Answers and Assign Confidence\nFor each group of documents, propose a possible answer and assign a confidence score based on the credibility and agreement of the information.\n\nStep 3: Select the Final Answer\nAfter evaluating all groups, select the most accurate and well-supported answer.\nHighlight your exact answer within <ANSWER> your answer </ANSWER>.\n\nInitial Context: {context_init}\n{consolidated_context_line}Question: {question}\nAnswer:",
+        "astute_gen": "Generate a document that provides accurate and relevant information to answer the given question.\nIf the information is unclear or uncertain, explicitly state 'I don't know' to avoid any hallucinations.\n\nQuestion: {question} Document:",
+        "no_rag": "Answer the following question concisely and accurately.\nPlace only the concise final answer between <ANSWER> and </ANSWER> tags.\n\nQuestion: {question}\nResponse:",
+        "standard_rag": "Use the following context to answer the question concisely.\nIf the context does not contain the answer, say you do not know.\nPlace only the concise final answer between <ANSWER> and </ANSWER> tags.\n\nContext:\n{context}\n\nQuestion: {question}\nResponse:"
+      }
+    },
+    "run_20_12_2026_100q_bioasq_short": {
+      "sha256": {
+        "ar_init": "215d8dc13ed1fd296de8f0c392d3c712dfcccfdfe41685ec25caeac94885bd47",
+        "ar_refine": "a7a0d04d73ebcc60468b02d6ed797209a4615ef78e4607ce537cc796f319551c",
+        "astute_ans": "0cf75f009998cb8a553219aaf72d21058cec0c89a200274d6e4454881206b119",
+        "astute_gen": "557c4fc12592b3e9a12a7322d0ae318b0d282c6fd0fe895abb8c3266100e6782",
+        "no_rag": "1a1ae46a9e616e728c4e77d3d2f7354903f0f92e11f0b315063eaff56eaef240",
+        "standard_rag": "893092996bf7399e09e98eb92bb65c7a4f8ca2cfa143ec6ef7074715e0cae719"
+      },
+      "templates": {
+        "ar_init": "Answer the following question concisely and accurately using only your own internal knowledge.\nIf you do not know the answer, explicitly state 'I don't know'.\nPlace only the concise final answer between <ANSWER> and </ANSWER> tags.\n\nQuestion: {question}\nAnswer:",
+        "ar_refine": "Task: Reconsider your initial answer to the given question using the externally retrieved documents below.\n\nInstructions:\n* Evaluate whether the retrieved documents provide relevant and reliable evidence for the question.\n* Note that retrieved documents may be helpful and accurate, or they may be irrelevant, incomplete, or misleading.\n* Revise your initial answer if the retrieved documents provide credible evidence that corrects or improves it.\n* Keep your initial answer if the retrieved documents are irrelevant, unhelpful, or conflict unreliably with your knowledge.\n* Briefly explain whether you keep or revise your initial answer, then place only the concise final answer inside a single <ANSWER> and </ANSWER> tag pair.\n\nQuestion: {question}\n\nInitial Answer (from your own knowledge): {initial_answer}\n\nRetrieved Documents:\n{retrieved_context}\n\nRefined Answer:",
+        "astute_ans": "Task: Answer a given question using the consolidated information from both your own memorized documents and externally retrieved documents.\n\nStep 1: Consolidate information\n* For documents that provide consistent information, cluster them together and summarize the key details into a single, concise document.\n* For documents with conflicting information, separate them into distinct documents, ensuring each captures the unique perspective or data.\n* Exclude any information irrelevant to the query.\nFor each new document created, clearly indicate:\n* Whether the source was from memory or an external retrieval.\n* The original document numbers for transparency.\n\nStep 2: Propose Answers and Assign Confidence\nFor each group of documents, propose a possible answer and assign a confidence score based on the credibility and agreement of the information.\n\nStep 3: Select the Final Answer\nAfter evaluating all groups, select the most accurate and well-supported answer.\nYou MUST explicitly write out Step 1, Step 2, and Step 3 in order before providing the final answer.\nIf neither your own memory nor the external documents provide enough reliable information to answer the question, explicitly state 'I don't know' inside <ANSWER>...</ANSWER>.\nHighlight your exact concise final answer within <ANSWER> your answer </ANSWER> at the very end.\n\nInitial Context: {context_init}\n{consolidated_context_line}Question: {question}\nAnswer:",
+        "astute_gen": "Generate a document that provides accurate and relevant information to answer the given question.\nIf the information is unclear or uncertain, explicitly state 'I don't know' to avoid any hallucinations.\n\nQuestion: {question} Document:",
+        "no_rag": "Answer the following question concisely and accurately.\nPlace only the concise final answer between <ANSWER> and </ANSWER> tags.\n\nQuestion: {question}\nResponse:",
+        "standard_rag": "Use ONLY the following context to answer the question concisely. Do not use outside knowledge.\nIf the context does not contain enough information to answer the question, explicitly state 'I don't know'.\nPlace only the concise final answer between <ANSWER> and </ANSWER> tags.\n\nContext:\n{context}\n\nQuestion: {question}\nResponse:"
+      }
+    }
+  }
+}
