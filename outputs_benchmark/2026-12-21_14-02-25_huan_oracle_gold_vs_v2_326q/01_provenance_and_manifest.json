@@ -1,0 +1,470 @@
+{
+  "assembled_at_utc": "2026-12-22T05:38:45.684957+00:00",
+  "target_branch": "main",
+  "main_base_commit": "42c995b6b1eb38e9b072da673407f63f48ec7955",
+  "output_dir": "outputs_benchmark/2026-12-21_14-02-25_huan_oracle_gold_vs_v2_326q",
+  "source_branch": "huan_test",
+  "source_commit": {
+    "hash": "eb4340e1c88f34db6943a4f153e00955d1d3f77f",
+    "author_name": "dekuhoccode",
+    "author_email": "25021782@vnu.edu.vn",
+    "authored_at": "2026-12-21T22:40:50+07:00",
+    "subject": "add basic_metric_compairation",
+    "branched_from_commit": "79eabd1"
+  },
+  "summary": {
+    "extracted_file_count": 72,
+    "total_extracted_bytes": 85922972,
+    "skipped_file_count": 1,
+    "code_patch_rel_path": "references/huan_test_code_changes.patch",
+    "code_patch_sha256": "9ec15f7911310a0b48a6db308031f7f487f1fb7a963b60698b40bdc053febda6",
+    "code_patch_bytes": 41672
+  },
+  "contents_layout": {
+    "outputs_wiki18_gold": "Oracle Golden-Doc Top-5 experiment (326q, Gemini gemini-3.1-flash-lite + Qwen qwen3-14b, Judge gemini-3.8-flash)",
+    "outputs_wiki18_v2": "Paired baseline Dense Top-5 run (400q, Gemini + Qwen) whose no_rag & astute_gen were reused by outputs_wiki18_gold",
+    "references/astute_error_analysis_15_cases_err01_02_03.md": "15-case deep error analysis on 19/12 Gemini results (ERR_01/02/03)",
+    "references/scripts": "Standalone copy of Huân's gold experiment runner, comparison scripts, and unit tests",
+    "references/huan_test_code_changes.patch": "Exact git diff (79eabd1..eb4340e) of Huân's supporting code changes kept out of main core code"
+  },
+  "skipped_files": [
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/correctness/~$v2_gemini_correctness_conflict_analysis.xlsx",
+      "reason": "temporary_excel_lock_file"
+    }
+  ],
+  "files": [
+    {
+      "source_git_path": "outputs_wiki18_gold/GOLD_VS_BASELINE_ANALYSIS.md",
+      "dest_rel_path": "outputs_wiki18_gold/GOLD_VS_BASELINE_ANALYSIS.md",
+      "size_bytes": 8596,
+      "sha256": "118dd8ba968ad80e300d402ebf261426b29f8ef6353fcbfa93b475fde07f3ba9"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/basic_metrics_comparison_v2_vs_gold_326q.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/basic_metrics_comparison_v2_vs_gold_326q.xlsx",
+      "size_bytes": 18090,
+      "sha256": "f9f5c8b83597ab149063b1412bfd5d9b120ef8ddc2f88d133b5e2ad88737fd60"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/gemini_batch/batch_work/batch_state.json",
+      "dest_rel_path": "outputs_wiki18_gold/gemini_batch/batch_work/batch_state.json",
+      "size_bytes": 1046,
+      "sha256": "a02c29152bb470536d9ff88069aa16a6c823e9226bb601df11d12130bc64bdce"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/gemini_batch/batch_work/wave1_gold_gen/input.jsonl",
+      "dest_rel_path": "outputs_wiki18_gold/gemini_batch/batch_work/wave1_gold_gen/input.jsonl",
+      "size_bytes": 2503685,
+      "sha256": "12be79a5b09767ddc1b8d06dc2bef0ff06ebac666d8ec658a310ab24715dcae3"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/gemini_batch/batch_work/wave1_gold_gen/outputs/predictions_000.jsonl",
+      "dest_rel_path": "outputs_wiki18_gold/gemini_batch/batch_work/wave1_gold_gen/outputs/predictions_000.jsonl",
+      "size_bytes": 963266,
+      "sha256": "056e14b8c2cf3dad7273d86f2a22b4190112142a4119e0f5f66324cae21ec4cb"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/gemini_batch/correctness/gold_gemini_correctness_astute_error_logs.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/gemini_batch/correctness/gold_gemini_correctness_astute_error_logs.xlsx",
+      "size_bytes": 102821,
+      "sha256": "8eb3d3af046e0c71a0862516e54298278f23f703a3f06940221e366ed01f01a7"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/gemini_batch/correctness/gold_gemini_correctness_conflict_analysis.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/gemini_batch/correctness/gold_gemini_correctness_conflict_analysis.xlsx",
+      "size_bytes": 60214,
+      "sha256": "0fd414f9f1d37e3910e120f32bf55c94525dbcc731b4f18eecb6a1da76a6447f"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/gemini_batch/correctness/gold_gemini_correctness_error_taxonomy.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/gemini_batch/correctness/gold_gemini_correctness_error_taxonomy.xlsx",
+      "size_bytes": 8881,
+      "sha256": "115b5d789be92e86e6daccb9d19f06d58d1c8d41e5c78da7a86ad062ba0e95e8"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/gemini_batch/em/gold_gemini_em_astute_error_logs.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/gemini_batch/em/gold_gemini_em_astute_error_logs.xlsx",
+      "size_bytes": 172590,
+      "sha256": "75ef46a228e42d4513301fb2c92eb029ca9f5e326d6305874d96a96c94ce47de"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/gemini_batch/em/gold_gemini_em_conflict_analysis.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/gemini_batch/em/gold_gemini_em_conflict_analysis.xlsx",
+      "size_bytes": 60238,
+      "sha256": "efc780d81861a841c85675c9d852c85a4e75bf9200fcf95a1e23d41d86af58fd"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/gemini_batch/em/gold_gemini_em_error_taxonomy.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/gemini_batch/em/gold_gemini_em_error_taxonomy.xlsx",
+      "size_bytes": 8955,
+      "sha256": "735e97cff92e79b9d5ff6790dc46293d454ad8a32e02ed8c54728dee132dbcd1"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/gemini_batch/fullresult.json",
+      "dest_rel_path": "outputs_wiki18_gold/gemini_batch/fullresult.json",
+      "size_bytes": 2899897,
+      "sha256": "6c400e381b1440ed6c91019aa809264e254d110e3f3fdb614f1ae7fa9955b039"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/gemini_batch/gold_gemini_basic_metrics.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/gemini_batch/gold_gemini_basic_metrics.xlsx",
+      "size_bytes": 6658,
+      "sha256": "45301f7660fc0e70a5b4207a8d8a7db07c7bc66b20348e858c00bfb8606c5116"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/gemini_batch/unjudged_results.jsonl",
+      "dest_rel_path": "outputs_wiki18_gold/gemini_batch/unjudged_results.jsonl",
+      "size_bytes": 3196779,
+      "sha256": "e7f875e00b56e14470559ecbe702c2059f0a67c6530d744004b623512f6ddc18"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/judge_batch/batch_state.json",
+      "dest_rel_path": "outputs_wiki18_gold/judge_batch/batch_state.json",
+      "size_bytes": 2026,
+      "sha256": "c401e5529f48f4142b247f5ebd13dce9e9e20e7ef43a2106e614bd47cec1dd2b"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/judge_batch/wave_gold_judge_gemini/input.jsonl",
+      "dest_rel_path": "outputs_wiki18_gold/judge_batch/wave_gold_judge_gemini/input.jsonl",
+      "size_bytes": 2205812,
+      "sha256": "cc5b22e463830eae5d10ec98bb367a66388125937f4424d58063ba030bda8a87"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/judge_batch/wave_gold_judge_gemini/outputs/predictions_000.jsonl",
+      "dest_rel_path": "outputs_wiki18_gold/judge_batch/wave_gold_judge_gemini/outputs/predictions_000.jsonl",
+      "size_bytes": 1509608,
+      "sha256": "1d977f0537368223b60179030fc06762c0421e95164e0d97cb8765be96a7106c"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/judge_batch/wave_gold_judge_qwen/input.jsonl",
+      "dest_rel_path": "outputs_wiki18_gold/judge_batch/wave_gold_judge_qwen/input.jsonl",
+      "size_bytes": 2177705,
+      "sha256": "cbc6ba33fbf0ee272c1e8427e27f90ac8f456d46a8950dc2112e3d9267e35388"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/judge_batch/wave_gold_judge_qwen/outputs/predictions_000.jsonl",
+      "dest_rel_path": "outputs_wiki18_gold/judge_batch/wave_gold_judge_qwen/outputs/predictions_000.jsonl",
+      "size_bytes": 1404728,
+      "sha256": "93360dd0b1d89aea87d268557ff38b812d359d46bc9d2ff79ce151e987385d16"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/paired_comparison_gold_vs_v2.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/paired_comparison_gold_vs_v2.xlsx",
+      "size_bytes": 191645,
+      "sha256": "6c8fde54aff61302a56dfa43b8f035a3a5b3341f6740e8d9ec55b810a07ce511"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/qwen/correctness/gold_qwen_correctness_astute_error_logs.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/qwen/correctness/gold_qwen_correctness_astute_error_logs.xlsx",
+      "size_bytes": 150524,
+      "sha256": "e594834db1656866500ffda0b74af70fb82e61ef685b771fbbe166f5bc3e950a"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/qwen/correctness/gold_qwen_correctness_conflict_analysis.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/qwen/correctness/gold_qwen_correctness_conflict_analysis.xlsx",
+      "size_bytes": 49786,
+      "sha256": "ebf0d53c6ea39e03cf0ea8aa76ddf9ee2d01fc9431679f8b2c79a16c890e4466"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/qwen/correctness/gold_qwen_correctness_error_taxonomy.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/qwen/correctness/gold_qwen_correctness_error_taxonomy.xlsx",
+      "size_bytes": 8938,
+      "sha256": "a9f90e10f00c894bb9af6a85508d00384fa5f095a1988d37ca2323c4712cf7f4"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/qwen/em/gold_qwen_em_astute_error_logs.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/qwen/em/gold_qwen_em_astute_error_logs.xlsx",
+      "size_bytes": 245894,
+      "sha256": "c9587017e78893dee0bcb226e3407daf5a4ddd662e79246389dc960b6cf888d2"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/qwen/em/gold_qwen_em_conflict_analysis.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/qwen/em/gold_qwen_em_conflict_analysis.xlsx",
+      "size_bytes": 49802,
+      "sha256": "c4901972261cdd5c12faf1ff57e95ee59609caf6875fde16c2951becfb79b805"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/qwen/em/gold_qwen_em_error_taxonomy.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/qwen/em/gold_qwen_em_error_taxonomy.xlsx",
+      "size_bytes": 9004,
+      "sha256": "3e190fea125b3297eeb47906fb68b77b649a37ab51986431414a2e4aee23d574"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/qwen/fullresult.json",
+      "dest_rel_path": "outputs_wiki18_gold/qwen/fullresult.json",
+      "size_bytes": 3085127,
+      "sha256": "6b4c46a7360e75fb474b9d5e472a2e9a636f560939c0de6e761425eaf4b10f40"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/qwen/gold_qwen_astute_error_logs.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/qwen/gold_qwen_astute_error_logs.xlsx",
+      "size_bytes": 245894,
+      "sha256": "c9587017e78893dee0bcb226e3407daf5a4ddd662e79246389dc960b6cf888d2"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/qwen/gold_qwen_basic_metrics.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/qwen/gold_qwen_basic_metrics.xlsx",
+      "size_bytes": 6653,
+      "sha256": "d35b0374d386889cf3154ff969e4290ebd51ce73c7cc627021e7524918fa5384"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/qwen/gold_qwen_conflict_analysis.xlsx",
+      "dest_rel_path": "outputs_wiki18_gold/qwen/gold_qwen_conflict_analysis.xlsx",
+      "size_bytes": 49802,
+      "sha256": "c4901972261cdd5c12faf1ff57e95ee59609caf6875fde16c2951becfb79b805"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/qwen/unjudged_results.jsonl",
+      "dest_rel_path": "outputs_wiki18_gold/qwen/unjudged_results.jsonl",
+      "size_bytes": 3394639,
+      "sha256": "fcde6acec9ce550b5c74d120ce4ea593e2c75cc39173dae5ede44e2e0082d943"
+    },
+    {
+      "source_git_path": "outputs_wiki18_gold/shared_retrieval_summary.json",
+      "dest_rel_path": "outputs_wiki18_gold/shared_retrieval_summary.json",
+      "size_bytes": 6137,
+      "sha256": "5a808159e2a1b21bb7f7e233bb760422be8d7c8568b8d563bce6f18b885ec3ea"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/batch_work/batch_state.json",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/batch_work/batch_state.json",
+      "size_bytes": 2005,
+      "sha256": "645dbf65bc9546e4099746a53348330faa7e5d19c27f0511351d3e9d6bad9ffc"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/batch_work/wave1_gen/input.jsonl",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/batch_work/wave1_gen/input.jsonl",
+      "size_bytes": 2078048,
+      "sha256": "058724bb20b03cc5bfe8a643d9f63bab30a610b2c88aab2e0b599c6eedf24591"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/batch_work/wave1_gen/outputs/predictions_000.jsonl",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/batch_work/wave1_gen/outputs/predictions_000.jsonl",
+      "size_bytes": 1525183,
+      "sha256": "118bff27e7bba32f6e7ba35ab7dd61345b0898f5b4799e4fa6e3c3ed5d67812c"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/batch_work/wave2_final/input.jsonl",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/batch_work/wave2_final/input.jsonl",
+      "size_bytes": 4203196,
+      "sha256": "a3e5f02ff2e3a633d43d3e373f38a8117e06418dd95b23a47359813282ed1314"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/batch_work/wave2_final/outputs/predictions_000.jsonl",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/batch_work/wave2_final/outputs/predictions_000.jsonl",
+      "size_bytes": 1427193,
+      "sha256": "80d215efac1bd0110961a3bb8de382961e67e7fa3af8785eaede95c54943881a"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/checkpoints/bioasq_short/checkpoint_retrieval.jsonl",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/checkpoints/bioasq_short/checkpoint_retrieval.jsonl",
+      "size_bytes": 1383462,
+      "sha256": "ab93ed23307c4dface49d19ea20fdf089874b56083ca5a8a7f770324dc0465b6"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/checkpoints/nq/checkpoint_retrieval.jsonl",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/checkpoints/nq/checkpoint_retrieval.jsonl",
+      "size_bytes": 1229850,
+      "sha256": "7d430156ec7a8f798d5e8c09d67e39b01191c68633480293d93538611fe2a2d1"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/checkpoints/popqa/checkpoint_retrieval.jsonl",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/checkpoints/popqa/checkpoint_retrieval.jsonl",
+      "size_bytes": 1243761,
+      "sha256": "8f6a9cc470e9200275e94118bf48e9d8df9e62c8e50bf8509b3f57421f6e576f"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/checkpoints/triviaqa/checkpoint_retrieval.jsonl",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/checkpoints/triviaqa/checkpoint_retrieval.jsonl",
+      "size_bytes": 1239911,
+      "sha256": "f1163b174e2ec06258e16c7b95b45b4b61c51481c43ba86c1673904a6254b1eb"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/correctness/v2_gemini_correctness_astute_error_logs.xlsx",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/correctness/v2_gemini_correctness_astute_error_logs.xlsx",
+      "size_bytes": 245613,
+      "sha256": "34651fec05595931a72f71fd9374938cfc0cb8ca231f8e55a700aa6e91bd7392"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/correctness/v2_gemini_correctness_conflict_analysis.xlsx",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/correctness/v2_gemini_correctness_conflict_analysis.xlsx",
+      "size_bytes": 72754,
+      "sha256": "6c219d33fa81c9b45b576b8231275a7e210df2034c596bd96e90d1b91df9df2e"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/correctness/v2_gemini_correctness_error_taxonomy.xlsx",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/correctness/v2_gemini_correctness_error_taxonomy.xlsx",
+      "size_bytes": 8861,
+      "sha256": "dc03e229c40edf8ff53a3163c3239e230c8a20102f401101c713dccc088b492f"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/em/v2_gemini_em_astute_error_logs.xlsx",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/em/v2_gemini_em_astute_error_logs.xlsx",
+      "size_bytes": 322223,
+      "sha256": "9c2e32b80fa8e0f1f0b71e9cc469b570a96b6e0a52391d0e4a6d0954e2a6c9b9"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/em/v2_gemini_em_conflict_analysis.xlsx",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/em/v2_gemini_em_conflict_analysis.xlsx",
+      "size_bytes": 72802,
+      "sha256": "09160ef961b811b5cf0857f34edf552959370256f2b4b54f9c4b606e44c17ecb"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/em/v2_gemini_em_error_taxonomy.xlsx",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/em/v2_gemini_em_error_taxonomy.xlsx",
+      "size_bytes": 9027,
+      "sha256": "a34e14cb8ebd99eb420cbbc8503329db7d49b54448da407c601322817607f4d2"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/fullresult.json",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/fullresult.json",
+      "size_bytes": 4814191,
+      "sha256": "d1137d593d3031effa2cc75fdfe7572f95db53ccd5731a42e484176d7d5bd1ba"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/unjudged_results.jsonl",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/unjudged_results.jsonl",
+      "size_bytes": 5197323,
+      "sha256": "7b05319036326321cbf5b6a3840105d5e61522bc97172bddfcf3c76e0b9cd090"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/gemini_batch/v2_gemini_basic_metrics.xlsx",
+      "dest_rel_path": "outputs_wiki18_v2/gemini_batch/v2_gemini_basic_metrics.xlsx",
+      "size_bytes": 6939,
+      "sha256": "1182a653e3868cf39328aa3ff3fa3570c9719ec3d4700a23ce86cb7228ae5231"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/judge_batch/batch_state.json",
+      "dest_rel_path": "outputs_wiki18_v2/judge_batch/batch_state.json",
+      "size_bytes": 1033,
+      "sha256": "57f425f1355fc99c38a394938dd64a189d4a57c90aec889576ed4d349dbfcc0d"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/judge_batch/wave3_judge_combined/input.jsonl",
+      "dest_rel_path": "outputs_wiki18_v2/judge_batch/wave3_judge_combined/input.jsonl",
+      "size_bytes": 11527167,
+      "sha256": "e8a3de897f16e6cd92671a7620e7c461ea890e4ea2141ad510bbc863fb5aabec"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/judge_batch/wave3_judge_combined/outputs/predictions_000.jsonl",
+      "dest_rel_path": "outputs_wiki18_v2/judge_batch/wave3_judge_combined/outputs/predictions_000.jsonl",
+      "size_bytes": 7558579,
+      "sha256": "5929a7a5b44baf0be3311e212378e4c1c3bce9387ba771c3fc8548078d08b08d"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/qwen/checkpoints/bioasq_short/checkpoint_retrieval.jsonl",
+      "dest_rel_path": "outputs_wiki18_v2/qwen/checkpoints/bioasq_short/checkpoint_retrieval.jsonl",
+      "size_bytes": 1383462,
+      "sha256": "ab93ed23307c4dface49d19ea20fdf089874b56083ca5a8a7f770324dc0465b6"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/qwen/checkpoints/nq/checkpoint_retrieval.jsonl",
+      "dest_rel_path": "outputs_wiki18_v2/qwen/checkpoints/nq/checkpoint_retrieval.jsonl",
+      "size_bytes": 1229850,
+      "sha256": "7d430156ec7a8f798d5e8c09d67e39b01191c68633480293d93538611fe2a2d1"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/qwen/checkpoints/popqa/checkpoint_retrieval.jsonl",
+      "dest_rel_path": "outputs_wiki18_v2/qwen/checkpoints/popqa/checkpoint_retrieval.jsonl",
+      "size_bytes": 1243761,
+      "sha256": "8f6a9cc470e9200275e94118bf48e9d8df9e62c8e50bf8509b3f57421f6e576f"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/qwen/checkpoints/triviaqa/checkpoint_retrieval.jsonl",
+      "dest_rel_path": "outputs_wiki18_v2/qwen/checkpoints/triviaqa/checkpoint_retrieval.jsonl",
+      "size_bytes": 1239911,
+      "sha256": "f1163b174e2ec06258e16c7b95b45b4b61c51481c43ba86c1673904a6254b1eb"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/qwen/correctness/v2_qwen_correctness_astute_error_logs.xlsx",
+      "dest_rel_path": "outputs_wiki18_v2/qwen/correctness/v2_qwen_correctness_astute_error_logs.xlsx",
+      "size_bytes": 344946,
+      "sha256": "cb0f55a2bffd6caa1e15dadc5989b005262adc66869fefa44fb688eccf82c228"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/qwen/correctness/v2_qwen_correctness_conflict_analysis.xlsx",
+      "dest_rel_path": "outputs_wiki18_v2/qwen/correctness/v2_qwen_correctness_conflict_analysis.xlsx",
+      "size_bytes": 58948,
+      "sha256": "c14942369057b3c9faabdba70d450a1e733b8fe50c1b274ffa3313dddc1e25e9"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/qwen/correctness/v2_qwen_correctness_error_taxonomy.xlsx",
+      "dest_rel_path": "outputs_wiki18_v2/qwen/correctness/v2_qwen_correctness_error_taxonomy.xlsx",
+      "size_bytes": 8917,
+      "sha256": "cbe56030726f0499801f2c174249cf7c890dd3b0fec44b6e789b8bb3cdb693f5"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/qwen/em/v2_qwen_em_astute_error_logs.xlsx",
+      "dest_rel_path": "outputs_wiki18_v2/qwen/em/v2_qwen_em_astute_error_logs.xlsx",
+      "size_bytes": 483637,
+      "sha256": "daaff449e31c98b485d3a25ce0f9b80460cc6cbd0e94c6e1c167c21c1b15ae36"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/qwen/em/v2_qwen_em_conflict_analysis.xlsx",
+      "dest_rel_path": "outputs_wiki18_v2/qwen/em/v2_qwen_em_conflict_analysis.xlsx",
+      "size_bytes": 59019,
+      "sha256": "f9211afd1a49b1b9f95f76dfaa257747bc1f8e4e7885fa78b1da0c3eda685605"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/qwen/em/v2_qwen_em_error_taxonomy.xlsx",
+      "dest_rel_path": "outputs_wiki18_v2/qwen/em/v2_qwen_em_error_taxonomy.xlsx",
+      "size_bytes": 8996,
+      "sha256": "ca53d8d9568d8f565882710d3617cab74f838a6e9fcd6cf894c4220c6cd0ba08"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/qwen/fullresult.json",
+      "dest_rel_path": "outputs_wiki18_v2/qwen/fullresult.json",
+      "size_bytes": 5076517,
+      "sha256": "83af14c673a7de8fae4d91ae9a42531964ccd47f0df681c1abdeb8d9b0187a90"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/qwen/unjudged_results.jsonl",
+      "dest_rel_path": "outputs_wiki18_v2/qwen/unjudged_results.jsonl",
+      "size_bytes": 5485198,
+      "sha256": "9d9813474bcd772ff76ee1deccdd69834020e26f938883170e6d720ad4afb14f"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/qwen/v2_qwen_basic_metrics.xlsx",
+      "dest_rel_path": "outputs_wiki18_v2/qwen/v2_qwen_basic_metrics.xlsx",
+      "size_bytes": 6938,
+      "sha256": "36e5d1832ccdc9d6399b598c462b61a11351283f83555e3bac8eeea8ef2cc869"
+    },
+    {
+      "source_git_path": "outputs_wiki18_v2/shared_retrieval_summary.json",
+      "dest_rel_path": "outputs_wiki18_v2/shared_retrieval_summary.json",
+      "size_bytes": 4648,
+      "sha256": "b2e01e13e6cbbeaca1d42fe38eb4e7ed37acd9f1c59ea2f39d366f410d5be75d"
+    },
+    {
+      "source_git_path": "output 19 12 2026/gemini/astute_error_analysis_15_cases_err01_02_03.md",
+      "dest_rel_path": "references/astute_error_analysis_15_cases_err01_02_03.md",
+      "size_bytes": 176068,
+      "sha256": "e364e8a529cfffdd644afbb9e5a65c9ba33809c2e87b11c92a8eac4bab31697d"
+    },
+    {
+      "source_git_path": "run_wiki18_gold_experiment.py",
+      "dest_rel_path": "references/scripts/run_wiki18_gold_experiment.py",
+      "size_bytes": 69186,
+      "sha256": "f4778b08f8da9872cfdee9485122a989e4d3847455b44e7917fa3aae116dfd30"
+    },
+    {
+      "source_git_path": "eval/compare_gold_vs_baseline.py",
+      "dest_rel_path": "references/scripts/compare_gold_vs_baseline.py",
+      "size_bytes": 35007,
+      "sha256": "6a8cf8304f357278ce1ac117aa9a38b0f4a95d8957900b745b991996d195e470"
+    },
+    {
+      "source_git_path": "eval/export_basic_metrics_gold_vs_v2.py",
+      "dest_rel_path": "references/scripts/export_basic_metrics_gold_vs_v2.py",
+      "size_bytes": 23615,
+      "sha256": "81beffd05f1794ffbfde296133894be0acd5ba8a6d18a252fa72dca522c38bfa"
+    },
+    {
+      "source_git_path": "tests/test_gold_experiment.py",
+      "dest_rel_path": "references/scripts/test_gold_experiment.py",
+      "size_bytes": 9787,
+      "sha256": "136beae749458d6f9d88f9cfe3bbe13ad08ba7959cfe8e9771a7d20ab6994729"
+    }
+  ]
+}
