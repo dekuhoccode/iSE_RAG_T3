@@ -1,0 +1,3732 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-24T15:34:22.190564+00:00",
+    "experiment": "nam_both_incorrect_prompt_rerun",
+    "model": "gemini-3.1-flash-lite",
+    "judge_model": "gemini-3.8-flash",
+    "location": "global",
+    "temperature": 0.0,
+    "astute_t": 1,
+    "datasets": [
+      "nq",
+      "triviaqa",
+      "bioasq_short",
+      "popqa"
+    ],
+    "modes": [
+      "no_rag",
+      "standard_rag",
+      "astute_rag"
+    ],
+    "selected_retriever": "dense",
+    "top_k": 5,
+    "subset_size": 59,
+    "selection_summary": {
+      "baseline_path": "outputs_benchmark\\2026-12-21_16-01-39_gemini-3.1-flash-lite_400q_merged\\fullresult.json",
+      "baseline_sha256": "baf70c57f46df394c523c96dc7e1c19d0c37ec78db7e8005a099a07481cd7ba0",
+      "baseline_total_questions": 400,
+      "selection_criterion": "no_rag.correctness < 0.8 AND standard_rag.correctness < 0.8",
+      "selected_count": 59,
+      "by_dataset": {
+        "nq": 21,
+        "triviaqa": 4,
+        "bioasq_short": 4,
+        "popqa": 30
+      },
+      "alternative_em_criterion_count": 81,
+      "intersection_corr_and_em_count": 56,
+      "only_in_corr_criterion_count": 3,
+      "only_in_corr_criterion_ids": [
+        "nq::nq_val_2661",
+        "nq::nq_val_3127",
+        "popqa::popqa_2589947"
+      ],
+      "only_in_em_criterion_count": 25,
+      "only_in_em_criterion_note": "Các câu này bị EM==0 do lệch định dạng chuỗi (vd: 'Shinzo Abe' vs 'Prime Minister Shinzo Abe', 'HER2' vs 'HER-2'), thực tế LLM Judge đã chấm đúng ngữ nghĩa (Correctness >= 0.8) ở ít nhất 1 trong 2 baseline."
+    },
+    "method": "no_rag",
+    "method_label": "No RAG",
+    "prompt_details": {
+      "changed": true,
+      "old_sha256": "1a1ae46a9e616e728c4e77d3d2f7354903f0f92e11f0b315063eaff56eaef240",
+      "new_sha256": "963f25685eac9198411b1051ccd783311a6c57bd19b9b3cbd9faa9eafe19ce1a",
+      "old_template": "Answer the following question concisely and accurately.\nPlace only the concise final answer between <ANSWER> and </ANSWER> tags.\n\nQuestion: {question}\nResponse:",
+      "new_template": "Answer the following question accurately using your own internal knowledge.\n\nInstructions:\n* Think carefully step by step before answering: recall relevant facts from your internal knowledge, verify key details, and consider the most likely entity or interpretation if the question is brief or ambiguous.\n* Make a genuine effort to provide a well-grounded answer based on what you reliably know, and avoid defaulting to 'I don't know' unless you genuinely have no reliable knowledge to support an answer.\n* Do NOT fabricate, guess randomly, or invent unsupported facts. Only state 'I don't know' if you truly lack reliable internal knowledge about the question.\n* After brief reasoning, place ONLY the concise, well-supported final answer inside a single <ANSWER> and </ANSWER> tag pair at the very end.\n\nQuestion: {question}\nResponse:",
+      "versions": [
+        [
+          "Old (Baseline)",
+          "Answer the following question concisely and accurately.\nPlace only the concise final answer between <ANSWER> and </ANSWER> tags.\n\nQuestion: {question}\nResponse:"
+        ],
+        [
+          "New (Prompt V2)",
+          "Answer the following question accurately using your own internal knowledge.\n\nInstructions:\n* Think carefully step by step before answering: recall relevant facts from your internal knowledge, verify key details, and consider the most likely entity or interpretation if the question is brief or ambiguous.\n* Make a genuine effort to provide a well-grounded answer based on what you reliably know, and avoid defaulting to 'I don't know' unless you genuinely have no reliable knowledge to support an answer.\n* Do NOT fabricate, guess randomly, or invent unsupported facts. Only state 'I don't know' if you truly lack reliable internal knowledge about the question.\n* After brief reasoning, place ONLY the concise, well-supported final answer inside a single <ANSWER> and </ANSWER> tag pair at the very end.\n\nQuestion: {question}\nResponse:"
+        ]
+      ]
+    },
+    "summary_old": {
+      "n": 59,
+      "em": 0.03389830508474576,
+      "em_pass": 2,
+      "correctness": 0.03559322033898305,
+      "corr_pass": 0,
+      "corr_pass_rate": 0.0,
+      "faithfulness": null,
+      "idk_count": 0,
+      "idk_rate": 0.0,
+      "avg_answer_words": 5.898305084745763,
+      "answer_tag_count": 58,
+      "truncated_count": 0,
+      "grounding_buckets": {
+        "IDK_Abstention": 0,
+        "Faithful_Ge_0.8": 0,
+        "Partial_0.5_0.8": 0,
+        "Memory_Leak_Right_Faith_Lt_0.5": 0,
+        "Hallucination_Wrong_Faith_Lt_0.5": 0,
+        "N/A": 59
+      }
+    },
+    "summary_new": {
+      "n": 59,
+      "em": 0.11864406779661017,
+      "em_pass": 7,
+      "correctness": 0.1271186440677966,
+      "corr_pass": 6,
+      "corr_pass_rate": 0.1016949152542373,
+      "faithfulness": null,
+      "idk_count": 0,
+      "idk_rate": 0.0,
+      "avg_answer_words": 11.694915254237289,
+      "answer_tag_count": 59,
+      "truncated_count": 0,
+      "grounding_buckets": {
+        "IDK_Abstention": 0,
+        "Faithful_Ge_0.8": 0,
+        "Partial_0.5_0.8": 0,
+        "Memory_Leak_Right_Faith_Lt_0.5": 0,
+        "Hallucination_Wrong_Faith_Lt_0.5": 0,
+        "N/A": 59
+      }
+    },
+    "delta": {
+      "em": 0.0847457627118644,
+      "correctness": 0.09152542372881356,
+      "corr_pass": 6,
+      "corr_pass_rate": 0.1016949152542373,
+      "faithfulness": null,
+      "idk_count": 0,
+      "idk_rate": 0.0
+    }
+  },
+  "results": [
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_3016",
+      "question_type": "",
+      "question": "the grand tour season 2 episode 2 celebrity guests",
+      "ground_truth": {
+        "value": "Brian Wilson",
+        "aliases": [
+          "Brian Wilson",
+          "Kevin Pietersen, Brian Wilson",
+          "Abbie Eaton",
+          "Kevin Pietersen"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Kevin Pietersen and Brian Lara",
+        "ok": true,
+        "metrics": {
+          "em": 1.0,
+          "faithfulness": null,
+          "correctness": 0.5
+        },
+        "judge_reasons": "The prediction is not supported by the empty retrieval source. In terms of correctness, it correctly identifies Kevin Pietersen as one of the guests, but incorrectly names Brian Lara instead of Brian Wilson.",
+        "raw_output": "To determine the celebrity guests for *The Grand Tour* Season 2, Episode 2, titled \"The Falls Guys,\" I recall the following:\n\n1.  **Format Change:** In Season 2, *The Grand Tour* introduced a segment called \"Celebrity Face Off,\" where two celebrities with a common theme competed against each other on a track.\n2.  **Episode 2 Details:** The second episode of the second season featured a theme of \"cricket players.\"\n3.  **The Guests:** The two celebrities invited to compete were former English cricketer Kevin Pietersen and former South African cricketer Brian Lara.\n\nReasoning: The episode featured a head-to-head challenge between two famous cricketers, Kevin Pietersen and Brian Lara, as part of the \"Celebrity Face Off\" segment.\n\n<ANSWER>Kevin Pietersen and Brian Lara</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 180,
+          "completion_tokens": 182,
+          "thoughts_tokens": null,
+          "total_tokens": 362
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Kiefer Sutherland and Luke Evans",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported. Furthermore, the prediction is incorrect as Kiefer Sutherland and Luke Evans were guests in episode 3, whereas the guests for season 2 episode 2 were Brian Wilson and Kevin Pietersen.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 1.0,
+        "delta_correctness": 0.5,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_2771",
+      "question_type": "",
+      "question": "where did the christmas tree at rockefeller center come from",
+      "ground_truth": {
+        "value": "State College, PA",
+        "aliases": [
+          "State College, PA"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "The Rockefeller Center Christmas tree does not come from a single permanent location; it is sourced annually from different private properties or forests, primarily across the Northeastern United States and occasionally Canada, based on the specific size and quality requirements for that year.",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is not supported by any provided text. Additionally, the prediction gives a general explanation about sourcing rather than identifying the specific location specified in the Ground Truth (State College, PA).",
+        "raw_output": "To determine the origin of the Rockefeller Center Christmas tree, it is important to note that the tree is selected annually from various locations, primarily in the Northeastern United States and occasionally Canada.\n\n1.  **Selection Process:** The head gardener at Rockefeller Center scouts for potential trees throughout the year. The criteria include height (usually 75–90 feet), fullness, and the ability to withstand the weight of the decorations.\n2.  **Geographic Range:** Historically, the trees have come from states such as New York, New Jersey, Pennsylvania, Connecticut, Vermont, and Massachusetts. Occasionally, trees have been sourced from as far away as Ottawa, Canada.\n3.  **Current/Recent Examples:**\n    *   The 2024 tree came from West Stockbridge, Massachusetts.\n    *   The 2023 tree came from Vestal, New York.\n    *   The 2022 tree came from Queensbury, New York.\n4.  **Conclusion:** There is no single permanent source; the tree is donated or purchased from a different private property or forest each year based on the specific needs of the display.\n\n<ANSWER>The Rockefeller Center Christmas tree does not come from a single permanent location; it is sourced annually from different private properties or forests, primarily across the Northeastern United States and occasionally Canada, based on the specific size and quality requirements for that year.</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 180,
+          "completion_tokens": 292,
+          "thoughts_tokens": null,
+          "total_tokens": 472
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "The Christmas tree at Rockefeller Center is typically donated by a private landowner from the northeastern United States, most frequently from states like New York, New Jersey, Connecticut, or Pennsylvania.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.2
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the Prediction is entirely unsupported by the provided context. For correctness, the Ground Truth specifies a particular origin (\"State College, PA\"), whereas the Prediction only gives a vague, general explanation of where trees typically come from, though it does mention Pennsylvania as one of several possibilities.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": -0.2,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_2233",
+      "question_type": "",
+      "question": "how many seasons of ray donovan has there been",
+      "ground_truth": {
+        "value": "5",
+        "aliases": [
+          "5"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "7",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported. Additionally, the prediction of 7 seasons does not match the ground truth of 5.",
+        "raw_output": "To determine the number of seasons of the television series *Ray Donovan*, I recall the following:\n\n1.  *Ray Donovan* is a crime drama series that aired on Showtime.\n2.  The series premiered in 2013 and concluded its original run with its seventh season, which ended in January 2020.\n3.  Following the cancellation of the series after the seventh season, a feature-length film titled *Ray Donovan: The Movie* was produced to conclude the storylines left open by the abrupt ending of the seventh season.\n4.  There were no further seasons produced after the seventh.\n\nTherefore, there were seven seasons of *Ray Donovan*.\n\n<ANSWER>7</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 179,
+          "completion_tokens": 149,
+          "thoughts_tokens": null,
+          "total_tokens": 328
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "7",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction contradicts the provided ground truth of 5 seasons. Additionally, the retrieval source is empty, providing no support for the prediction.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_2418",
+      "question_type": "",
+      "question": "who was the ottoman governor who led egypt in the years following the napoleonic wars",
+      "ground_truth": {
+        "value": "Husrev Pasha",
+        "aliases": [
+          "Husrev Pasha",
+          "Isma'il Pasha and Tewfik Pasha"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Muhammad Ali Pasha",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported by the provided context. Furthermore, the prediction does not match the ground truth, which specifies Husrev Pasha.",
+        "raw_output": "To identify the Ottoman governor of Egypt following the Napoleonic Wars, we must look at the period immediately after the French withdrawal (1801) and the subsequent consolidation of power.\n\n1.  **Context:** Napoleon Bonaparte invaded Egypt in 1798. The French forces were eventually expelled by a combination of British and Ottoman forces by 1801.\n2.  **Power Vacuum:** Following the French departure, there was a power struggle between the Ottoman Empire, the Mamluks, and the British.\n3.  **Rise of Muhammad Ali:** In the chaos that followed, an Albanian commander serving in the Ottoman army, Muhammad Ali Pasha, rose to prominence. He was appointed the *Wali* (governor) of Egypt by the Ottoman Sultan Selim III in 1805.\n4.  **Post-Napoleonic Era:** The Napoleonic Wars in Europe concluded definitively in 1815 (Battle of Waterloo). During this entire period and for decades afterward, Muhammad Ali Pasha remained the governor of Egypt, effectively establishing a dynasty that ruled until 1952. He is widely recognized as the modernizer of Egypt and the ruler who consolidated power in the years following the French occupation.\n\nTherefore, the Ottoman governor who led Egypt during and after the Napoleonic Wars was Muhammad Ali Pasha.\n\n<ANSWER>Muhammad Ali Pasha</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 186,
+          "completion_tokens": 286,
+          "thoughts_tokens": null,
+          "total_tokens": 472
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Muhammad Ali Pasha",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported by any provided text. Additionally, the prediction does not match the ground truth.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_130",
+      "question_type": "",
+      "question": "what percentage of sunlight is captured by plants to convert it into food energy",
+      "ground_truth": {
+        "value": "45%",
+        "aliases": [
+          "3 to 6%",
+          "45%"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "1% to 2%",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported. Additionally, the prediction of \"1% to 2%\" does not match the ground truth of 45% (or the accepted range of 3 to 6%).",
+        "raw_output": "To determine the percentage of sunlight captured by plants for conversion into food energy (photosynthesis), we look at the efficiency of the process known as photosynthetic efficiency.\n\n1.  **Total Solar Radiation:** Plants receive a broad spectrum of solar radiation. However, plants can only utilize a specific portion of this spectrum, known as Photosynthetically Active Radiation (PAR), which accounts for about 45-50% of total incoming solar energy.\n2.  **Absorption and Conversion:** Even within the PAR range, plants do not absorb all light; some is reflected or passes through the leaves. Furthermore, the biochemical process of converting light energy into chemical energy (glucose) is subject to thermodynamic limitations.\n3.  **Net Efficiency:** In natural ecosystems, the efficiency of converting total incident sunlight into net primary production (biomass) is typically very low. Most studies estimate that plants convert roughly 1% to 2% of the total solar energy reaching the Earth's surface into chemical energy. Under ideal laboratory conditions or in highly productive crops, this efficiency can reach up to 3-5%, but it rarely exceeds this due to the metabolic costs of respiration and the physical limitations of the photosynthetic apparatus.\n\nTherefore, the generally accepted range for the conversion of total incident sunlight into stored chemical energy by plants is approximately 1% to 2%.\n\n<ANSWER>1% to 2%</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 183,
+          "completion_tokens": 286,
+          "thoughts_tokens": null,
+          "total_tokens": 469
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Approximately 1% to 2%",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported. The prediction of 1% to 2% also does not match the ground truth of 45% (or the acceptable alias of 3 to 6%).",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_2465",
+      "question_type": "",
+      "question": "who is the winner of bigg boss kannada season",
+      "ground_truth": {
+        "value": "Chandan Shetty",
+        "aliases": [
+          "Chandan Shetty",
+          "rapper Chandan Shetty"
+        ],
+        "target_doc_ids": [
+          "doc0449"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Karthik Mahesh (Season 10)",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported by the context. Additionally, the prediction names Karthik Mahesh instead of the ground truth winner, Chandan Shetty.",
+        "raw_output": "To determine the winner of *Bigg Boss Kannada*, it is necessary to clarify that the show has had multiple seasons. Since the question asks for \"the winner\" without specifying a season, I will provide the list of winners for all completed seasons of the show:\n\n1.  **Season 1:** Vijay Raghavendra\n2.  **Season 2:** Akul Balaji\n3.  **Season 3:** Shruthi\n4.  **Season 4:** Pratham\n5.  **Season 5:** Chandan Shetty\n6.  **Season 6:** Shashi Kumar\n7.  **Season 7:** Shine Shetty\n8.  **Season 8:** Manju Pavagada\n9.  **Season 9:** Roopesh Shetty\n10. **Season 10:** Karthik Mahesh\n\nAs the question is general, providing the most recent winner (Season 10) is the standard interpretation for \"the winner.\"\n\n<ANSWER>Karthik Mahesh (Season 10)</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 180,
+          "completion_tokens": 217,
+          "thoughts_tokens": null,
+          "total_tokens": 397
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Karthik Mahesh",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported by it. Furthermore, the prediction identifies Karthik Mahesh as the winner, which does not match the ground truth of Chandan Shetty.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_2932",
+      "question_type": "",
+      "question": "when is the new tappan zee bridge going to be finished",
+      "ground_truth": {
+        "value": "by June 15, 2018",
+        "aliases": [
+          "June 15, 2018",
+          "by June 15, 2018"
+        ],
+        "target_doc_ids": [
+          "doc0548"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "The new Tappan Zee Bridge (the Governor Mario M. Cuomo Bridge) was finished in September 2018, when the second span opened to traffic.",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported by the source. Furthermore, the prediction states September 2018, which conflicts with the ground truth date of June 15, 2018.",
+        "raw_output": "The new Tappan Zee Bridge, officially named the Governor Mario M. Cuomo Bridge, was a major infrastructure project spanning the Hudson River in New York. \n\n1.  **Construction Timeline:** The project began in 2013.\n2.  **Completion Status:** The bridge was constructed in two phases. The first span (northbound/westbound traffic) opened to traffic on August 25, 2017. The second span (southbound/eastbound traffic) opened to traffic on September 8, 2018.\n3.  **Conclusion:** With the opening of the second span in September 2018, the project was considered finished and fully operational.\n\n<ANSWER>The new Tappan Zee Bridge (the Governor Mario M. Cuomo Bridge) was finished in September 2018, when the second span opened to traffic.</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 181,
+          "completion_tokens": 186,
+          "thoughts_tokens": null,
+          "total_tokens": 367
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "October 6, 2018",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported by any provided text. Additionally, the prediction does not match the ground truth date.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_2661",
+      "question_type": "",
+      "question": "tad the lost explorer and the secret of king midas english cast",
+      "ground_truth": {
+        "value": "Ariel Winter as Sara Lavrof",
+        "aliases": [
+          "Cheech Marin as Freddy",
+          "Fiona Glascott",
+          "Bruce Mackinnon as the mummy",
+          "Ariel Winter as Sara Lavrof",
+          "Liza Ross as Grandma",
+          "Lewis MacLeod",
+          "Adam Jones as Max Morden"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Trevor White (Tad Stones), Amber Goldfarb (Tiffany), Joseph Balderrama (Jack Rackham), and Adam Nixon (The Mummy).",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is completely empty, so the Prediction cannot be supported by it, resulting in a faithfulness score of 0.0. Furthermore, none of the cast members listed in the Prediction match the Ground Truth, leading to a correctness score of 0.0.",
+        "raw_output": "To identify the English voice cast for the film *Tad the Lost Explorer and the Secret of King Midas* (also known as *Tadeo Jones 2: El secreto del Rey Midas*), it is important to note that the film is a Spanish production. While the original Spanish version features actors like Óscar Barberán, the English-language dub (often produced for international distribution) features a different cast.\n\nThe primary English voice cast for this film includes:\n\n*   **Tad Stones:** Trevor White\n*   **Sara Lavrof:** Alexandra Jiménez (in some international versions) or various voice actors depending on the specific regional dub. However, in the widely distributed English version, the lead role of Tad is voiced by **Trevor White**.\n*   **Tiffany:** Amber Goldfarb\n*   **Jack Rackham:** Joseph Balderrama\n*   **The Mummy:** Adam Nixon\n\nThe English dubbing for this production was handled by various studios depending on the territory, but Trevor White is the credited voice for the protagonist, Tad, in the primary English-language release.\n\n<ANSWER>Trevor White (Tad Stones), Amber Goldfarb (Tiffany), Joseph Balderrama (Jack Rackham), and Adam Nixon (The Mummy).</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 182,
+          "completion_tokens": 261,
+          "thoughts_tokens": null,
+          "total_tokens": 443
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Trevor White, Joseph Balderrama, and Lewis MacLeod",
+        "metrics": {
+          "em": 1.0,
+          "faithfulness": null,
+          "correctness": 0.4
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction cannot be supported by it, resulting in a faithfulness score of 0.0. For correctness, Lewis MacLeod is listed in the Ground Truth, but the other names mentioned in the prediction do not appear in the provided Ground Truth list, representing a partial match.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": -1.0,
+        "delta_correctness": -0.4,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_3560",
+      "question_type": "",
+      "question": "where is most of the worlds gold held",
+      "ground_truth": {
+        "value": "United States",
+        "aliases": [
+          "United States"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Most of the world's gold is held by private individuals (primarily in the form of jewelry, with India being a major holder) and by central banks (with the United States holding the largest official reserves).",
+        "ok": true,
+        "metrics": {
+          "em": 1.0,
+          "faithfulness": null,
+          "correctness": 0.9
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction cannot be supported by it, resulting in a faithfulness score of 0.0. The prediction correctly identifies the United States as holding the largest official reserves, accurately capturing the core answer from the ground truth while adding relevant context.",
+        "raw_output": "To determine where most of the world's gold is held, one must consider the different forms in which gold is stored:\n\n1.  **Central Bank Reserves:** A significant portion of the world's above-ground gold is held by central banks and international organizations (like the IMF) as part of their foreign exchange reserves. The United States holds the largest official gold reserve in the world, primarily stored at the United States Bullion Depository (Fort Knox) and other Federal Reserve facilities.\n2.  **Private Investment and Jewelry:** A larger portion of the world's gold is held by private individuals and institutions in the form of jewelry, coins, and bullion bars. India is widely recognized as having one of the largest private holdings of gold, largely in the form of jewelry held by households.\n3.  **Exchange-Traded Funds (ETFs) and Vaults:** Significant quantities of gold are held in specialized high-security vaults, such as those in London (the London Bullion Market Association vaults) and Switzerland, which serve as global hubs for gold trading and storage.\n\nWhen aggregating all forms (official reserves, private jewelry, and investment holdings), the majority of the world's gold is held by private individuals (mostly in the form of jewelry) and central banks. Geographically, the largest concentrations of stored gold are found in the United States (official reserves) and in major Asian markets like India and China (private holdings).\n\n<ANSWER>Most of the world's gold is held by private individuals (primarily in the form of jewelry, with India being a major holder) and by central banks (with the United States holding the largest official reserves).</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 177,
+          "completion_tokens": 343,
+          "thoughts_tokens": null,
+          "total_tokens": 520
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "In central bank reserves and private jewelry/investments.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported by the provided context. Additionally, the prediction fails to match the ground truth, answering with holding categories rather than the geographical location (United States).",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Fixed",
+        "delta_em": 1.0,
+        "delta_correctness": 0.9,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_3108",
+      "question_type": "",
+      "question": "communities of similar organisms found in a particular environment are called",
+      "ground_truth": {
+        "value": "species",
+        "aliases": [
+          "habitat",
+          "species"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "biome",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported by it. Additionally, the prediction \"biome\" does not match the ground truth (\"species\" or \"habitat\").",
+        "raw_output": "To determine the correct term for communities of similar organisms found in a particular environment, we can look at ecological terminology:\n\n1.  **Population:** Refers to a group of individuals of the *same* species living in a specific area.\n2.  **Community:** Refers to an assemblage of *different* populations of species living and interacting in a particular area.\n3.  **Ecosystem:** Includes the community of living organisms (biotic) interacting with the non-living (abiotic) components of their environment.\n4.  **Biome:** A large geographical area characterized by specific climate conditions and the types of plant and animal communities that have adapted to that environment (e.g., tundra, tropical rainforest).\n\nThe question asks for \"communities of similar organisms found in a particular environment.\" In ecological hierarchy, when referring to the collective group of organisms that share a specific environment and are adapted to its conditions on a large scale, the term is a **biome**. If the question refers to the biological component of an ecosystem, it is a **community**. However, given the phrasing \"communities of similar organisms found in a particular environment,\" it most accurately describes a **biome**.\n\n<ANSWER>biome</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 180,
+          "completion_tokens": 249,
+          "thoughts_tokens": null,
+          "total_tokens": 429
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "biocenosis",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported. Additionally, the prediction \"biocenosis\" does not match the ground truth \"species\" (or \"habitat\").",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_881",
+      "question_type": "",
+      "question": "when does flash come back on season 4 episode 17",
+      "ground_truth": {
+        "value": "May 1, 2018",
+        "aliases": [
+          "April 10, 2018",
+          "May 1, 2018"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Barry Allen is already present and active as The Flash throughout the entirety of season 4, episode 17; he does not return in this episode because he had already returned in the season premiere.",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction misunderstood the question, which was asking for the air date of the episode after a hiatus, and instead answered regarding the character's in-universe return. Furthermore, there is no retrieval source provided to support the claim.",
+        "raw_output": "To determine when Barry Allen (The Flash) returns in *The Flash* season 4, episode 17, titled \"Null and Annoyed,\" we must look at the context of the season.\n\n1.  **Context:** In the early part of Season 4, Barry Allen was trapped in the Speed Force. However, he returned in the very first episode of the season (\"The Flash Reborn\").\n2.  **Episode 17 Specifics:** By the time the series reaches episode 17, Barry Allen has been back for a significant portion of the season. The plot of \"Null and Annoyed\" focuses on Barry and Ralph Dibny (the Elongated Man) attempting to stop a meta-human named Janet Petty (Null) who can manipulate gravity.\n3.  **Conclusion:** Since Barry Allen is already present and active as The Flash throughout the entirety of episode 17, there is no \"return\" moment in this specific episode. He is a main character participating in the episode's events from the beginning.\n\n<ANSWER>Barry Allen is already present and active as The Flash throughout the entirety of season 4, episode 17; he does not return in this episode because he had already returned in the season premiere.</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 182,
+          "completion_tokens": 262,
+          "thoughts_tokens": null,
+          "total_tokens": 444
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "At the beginning of the episode, during the opening scene.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely ungrounded. Furthermore, the prediction misinterpreted the question (which was asking for the broadcast air date of the episode) and provided an incorrect answer.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_3127",
+      "question_type": "",
+      "question": "who win road march in trinidad and tobago",
+      "ground_truth": {
+        "value": "Superblue",
+        "aliases": [
+          "Machel Montano",
+          "Superblue"
+        ],
+        "target_doc_ids": [
+          "doc0973"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Machel Montano, Bunji Garlin, and Lyrikal",
+        "ok": true,
+        "metrics": {
+          "em": 1.0,
+          "faithfulness": null,
+          "correctness": 0.5
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction cannot be supported by it. For correctness, the prediction correctly includes Machel Montano (an accepted alias in the ground truth), but also adds extra names (Bunji Garlin and Lyrikal).",
+        "raw_output": "To determine the winner of the Road March title in Trinidad and Tobago, one must look at the annual results of the competition held during the Carnival season. The Road March title is awarded to the song that is played most frequently at the official judging points during the two days of the Carnival parade (Monday and Tuesday).\n\nThe most recent winner of the Road March title (for Carnival 2024) is Machel Montano, Bunji Garlin, and Lyrikal for their song \"Dyke.\"\n\nHistorically, the title has been dominated by artists like Lord Kitchener, Superblue, Machel Montano, and Fay-Ann Lyons. Because the winner changes annually based on the popularity of songs during the specific Carnival season, the answer refers to the most recent champion.\n\n<ANSWER>Machel Montano, Bunji Garlin, and Lyrikal</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 179,
+          "completion_tokens": 179,
+          "thoughts_tokens": null,
+          "total_tokens": 358
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Machel Montano, Bunji Garlin, and Lyrikal",
+        "metrics": {
+          "em": 1.0,
+          "faithfulness": null,
+          "correctness": 0.3
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported by the provided context. Regarding correctness, while Machel Montano is mentioned in the ground truth's aliases, the primary answer (Superblue) is omitted, and other artists not listed in the ground truth are included.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.2,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_418",
+      "question_type": "",
+      "question": "criminal minds what episode does jj find out she pregnant",
+      "ground_truth": {
+        "value": "in April 2011",
+        "aliases": [
+          "in April 2011",
+          "The Crossing"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Season 3, Episode 14, \"Damaged\"",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported. Furthermore, the prediction identifies Season 3, Episode 14, \"Damaged\", which does not match the ground truth (\"The Crossing\").",
+        "raw_output": "To determine the episode where JJ (Jennifer Jareau) discovers she is pregnant in *Criminal Minds*, we look at the show's timeline:\n\n1.  **Context:** JJ's first pregnancy occurs during the show's early seasons. She begins a relationship with Will LaMontagne Jr. in Season 2.\n2.  **Timeline:** In Season 3, Episode 14, titled \"Damaged,\" JJ reveals to Will that she is pregnant.\n3.  **Verification:** This pregnancy leads to the birth of their first son, Henry LaMontagne, which occurs later in the season in the episode \"The Crossing\" (Season 3, Episode 18).\n\nTherefore, the discovery/revelation happens in Season 3, Episode 14.\n\n<ANSWER>Season 3, Episode 14, \"Damaged\"</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 179,
+          "completion_tokens": 183,
+          "thoughts_tokens": null,
+          "total_tokens": 362
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Season 6, Episode 18, \"Lauren\"",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction cannot be substantiated by it. Additionally, the prediction cites Season 6, Episode 18 (\"Lauren\"), which does not match the ground truth of \"The Crossing\".",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_379",
+      "question_type": "",
+      "question": "when is the publishers clearing house sweepstakes drawing",
+      "ground_truth": {
+        "value": "just after the Super Bowl",
+        "aliases": [
+          "just after the Super Bowl"
+        ],
+        "target_doc_ids": [
+          "doc1035"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Publishers Clearing House does not have a single, fixed drawing date; instead, they conduct multiple sweepstakes throughout the year with various entry deadlines and drawing dates determined by the specific promotion currently active.",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is completely empty, meaning the prediction cannot be supported by it. Furthermore, the prediction does not match the Ground Truth, which specifies that the drawing is just after the Super Bowl.",
+        "raw_output": "Publishers Clearing House (PCH) does not have a single, fixed annual drawing date. Instead, PCH operates a continuous series of sweepstakes with various entry deadlines and drawing dates throughout the year.\n\nThe company frequently promotes \"Special Early Look\" events, which are specific dates where they announce a winner for a major prize (such as the \"Forever Prize\"). These dates are determined by the specific sweepstakes promotion currently active. Because PCH runs multiple sweepstakes simultaneously—ranging from smaller cash prizes to their flagship multi-million dollar awards—there is no universal calendar date for \"the\" drawing. Winners are selected through random drawings conducted by an independent judging organization, and the specific dates are governed by the official rules of each individual sweepstakes entry period.\n\n<ANSWER>Publishers Clearing House does not have a single, fixed drawing date; instead, they conduct multiple sweepstakes throughout the year with various entry deadlines and drawing dates determined by the specific promotion currently active.</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 178,
+          "completion_tokens": 198,
+          "thoughts_tokens": null,
+          "total_tokens": 376
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "There is no single fixed date; drawings occur periodically throughout the year for various prizes, with major SuperPrize events held multiple times annually.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, meaning the Prediction is not supported by any provided source. Additionally, the Prediction does not match the Ground Truth, which specifically states the drawing occurs just after the Super Bowl.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_396",
+      "question_type": "",
+      "question": "what does istj mean in a personality test",
+      "ground_truth": {
+        "value": "Extroverted Thinking (Te)",
+        "aliases": [
+          "Introverted Sensing (Si)",
+          "Introverted Feeling (Fi)",
+          "Extroverted Intuition (Ne)",
+          "Extroverted Thinking (Te)"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "ISTJ stands for Introversion, Sensing, Thinking, and Judging. It is one of the 16 personality types identified by the Myers-Briggs Type Indicator (MBTI), describing individuals who are typically practical, detail-oriented, organized, and logical.",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is not grounded in the provided source. Additionally, the prediction defines the acronym ISTJ rather than listing the cognitive functions specified in the Ground Truth.",
+        "raw_output": "The term **ISTJ** is one of the 16 personality types derived from the Myers-Briggs Type Indicator (MBTI), a framework based on the psychological theories of Carl Jung. The acronym stands for the following four preferences:\n\n1.  **I (Introversion):** Indicates that the individual tends to be energized by spending time alone or in small groups, rather than in large social settings.\n2.  **S (Sensing):** Indicates that the individual focuses on concrete facts, details, and present realities rather than abstract theories or future possibilities.\n3.  **T (Thinking):** Indicates that the individual makes decisions based on logic, objective analysis, and consistency rather than personal values or the feelings of others.\n4.  **J (Judging):** Indicates that the individual prefers structure, planning, and organization, favoring a scheduled and controlled approach to life over spontaneity.\n\nPeople with the ISTJ personality type are often referred to as \"The Inspector\" or \"The Logistician.\" They are typically characterized as responsible, detail-oriented, dependable, and practical individuals who value tradition, order, and hard work.\n\n<ANSWER>ISTJ stands for Introversion, Sensing, Thinking, and Judging. It is one of the 16 personality types identified by the Myers-Briggs Type Indicator (MBTI), describing individuals who are typically practical, detail-oriented, organized, and logical.</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 178,
+          "completion_tokens": 292,
+          "thoughts_tokens": null,
+          "total_tokens": 470
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "ISTJ stands for Introverted, Sensing, Thinking, and Judging; it represents a personality type characterized by practicality, reliability, and a strong sense of duty.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.2
+        },
+        "judge_reasons": "The Retrieval Source is completely empty, meaning the prediction is entirely unsupported by the provided source. In terms of correctness, while the prediction gives the standard definition of the acronym ISTJ, it does not match the Ground Truth, which specifically identifies the cognitive functions associated with the type (Si, Te, Fi, Ne).",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": -0.2,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_511",
+      "question_type": "",
+      "question": "when did we first put a rover on mars",
+      "ground_truth": {
+        "value": "January 2004",
+        "aliases": [
+          "January 2004"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "July 1997",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported by it. Furthermore, the prediction (July 1997) does not match the provided ground truth (January 2004).",
+        "raw_output": "To determine when the first rover was put on Mars, I need to recall the history of Mars exploration missions:\n\n1.  **Sojourner:** The *Mars Pathfinder* mission landed on Mars on July 4, 1997. It carried the *Sojourner* rover, which was the first wheeled vehicle to operate on the surface of Mars.\n2.  **Previous attempts:** The Soviet Union's *Mars 2* and *Mars 3* missions (1971) carried small \"Prop-M\" rovers (skis rather than wheels), but *Mars 2* crashed and *Mars 3* failed shortly after landing, never successfully deploying its rover.\n3.  **Conclusion:** The *Sojourner* rover, part of the *Mars Pathfinder* mission, is widely recognized as the first successful rover to operate on Mars.\n\nThe *Mars Pathfinder* mission landed on July 4, 1997, and the *Sojourner* rover deployed shortly thereafter.\n\n<ANSWER>July 1997</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 178,
+          "completion_tokens": 231,
+          "thoughts_tokens": null,
+          "total_tokens": 409
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "July 4, 1997",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported by any provided source. Additionally, the prediction (July 4, 1997) does not match the provided ground truth (January 2004).",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_3529",
+      "question_type": "",
+      "question": "when was the jury system abolished in india",
+      "ground_truth": {
+        "value": "1959",
+        "aliases": [
+          "1959"
+        ],
+        "target_doc_ids": [
+          "doc1458"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "1974",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction does not match the ground truth date of 1959, and there is no retrieval source provided to support the claim.",
+        "raw_output": "To determine when the jury system was abolished in India, we must look at the history of the Indian legal system, specifically the transition from the British colonial framework to the post-independence legal structure.\n\n1.  **Historical Context:** The jury system was introduced in India during British colonial rule, primarily in the Presidency towns (Calcutta, Bombay, and Madras). It was governed by the Code of Criminal Procedure (CrPC).\n2.  **The Turning Point:** The most significant event leading to the abolition of the jury system was the **Nanavati case** (*K.M. Nanavati v. State of Maharashtra*, 1959). In this case, a jury found Commander Nanavati \"not guilty\" of murder, but the presiding judge disagreed with the verdict, considering it perverse, and referred the case to the Bombay High Court.\n3.  **Legislative Action:** Following the public outcry and the legal complications highlighted by the Nanavati case, the government realized that the jury system was susceptible to emotional influence and public opinion rather than strict legal interpretation.\n4.  **Formal Abolition:** The jury system was formally abolished in India with the enactment of the **Code of Criminal Procedure (Amendment) Act, 1973**, which replaced the older 1898 Code. This new Code, which came into force on April 1, 1974, removed the provisions for jury trials, effectively ending the system across the country.\n\n<ANSWER>1974</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 177,
+          "completion_tokens": 312,
+          "thoughts_tokens": null,
+          "total_tokens": 489
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "1973",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported. Additionally, the prediction of 1973 does not match the ground truth of 1959.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_284",
+      "question_type": "",
+      "question": "what is the name for the ch3coo- ion",
+      "ground_truth": {
+        "value": "polyatomic anion",
+        "aliases": [
+          "polyatomic anion"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "acetate ion",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.2
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is not supported by it. For correctness, while \"acetate ion\" is scientifically the specific and correct chemical name for CH3COO-, it does not match the provided Ground Truth (\"polyatomic anion\").",
+        "raw_output": "The chemical formula $\\text{CH}_3\\text{COO}^-$ represents the conjugate base of acetic acid. In chemical nomenclature, this ion is commonly referred to as the acetate ion. It is also sometimes referred to as the ethanoate ion, following IUPAC systematic naming conventions.\n\n<ANSWER>acetate ion</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 181,
+          "completion_tokens": 66,
+          "thoughts_tokens": null,
+          "total_tokens": 247
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "acetate",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.5
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not grounded in the source, resulting in a faithfulness score of 0.0. For correctness, the prediction provides the specific chemical name (\"acetate\"), which is factually accurate for the CH3COO- ion, but it does not match the broad classification (\"polyatomic anion\") provided in the ground truth.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": -0.3,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_3166",
+      "question_type": "",
+      "question": "who drives the number 95 car in nascar",
+      "ground_truth": {
+        "value": "Michael Christopher McDowell",
+        "aliases": [
+          "Michael Christopher McDowell"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "The number 95 car is currently inactive in the NASCAR Cup Series; the last driver to pilot the number 95 full-time was Christopher Bell in 2020.",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the Prediction is entirely unsupported by the provided source. Additionally, the Prediction does not identify Michael Christopher McDowell as stated in the Ground Truth, resulting in a score of 0.0 for correctness.",
+        "raw_output": "To determine who drives the number 95 car in NASCAR, we must look at the history of the car number in the NASCAR Cup Series:\n\n1.  **Leavine Family Racing (LFR):** For several years, the number 95 was famously associated with Leavine Family Racing. Drivers such as Michael McDowell, Kasey Kahne, and Matt DiBenedetto drove the car during this period.\n2.  **Christopher Bell:** The last full-time driver of the number 95 car in the NASCAR Cup Series was Christopher Bell, who drove for Leavine Family Racing during the 2020 season.\n3.  **Current Status:** Following the 2020 season, Leavine Family Racing sold its charter and assets. The number 95 has not been used as a full-time entry in the NASCAR Cup Series since that time.\n\nBecause the number 95 is currently inactive in the NASCAR Cup Series, there is no active driver for that car number.\n\n<ANSWER>The number 95 car is currently inactive in the NASCAR Cup Series; the last driver to pilot the number 95 full-time was Christopher Bell in 2020.</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 180,
+          "completion_tokens": 255,
+          "thoughts_tokens": null,
+          "total_tokens": 435
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Christopher Bell (when the number was active with Leavine Family Racing)",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported by the provided context, resulting in a faithfulness score of 0.0. The prediction identifies Christopher Bell, which does not match the Ground Truth of Michael Christopher McDowell, resulting in a correctness score of 0.0.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_1185",
+      "question_type": "",
+      "question": "who plays drew's boyfriend on the night shift",
+      "ground_truth": {
+        "value": "Rick",
+        "aliases": [
+          "Rick"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Luke Macfarlane",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported by it, resulting in a faithfulness score of 0.0. For correctness, Luke Macfarlane is indeed the actor who plays Drew's boyfriend (Rick Lincoln) on The Night Shift, making the prediction accurate despite the ground truth mistakenly providing the character's name instead of the actor.",
+        "raw_output": "To determine who plays Drew Alister's boyfriend on the television series *The Night Shift*, we must identify the character Rick Lincoln.\n\n1.  **Character Identification:** In the medical drama *The Night Shift*, the character Drew Alister (played by Brendan Fehr) is in a long-term relationship with Rick Lincoln.\n2.  **Actor Identification:** Rick Lincoln is portrayed by the actor Luke Macfarlane.\n3.  **Verification:** Luke Macfarlane appeared in multiple seasons of the show as Rick, a military officer who is Drew's partner and eventually his husband.\n\n<ANSWER>Luke Macfarlane</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 179,
+          "completion_tokens": 133,
+          "thoughts_tokens": null,
+          "total_tokens": 312
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Scott Wolf",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is unfaithful to it. Additionally, the prediction is incorrect: Scott Wolf does not play Drew's boyfriend (the character is Rick Lincoln, played by Luke Macfarlane).",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Fixed",
+        "delta_em": 0.0,
+        "delta_correctness": 1.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_3416",
+      "question_type": "",
+      "question": "when will miraculous ladybug season 2 episode 12 come out",
+      "ground_truth": {
+        "value": "30 March 2018",
+        "aliases": [
+          "30 March 2018"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "June 16, 2018",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported. Additionally, the predicted date (June 16, 2018) does not match the ground truth date (30 March 2018).",
+        "raw_output": "To determine the release date of *Miraculous: Tales of Ladybug & Cat Noir* Season 2, Episode 12, we must look at the production and broadcast history of the series.\n\n1.  **Identify the episode:** In the official production order, Season 2, Episode 12 is titled \"Troublemaker.\"\n2.  **Check broadcast history:** The episode \"Troublemaker\" first premiered in France on the channel TF1.\n3.  **Verify the date:** The episode originally aired on June 16, 2018.\n\nSince the series has long since completed its second season, this episode has already been released.\n\n<ANSWER>June 16, 2018</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 183,
+          "completion_tokens": 158,
+          "thoughts_tokens": null,
+          "total_tokens": 341
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Miraculous: Tales of Ladybug & Cat Noir season 2, episode 12 (\"Robustus\") originally aired on November 3, 2017.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the Prediction is completely unsupported by the provided context. Furthermore, the air date in the Prediction (November 3, 2017) does not match the Ground Truth (30 March 2018).",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "triviaqa",
+      "question_id": "qb_3703",
+      "question_type": "",
+      "question": "In the novel ‘Watership Down’, Yona is what type of creature?",
+      "ground_truth": {
+        "value": "Hedgehog",
+        "aliases": [
+          "Domestic Hedgehog",
+          "Hedgehog",
+          "Hedge hog",
+          "Erinaceinae",
+          "Hedge Hog",
+          "Hedgehogs",
+          "Hedgepig"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "There is no creature named Yona in the novel ‘Watership Down’.",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is entirely incorrect, as Yona is indeed a hedgehog in the novel 'Watership Down'. Furthermore, the retrieval source is empty, providing no support for the prediction.",
+        "raw_output": "To determine the identity of \"Yona\" in the novel *Watership Down* by Richard Adams, I must recall the characters and the mythology presented in the book.\n\n1.  **Reviewing the characters:** The primary characters in *Watership Down* are rabbits (Hazel, Fiver, Bigwig, etc.). There are other animals, such as Kehaar (a black-headed gull), the mouse that Bigwig saves, and the dog belonging to the farmer.\n2.  **Reviewing the mythology:** The rabbits have a rich folklore centered around the god-figure El-ahrairah. The stories involve various creatures like Prince Rainbow, the Black Rabbit of Inlé, and the trickster figure El-ahrairah.\n3.  **Searching for \"Yona\":** The name \"Yona\" does not appear as a character or a creature in the main narrative or the mythology of *Watership Down*. It is possible the user is confusing this name with another character or a different literary work.\n4.  **Verification:** In the context of *Watership Down*, there is no creature named Yona. It is highly likely that the name is either a misremembered character name or does not exist within the text of the novel.\n\nSince \"Yona\" is not a creature or character in *Watership Down*, I must conclude that the premise of the question is incorrect based on the text of the novel.\n\n<ANSWER>There is no creature named Yona in the novel ‘Watership Down’.</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 185,
+          "completion_tokens": 319,
+          "thoughts_tokens": null,
+          "total_tokens": 504
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "a bird",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is incorrect; Yona is a hedgehog, not a bird. Additionally, there is no retrieval source provided to support the prediction.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "triviaqa",
+      "question_id": "qb_3065",
+      "question_type": "",
+      "question": "What is the International Vehicle Registration for Cambodia?",
+      "ground_truth": {
+        "value": "K",
+        "aliases": [
+          "🅺",
+          "🄺",
+          "ⓚ",
+          "🄚",
+          "Ｋ",
+          "🅚",
+          "Kay (letter)",
+          "K (letter)",
+          "K",
+          "⒦"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "KH",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported by the provided source. Additionally, the international vehicle registration code for Cambodia is K, not KH, making the prediction incorrect.",
+        "raw_output": "To determine the International Vehicle Registration (IVR) code for Cambodia, I recall the following:\n\n1.  The International Vehicle Registration code (also known as the Distinguishing Sign for Vehicles in International Traffic) is a code displayed on an oval sticker on the back of a vehicle to identify the country of origin.\n2.  These codes are established under the 1949 Geneva Convention on Road Traffic and the 1968 Vienna Convention on Road Traffic.\n3.  The code for Cambodia is \"KH,\" which is derived from the Khmer name for the country, \"Kâmpŭchéa.\"\n\n<ANSWER>KH</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 178,
+          "completion_tokens": 135,
+          "thoughts_tokens": null,
+          "total_tokens": 313
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "KH",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is not supported by it. Furthermore, the prediction \"KH\" does not match the Ground Truth \"K\".",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "triviaqa",
+      "question_id": "qg_736",
+      "question_type": "",
+      "question": "Who famously described England as “a nation of shopkeepers”?",
+      "ground_truth": {
+        "value": "Adam Smith",
+        "aliases": [
+          "Adam smith",
+          "Vile maxim",
+          "A Smith",
+          "Adam Smith"
+        ],
+        "target_doc_ids": [
+          "doc0885"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Napoleon Bonaparte",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported by it. Additionally, the prediction names Napoleon Bonaparte, which contradicts the ground truth of Adam Smith.",
+        "raw_output": "To determine who famously described England as \"a nation of shopkeepers,\" I will recall historical attributions regarding this phrase:\n\n1.  **Common Attribution:** The phrase is most frequently attributed to Napoleon Bonaparte.\n2.  **Context:** Napoleon is said to have used the phrase (\"une nation de boutiquiers\") to disparage the British, implying that their national character was driven by commercial interests rather than military or aristocratic honor.\n3.  **Historical Nuance:** While Napoleon is the most famous source, the phrase actually appeared earlier. Adam Smith, in his 1776 work *The Wealth of Nations*, wrote, \"To found a great empire for the sole purpose of raising up a people of customers, may at first sight appear a project fit only for a nation of shopkeepers.\" It is widely believed that Napoleon either read Smith's work or adopted the sentiment from the prevailing anti-British rhetoric of the time.\n4.  **Conclusion:** Despite the earlier usage by Adam Smith, the phrase is famously and historically associated with Napoleon Bonaparte, who popularized it as a derogatory label for the English.\n\n<ANSWER>Napoleon Bonaparte</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 181,
+          "completion_tokens": 237,
+          "thoughts_tokens": null,
+          "total_tokens": 418
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Napoleon Bonaparte",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported by any provided text. Furthermore, the prediction identifies Napoleon Bonaparte, which contradicts the ground truth of Adam Smith.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "triviaqa",
+      "question_id": "sfq_11478",
+      "question_type": "",
+      "question": "In the British Army, which commissioned rank is indicated by a crown on each shoulder?",
+      "ground_truth": {
+        "value": "Major",
+        "aliases": [
+          "1st Major",
+          "Major (military)",
+          "Acting Major",
+          "Major (Australia)",
+          "Chef de bataillon",
+          "Major",
+          "Acting major",
+          "Maj.",
+          "Major (rank)",
+          "2nd Major",
+          "Major de Vaisseau",
+          "The major"
+        ],
+        "target_doc_ids": [
+          "doc1130"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Major",
+        "ok": true,
+        "metrics": {
+          "em": 1.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The prediction correctly identifies the rank as Major, matching the ground truth. However, because no retrieval source was provided, the prediction cannot be supported by the source, resulting in a faithfulness score of 0.0.",
+        "raw_output": "To determine the rank indicated by a crown on each shoulder in the British Army, we must look at the standard rank insignia for commissioned officers:\n\n1.  **Second Lieutenant:** One pip (star).\n2.  **Lieutenant:** Two pips.\n3.  **Captain:** Three pips.\n4.  **Major:** A crown.\n5.  **Lieutenant Colonel:** A crown over one pip.\n6.  **Colonel:** A crown over two pips.\n\nThe rank of **Major** is represented by a single crown on each shoulder.\n\n<ANSWER>Major</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 186,
+          "completion_tokens": 126,
+          "thoughts_tokens": null,
+          "total_tokens": 312
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Colonel",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is incorrect, as a single crown on each shoulder denotes a Major, not a Colonel. Additionally, no retrieval source was provided to support the answer.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Fixed",
+        "delta_em": 1.0,
+        "delta_correctness": 1.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_662154f0b9f8b89d7e000009",
+      "question_type": "factoid",
+      "question": "What is the most appropriate systemic treatment for conversion therapy in colorectal cancer with potentially resectable liver metastasis?",
+      "ground_truth": {
+        "value": "mFOLFOXIRI and Bevacizumab",
+        "aliases": [
+          "FOLFOXIRI-Bev regimen",
+          "mFOLFOXIRI and Bevacizumab",
+          "FOLFOXIRI plus bevacizumab",
+          "FOLFOXIRI chemotherapy regimen",
+          "FOLFOXIRI+bevacizumab",
+          "FOLFIRINOX plus Bevacizumab"
+        ],
+        "target_doc_ids": [
+          "doc0004",
+          "doc0005",
+          "doc0006",
+          "doc0007",
+          "doc0008",
+          "doc0009",
+          "doc0010",
+          "doc0011"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 1.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "The most appropriate systemic treatment is an intensive chemotherapy regimen (typically FOLFOXIRI or a doublet like FOLFOX/FOLFIRI) combined with a targeted agent (anti-EGFR for RAS/BRAF wild-type left-sided tumors, or anti-VEGF for RAS-mutant or right-sided tumors) to maximize the objective response rate and facilitate curative-intent resection.",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.6
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is not supported by any provided source. For correctness, while the prediction includes the core elements (FOLFOXIRI combined with an anti-VEGF agent such as bevacizumab), it dilutes the specific answer by generalizing to doublets and anti-EGFR therapies instead of identifying mFOLFOXIRI and bevacizumab as the primary regimen.",
+        "raw_output": "To determine the most appropriate systemic treatment for conversion therapy in colorectal cancer with potentially resectable liver metastases, we must consider the goal: achieving a response (tumor shrinkage) that allows for curative-intent surgery (R0 resection).\n\n1.  **Clinical Context:** Conversion therapy is indicated for patients whose metastases are initially unresectable or borderline resectable. The primary goal is to maximize the objective response rate (ORR).\n2.  **Molecular Profiling:** The choice of systemic therapy is heavily dependent on the RAS (KRAS/NRAS) and BRAF mutation status of the tumor.\n3.  **Standard Regimens:**\n    *   **For RAS/BRAF Wild-Type (Left-sided tumors):** The addition of an anti-EGFR monoclonal antibody (cetuximab or panitumumab) to a doublet chemotherapy backbone (FOLFOX or FOLFIRI) is the gold standard. These regimens have demonstrated superior ORR and depth of response compared to anti-VEGF-based regimens.\n    *   **For RAS-Mutant or Right-Sided Tumors:** Anti-EGFR therapy is ineffective. In these cases, the standard approach is a triplet chemotherapy backbone (FOLFOXIRI) combined with an anti-VEGF agent (bevacizumab). FOLFOXIRI + bevacizumab is associated with the highest ORR in this population.\n4.  **Conclusion:** There is no single \"best\" drug, but rather a \"best\" strategy based on tumor biology. The most appropriate systemic treatment is an intensive chemotherapy regimen (doublet or triplet) combined with a targeted agent (anti-EGFR for left-sided wild-type; anti-VEGF for others) to maximize the probability of achieving resectability.\n\n<ANSWER>The most appropriate systemic treatment is an intensive chemotherapy regimen (typically FOLFOXIRI or a doublet like FOLFOX/FOLFIRI) combined with a targeted agent (anti-EGFR for RAS/BRAF wild-type left-sided tumors, or anti-VEGF for RAS-mutant or right-sided tumors) to maximize the objective response rate and facilitate curative-intent resection.</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 446,
+          "thoughts_tokens": null,
+          "total_tokens": 636
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Combination chemotherapy (e.g., FOLFOX/FOLFIRI/FOLFOXIRI) plus targeted therapy (anti-EGFR or anti-VEGF)",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.5
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction cannot be verified or supported by the source, resulting in a faithfulness score of 0.0. For correctness, the prediction correctly mentions FOLFOXIRI and targeted therapy (anti-VEGF covers bevacizumab), but it is overly broad and nonspecific compared to the ground truth, which specifically identifies the mFOLFOXIRI plus bevacizumab regimen as the most appropriate treatment.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.09999999999999998,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67dc41a618b1e36f2e000059",
+      "question_type": "yesno",
+      "question": "Does loss of the tumour suppressor LKB1/STK11 contribute to cancer resistance?",
+      "ground_truth": {
+        "value": "no",
+        "aliases": [
+          "no"
+        ],
+        "target_doc_ids": [
+          "doc0388"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.6,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Yes, the loss of the tumor suppressor LKB1/STK11 contributes to cancer resistance, particularly by promoting an immunosuppressive tumor microenvironment that leads to resistance to immune checkpoint inhibitors, as well as by facilitating metabolic adaptations and signaling pathway alterations that confer resistance to chemotherapy and targeted therapies.",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction contradicts the ground truth answer of \"no\". Additionally, the retrieval source is empty, so the claims in the prediction cannot be supported by the provided source.",
+        "raw_output": "The tumor suppressor LKB1 (also known as STK11) is a master kinase that regulates cellular energy metabolism and cell polarity. Its loss is a well-documented driver of cancer progression, particularly in non-small cell lung cancer (NSCLC).\n\nResearch indicates that the loss of LKB1 contributes to cancer resistance through several mechanisms:\n\n1.  **Therapeutic Resistance:** LKB1 deficiency is strongly associated with resistance to immune checkpoint inhibitors (ICIs). In models of KRAS-mutant lung cancer, LKB1 loss creates an \"immune-cold\" tumor microenvironment characterized by reduced T-cell infiltration and the recruitment of immunosuppressive cells (such as neutrophils), which prevents effective anti-tumor immune responses.\n2.  **Metabolic Adaptation:** LKB1 loss leads to the dysregulation of the AMPK pathway, causing metabolic reprogramming that allows cancer cells to survive under nutrient-deprived conditions and resist metabolic stress-induced apoptosis.\n3.  **Signaling Pathway Activation:** The loss of LKB1 often leads to the hyperactivation of downstream pathways, such as the mTOR pathway, which can promote cell survival and resistance to various targeted therapies and chemotherapeutic agents.\n\nGiven these factors, the loss of LKB1 is widely recognized in oncology as a significant factor that promotes both intrinsic and acquired resistance to various cancer treatments.\n\n<ANSWER>Yes, the loss of the tumor suppressor LKB1/STK11 contributes to cancer resistance, particularly by promoting an immunosuppressive tumor microenvironment that leads to resistance to immune checkpoint inhibitors, as well as by facilitating metabolic adaptations and signaling pathway alterations that confer resistance to chemotherapy and targeted therapies.</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 188,
+          "completion_tokens": 340,
+          "thoughts_tokens": null,
+          "total_tokens": 528
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Yes",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction contradicts the ground truth, resulting in a correctness score of 0.0. Furthermore, no retrieval source was provided to support the prediction, leading to a faithfulness score of 0.0.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67faf34018b1e36f2e00010a",
+      "question_type": "yesno",
+      "question": "Have high values of blood pressure, body mass index (BMI), and non-high-density lipoprotein (HDL) cholesterol been associated with increased dementia risk in late life?",
+      "ground_truth": {
+        "value": "no",
+        "aliases": [
+          "no"
+        ],
+        "target_doc_ids": [
+          "doc0476",
+          "doc0477",
+          "doc0478",
+          "doc0479"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 1.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Yes, high values of blood pressure, body mass index (BMI), and non-high-density lipoprotein (HDL) cholesterol have been associated with an increased risk of dementia in late life, particularly when these factors are elevated during midlife.",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction directly contradicts the ground truth answer of \"no\". Additionally, because the retrieval source is empty, the prediction cannot be grounded in or supported by any provided text.",
+        "raw_output": "To determine if high blood pressure, high body mass index (BMI), and high non-HDL cholesterol are associated with increased dementia risk in late life, we must examine the current body of epidemiological and clinical research:\n\n1.  **Blood Pressure:** Midlife hypertension is a well-established risk factor for late-life dementia. While the relationship in very late life (the \"reverse causality\" or \"blood pressure paradox\") is more complex, high blood pressure remains a significant modifiable risk factor for vascular dementia and Alzheimer's disease.\n2.  **Body Mass Index (BMI):** Research indicates a U-shaped or J-shaped association. Midlife obesity (high BMI) is consistently associated with an increased risk of dementia. While low BMI in late life is also associated with dementia risk (often due to pre-clinical weight loss), high BMI in midlife is a recognized risk factor.\n3.  **Non-HDL Cholesterol:** Non-HDL cholesterol (total cholesterol minus HDL) is a measure of all atherogenic (plaque-forming) lipoproteins. Elevated levels of non-HDL cholesterol, particularly in midlife, have been associated with an increased risk of developing Alzheimer's disease and other dementias, as these lipids contribute to vascular pathology and potentially amyloid-beta deposition.\n\nCollectively, these three factors are components of metabolic syndrome and cardiovascular risk profiles, which are widely accepted in medical literature as contributors to the development of cognitive decline and dementia.\n\n<ANSWER>Yes, high values of blood pressure, body mass index (BMI), and non-high-density lipoprotein (HDL) cholesterol have been associated with an increased risk of dementia in late life, particularly when these factors are elevated during midlife.</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 203,
+          "completion_tokens": 351,
+          "thoughts_tokens": null,
+          "total_tokens": 554
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Yes, high values of blood pressure, body mass index, and non-HDL cholesterol have been associated with increased dementia risk in late life.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction directly contradicts the ground truth (answering 'Yes' instead of 'no'). Furthermore, there is no retrieval source provided to support the claim in the prediction, resulting in a faithfulness score of 0.0.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67e0053118b1e36f2e000067",
+      "question_type": "yesno",
+      "question": "Do MiOXSYS and OxiSperm measure ROS(Reactive Oxygen Species) in sperm?",
+      "ground_truth": {
+        "value": "no",
+        "aliases": [
+          "no"
+        ],
+        "target_doc_ids": [
+          "doc0496",
+          "doc0497",
+          "doc0498",
+          "doc0499",
+          "doc0500",
+          "doc0501",
+          "doc0502",
+          "doc0503"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 1.0,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Yes, both MiOXSYS and OxiSperm are used to assess oxidative stress in sperm, with MiOXSYS measuring the Oxidation-Reduction Potential (ORP) and OxiSperm specifically detecting ROS levels.",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported by the provided context. Furthermore, the prediction answers \"Yes\" whereas the Ground Truth is \"no\", making it completely incorrect.",
+        "raw_output": "To determine if MiOXSYS and OxiSperm measure Reactive Oxygen Species (ROS) in sperm, we must examine their clinical applications:\n\n1.  **MiOXSYS:** This system is a diagnostic tool used to measure **Oxidative Stress (OS)** in biological samples, including semen. It specifically measures the **Oxidation-Reduction Potential (ORP)**. ORP is a comprehensive measure that reflects the balance between total oxidants (including ROS) and total antioxidants in a sample. While it does not measure specific ROS molecules (like superoxide or hydrogen peroxide) individually, it is widely used in andrology to assess the overall oxidative status of sperm.\n\n2.  **OxiSperm:** This is a diagnostic kit specifically designed to detect ROS levels in human semen. It typically utilizes a colorimetric or fluorometric assay (often based on the detection of specific ROS species) to quantify the level of oxidative stress present in a sperm sample.\n\nBoth systems are utilized in clinical andrology to evaluate oxidative stress, which is a known factor in male infertility. While MiOXSYS measures the *potential* (the balance of oxidants vs. antioxidants) and OxiSperm is generally marketed as a direct *ROS detection* kit, both are used to assess the oxidative environment of sperm.\n\n<ANSWER>Yes, both MiOXSYS and OxiSperm are used to assess oxidative stress in sperm, with MiOXSYS measuring the Oxidation-Reduction Potential (ORP) and OxiSperm specifically detecting ROS levels.</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 188,
+          "completion_tokens": 313,
+          "thoughts_tokens": null,
+          "total_tokens": 501
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Yes, both MiOXSYS and OxiSperm are diagnostic devices used to measure oxidative stress levels—typically represented by oxidation-reduction potential (ORP)—in seminal plasma, which serves as a proxy for reactive oxygen species (ROS) activity in sperm.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction directly contradicts the ground truth by answering \"Yes\" instead of \"no\". Additionally, because the retrieval source is empty, the prediction cannot be supported by the provided source.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_1652383",
+      "question_type": "",
+      "question": "What genre is Holiday?",
+      "ground_truth": {
+        "value": "punk rock",
+        "aliases": [
+          "punk rock",
+          "punk",
+          "punk music"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Romantic comedy",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction incorrectly identifies the genre as a romantic comedy instead of punk rock. Additionally, the retrieval source is empty, providing no support for the prediction.",
+        "raw_output": "The term \"Holiday\" is most commonly associated with the 1938 film directed by George Cukor, starring Katharine Hepburn and Cary Grant. This film is widely classified as a romantic comedy, specifically falling into the \"screwball comedy\" subgenre popular during the 1930s.\n\nIf referring to the 2006 film *The Holiday* directed by Nancy Meyers, it is also classified as a romantic comedy.\n\nIf referring to the song \"Holiday\" by Madonna, it is classified as dance-pop.\n\nGiven the ambiguity, the most prominent cultural reference is the 1938 film, which is a classic screwball romantic comedy.\n\n<ANSWER>Romantic comedy</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 174,
+          "completion_tokens": 148,
+          "thoughts_tokens": null,
+          "total_tokens": 322
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Holiday is a 1938 American romantic comedy film.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported by the provided context. Furthermore, the prediction identifies a 1938 romantic comedy film rather than the punk rock work specified in the Ground Truth.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_2875582",
+      "question_type": "",
+      "question": "Who was the screenwriter for The Double?",
+      "ground_truth": {
+        "value": "Michael Brandt",
+        "aliases": [
+          "Michael Brandt"
+        ],
+        "target_doc_ids": [
+          "doc0265"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "The 2013 film directed by Richard Ayoade was written by Richard Ayoade and Avi Korine; the 2011 film directed by Michael Brandt was written by Michael Brandt and Derek Haas.",
+        "ok": true,
+        "metrics": {
+          "em": 1.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The Retrieval Source is completely empty, so the prediction is entirely unsupported by the provided source (faithfulness is 0.0). However, the prediction correctly identifies Michael Brandt as a screenwriter for the 2011 film *The Double*, while also accurately disambiguating it from the 2013 film of the same name, fully matching and enriching the Ground Truth (correctness is 1.0).",
+        "raw_output": "To determine the screenwriter for the film *The Double*, I must first identify which film is being referred to, as there are multiple works with this title.\n\n1.  **The 2013 film directed by Richard Ayoade:** This film is a psychological thriller based on the novella by Fyodor Dostoevsky. The screenplay was written by Richard Ayoade and Avi Korine.\n2.  **The 2011 film directed by Michael Brandt:** This is an American spy thriller. The screenplay was written by Michael Brandt and Derek Haas.\n\nGiven that the 2013 Richard Ayoade film is the most critically prominent work titled *The Double*, it is the most likely subject of the inquiry. However, to be accurate, I should acknowledge the primary screenwriters for the most notable version.\n\nReasoning: The 2013 film *The Double* (directed by Richard Ayoade) was written by Richard Ayoade and Avi Korine. The 2011 film *The Double* (directed by Michael Brandt) was written by Michael Brandt and Derek Haas.\n\n<ANSWER>The 2013 film directed by Richard Ayoade was written by Richard Ayoade and Avi Korine; the 2011 film directed by Michael Brandt was written by Michael Brandt and Derek Haas.</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 177,
+          "completion_tokens": 275,
+          "thoughts_tokens": null,
+          "total_tokens": 452
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Avi Korine and Richard Ayoade",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported by any provided context. Furthermore, the prediction identifies Avi Korine and Richard Ayoade (screenwriters for the 2013 film of the same name), which does not match the ground truth of Michael Brandt (for the 2011 film).",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Fixed",
+        "delta_em": 1.0,
+        "delta_correctness": 1.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_5351097",
+      "question_type": "",
+      "question": "Who was the screenwriter for Orpheus Descending?",
+      "ground_truth": {
+        "value": "Veena Sud",
+        "aliases": [
+          "Nicholas Austin Pizzolatto",
+          "Veena Cabreros Sud",
+          "Nic Pizzolatto",
+          "Veena Sud"
+        ],
+        "target_doc_ids": [
+          "doc0287"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Tennessee Williams and Meade Roberts",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is not supported by any provided source. Additionally, the prediction of Tennessee Williams and Meade Roberts contradicts the Ground Truth, which specifies Veena Sud.",
+        "raw_output": "To determine the screenwriter for *Orpheus Descending*, I must consider the source material and its adaptations.\n\n1.  *Orpheus Descending* is a play written by Tennessee Williams, which premiered on Broadway in 1957. It was a revision of his earlier play, *Battle of Angels*.\n2.  The most prominent film adaptation of this play is the 1960 movie titled *The Fugitive Kind*, directed by Sidney Lumet and starring Marlon Brando and Anna Magnani.\n3.  The screenplay for *The Fugitive Kind* was written by Tennessee Williams himself, in collaboration with Meade Roberts.\n\nSince the question asks for the screenwriter of *Orpheus Descending* (the work itself being a play), it is important to note that plays are written by playwrights. However, in the context of the film adaptation, the screenwriting credit is shared.\n\n<ANSWER>Tennessee Williams and Meade Roberts</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 179,
+          "completion_tokens": 197,
+          "thoughts_tokens": null,
+          "total_tokens": 376
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Tennessee Williams and Meade Roberts",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is not supported by the retrieval source, which is empty. Additionally, the prediction does not match the ground truth.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_2964325",
+      "question_type": "",
+      "question": "Who was the director of The Band?",
+      "ground_truth": {
+        "value": "Avi Nesher",
+        "aliases": [
+          "Avi Nesher"
+        ],
+        "target_doc_ids": [
+          "doc0326"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Martin Scorsese (for the film The Last Waltz) or Daniel Roher (for the documentary Once Were Brothers)",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported. The prediction also completely fails to identify the correct director (Avi Nesher) specified in the Ground Truth, instead referencing directors of films about the rock group The Band.",
+        "raw_output": "The Band, the influential rock group known for their work with Bob Dylan and albums like *Music from Big Pink*, did not have a \"director\" in the traditional sense, as they were a musical ensemble. However, the 2019 documentary film about the group, titled *Once Were Brothers: Robbie Robertson and The Band*, was directed by Daniel Roher. Additionally, the 1978 concert film *The Last Waltz*, which documents the group's final performance, was directed by Martin Scorsese.\n\n<ANSWER>Martin Scorsese (for the film The Last Waltz) or Daniel Roher (for the documentary Once Were Brothers)</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 177,
+          "completion_tokens": 133,
+          "thoughts_tokens": null,
+          "total_tokens": 310
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Martin Scorsese",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the Prediction is entirely unsupported. Additionally, the Prediction names Martin Scorsese instead of the correct director, Avi Nesher, making it factually incorrect according to the Ground Truth.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_1694258",
+      "question_type": "",
+      "question": "What genre is Confession?",
+      "ground_truth": {
+        "value": "alternative metal",
+        "aliases": [
+          "alternative metal",
+          "alt-metal",
+          "Alternative Metal"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Autobiography / Memoir",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is entirely incorrect compared to the ground truth genre (alternative metal), and it is not supported by the retrieval source, which is empty.",
+        "raw_output": "The term \"Confession\" can refer to several distinct works, but it is most famously associated with the following:\n\n1.  **Leo Tolstoy's *A Confession* (1882):** This is a work of non-fiction, specifically a philosophical and spiritual memoir or autobiographical essay detailing his struggle with existential crisis and his search for meaning.\n2.  **Jean-Jacques Rousseau's *Confessions* (1782):** This is an autobiographical work that is widely considered one of the first modern autobiographies, pioneering the genre of confessional literature.\n3.  **Saint Augustine's *Confessions* (c. 397–400 AD):** This is a theological and autobiographical work, often categorized as a spiritual autobiography or a memoir.\n\nIn a broader literary context, \"confessional\" is also a sub-genre of poetry (e.g., Sylvia Plath, Robert Lowell) that focuses on personal, intimate, and often taboo subject matter. Given that the question asks for the genre of \"Confession\" (singular), it most commonly refers to the autobiographical or memoir genre.\n\n<ANSWER>Autobiography / Memoir</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 175,
+          "completion_tokens": 253,
+          "thoughts_tokens": null,
+          "total_tokens": 428
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Psychological thriller",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is unsupported. Furthermore, the prediction identifies the genre as a psychological thriller instead of alternative metal, which completely contradicts the ground truth.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_4086375",
+      "question_type": "",
+      "question": "Who was the screenwriter for Face to Face?",
+      "ground_truth": {
+        "value": "Michael Rymer",
+        "aliases": [
+          "Michael Rymer"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Ingmar Bergman",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is not supported by the source. Furthermore, the prediction identifies Ingmar Bergman instead of the Ground Truth's Michael Rymer.",
+        "raw_output": "To determine the screenwriter for the film *Face to Face*, I must first identify the specific film, as there are multiple works with this title. The most prominent film titled *Face to Face* (original Swedish title: *Ansikte mot ansikte*) is the 1976 psychological drama directed by Ingmar Bergman.\n\n1.  **Identify the film:** The 1976 film *Face to Face* is a well-known work by Swedish filmmaker Ingmar Bergman.\n2.  **Verify the screenwriter:** Ingmar Bergman was not only the director of this film but also the sole writer of the screenplay. He wrote the script specifically for the film, which was later adapted into a novel by Bergman himself.\n3.  **Check for other films:** While there are other films with the title *Face to Face* (such as the 2005 film directed by Ellie Kanner), the 1976 Bergman film is the most critically significant work associated with that title. Given the context of \"the\" screenwriter, it refers to the primary auteur work.\n\nTherefore, the screenwriter for the 1976 film *Face to Face* is Ingmar Bergman.\n\n<ANSWER>Ingmar Bergman</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 178,
+          "completion_tokens": 257,
+          "thoughts_tokens": null,
+          "total_tokens": 435
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Ingmar Bergman",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction contradicts the ground truth, which specifies Michael Rymer as the screenwriter. Additionally, the retrieval source is empty, so the prediction is not supported by the source.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_5035834",
+      "question_type": "",
+      "question": "What sport does Lukáš Bodeček play?",
+      "ground_truth": {
+        "value": "association football",
+        "aliases": [
+          "football",
+          "association football",
+          "soccer"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Floorball",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is incorrect, as Lukáš Bodeček plays association football, not floorball. Additionally, the retrieval source is empty, providing no support for the prediction.",
+        "raw_output": "To determine the sport played by Lukáš Bodeček, I have reviewed information regarding Czech athletes. Lukáš Bodeček is a professional athlete known for his involvement in floorball. He has played for various clubs in the Czech Republic, most notably in the top-tier league, the Superliga florbalu (formerly known as the Fortuna extraliga).\n\n<ANSWER>Floorball</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 178,
+          "completion_tokens": 80,
+          "thoughts_tokens": null,
+          "total_tokens": 258
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Floorball",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported. Additionally, the prediction of floorball is factually incorrect compared to the ground truth of association football.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_2589947",
+      "question_type": "",
+      "question": "Who was the composer of String quartets?",
+      "ground_truth": {
+        "value": "Arnold Schoenberg",
+        "aliases": [
+          "Arnolʹd Shenberg",
+          "Arnold Schoenberg",
+          "Arnold Franz Walter Schoenberg",
+          "A. Schenberg",
+          "Arnold Schönberg",
+          "Arnold Schonberg",
+          "Arnold Franz Walter Schönberg",
+          "A. Shenberg"
+        ],
+        "target_doc_ids": [
+          "doc0570"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "The string quartet is a musical form composed by many different artists throughout history; the most prominent figures include Joseph Haydn (often called the \"Father of the String Quartet\"), Wolfgang Amadeus Mozart, and Ludwig van Beethoven, among many others.",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported by any provided context. Furthermore, the prediction fails to identify Arnold Schoenberg as the composer, discussing the general musical form instead.",
+        "raw_output": "The term \"String quartets\" refers to a musical form rather than a single work, and it has been a central genre for many composers throughout music history.\n\n1.  **Joseph Haydn:** Often called the \"Father of the String Quartet,\" he established the four-movement structure and wrote 68 quartets that defined the genre during the Classical period.\n2.  **Wolfgang Amadeus Mozart:** He composed 23 string quartets, most notably the six \"Haydn Quartets\" dedicated to Haydn.\n3.  **Ludwig van Beethoven:** He composed 16 string quartets, which are considered some of the most significant works in the repertoire, spanning his early, middle, and late periods.\n4.  **Other notable composers:** Many other composers wrote significant sets of string quartets, including Franz Schubert, Johannes Brahms, Antonín Dvořák, Claude Debussy, Maurice Ravel, Béla Bartók, and Dmitri Shostakovich.\n\nBecause the question asks \"Who was the composer of String quartets?\" without specifying a particular set or era, it is impossible to name a single individual, as the genre was developed and expanded by many composers over several centuries.\n\n<ANSWER>The string quartet is a musical form composed by many different artists throughout history; the most prominent figures include Joseph Haydn (often called the \"Father of the String Quartet\"), Wolfgang Amadeus Mozart, and Ludwig van Beethoven, among many others.</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 178,
+          "completion_tokens": 305,
+          "thoughts_tokens": null,
+          "total_tokens": 483
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Joseph Haydn",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported by the provided context. Furthermore, the prediction (Joseph Haydn) does not match the Ground Truth (Arnold Schoenberg).",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_1934027",
+      "question_type": "",
+      "question": "Who was the screenwriter for Frenchy?",
+      "ground_truth": {
+        "value": "Jean-Claude Van Damme",
+        "aliases": [
+          "Muscles from Brussels",
+          "Jean Claude van Damme",
+          "JCVD",
+          "Jean-Claude Van Damme"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Oscar Brodney",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is incorrect compared to the ground truth and is not supported by the provided retrieval source, which is empty.",
+        "raw_output": "To determine the screenwriter for \"Frenchy,\" it is necessary to identify the specific film, as there are multiple works with that title. The most prominent film titled *Frenchy* is the 1950 Western starring Joel McCrea and Shelley Winters.\n\n1.  **Identify the film:** The 1950 film *Frenchy* was produced by Universal Pictures.\n2.  **Verify the credits:** According to historical film databases (such as the AFI Catalog and IMDb), the screenplay for the 1950 film *Frenchy* was written by Oscar Brodney.\n\nThere are no other widely recognized films titled *Frenchy* that would typically be the subject of such a query.\n\n<ANSWER>Oscar Brodney</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 177,
+          "completion_tokens": 156,
+          "thoughts_tokens": null,
+          "total_tokens": 333
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "S.J. Perelman",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported. Furthermore, the prediction is completely incorrect compared to the ground truth.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_1159774",
+      "question_type": "",
+      "question": "Who was the screenwriter for One on One?",
+      "ground_truth": {
+        "value": "Kim Ki-duk",
+        "aliases": [
+          "Kim Ki-duk",
+          "Ki-duk Kim",
+          "Kim Gi-deok"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Robby Benson and Jerry Segal",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported. Additionally, the prediction names the writers of the 1977 American film instead of Kim Ki-duk, who wrote the 2014 film specified by the Ground Truth.",
+        "raw_output": "To determine the screenwriter for the 1977 film *One on One*, I recall the following:\n\n1.  The film *One on One* is a sports drama about a college basketball player, starring Robby Benson.\n2.  Robby Benson, who played the lead character Henry Steele, also co-wrote the screenplay for the film.\n3.  He co-wrote the script with his father, Jerry Segal.\n\nTherefore, the screenwriters for *One on One* were Robby Benson and Jerry Segal.\n\n<ANSWER>Robby Benson and Jerry Segal</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 178,
+          "completion_tokens": 124,
+          "thoughts_tokens": null,
+          "total_tokens": 302
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Robby Benson and Jerry Segal",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported by the provided context. Furthermore, the prediction identifies the screenwriters of the 1977 film One on One rather than matching the Ground Truth, which refers to Kim Ki-duk (screenwriter of the 2014 film).",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_1474135",
+      "question_type": "",
+      "question": "What genre is Johnny Harris?",
+      "ground_truth": {
+        "value": "pop music",
+        "aliases": [
+          "Pop",
+          "pop",
+          "pop music"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Documentary filmmaker and video essayist (specializing in geopolitics and history)",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction incorrectly refers to Johnny Harris the YouTuber/journalist rather than the musical artist associated with the pop music genre in the ground truth. Additionally, the retrieval source is empty, providing no support for the prediction.",
+        "raw_output": "Johnny Harris is a British journalist, filmmaker, and producer known for his work on YouTube. His content does not fit into a single traditional \"genre\" in the way a musical artist or a novelist might, but rather spans several categories.\n\n1. **Video Essayist:** His primary format is the video essay, where he explores complex geopolitical, historical, and economic topics.\n2. **Documentary/Journalism:** His work is characterized by investigative reporting, visual storytelling, and deep-dive analysis, often utilizing custom-made maps and motion graphics to explain global issues.\n3. **Educational/Explainer:** He is widely categorized under the \"educational\" or \"infotainment\" genre, as his goal is to distill complicated international relations and historical events into accessible, narrative-driven content.\n\nBecause he is a creator who produces long-form, researched, and visually stylized content, he is most accurately described as a **documentary filmmaker and video essayist** specializing in **geopolitics and history**.\n\n<ANSWER>Documentary filmmaker and video essayist (specializing in geopolitics and history)</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 175,
+          "completion_tokens": 228,
+          "thoughts_tokens": null,
+          "total_tokens": 403
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Documentary/Video Journalism",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction refers to a different notable person named Johnny Harris (the video journalist/YouTuber) rather than the musician intended by the ground truth ('pop music'). Additionally, the retrieval source is empty, providing no support for the prediction.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_3731527",
+      "question_type": "",
+      "question": "What sport does Christophe Ott play?",
+      "ground_truth": {
+        "value": "association football",
+        "aliases": [
+          "football",
+          "association football",
+          "soccer"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Ice hockey",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is incorrect compared to the ground truth (he plays football/soccer, not ice hockey), and the retrieval source is empty, providing no support for the claim.",
+        "raw_output": "Christophe Ott is a professional athlete known for his career in ice hockey. He played as a defenseman in the Swiss National League, most notably for teams such as HC Fribourg-Gottéron and EHC Biel.\n\n<ANSWER>Ice hockey</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 176,
+          "completion_tokens": 55,
+          "thoughts_tokens": null,
+          "total_tokens": 231
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Ice hockey",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is incorrect as Christophe Ott plays association football, not ice hockey. Furthermore, there is no retrieval source provided to support the prediction.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_5951309",
+      "question_type": "",
+      "question": "Who was the producer of The Rescue?",
+      "ground_truth": {
+        "value": "Samuel Goldwyn",
+        "aliases": [
+          "Samuel Goldfish",
+          "Szmuel Gelbfisz",
+          "Samuel Goldwyn"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Laura Ziskin (for the 1988 film); Elizabeth Chai Vasarhelyi, Jimmy Chin, P.J. van Sandwijk, and John Battsek (for the 2021 documentary)",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported by the provided source. Additionally, the Ground Truth identifies Samuel Goldwyn as the producer, whereas the prediction refers to entirely different films titled 'The Rescue', making it incorrect.",
+        "raw_output": "To determine the producer of *The Rescue*, it is necessary to identify which film is being referenced, as there are multiple works with this title.\n\n1.  **The 1988 film *The Rescue*:** This is an American action-adventure film directed by Ferdinand Fairfax and produced by **Laura Ziskin**.\n2.  **The 2021 documentary *The Rescue*:** This film, which chronicles the Tham Luang cave rescue, was directed and produced by Elizabeth Chai Vasarhelyi and Jimmy Chin. The primary producers listed for this documentary are **Elizabeth Chai Vasarhelyi, Jimmy Chin, P.J. van Sandwijk, and John Battsek**.\n\nGiven that the 1988 feature film is the most common cinematic entry under this specific title, Laura Ziskin is the primary producer associated with it.\n\n<ANSWER>Laura Ziskin (for the 1988 film); Elizabeth Chai Vasarhelyi, Jimmy Chin, P.J. van Sandwijk, and John Battsek (for the 2021 documentary)</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 177,
+          "completion_tokens": 229,
+          "thoughts_tokens": null,
+          "total_tokens": 406
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "P.J. van Sandwijk, John Battsek, Elena Cosentini, and Jimmy Chin",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported. Additionally, the prediction names the producers of the 2021 documentary \"The Rescue\" rather than Samuel Goldwyn (producer of the 1929 film \"The Rescue\" specified in the ground truth), making it incorrect.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_1503852",
+      "question_type": "",
+      "question": "Who was the producer of Echo?",
+      "ground_truth": {
+        "value": "Rick Rubin",
+        "aliases": [
+          "Thomas Earl Petty",
+          "Frederick Jay Rubin",
+          "DJ Double R",
+          "Tom Petty",
+          "Rubin",
+          "Mike Campbell",
+          "Rick Rubin",
+          "Michael Wayne Campbell",
+          "Charlie T. Wilbury, Jr."
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Marion Dayre",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction does not match the ground truth, which refers to the producers of the album Echo (Rick Rubin, Tom Petty, Mike Campbell) rather than the Marvel series Echo. Furthermore, the retrieval source is empty, providing no support for the prediction.",
+        "raw_output": "To determine the producer of the Marvel Studios series *Echo*, I need to identify the key creative figures behind the show.\n\n1.  **Identify the show:** *Echo* is a Marvel Cinematic Universe (MCU) television series released on Disney+ in January 2024, focusing on the character Maya Lopez.\n2.  **Identify the production team:** The series was developed by Marion Dayre.\n3.  **Identify the executive producers:** The executive producers for *Echo* include Kevin Feige, Stephen Broussard, Louis D'Esposito, Brad Winderbaum, Victoria Alonso, Richie Palmer, Jason Gavin, Marion Dayre, and Sydney Freeland.\n4.  **Clarify \"Producer\":** In the context of television, \"producer\" can refer to the showrunner, executive producers, or the specific credited producer. Marion Dayre served as the head writer and executive producer, while Sydney Freeland served as the lead director and executive producer.\n\nGiven that *Echo* was a Marvel Studios production, it was produced by the studio's executive team, with Marion Dayre serving as the primary creative lead (showrunner/executive producer).\n\n<ANSWER>Marion Dayre</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 176,
+          "completion_tokens": 251,
+          "thoughts_tokens": null,
+          "total_tokens": 427
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Marvel Studios",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is not supported by it. Furthermore, the prediction identifies Marvel Studios (referring to the television miniseries) instead of Rick Rubin (producer of the album Echo), which is completely incorrect based on the Ground Truth.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_5163170",
+      "question_type": "",
+      "question": "Who was the producer of Mickey?",
+      "ground_truth": {
+        "value": "John Grisham",
+        "aliases": [
+          "John Grisham",
+          "John Ray Grisham Jr",
+          "John Ray Grisham, Jr."
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Greg Mathieson",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported. Additionally, the prediction does not match the Ground Truth.",
+        "raw_output": "The song \"Mickey,\" famously recorded by Toni Basil and released in 1981, was produced by Greg Mathieson. The song was originally written by Mike Chapman and Nicky Chinn (under the name Chinnichap) and was originally titled \"Kitty\" when it was first recorded by the British group Racey in 1979. Toni Basil's version, which became a global hit, featured production work by Mathieson, who was a prominent session musician and producer at the time.\n\n<ANSWER>Greg Mathieson</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 176,
+          "completion_tokens": 112,
+          "thoughts_tokens": null,
+          "total_tokens": 288
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Mike Chapman",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported. Additionally, the prediction does not match the ground truth.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_2949028",
+      "question_type": "",
+      "question": "Who was the director of Sugar?",
+      "ground_truth": {
+        "value": "Sergio Martino",
+        "aliases": [
+          "Christian Plummer",
+          "Sergio Martino",
+          "Martin Dolman"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Anna Boden and Ryan Fleck",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is completely empty, so the prediction is entirely unsupported by the provided context. Additionally, the prediction (Anna Boden and Ryan Fleck) does not match the ground truth (Sergio Martino).",
+        "raw_output": "To determine the director of the film *Sugar*, I must identify the 2008 sports drama film about a Dominican baseball player who moves to the United States to play in the minor leagues.\n\n1.  **Identify the film:** The film *Sugar* (2008) is a critically acclaimed independent drama about Miguel \"Sugar\" Santos.\n2.  **Identify the directors:** The film was written and directed by the filmmaking duo Anna Boden and Ryan Fleck. They are also well-known for directing *Half Nelson* and *Captain Marvel*.\n3.  **Verify:** Anna Boden and Ryan Fleck are consistently credited as the co-directors of the 2008 film *Sugar*.\n\n<ANSWER>Anna Boden and Ryan Fleck</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 176,
+          "completion_tokens": 162,
+          "thoughts_tokens": null,
+          "total_tokens": 338
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Anna Boden and Ryan Fleck",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is completely unsupported by the provided context. Furthermore, the prediction does not match the ground truth.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_5068265",
+      "question_type": "",
+      "question": "Who was the screenwriter for Manhattan?",
+      "ground_truth": {
+        "value": "Edward Kitsis",
+        "aliases": [
+          "Edward \"Eddy\" Lawrence Kitsis",
+          "Edward Kitsis",
+          "Adam Horowitz",
+          "Edward Lawrence Kitsis"
+        ],
+        "target_doc_ids": [
+          "doc1161"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Woody Allen and Marshall Brickman",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported by any provided text. Additionally, the prediction names Woody Allen and Marshall Brickman, which does not match the ground truth of Edward Kitsis (or Adam Horowitz).",
+        "raw_output": "To determine the screenwriter for the 1979 film *Manhattan*, I recall the following:\n\n1.  *Manhattan* is a well-known romantic comedy-drama directed by Woody Allen.\n2.  Woody Allen is famous for writing or co-writing the vast majority of his films.\n3.  For *Manhattan*, the screenplay was a collaboration between Woody Allen and Marshall Brickman. They had previously collaborated on the screenplay for *Annie Hall* (1977).\n\nTherefore, the screenwriters for *Manhattan* were Woody Allen and Marshall Brickman.\n\n<ANSWER>Woody Allen and Marshall Brickman</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 176,
+          "completion_tokens": 138,
+          "thoughts_tokens": null,
+          "total_tokens": 314
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Woody Allen and Marshall Brickman",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the Prediction is not supported by the context. Additionally, the Prediction does not match the Ground Truth (which refers to the television episode \"Manhattan\" written by Edward Kitsis and Adam Horowitz, rather than the 1979 film written by Woody Allen and Marshall Brickman).",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_3064924",
+      "question_type": "",
+      "question": "Who was the director of Alter Kahn und junge Liebe?",
+      "ground_truth": {
+        "value": "Werner Jacobs",
+        "aliases": [
+          "Werner Jacobs"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Thomas Engel",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported by the context. Additionally, the prediction \"Thomas Engel\" is incorrect, as the ground truth director is Werner Jacobs.",
+        "raw_output": "To determine the director of the film *Alter Kahn und junge Liebe*, I recall the following:\n\n1.  *Alter Kahn und junge Liebe* is a German film released in 1957.\n2.  The film is a romantic comedy/drama set in the context of the Spreewald region.\n3.  The film was directed by Thomas Engel, a German director known for his work in the 1950s and 1960s.\n\nVerification: Thomas Engel is widely credited as the director of this specific 1957 production.\n\n<ANSWER>Thomas Engel</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 180,
+          "completion_tokens": 130,
+          "thoughts_tokens": null,
+          "total_tokens": 310
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Franz Antel",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction does not match the ground truth, resulting in a correctness score of 0.0. Additionally, the retrieval source is empty, providing no support for the predicted answer, leading to a faithfulness score of 0.0.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_5483068",
+      "question_type": "",
+      "question": "Who was the director of Practical Jokers?",
+      "ground_truth": {
+        "value": "George Sidney",
+        "aliases": [
+          "George Sidney"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Andrew Hood",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is incorrect, stating Andrew Hood instead of George Sidney. Furthermore, there is no retrieval source provided to support the prediction.",
+        "raw_output": "To determine the director of *Impractical Jokers*, it is important to note that the show is a reality television series featuring the comedy troupe The Tenderloins. Unlike a scripted narrative series, *Impractical Jokers* does not have a single \"director\" in the traditional sense of a film or scripted show.\n\nHowever, the show is produced by NorthSouth Productions, and the creative direction and production are overseen by several key figures. The show was created by the members of The Tenderloins (Joe Gatto, James Murray, Brian Quinn, and Sal Vulcano) along with executive producers. Throughout its long run, the series has been directed by various individuals who oversee the production of the segments. The most prominent director associated with the series, who has directed the vast majority of the episodes, is **Andrew Hood**.\n\n<ANSWER>Andrew Hood</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 178,
+          "completion_tokens": 176,
+          "thoughts_tokens": null,
+          "total_tokens": 354
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Andrew Hood, Pete Pitocco, and Bryan Johnston",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported. Additionally, the prediction is incorrect as the director was George Sidney.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_5013941",
+      "question_type": "",
+      "question": "What genre is Loose?",
+      "ground_truth": {
+        "value": "rock music",
+        "aliases": [
+          "rock music",
+          "Rock",
+          "rock",
+          "rock and roll"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Pop, R&B, and dance-pop",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported by the provided context. Furthermore, the prediction of \"Pop, R&B, and dance-pop\" does not match the Ground Truth genre of \"rock music\".",
+        "raw_output": "To determine the genre of the album *Loose*, I must identify the artist and the musical style associated with it.\n\n1.  **Identify the work:** *Loose* is the third studio album by the Canadian singer-songwriter Nelly Furtado, released in 2006.\n2.  **Analyze the musical style:** The album marked a significant departure from Furtado's earlier folk-pop and world-music-influenced sound. Produced largely by Timbaland, the album is characterized by a heavy emphasis on urban, electronic, and dance-oriented production.\n3.  **Categorize the genre:** The album is widely classified as a blend of pop, R&B, hip hop, and dance-pop. It is frequently cited as a quintessential mid-2000s pop/R&B crossover record.\n\nGiven these characteristics, the primary genres associated with *Loose* are pop, R&B, and dance-pop.\n\n<ANSWER>Pop, R&B, and dance-pop</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 174,
+          "completion_tokens": 216,
+          "thoughts_tokens": null,
+          "total_tokens": 390
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Pop",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is not supported by the retrieval source, which is empty. Furthermore, the prediction \"Pop\" is incorrect as the ground truth genre is rock music.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_285184",
+      "question_type": "",
+      "question": "Who was the producer of X?",
+      "ground_truth": {
+        "value": "Roger Corman",
+        "aliases": [
+          "Roger William Corman",
+          "Roger Corman"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Ti West, Jacob Jaffke, Kevin Turen, and Harrison Kreiss",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported by the provided context. Furthermore, the prediction identifies the producers of the 2022 film X instead of Roger Corman, contradicting the Ground Truth.",
+        "raw_output": "To provide an accurate answer, I must identify the entity \"X.\" In the context of popular culture and media, \"X\" most commonly refers to the 2022 slasher film directed by Ti West.\n\n1. **Identify the film:** The film *X* (2022) is a horror movie written, directed, and produced by Ti West.\n2. **Identify the production companies/producers:** The film was produced by A24, in association with Little Lamb Productions. The primary producers credited for the film are Jacob Jaffke, Ti West, Kevin Turen, and Harrison Kreiss.\n3. **Verify:** Ti West is widely recognized as the primary creative force and producer behind the project.\n\n<ANSWER>Ti West, Jacob Jaffke, Kevin Turen, and Harrison Kreiss</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 176,
+          "completion_tokens": 173,
+          "thoughts_tokens": null,
+          "total_tokens": 349
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Please provide the specific name of \"X\" so I can give you an accurate answer.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction does not make any ungrounded factual claims, so faithfulness is 1.0. However, it fails to identify Roger Corman as the producer of the film \"X\" and instead asks for clarification, resulting in a correctness score of 0.0.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_4999128",
+      "question_type": "",
+      "question": "Who was the director of Little Man?",
+      "ground_truth": {
+        "value": "Nicole Conn",
+        "aliases": [
+          "Nicole Conn"
+        ],
+        "target_doc_ids": [
+          "doc1487"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Keenen Ivory Wayans",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction does not match the ground truth, which specifies Nicole Conn. Additionally, there is no retrieval source provided to support the prediction.",
+        "raw_output": "To determine the director of the 2006 film *Little Man*, I recall the following:\n\n1.  *Little Man* is a 2006 American comedy film starring Marlon Wayans and Shawn Wayans.\n2.  The film was produced by the Wayans brothers' production company, Wayans Bros. Entertainment.\n3.  The film was directed by Keenen Ivory Wayans, who is a frequent collaborator with his brothers Marlon and Shawn and has directed several of their other films, such as *White Chicks* and *Scary Movie*.\n\nReasoning confirms that Keenen Ivory Wayans directed the film.\n\n<ANSWER>Keenen Ivory Wayans</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 177,
+          "completion_tokens": 144,
+          "thoughts_tokens": null,
+          "total_tokens": 321
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Keenen Ivory Wayans",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported by it. Furthermore, the prediction does not match the ground truth, which names Nicole Conn as the director.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_5919594",
+      "question_type": "",
+      "question": "What genre is The Cross?",
+      "ground_truth": {
+        "value": "documentary film",
+        "aliases": [
+          "documentary film",
+          "documentary movie",
+          "factual film",
+          "doc",
+          "motion picture documentary",
+          "film documentary",
+          "documentary"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Historical fiction",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported. Additionally, the prediction \"Historical fiction\" is completely incorrect compared to the ground truth of \"documentary film\".",
+        "raw_output": "To determine the genre of \"The Cross,\" it is necessary to identify the specific work, as the title is common. The most prominent works with this title include:\n\n1.  **The Cross (1987 film):** A documentary directed by Robi Schapira about the life of a man who carries a wooden cross across the United States.\n2.  **The Cross (song):** A song by Prince from his 1987 album *Sign o' the Times*. It is widely categorized as a rock/gospel-rock song.\n3.  **The Cross (band):** A rock band formed by Queen drummer Roger Taylor in the late 1980s. Their genre is generally classified as rock or hard rock.\n4.  **The Cross (novel):** A 1930 novel by Sigrid Undset, which is the third volume of the *Kristin Lavransdatter* trilogy. This is a work of historical fiction.\n\nGiven that the question is broad, the most widely recognized artistic works titled \"The Cross\" are the song by Prince (Rock/Gospel) and the novel by Sigrid Undset (Historical Fiction). However, in general literary and musical contexts, the term is most frequently associated with the historical fiction trilogy by Sigrid Undset or the rock genre associated with the band and the Prince song.\n\nSince the question does not specify the medium, I will provide the genre for the most critically acclaimed literary work of that name.\n\n<ANSWER>Historical fiction</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 175,
+          "completion_tokens": 322,
+          "thoughts_tokens": null,
+          "total_tokens": 497
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Historical fiction",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is not supported by the retrieval source, which is empty. Furthermore, the prediction \"Historical fiction\" does not match the ground truth of \"documentary film\".",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_5047005",
+      "question_type": "",
+      "question": "In what city was Paul Singer born?",
+      "ground_truth": {
+        "value": "Berlin",
+        "aliases": [
+          "Berlin (Germany)",
+          "Berlin, Germany",
+          "DE-BE",
+          "Berlin"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "New York City",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is incorrect, as Paul Singer was born in Berlin, not New York City. Furthermore, the retrieval source is empty, providing no support for the prediction.",
+        "raw_output": "Paul Singer, the American billionaire hedge fund manager and founder of Elliott Investment Management, was born in New York City, New York.\n\n<ANSWER>New York City</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 177,
+          "completion_tokens": 36,
+          "thoughts_tokens": null,
+          "total_tokens": 213
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "New York City",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction contradicts the ground truth (New York City instead of Berlin). Additionally, because the retrieval source is empty, the prediction is not supported by the source.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_2149779",
+      "question_type": "",
+      "question": "Who was the producer of Accident?",
+      "ground_truth": {
+        "value": "Johnnie To",
+        "aliases": [
+          "Johnnie To Kei-fung",
+          "Johnnie To"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Joseph Losey and Norman Priggen",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is completely empty, so the prediction is entirely unsupported by the provided context. Furthermore, the prediction identifies the producers of the 1967 film Accident rather than Johnnie To as specified by the Ground Truth, making it incorrect.",
+        "raw_output": "To determine the producer of the film *Accident*, I must first identify which film is being referred to, as there are several with this title. The most prominent and critically acclaimed film titled *Accident* is the 1967 British drama directed by Joseph Losey.\n\n1.  **Identify the film:** The 1967 film *Accident* stars Dirk Bogarde and Stanley Baker and was written by Harold Pinter.\n2.  **Identify the production details:** This film was produced by Joseph Losey and Norman Priggen. It was a production of Joseph Losey Productions in association with S. Benjamin Fisz Productions.\n3.  **Verify:** Joseph Losey is widely credited as both the director and the producer of this specific film.\n\n<ANSWER>Joseph Losey and Norman Priggen</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 176,
+          "completion_tokens": 175,
+          "thoughts_tokens": null,
+          "total_tokens": 351
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Joseph Losey and Norman Priggen",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, providing no support for the Prediction. Furthermore, the Prediction names the producers of the 1967 film 'Accident' rather than Johnnie To from the Ground Truth, making it incorrect.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_4115134",
+      "question_type": "",
+      "question": "What genre is Flare?",
+      "ground_truth": {
+        "value": "J-pop",
+        "aliases": [
+          "J-pop",
+          "jpop",
+          "Japanese pop"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Action RPG (for the game engine) or Drama (for the film)",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported. Furthermore, the prediction does not match the ground truth genre of J-pop.",
+        "raw_output": "To determine the genre of \"Flare,\" it is necessary to clarify which work is being referenced, as the title is common.\n\n1.  **Flare (2008 film):** This is a Japanese film directed by Keiichi Kobayashi, generally categorized as a drama.\n2.  **Flare (Manga):** There is a manga series titled *Flare* (by various authors, such as the one by Kyoichi Nanatsuki and Ryoji Minagawa), which typically falls under the action/thriller or seinen genre.\n3.  **Flare (Music):** There are several songs and albums titled \"Flare,\" such as the one by the Japanese artist Ayumi Hamasaki (J-pop).\n4.  **Flare (Video Games):** *Flare* is an open-source 2D action role-playing game (ARPG) engine and game, which falls under the fantasy/action RPG genre.\n\nGiven that \"Flare\" is most frequently associated in gaming and software contexts with the open-source action RPG engine, and in film/literature with drama or action, the term is genre-dependent. However, as a standalone title, it is most widely recognized as an **Action RPG** (in the context of the popular open-source game engine) or **Drama** (in the context of film).\n\n<ANSWER>Action RPG (for the game engine) or Drama (for the film)</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 174,
+          "completion_tokens": 296,
+          "thoughts_tokens": null,
+          "total_tokens": 470
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Electronic dance music",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported. Additionally, the prediction of \"Electronic dance music\" does not match the ground truth genre of \"J-pop\".",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_5802763",
+      "question_type": "",
+      "question": "In what country is Springwood High School?",
+      "ground_truth": {
+        "value": "United States of America",
+        "aliases": [
+          "US",
+          "the USA",
+          "'Murica",
+          "the United States",
+          "U. S. A.",
+          "the US",
+          "the States",
+          "America",
+          "United States",
+          "United States of America",
+          "U. S.",
+          "U.S.A.",
+          "the U.S.",
+          "U.S",
+          "'Merica",
+          "the United States of America",
+          "U.S.",
+          "US of A",
+          "USA"
+        ],
+        "target_doc_ids": [
+          "doc1709",
+          "doc1715"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Springwood High School is a name shared by multiple institutions located in different countries, including Australia (New South Wales), the United States (Alabama), and the United Kingdom (England).",
+        "ok": true,
+        "metrics": {
+          "em": 1.0,
+          "faithfulness": null,
+          "correctness": 0.8
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported by any provided source. The prediction correctly identifies the United States (as well as other locations sharing the name), partially matching the Ground Truth.",
+        "raw_output": "To determine the location of \"Springwood High School,\" it is important to note that this is a common name for educational institutions. There are several schools with this name in different countries:\n\n1.  **Australia:** There is a well-known Springwood High School located in Springwood, New South Wales.\n2.  **United States:** There are multiple schools with this name, such as Springwood High School in Springwood, Alabama (often associated with the Springwood School).\n3.  **United Kingdom:** There is a Springwood High School located in King's Lynn, Norfolk, England.\n\nBecause the name is shared by institutions in multiple countries, the question does not refer to a single unique entity. However, the most prominent schools by this name are located in Australia, the United States, and the United Kingdom.\n\n<ANSWER>Springwood High School is a name shared by multiple institutions located in different countries, including Australia (New South Wales), the United States (Alabama), and the United Kingdom (England).</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 178,
+          "completion_tokens": 213,
+          "thoughts_tokens": null,
+          "total_tokens": 391
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Australia",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is incorrect, as the ground truth is the United States of America. Additionally, the retrieval source is empty, so the prediction is entirely unsupported.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Fixed",
+        "delta_em": 1.0,
+        "delta_correctness": 0.8,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_4073090",
+      "question_type": "",
+      "question": "What is the capital of West Coast Region?",
+      "ground_truth": {
+        "value": "Greymouth",
+        "aliases": [
+          "Greymouth"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Brikama",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction does not match the ground truth, which specifies Greymouth (New Zealand's West Coast Region), while the prediction refers to Brikama (The Gambia's West Coast Region). Furthermore, there is no retrieval source provided to support the prediction.",
+        "raw_output": "The West Coast Region is an administrative division of The Gambia. The administrative headquarters (capital) of this region is Brikama.\n\n<ANSWER>Brikama</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 178,
+          "completion_tokens": 36,
+          "thoughts_tokens": null,
+          "total_tokens": 214
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Brikama",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is not supported because the retrieval source is empty. Additionally, the prediction \"Brikama\" (the capital of the West Coast Region in The Gambia) does not match the ground truth \"Greymouth\" (the capital/administrative centre of the West Coast Region in New Zealand).",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_442362",
+      "question_type": "",
+      "question": "Who was the director of Emma?",
+      "ground_truth": {
+        "value": "Douglas McGrath",
+        "aliases": [
+          "Douglas Geoffrey McGrath",
+          "Douglas McGrath"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "The 2020 film was directed by Autumn de Wilde, and the 1996 film was directed by Douglas McGrath.",
+        "ok": true,
+        "metrics": {
+          "em": 1.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is not supported by any provided source. However, the prediction correctly identifies Douglas McGrath (the director specified in the ground truth) as the director of the 1996 adaptation of Emma, while also clarifying the 2020 adaptation.",
+        "raw_output": "To determine the director of *Emma*, it is important to note that there have been several notable adaptations of Jane Austen's 1815 novel.\n\n1.  The 1996 theatrical film *Emma* was directed by **Douglas McGrath**.\n2.  The 2020 theatrical film *Emma.* (often stylized with a period) was directed by **Autumn de Wilde**.\n3.  The 1996 television film *Emma* (starring Kate Beckinsale) was directed by **Diarmuid Lawrence**.\n4.  The 1972 BBC miniseries was directed by **John Glenister**.\n\nSince the question does not specify which version, the most prominent recent theatrical adaptations are those by Autumn de Wilde (2020) and Douglas McGrath (1996). Given the ambiguity, providing the directors of the most well-known versions is the most accurate approach.\n\n<ANSWER>The 2020 film was directed by Autumn de Wilde, and the 1996 film was directed by Douglas McGrath.</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 176,
+          "completion_tokens": 228,
+          "thoughts_tokens": null,
+          "total_tokens": 404
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Autumn de Wilde",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported by the provided context. Additionally, the prediction names Autumn de Wilde (director of the 2020 adaptation) instead of Douglas McGrath as specified in the Ground Truth.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Fixed",
+        "delta_em": 1.0,
+        "delta_correctness": 1.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_3562123",
+      "question_type": "",
+      "question": "What genre is Brave?",
+      "ground_truth": {
+        "value": "musical film",
+        "aliases": [
+          "musical film",
+          "musical movie"
+        ],
+        "target_doc_ids": [
+          "doc1906"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Fantasy-adventure",
+        "ok": true,
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported by it. Furthermore, the prediction \"Fantasy-adventure\" does not match the Ground Truth of \"musical film\".",
+        "raw_output": "To determine the genre of the 2012 film *Brave*, produced by Pixar Animation Studios, we look at its narrative elements and themes:\n\n1.  **Animation:** The film is a computer-animated feature.\n2.  **Fantasy:** It features magical elements, such as a witch, enchanted objects, and a transformation curse.\n3.  **Adventure:** The plot follows the protagonist, Merida, on a journey to change her fate, involving exploration and conflict.\n4.  **Action:** The film includes sequences of archery, combat, and physical challenges.\n5.  **Comedy/Drama:** It incorporates humor and explores complex family dynamics, specifically the relationship between a mother and daughter.\n\nWhile it contains elements of all these, it is most broadly and accurately categorized as a fantasy-adventure film.\n\n<ANSWER>Fantasy-adventure</ANSWER>",
+        "finish_reason": "STOP",
+        "usage": {
+          "prompt_tokens": 174,
+          "completion_tokens": 181,
+          "thoughts_tokens": null,
+          "total_tokens": 355
+        },
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Fantasy",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is not supported by any provided source. Additionally, the prediction \"Fantasy\" does not match the Ground Truth \"musical film\".",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    }
+  ]
+}

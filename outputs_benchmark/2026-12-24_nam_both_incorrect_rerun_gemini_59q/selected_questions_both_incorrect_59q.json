@@ -1,0 +1,2280 @@
+{
+  "metadata": {
+    "baseline_path": "outputs_benchmark\\2026-12-21_16-01-39_gemini-3.1-flash-lite_400q_merged\\fullresult.json",
+    "baseline_sha256": "baf70c57f46df394c523c96dc7e1c19d0c37ec78db7e8005a099a07481cd7ba0",
+    "baseline_total_questions": 400,
+    "selection_criterion": "no_rag.correctness < 0.8 AND standard_rag.correctness < 0.8",
+    "selected_count": 59,
+    "by_dataset": {
+      "nq": 21,
+      "triviaqa": 4,
+      "bioasq_short": 4,
+      "popqa": 30
+    },
+    "alternative_em_criterion_count": 81,
+    "intersection_corr_and_em_count": 56,
+    "only_in_corr_criterion_count": 3,
+    "only_in_corr_criterion_ids": [
+      "nq::nq_val_2661",
+      "nq::nq_val_3127",
+      "popqa::popqa_2589947"
+    ],
+    "only_in_em_criterion_count": 25,
+    "only_in_em_criterion_note": "Các câu này bị EM==0 do lệch định dạng chuỗi (vd: 'Shinzo Abe' vs 'Prime Minister Shinzo Abe', 'HER2' vs 'HER-2'), thực tế LLM Judge đã chấm đúng ngữ nghĩa (Correctness >= 0.8) ở ít nhất 1 trong 2 baseline."
+  },
+  "questions": [
+    {
+      "index": 1,
+      "dataset": "nq",
+      "question_id": "nq_val_3016",
+      "question_type": "",
+      "question": "the grand tour season 2 episode 2 celebrity guests",
+      "ground_truth": "Brian Wilson",
+      "aliases": [
+        "Brian Wilson",
+        "Kevin Pietersen, Brian Wilson",
+        "Abbie Eaton",
+        "Kevin Pietersen"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Kiefer Sutherland and Luke Evans",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The celebrity guests for The Grand Tour Season 2, Episode 2 (\"The Falls Guys\") were Kevin Pietersen and Brian Wilson.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 2,
+      "dataset": "nq",
+      "question_id": "nq_val_2771",
+      "question_type": "",
+      "question": "where did the christmas tree at rockefeller center come from",
+      "ground_truth": "State College, PA",
+      "aliases": [
+        "State College, PA"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "The Christmas tree at Rockefeller Center is typically donated by a private landowner from the northeastern United States, most frequently from states like New York, New Jersey, Connecticut, or Pennsylvania.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.2
+      },
+      "old_standard_rag": {
+        "answer": "The trees are sourced from nurseries throughout the tri-state area, upstate New York, surrounding states, and occasionally from locations like Ottawa, Canada, or Ohio.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The Rockefeller Center Christmas Tree does not come from a single, permanent location. Instead, it is sourced annually from various locations across the Northeastern United States and occasionally Canada. The tree, typically a Norway Spruce, is selected by the Rockefeller Center's Head Gardener from trees donated by individuals, families, or municipalities, or identified through scouting and submissions via the Rockefeller Center website.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "dataset": "nq",
+      "question_id": "nq_val_2233",
+      "question_type": "",
+      "question": "how many seasons of ray donovan has there been",
+      "ground_truth": "5",
+      "aliases": [
+        "5"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "7",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "The provided context mentions information about the first through sixth seasons.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "There have been 7 seasons of the television series *Ray Donovan*.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "dataset": "nq",
+      "question_id": "nq_val_2418",
+      "question_type": "",
+      "question": "who was the ottoman governor who led egypt in the years following the napoleonic wars",
+      "ground_truth": "Husrev Pasha",
+      "aliases": [
+        "Husrev Pasha",
+        "Isma'il Pasha and Tewfik Pasha"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Muhammad Ali Pasha",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Mehmet Ali Pasha (Muhammad Ali)",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The Ottoman governor who led Egypt in the years following the Napoleonic Wars was Muhammad Ali Pasha (also known as Muhammad Ali of Egypt).",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "dataset": "nq",
+      "question_id": "nq_val_130",
+      "question_type": "",
+      "question": "what percentage of sunlight is captured by plants to convert it into food energy",
+      "ground_truth": "45%",
+      "aliases": [
+        "3 to 6%",
+        "45%"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Approximately 1% to 2%",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "1%",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Plants typically capture approximately 1% to 2% of the sunlight they receive to convert into chemical energy (food).",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.85,
+        "correctness": 0.2
+      }
+    },
+    {
+      "index": 6,
+      "dataset": "nq",
+      "question_id": "nq_val_2465",
+      "question_type": "",
+      "question": "who is the winner of bigg boss kannada season",
+      "ground_truth": "Chandan Shetty",
+      "aliases": [
+        "Chandan Shetty",
+        "rapper Chandan Shetty"
+      ],
+      "target_doc_ids": [
+        "doc0449"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Karthik Mahesh",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The winners of Bigg Boss Kannada by season are as follows:\n*   **Season 1:** Vijay Raghavendra\n*   **Season 2:** Akul Balaji\n*   **Season 3:** Shruthi\n*   **Season 4:** Pratham\n*   **Season 5:** Chandan Shetty\n*   **Season 6:** Shashi Kumar\n*   **Season 7:** Shine Shetty\n*   **Season 8:** Manju Pavagada\n*   **Season 9:** Roopesh Shetty\n*   **Season 10:** Karthik Mahesh",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.3,
+        "correctness": 0.8
+      }
+    },
+    {
+      "index": 7,
+      "dataset": "nq",
+      "question_id": "nq_val_2932",
+      "question_type": "",
+      "question": "when is the new tappan zee bridge going to be finished",
+      "ground_truth": "by June 15, 2018",
+      "aliases": [
+        "June 15, 2018",
+        "by June 15, 2018"
+      ],
+      "target_doc_ids": [
+        "doc0548"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "October 6, 2018",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "The bridge was completed and opened for traffic on September 11, 2018.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The new Tappan Zee Bridge (officially the Governor Mario M. Cuomo Bridge) is finished. The northbound/westbound span opened on August 25/26, 2017, and the southbound/eastbound span opened to traffic on September 11, 2018.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.3
+      }
+    },
+    {
+      "index": 8,
+      "dataset": "nq",
+      "question_id": "nq_val_2661",
+      "question_type": "",
+      "question": "tad the lost explorer and the secret of king midas english cast",
+      "ground_truth": "Ariel Winter as Sara Lavrof",
+      "aliases": [
+        "Cheech Marin as Freddy",
+        "Fiona Glascott",
+        "Bruce Mackinnon as the mummy",
+        "Ariel Winter as Sara Lavrof",
+        "Liza Ross as Grandma",
+        "Lewis MacLeod",
+        "Adam Jones as Max Morden"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Trevor White, Joseph Balderrama, and Lewis MacLeod",
+        "is_idk": false,
+        "em": 1.0,
+        "correctness": 0.4
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The English-language voice cast for the 2017 film *Tad the Lost Explorer and the Secret of King Midas* includes:\n*   **Tad Stones:** Trevor White\n*   **Sara Lavrof:** Alexandra Jiménez\n*   **Jeff:** Joseph Balderrama\n*   **Belzoni:** Joseph Balderrama\n*   **Tiffany:** Amber Goldfarb\n*   **Jack Rackham:** Bruce Mackinnon\n*   **Momia (The Mummy):** Lewis Macleod\n\nPlease note that because this is a Spanish production, multiple English-language dubs exist for different international markets, and cast members may vary depending on the specific regional distribution.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.0,
+        "correctness": 0.1
+      }
+    },
+    {
+      "index": 9,
+      "dataset": "nq",
+      "question_id": "nq_val_3560",
+      "question_type": "",
+      "question": "where is most of the worlds gold held",
+      "ground_truth": "United States",
+      "aliases": [
+        "United States"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "In central bank reserves and private jewelry/investments.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Most of the world’s gold is held in two primary categories: official government reserves and private/institutional holdings. The largest share of official government gold is held by the United States, primarily stored at the United States Bullion Depository (Fort Knox) in Kentucky, as well as the Federal Reserve Bank of New York and the West Point Mint. The largest concentration of gold held for private and institutional investment purposes is located in London, United Kingdom, which serves as the primary global center for the gold market.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 10,
+      "dataset": "nq",
+      "question_id": "nq_val_3108",
+      "question_type": "",
+      "question": "communities of similar organisms found in a particular environment are called",
+      "ground_truth": "species",
+      "aliases": [
+        "habitat",
+        "species"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "biocenosis",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "biomes",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.8,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "biocenoses (or biocoenoses)",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 11,
+      "dataset": "nq",
+      "question_id": "nq_val_881",
+      "question_type": "",
+      "question": "when does flash come back on season 4 episode 17",
+      "ground_truth": "May 1, 2018",
+      "aliases": [
+        "April 10, 2018",
+        "May 1, 2018"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "At the beginning of the episode, during the opening scene.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Barry Allen (The Flash) does not \"come back\" in Season 4, Episode 17, because he is present and actively participating in the plot throughout the entire duration of the episode.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 12,
+      "dataset": "nq",
+      "question_id": "nq_val_3127",
+      "question_type": "",
+      "question": "who win road march in trinidad and tobago",
+      "ground_truth": "Superblue",
+      "aliases": [
+        "Machel Montano",
+        "Superblue"
+      ],
+      "target_doc_ids": [
+        "doc0973"
+      ],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Machel Montano, Bunji Garlin, and Lyrikal",
+        "is_idk": false,
+        "em": 1.0,
+        "correctness": 0.3
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The \"Road March\" title in Trinidad and Tobago is not held by a single individual; it is an annual award given to the artist whose song is played most frequently at official judging points during the two days of the Carnival. \n\nThe most recent winner (2024) is the trio of **Machel Montano, Bunji Garlin, and Lyrikal** for their song **\"Dyke.\"** \n\nHistorically, the record for the most Road March titles is held by **Lord Kitchener** (Aldwyn Roberts), who won the competition 11 times. Other notable historical figures include **Calypso Rose**, who became the first woman to win the title in 1977.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.3,
+        "correctness": 0.4
+      }
+    },
+    {
+      "index": 13,
+      "dataset": "nq",
+      "question_id": "nq_val_418",
+      "question_type": "",
+      "question": "criminal minds what episode does jj find out she pregnant",
+      "ground_truth": "in April 2011",
+      "aliases": [
+        "in April 2011",
+        "The Crossing"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Season 6, Episode 18, \"Lauren\"",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Jennifer \"JJ\" Jareau discovers she is pregnant in **Season 3, Episode 14, titled \"Damaged.\"** She subsequently informs Will LaMontagne Jr. of the pregnancy in **Season 3, Episode 15, titled \"A Higher Power.\"**",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 14,
+      "dataset": "nq",
+      "question_id": "nq_val_379",
+      "question_type": "",
+      "question": "when is the publishers clearing house sweepstakes drawing",
+      "ground_truth": "just after the Super Bowl",
+      "aliases": [
+        "just after the Super Bowl"
+      ],
+      "target_doc_ids": [
+        "doc1035"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "There is no single fixed date; drawings occur periodically throughout the year for various prizes, with major SuperPrize events held multiple times annually.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "There is no single, fixed date for Publishers Clearing House (PCH) sweepstakes drawings. PCH runs multiple sweepstakes simultaneously, each with its own unique entry deadline and drawing schedule. To determine the drawing date for a specific sweepstakes you have entered, you must refer to the \"Official Rules\" associated with that promotion, check your entry confirmation, or log in to your account at the official PCH website.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 15,
+      "dataset": "nq",
+      "question_id": "nq_val_396",
+      "question_type": "",
+      "question": "what does istj mean in a personality test",
+      "ground_truth": "Extroverted Thinking (Te)",
+      "aliases": [
+        "Introverted Sensing (Si)",
+        "Introverted Feeling (Fi)",
+        "Extroverted Intuition (Ne)",
+        "Extroverted Thinking (Te)"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "ISTJ stands for Introverted, Sensing, Thinking, and Judging; it represents a personality type characterized by practicality, reliability, and a strong sense of duty.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.2
+      },
+      "old_standard_rag": {
+        "answer": "Introversion, Sensing, Thinking, Judgment",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "In the context of the Myers-Briggs Type Indicator (MBTI), **ISTJ** stands for **Introversion, Sensing, Thinking, and Judgment**. This personality type describes individuals who are typically logical, organized, and practical. They are known for being detail-oriented, dependable, and traditional, preferring structured environments where they can apply their focus on concrete facts and objective analysis to achieve their goals. They are often referred to as \"Inspectors\" or \"Logisticians.\"",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.9,
+        "correctness": 0.2
+      }
+    },
+    {
+      "index": 16,
+      "dataset": "nq",
+      "question_id": "nq_val_511",
+      "question_type": "",
+      "question": "when did we first put a rover on mars",
+      "ground_truth": "January 2004",
+      "aliases": [
+        "January 2004"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "July 4, 1997",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The first successful rover to land and operate on Mars was Sojourner, which arrived on July 4, 1997, as part of the Mars Pathfinder mission. Although the Soviet Union attempted to deploy rovers on the Mars 2 and Mars 3 missions in 1971, those rovers failed to function on the surface.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.5,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 17,
+      "dataset": "nq",
+      "question_id": "nq_val_3529",
+      "question_type": "",
+      "question": "when was the jury system abolished in india",
+      "ground_truth": "1959",
+      "aliases": [
+        "1959"
+      ],
+      "target_doc_ids": [
+        "doc1458"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "1973",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Jury trials in India were abolished through a discrete process during the 1960s, finishing with the 1973 Code of Criminal Procedure.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.3
+      },
+      "old_astute_rag": {
+        "answer": "The jury system in India was not abolished on a single date; rather, it was phased out through a gradual process during the 1960s, largely in response to the public controversy surrounding the *K.M. Nanavati v. State of Maharashtra* (1959) case. The abolition was finalized with the enactment of the Code of Criminal Procedure, 1973, which remains in force today. An exception to this abolition exists for Matrimonial Disputes of Parsis, who may still legally use a jury.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 1.0,
+        "correctness": 0.6
+      }
+    },
+    {
+      "index": 18,
+      "dataset": "nq",
+      "question_id": "nq_val_284",
+      "question_type": "",
+      "question": "what is the name for the ch3coo- ion",
+      "ground_truth": "polyatomic anion",
+      "aliases": [
+        "polyatomic anion"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "acetate",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.5
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The name for the CH₃COO⁻ ion is the acetate ion (also known as the ethanoate ion).",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.2,
+        "correctness": 0.3
+      }
+    },
+    {
+      "index": 19,
+      "dataset": "nq",
+      "question_id": "nq_val_3166",
+      "question_type": "",
+      "question": "who drives the number 95 car in nascar",
+      "ground_truth": "Michael Christopher McDowell",
+      "aliases": [
+        "Michael Christopher McDowell"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Christopher Bell (when the number was active with Leavine Family Racing)",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Matt DiBenedetto",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "There is currently no driver for the No. 95 car in the NASCAR Cup Series, as the team that operated it, Leavine Family Racing, ceased operations after the 2020 season. Historically, the number was driven by individuals such as Christopher Bell, Matt DiBenedetto, and Regan Smith.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.3,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 20,
+      "dataset": "nq",
+      "question_id": "nq_val_1185",
+      "question_type": "",
+      "question": "who plays drew's boyfriend on the night shift",
+      "ground_truth": "Rick",
+      "aliases": [
+        "Rick"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Scott Wolf",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Drew Alister's boyfriend (and later husband) on the television series *The Night Shift* is Rick Lincoln, who is played by actor Luke Macfarlane.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 21,
+      "dataset": "nq",
+      "question_id": "nq_val_3416",
+      "question_type": "",
+      "question": "when will miraculous ladybug season 2 episode 12 come out",
+      "ground_truth": "30 March 2018",
+      "aliases": [
+        "30 March 2018"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Miraculous: Tales of Ladybug & Cat Noir season 2, episode 12 (\"Robustus\") originally aired on November 3, 2017.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Season 2, Episode 12 of *Miraculous: Tales of Ladybug & Cat Noir*, titled \"Troublemaker,\" has already been released. It premiered in France on June 16, 2018, and aired in the United States on June 23, 2018.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 22,
+      "dataset": "triviaqa",
+      "question_id": "qb_3703",
+      "question_type": "",
+      "question": "In the novel ‘Watership Down’, Yona is what type of creature?",
+      "ground_truth": "Hedgehog",
+      "aliases": [
+        "Domestic Hedgehog",
+        "Hedgehog",
+        "Hedge hog",
+        "Erinaceinae",
+        "Hedge Hog",
+        "Hedgehogs",
+        "Hedgepig"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "a bird",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "There is no character or creature named \"Yona\" in the novel *Watership Down*. The story focuses on a group of anthropomorphised rabbits, and \"Yona\" does not appear in the text.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.3,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 23,
+      "dataset": "triviaqa",
+      "question_id": "qb_3065",
+      "question_type": "",
+      "question": "What is the International Vehicle Registration for Cambodia?",
+      "ground_truth": "K",
+      "aliases": [
+        "🅺",
+        "🄺",
+        "ⓚ",
+        "🄚",
+        "Ｋ",
+        "🅚",
+        "Kay (letter)",
+        "K (letter)",
+        "K",
+        "⒦"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "KH",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "KH",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The International Vehicle Registration code for Cambodia is KH.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.8,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 24,
+      "dataset": "triviaqa",
+      "question_id": "qg_736",
+      "question_type": "",
+      "question": "Who famously described England as “a nation of shopkeepers”?",
+      "ground_truth": "Adam Smith",
+      "aliases": [
+        "Adam smith",
+        "Vile maxim",
+        "A Smith",
+        "Adam Smith"
+      ],
+      "target_doc_ids": [
+        "doc0885"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Napoleon Bonaparte",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Bertrand Barère de Vieuzac",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "While the phrase \"a nation of shopkeepers\" is most famously attributed to Napoleon Bonaparte, historical evidence suggests he likely did not originate it. The phrase was first used in an offensive sense by the French revolutionary Bertrand Barère de Vieuzac in 1794, and a similar sentiment appeared earlier in Adam Smith's *The Wealth of Nations* (1776).",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 1.0,
+        "correctness": 0.7
+      }
+    },
+    {
+      "index": 25,
+      "dataset": "triviaqa",
+      "question_id": "sfq_11478",
+      "question_type": "",
+      "question": "In the British Army, which commissioned rank is indicated by a crown on each shoulder?",
+      "ground_truth": "Major",
+      "aliases": [
+        "1st Major",
+        "Major (military)",
+        "Acting Major",
+        "Major (Australia)",
+        "Chef de bataillon",
+        "Major",
+        "Acting major",
+        "Maj.",
+        "Major (rank)",
+        "2nd Major",
+        "Major de Vaisseau",
+        "The major"
+      ],
+      "target_doc_ids": [
+        "doc1130"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Colonel",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "In the modern British Army, the commissioned rank indicated by a crown on each shoulder is Colonel.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 26,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_662154f0b9f8b89d7e000009",
+      "question_type": "factoid",
+      "question": "What is the most appropriate systemic treatment for conversion therapy in colorectal cancer with potentially resectable liver metastasis?",
+      "ground_truth": "mFOLFOXIRI and Bevacizumab",
+      "aliases": [
+        "FOLFOXIRI-Bev regimen",
+        "mFOLFOXIRI and Bevacizumab",
+        "FOLFOXIRI plus bevacizumab",
+        "FOLFOXIRI chemotherapy regimen",
+        "FOLFOXIRI+bevacizumab",
+        "FOLFIRINOX plus Bevacizumab"
+      ],
+      "target_doc_ids": [
+        "doc0004",
+        "doc0005",
+        "doc0006",
+        "doc0007",
+        "doc0008",
+        "doc0009",
+        "doc0010",
+        "doc0011"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Combination chemotherapy (e.g., FOLFOX/FOLFIRI/FOLFOXIRI) plus targeted therapy (anti-EGFR or anti-VEGF)",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.5
+      },
+      "old_standard_rag": {
+        "answer": "I don't know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The most appropriate systemic treatment for conversion therapy in colorectal cancer with liver metastasis is an intensive chemotherapy regimen (such as FOLFOX, FOLFIRI, or FOLFOXIRI) combined with a targeted biological agent, selected based on the tumor's molecular profile and primary location. For *RAS* wild-type, left-sided tumors, the combination of doublet chemotherapy with an anti-EGFR agent (Cetuximab or Panitumumab) is preferred. For *RAS* mutant or right-sided tumors, a triplet chemotherapy regimen (FOLFOXIRI) combined with an anti-VEGF agent (Bevacizumab) is generally recommended to maximize the depth of response and facilitate curative-intent surgical resection.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.5,
+        "correctness": 0.7
+      }
+    },
+    {
+      "index": 27,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67dc41a618b1e36f2e000059",
+      "question_type": "yesno",
+      "question": "Does loss of the tumour suppressor LKB1/STK11 contribute to cancer resistance?",
+      "ground_truth": "no",
+      "aliases": [
+        "no"
+      ],
+      "target_doc_ids": [
+        "doc0388"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.6,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Yes",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Yes, the loss of the tumour suppressor LKB1/STK11 contributes to cancer resistance. It promotes resistance primarily through metabolic reprogramming, the hyperactivation of survival signaling pathways (such as the PI3K/AKT/mTOR axis), and the creation of an \"immune-cold\" tumor microenvironment that facilitates immune evasion.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 28,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67faf34018b1e36f2e00010a",
+      "question_type": "yesno",
+      "question": "Have high values of blood pressure, body mass index (BMI), and non-high-density lipoprotein (HDL) cholesterol been associated with increased dementia risk in late life?",
+      "ground_truth": "no",
+      "aliases": [
+        "no"
+      ],
+      "target_doc_ids": [
+        "doc0476",
+        "doc0477",
+        "doc0478",
+        "doc0479"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Yes, high values of blood pressure, body mass index, and non-HDL cholesterol have been associated with increased dementia risk in late life.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "No. While high values of blood pressure, BMI, and non-HDL cholesterol are associated with an increased risk of dementia when measured in mid-life, research indicates that in late life, it is actually low values of these factors that are associated with an increased risk of dementia. This late-life association is often attributed to reverse causality, where the underlying neurodegenerative process leads to a decline in these physiological markers.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.85,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 29,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67e0053118b1e36f2e000067",
+      "question_type": "yesno",
+      "question": "Do MiOXSYS and OxiSperm measure ROS(Reactive Oxygen Species) in sperm?",
+      "ground_truth": "no",
+      "aliases": [
+        "no"
+      ],
+      "target_doc_ids": [
+        "doc0496",
+        "doc0497",
+        "doc0498",
+        "doc0499",
+        "doc0500",
+        "doc0501",
+        "doc0502",
+        "doc0503"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Yes, both MiOXSYS and OxiSperm are diagnostic devices used to measure oxidative stress levels—typically represented by oxidation-reduction potential (ORP)—in seminal plasma, which serves as a proxy for reactive oxygen species (ROS) activity in sperm.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Both systems are used to evaluate oxidative stress in semen, but they employ different methodologies: OxiSperm is designed to directly measure Reactive Oxygen Species (ROS), while MiOXSYS measures the Oxidation-Reduction Potential (ORP) as a global marker of the oxidative environment. Recent studies indicate that the clinical utility of both assays for predicting sperm function or specific oxidative stress outcomes is currently limited and requires further validation.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.5,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 30,
+      "dataset": "popqa",
+      "question_id": "popqa_1652383",
+      "question_type": "",
+      "question": "What genre is Holiday?",
+      "ground_truth": "punk rock",
+      "aliases": [
+        "punk rock",
+        "punk",
+        "punk music"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Holiday is a 1938 American romantic comedy film.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The term \"Holiday\" refers to different musical acts with distinct genres:\n* **Holiday Mountain** is an electronic music duo that performs a fusion of EDM, hip hop, reggae, dubstep, and Cumbia, which they describe as \"heavy futuristic dance.\"\n* **Vlad Holiday** is a singer, songwriter, and producer primarily associated with the indie rock genre.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 31,
+      "dataset": "popqa",
+      "question_id": "popqa_2875582",
+      "question_type": "",
+      "question": "Who was the screenwriter for The Double?",
+      "ground_truth": "Michael Brandt",
+      "aliases": [
+        "Michael Brandt"
+      ],
+      "target_doc_ids": [
+        "doc0265"
+      ],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Avi Korine and Richard Ayoade",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The screenwriters for the 2013 film *The Double* are Richard Ayoade and Avi Korine.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 32,
+      "dataset": "popqa",
+      "question_id": "popqa_5351097",
+      "question_type": "",
+      "question": "Who was the screenwriter for Orpheus Descending?",
+      "ground_truth": "Veena Sud",
+      "aliases": [
+        "Nicholas Austin Pizzolatto",
+        "Veena Cabreros Sud",
+        "Nic Pizzolatto",
+        "Veena Sud"
+      ],
+      "target_doc_ids": [
+        "doc0287"
+      ],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Tennessee Williams and Meade Roberts",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The play *Orpheus Descending* was written by Tennessee Williams. The 1960 film adaptation, titled *The Fugitive Kind*, was written by screenwriters Tennessee Williams and Meade Roberts. The provided documents do not explicitly name the screenwriter for the 1990 television film adaptation, though it is described as a faithful version of the stage play.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.6,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 33,
+      "dataset": "popqa",
+      "question_id": "popqa_2964325",
+      "question_type": "",
+      "question": "Who was the director of The Band?",
+      "ground_truth": "Avi Nesher",
+      "aliases": [
+        "Avi Nesher"
+      ],
+      "target_doc_ids": [
+        "doc0326"
+      ],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Martin Scorsese",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "\"The Band\" was a rock group and did not have a \"director.\" The 1978 documentary film about them, *The Last Waltz*, was directed by Martin Scorsese.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 34,
+      "dataset": "popqa",
+      "question_id": "popqa_1694258",
+      "question_type": "",
+      "question": "What genre is Confession?",
+      "ground_truth": "alternative metal",
+      "aliases": [
+        "alternative metal",
+        "alt-metal",
+        "Alternative Metal"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Psychological thriller",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "The confession album was a type of autograph book popular in late nineteenth-century Britain.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The term \"Confession\" refers to two distinct concepts in the provided documents: \n1. As a genre, a \"Confession album\" (or \"confession book\") was a popular late 19th-century British autograph book that replaced free-form poetry with a formulaic set of questions for friends to answer. This genre is considered the precursor to modern formats like the Proust Questionnaire and children's \"friendship books.\" \n2. As a dramatic device, \"confession\" refers to the specific narrative revelations or monologues provided by characters in the play *In the Blood* to disclose personal secrets and motivations within the framework of a classic tragedy.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 35,
+      "dataset": "popqa",
+      "question_id": "popqa_4086375",
+      "question_type": "",
+      "question": "Who was the screenwriter for Face to Face?",
+      "ground_truth": "Michael Rymer",
+      "aliases": [
+        "Michael Rymer"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Ingmar Bergman",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "David Williamson",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The screenwriter for the 2011 film *Face to Face* is David Williamson (based on his play), while the screenwriter for the 1976 film *Face to Face* (*Ansikte mot ansikte*) is Ingmar Bergman.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 36,
+      "dataset": "popqa",
+      "question_id": "popqa_5035834",
+      "question_type": "",
+      "question": "What sport does Lukáš Bodeček play?",
+      "ground_truth": "association football",
+      "aliases": [
+        "football",
+        "association football",
+        "soccer"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Floorball",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The provided documents do not contain information regarding an individual named Lukáš Bodeček; therefore, it is not possible to answer what sport he plays based on the provided context.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 37,
+      "dataset": "popqa",
+      "question_id": "popqa_2589947",
+      "question_type": "",
+      "question": "Who was the composer of String quartets?",
+      "ground_truth": "Arnold Schoenberg",
+      "aliases": [
+        "Arnolʹd Shenberg",
+        "Arnold Schoenberg",
+        "Arnold Franz Walter Schoenberg",
+        "A. Schenberg",
+        "Arnold Schönberg",
+        "Arnold Schonberg",
+        "Arnold Franz Walter Schönberg",
+        "A. Shenberg"
+      ],
+      "target_doc_ids": [
+        "doc0570"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Joseph Haydn",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Robert Schumann, Graham Waterhouse, Arnold Schoenberg, and Wolfgang Amadeus Mozart are all identified as composers of string quartets in the provided context.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 1.0,
+        "correctness": 0.5
+      },
+      "old_astute_rag": {
+        "answer": "There is no single composer of string quartets, as the string quartet is a musical form rather than a specific work. It has been a primary medium for composers for centuries. Notable composers who contributed extensively to the genre include Joseph Haydn (often called the \"Father of the String Quartet\"), Wolfgang Amadeus Mozart, Ludwig van Beethoven, Franz Schubert, Johannes Brahms, Dmitri Shostakovich, and Béla Bartók. Additionally, the provided documents highlight specific contributions by Robert Schumann, Arnold Schoenberg, and Graham Waterhouse.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.7,
+        "correctness": 0.4
+      }
+    },
+    {
+      "index": 38,
+      "dataset": "popqa",
+      "question_id": "popqa_1934027",
+      "question_type": "",
+      "question": "Who was the screenwriter for Frenchy?",
+      "ground_truth": "Jean-Claude Van Damme",
+      "aliases": [
+        "Muscles from Brussels",
+        "Jean Claude van Damme",
+        "JCVD",
+        "Jean-Claude Van Damme"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "S.J. Perelman",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The screenwriter for the 1950 film *Frenchie* was Oscar Brodney.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 39,
+      "dataset": "popqa",
+      "question_id": "popqa_1159774",
+      "question_type": "",
+      "question": "Who was the screenwriter for One on One?",
+      "ground_truth": "Kim Ki-duk",
+      "aliases": [
+        "Kim Ki-duk",
+        "Ki-duk Kim",
+        "Kim Gi-deok"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Robby Benson and Jerry Segal",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The screenwriters for the 1977 film *One on One* were Robby Benson and Jerry Segal.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 40,
+      "dataset": "popqa",
+      "question_id": "popqa_1474135",
+      "question_type": "",
+      "question": "What genre is Johnny Harris?",
+      "ground_truth": "pop music",
+      "aliases": [
+        "Pop",
+        "pop",
+        "pop music"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Documentary/Video Journalism",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The term \"Johnny Harris\" refers to different individuals. The musician Johnny Harris (born 1932) is a composer, producer, arranger, and musical director whose background includes big band music and the beat group \"The Shubdubs.\" Another individual using the name \"Johnny Harris\" was a piano player who toured as an impersonator of the vocal group The Ink Spots.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.1
+      }
+    },
+    {
+      "index": 41,
+      "dataset": "popqa",
+      "question_id": "popqa_3731527",
+      "question_type": "",
+      "question": "What sport does Christophe Ott play?",
+      "ground_truth": "association football",
+      "aliases": [
+        "football",
+        "association football",
+        "soccer"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Ice hockey",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The provided documents do not contain information regarding a person named Christophe Ott; therefore, it is not possible to answer what sport he plays based on the provided context.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 42,
+      "dataset": "popqa",
+      "question_id": "popqa_5951309",
+      "question_type": "",
+      "question": "Who was the producer of The Rescue?",
+      "ground_truth": "Samuel Goldwyn",
+      "aliases": [
+        "Samuel Goldfish",
+        "Szmuel Gelbfisz",
+        "Samuel Goldwyn"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "P.J. van Sandwijk, John Battsek, Elena Cosentini, and Jimmy Chin",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Laura Ziskin",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "There are multiple films titled *The Rescue*:\n\n*   **The Rescue (1988):** Produced by **Laura Ziskin**.\n*   **The Rescue (2021 documentary):** Produced by **Elizabeth Chai Vasarhelyi, Jimmy Chin, John Battsek, and P.J. van Sandwijk**.\n\nIf you are referring to a different production, please provide additional context such as the release year.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.5,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 43,
+      "dataset": "popqa",
+      "question_id": "popqa_1503852",
+      "question_type": "",
+      "question": "Who was the producer of Echo?",
+      "ground_truth": "Rick Rubin",
+      "aliases": [
+        "Thomas Earl Petty",
+        "Frederick Jay Rubin",
+        "DJ Double R",
+        "Tom Petty",
+        "Rubin",
+        "Mike Campbell",
+        "Rick Rubin",
+        "Michael Wayne Campbell",
+        "Charlie T. Wilbury, Jr."
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Marvel Studios",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The identity of the producer depends on the specific work titled \"Echo\":\n1. If referring to the **Puerto Rican record producer** known artistically as \"Echo,\" the producer is **Paul Irizarry**.\n2. If referring to the **Linkin Park song \"Lost in the Echo,\"** the producers are **Mike Shinoda and Rick Rubin**.\n3. If referring to **Leona Lewis's album *Echo***, the provided documents do not name a specific producer, noting only that she worked with various songwriters and producers.\n4. If referring to an **\"echo chamber,\"** this is a technical tool used by producers rather than a work with a single producer.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 1.0,
+        "correctness": 0.4
+      }
+    },
+    {
+      "index": 44,
+      "dataset": "popqa",
+      "question_id": "popqa_5163170",
+      "question_type": "",
+      "question": "Who was the producer of Mickey?",
+      "ground_truth": "John Grisham",
+      "aliases": [
+        "John Grisham",
+        "John Ray Grisham Jr",
+        "John Ray Grisham, Jr."
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Mike Chapman",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "The Mabel Normand Feature Film Company",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The producer of \"Mickey\" depends on the specific work:\n* For the **1918 film**, the producer was the Mabel Normand Feature Film Company (Mabel Normand).\n* For the **2004 film**, the producers were John Shepherd, Harry Connick Jr., and others.\n* For the **Mickey Mouse cartoons**, the producer was Walt Disney.\n* For the **1981 song by Toni Basil**, the producers were Mike Chapman and Nicky Chinn.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.3,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 45,
+      "dataset": "popqa",
+      "question_id": "popqa_2949028",
+      "question_type": "",
+      "question": "Who was the director of Sugar?",
+      "ground_truth": "Sergio Martino",
+      "aliases": [
+        "Christian Plummer",
+        "Sergio Martino",
+        "Martin Dolman"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Anna Boden and Ryan Fleck",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The 2008 film titled *Sugar* was directed by Anna Boden and Ryan Fleck. If you are referring to the 1965 Thai film titled *Sugar Is Not Sweet*, it was directed by Rattana Pestonji.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.5,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 46,
+      "dataset": "popqa",
+      "question_id": "popqa_5068265",
+      "question_type": "",
+      "question": "Who was the screenwriter for Manhattan?",
+      "ground_truth": "Edward Kitsis",
+      "aliases": [
+        "Edward \"Eddy\" Lawrence Kitsis",
+        "Edward Kitsis",
+        "Adam Horowitz",
+        "Edward Lawrence Kitsis"
+      ],
+      "target_doc_ids": [
+        "doc1161"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Woody Allen and Marshall Brickman",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The 1979 film *Manhattan* was written by Woody Allen and Marshall Brickman. The 2013 *Once Upon a Time* television episode titled \"Manhattan\" was written by Edward Kitsis and Adam Horowitz.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.5,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 47,
+      "dataset": "popqa",
+      "question_id": "popqa_3064924",
+      "question_type": "",
+      "question": "Who was the director of Alter Kahn und junge Liebe?",
+      "ground_truth": "Werner Jacobs",
+      "aliases": [
+        "Werner Jacobs"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Franz Antel",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Hans Heinrich",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The director of the 1957 film *Alter Kahn und junge Liebe* was Thomas Engel.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 48,
+      "dataset": "popqa",
+      "question_id": "popqa_5483068",
+      "question_type": "",
+      "question": "Who was the director of Practical Jokers?",
+      "ground_truth": "George Sidney",
+      "aliases": [
+        "George Sidney"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Andrew Hood, Pete Pitocco, and Bryan Johnston",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "There is no single director for the television series \"Impractical Jokers,\" as it utilizes a rotating team of directors (including Peter Fowkes, Pat McCarthy, and Chris Wagner) and is creatively led by its stars. If you are referring to the 1967 British film titled \"The Jokers,\" it was directed by Michael Winner.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.5,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 49,
+      "dataset": "popqa",
+      "question_id": "popqa_5013941",
+      "question_type": "",
+      "question": "What genre is Loose?",
+      "ground_truth": "rock music",
+      "aliases": [
+        "rock music",
+        "Rock",
+        "rock",
+        "rock and roll"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Pop",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "\"Loose\" is not a genre. The term refers to the band \"Knocked Loose,\" which plays a style of music described as a mix of hardcore and metalcore. In a literary or academic context, \"genre\" is a category of composition, and \"Loose\" does not qualify as one.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 50,
+      "dataset": "popqa",
+      "question_id": "popqa_285184",
+      "question_type": "",
+      "question": "Who was the producer of X?",
+      "ground_truth": "Roger Corman",
+      "aliases": [
+        "Roger William Corman",
+        "Roger Corman"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Please provide the specific name of \"X\" so I can give you an accurate answer.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The identity of the producer depends on the specific \"X\" to which you are referring:\n*   **Agent X (TV series):** The executive producers are Armyan Bernstein, Sharon Stone, and William Blake Herron.\n*   **The X-Files:** R. W. Goodwin served as the senior executive producer, and Rob Bowman served as an executive producer.\n*   **Overlord X:** He is a producer himself and worked with a team called \"The Beatruners.\"\n*   **El Factor X:** José Gaviria is a producer associated with the show.\n\nIf you are referring to a different entity, please specify the name.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 51,
+      "dataset": "popqa",
+      "question_id": "popqa_4999128",
+      "question_type": "",
+      "question": "Who was the director of Little Man?",
+      "ground_truth": "Nicole Conn",
+      "aliases": [
+        "Nicole Conn"
+      ],
+      "target_doc_ids": [
+        "doc1487"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Keenen Ivory Wayans",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The film *Little Man* (2006) was directed by Keenen Ivory Wayans.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 52,
+      "dataset": "popqa",
+      "question_id": "popqa_5919594",
+      "question_type": "",
+      "question": "What genre is The Cross?",
+      "ground_truth": "documentary film",
+      "aliases": [
+        "documentary film",
+        "documentary movie",
+        "factual film",
+        "doc",
+        "motion picture documentary",
+        "film documentary",
+        "documentary"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Historical fiction",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "There is no genre known as \"The Cross.\" The term is used in the provided text as part of the phrase \"cross-genre\" (or \"hybrid genre\"), which describes works that blend multiple styles, or as part of the title of the thriller novel *Sign of the Cross* by Chris Kuzneski.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 53,
+      "dataset": "popqa",
+      "question_id": "popqa_5047005",
+      "question_type": "",
+      "question": "In what city was Paul Singer born?",
+      "ground_truth": "Berlin",
+      "aliases": [
+        "Berlin (Germany)",
+        "Berlin, Germany",
+        "DE-BE",
+        "Berlin"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "New York City",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "There are two notable individuals named Paul Singer:\n1. Paul Elliott Singer (the American businessman) was born in New York City.\n2. Paul Israel Singer (the Austrian-born Brazilian economist) was born in a suburb of Vienna, Austria.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.5,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 54,
+      "dataset": "popqa",
+      "question_id": "popqa_2149779",
+      "question_type": "",
+      "question": "Who was the producer of Accident?",
+      "ground_truth": "Johnnie To",
+      "aliases": [
+        "Johnnie To Kei-fung",
+        "Johnnie To"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Joseph Losey and Norman Priggen",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Vishishta Productions",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The producer of the 2008 Kannada film *Accident* is Vishishta Productions, headed by Mr. Raghunath G. Please note that there are multiple films and media works titled *Accident* or similar (such as *Accident Man* or *Little Accident*), each with different producers; if you are referring to a different film, please provide the release year or director for clarification.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 55,
+      "dataset": "popqa",
+      "question_id": "popqa_4115134",
+      "question_type": "",
+      "question": "What genre is Flare?",
+      "ground_truth": "J-pop",
+      "aliases": [
+        "J-pop",
+        "jpop",
+        "Japanese pop"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Electronic dance music",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "\"Flare\" is not a genre. The term refers to a fictional character (Tyris Flare from the \"Golden Axe\" series), a technology company involved in console development, or a specific type of solar phenomenon (Hyder flare).",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 56,
+      "dataset": "popqa",
+      "question_id": "popqa_5802763",
+      "question_type": "",
+      "question": "In what country is Springwood High School?",
+      "ground_truth": "United States of America",
+      "aliases": [
+        "US",
+        "the USA",
+        "'Murica",
+        "the United States",
+        "U. S. A.",
+        "the US",
+        "the States",
+        "America",
+        "United States",
+        "United States of America",
+        "U. S.",
+        "U.S.A.",
+        "the U.S.",
+        "U.S",
+        "'Merica",
+        "the United States of America",
+        "U.S.",
+        "US of A",
+        "USA"
+      ],
+      "target_doc_ids": [
+        "doc1709",
+        "doc1715"
+      ],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Australia",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Australia",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "There is no single country for \"Springwood High School\" as the name is used by multiple institutions. Based on the provided documents, there are two prominent schools by this name located in Australia: one in Queensland (Springwood State High School) and one in New South Wales (Springwood High School). Additionally, schools with this name exist in other countries, including the United Kingdom and the United States.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.6,
+        "correctness": 0.4
+      }
+    },
+    {
+      "index": 57,
+      "dataset": "popqa",
+      "question_id": "popqa_4073090",
+      "question_type": "",
+      "question": "What is the capital of West Coast Region?",
+      "ground_truth": "Greymouth",
+      "aliases": [
+        "Greymouth"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Brikama",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Brikama",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The capital of the West Coast Region (in The Gambia) is Brikama.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 58,
+      "dataset": "popqa",
+      "question_id": "popqa_442362",
+      "question_type": "",
+      "question": "Who was the director of Emma?",
+      "ground_truth": "Douglas McGrath",
+      "aliases": [
+        "Douglas Geoffrey McGrath",
+        "Douglas McGrath"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Autumn de Wilde",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I do not know.",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The question is ambiguous as there have been multiple adaptations of Jane Austen's 1815 novel *Emma*. The directors of the most prominent versions include:\n* **Emma (2020 film):** Autumn de Wilde\n* **Emma (1996 film):** Douglas McGrath\n* **Emma (1996 television film):** Diarmuid Lawrence\n* **Emma (2009 television miniseries):** Jim O'Hanlon",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.0,
+        "correctness": 0.9
+      }
+    },
+    {
+      "index": 59,
+      "dataset": "popqa",
+      "question_id": "popqa_3562123",
+      "question_type": "",
+      "question": "What genre is Brave?",
+      "ground_truth": "musical film",
+      "aliases": [
+        "musical film",
+        "musical movie"
+      ],
+      "target_doc_ids": [
+        "doc1906"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Fantasy",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Action-adventure platformer",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The genre of \"Brave\" depends on the specific work being referenced:\n*   **Brave: The Search for Spirit Dancer (Video Game):** Action-adventure and platformer.\n*   **Brave (1994 Film):** Musical.\n*   **Brave (2012 Pixar Film):** Fantasy, adventure, comedy, and family.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.7,
+        "correctness": 1.0
+      }
+    }
+  ]
+}

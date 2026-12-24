@@ -1,0 +1,30 @@
+{
+  "waves": {
+    "wave_judge": {
+      "status": "completed",
+      "job_name": "projects/392987605130/locations/global/batchPredictionJobs/6380956220731162624",
+      "job_meta": {
+        "job_name": "projects/392987605130/locations/global/batchPredictionJobs/6380956220731162624",
+        "display_name": "rag-eval-20261224_163505_wave_judge",
+        "state": "JOB_STATE_PENDING",
+        "input_uri": "gs://my-first-rag-514304-rag-batch/nam_both_incorrect_qwen_judge_20261224/20261224_163505_wave_judge/input.jsonl",
+        "output_uri_prefix": "gs://my-first-rag-514304-rag-batch/nam_both_incorrect_qwen_judge_20261224/20261224_163505_wave_judge/output/",
+        "backend": "vertex_gcs",
+        "model": "gemini-3.8-flash"
+      },
+      "model": "gemini-3.8-flash",
+      "backend": "vertex_gcs",
+      "num_requests": 285,
+      "input_jsonl": "outputs_benchmark\\2026-12-24_nam_both_incorrect_rerun_qwen3-14b_96q\\traces\\judge_batch\\wave_judge\\input.jsonl",
+      "created_at": "2026-12-24T16:35:23.209591+00:00",
+      "final_state": "JOB_STATE_SUCCEEDED",
+      "output_files": [
+        "outputs_benchmark\\2026-12-24_nam_both_incorrect_rerun_qwen3-14b_96q\\traces\\judge_batch\\wave_judge\\outputs\\predictions_000.jsonl"
+      ],
+      "ok_count": 285,
+      "total_returned": 285,
+      "completed_at": "2026-12-24T16:40:39.432207+00:00"
+    }
+  },
+  "run_id": "20261224_163505"
+}

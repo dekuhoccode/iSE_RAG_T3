@@ -1,0 +1,3749 @@
+{
+  "metadata": {
+    "baseline_path": "outputs_benchmark\\2026-12-20_23-14-44_qwen3-14b_400q_temp0\\fullresult.json",
+    "baseline_sha256": "c80f23556bd970342e1981152798d551f5714ed6d00b6e137f1f09c099845abd",
+    "baseline_total_questions": 400,
+    "selection_criterion": "no_rag.correctness < 0.8 AND standard_rag.correctness < 0.8",
+    "selected_count": 96,
+    "by_dataset": {
+      "nq": 35,
+      "triviaqa": 10,
+      "bioasq_short": 7,
+      "popqa": 44
+    },
+    "alternative_em_criterion_count": 125,
+    "intersection_corr_and_em_count": 92,
+    "only_in_corr_criterion_count": 4,
+    "only_in_corr_criterion_ids": [
+      "nq::nq_val_1839",
+      "nq::nq_val_3503",
+      "bioasq_short::bioasq13b_67dedd6818b1e36f2e000061",
+      "popqa::popqa_2589947"
+    ],
+    "only_in_em_criterion_count": 33,
+    "only_in_em_criterion_note": "Các câu này bị EM==0 do lệch định dạng chuỗi (vd: 'Shinzo Abe' vs 'Prime Minister Shinzo Abe', 'HER2' vs 'HER-2'), thực tế LLM Judge đã chấm đúng ngữ nghĩa (Correctness >= 0.8) ở ít nhất 1 trong 2 baseline.",
+    "execution_status": "NOT_EXECUTED — QWEN_BASE_URL (https://unpleased-drift-poking.ngrok-free.dev/v1) offline (HTTP 404 Not Found)"
+  },
+  "questions": [
+    {
+      "index": 1,
+      "dataset": "nq",
+      "question_id": "nq_val_102",
+      "question_type": "",
+      "question": "who has the most catches in nfl history",
+      "ground_truth": "Jerry Rice",
+      "aliases": [
+        "Jerry Rice"
+      ],
+      "target_doc_ids": [
+        "doc0061"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "John Stallworth",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Jerry Rice",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 2,
+      "dataset": "nq",
+      "question_id": "nq_val_1126",
+      "question_type": "",
+      "question": "what is the poorest county in the state of florida",
+      "ground_truth": "Union",
+      "aliases": [
+        "Union"
+      ],
+      "target_doc_ids": [
+        "doc0082"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Hampton County",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know the exact poorest county in the state of Florida without consulting the most recent and reliable data sources, such as the U.S. Census Bureau or the Florida Department of Revenue. Poverty rates and economic conditions can change over time, and the designation of the \"poorest county\" may vary depending on the metrics used (e.g., median income, poverty rate, unemployment rate, etc.).",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "dataset": "nq",
+      "question_id": "nq_val_914",
+      "question_type": "",
+      "question": "when do you declare honors in contract bridge",
+      "ground_truth": "any time after the auction",
+      "aliases": [
+        "any time after the auction"
+      ],
+      "target_doc_ids": [
+        "doc0134"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Honors are declared after the bidding and before the play begins, typically during the auction or after the auction if the partnership agrees to do so.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.3
+      },
+      "old_standard_rag": {
+        "answer": "At the conclusion of play for strategic reasons.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.5
+      },
+      "old_astute_rag": {
+        "answer": "In modern duplicate contract bridge, honors are not declared by players during the auction or play. In rubber bridge, honors may be counted for scoring purposes, but they are not declared during the auction.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.2,
+        "correctness": 0.1
+      }
+    },
+    {
+      "index": 4,
+      "dataset": "nq",
+      "question_id": "nq_val_3016",
+      "question_type": "",
+      "question": "the grand tour season 2 episode 2 celebrity guests",
+      "ground_truth": "Brian Wilson",
+      "aliases": [
+        "Kevin Pietersen",
+        "Kevin Pietersen, Brian Wilson",
+        "Abbie Eaton",
+        "Brian Wilson"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Jeremy Clarkson, James May, and Richard Hammond",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The Grand Tour Season 2, Episode 2 does not feature prominent external celebrity guests. The episode focuses on James May and is more introspective in nature.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "dataset": "nq",
+      "question_id": "nq_val_2771",
+      "question_type": "",
+      "question": "where did the christmas tree at rockefeller center come from",
+      "ground_truth": "State College, PA",
+      "aliases": [
+        "State College, PA"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "The Christmas tree at Rockefeller Center is traditionally donated by a European country, with the specific origin varying each year.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "The Christmas tree at Rockefeller Center comes from nurseries throughout the tri-state area and is also submitted through Rockefeller Center's website.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The Christmas tree at Rockefeller Center is typically a Norway spruce sourced from upstate New York, specifically the Adirondack Mountains.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.5,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "dataset": "nq",
+      "question_id": "nq_val_2233",
+      "question_type": "",
+      "question": "how many seasons of ray donovan has there been",
+      "ground_truth": "5",
+      "aliases": [
+        "5"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "6",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "6",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "There have been 6 seasons of Ray Donovan.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 7,
+      "dataset": "nq",
+      "question_id": "nq_val_356",
+      "question_type": "",
+      "question": "what is the ethnic background of the shib sibs",
+      "ground_truth": "Japanese",
+      "aliases": [
+        "Japanese"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "The Shib Sibs are of Indian descent, specifically from the Bengali community.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 8,
+      "dataset": "nq",
+      "question_id": "nq_val_2418",
+      "question_type": "",
+      "question": "who was the ottoman governor who led egypt in the years following the napoleonic wars",
+      "ground_truth": "Husrev Pasha",
+      "aliases": [
+        "Isma'il Pasha and Tewfik Pasha",
+        "Husrev Pasha"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Mehmed Ali",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Muhammad Ali",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Muhammad Ali Pasha",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 9,
+      "dataset": "nq",
+      "question_id": "nq_val_130",
+      "question_type": "",
+      "question": "what percentage of sunlight is captured by plants to convert it into food energy",
+      "ground_truth": "45%",
+      "aliases": [
+        "45%",
+        "3 to 6%"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "1%",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "1%",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Approximately 1% to 2% of sunlight is captured by plants to convert it into food energy through the process of photosynthesis.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.8,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 10,
+      "dataset": "nq",
+      "question_id": "nq_val_895",
+      "question_type": "",
+      "question": "active absorption of water from the soil by the root is mainly affected by",
+      "ground_truth": "SURFACE AREA OF ROOTS",
+      "aliases": [
+        "ATP",
+        "SURFACE AREA OF ROOTS"
+      ],
+      "target_doc_ids": [
+        "doc0387",
+        "doc0388"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.4,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "root pressure and transpiration pull",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "the active absorption of minerals and the establishment of a concentration gradient between the root and soil water",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Active absorption of water from the soil by the root is mainly affected by the presence of minerals and the establishment of a concentration gradient between the soil and root cells, which is driven by the active uptake of minerals and the use of ATP.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 11,
+      "dataset": "nq",
+      "question_id": "nq_val_2465",
+      "question_type": "",
+      "question": "who is the winner of bigg boss kannada season",
+      "ground_truth": "Chandan Shetty",
+      "aliases": [
+        "Chandan Shetty",
+        "rapper Chandan Shetty"
+      ],
+      "target_doc_ids": [
+        "doc0449"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Shivarama Karjat",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The winner of Bigg Boss Kannada season depends on the specific season. For example, Chandan Shetty won Season 5, Akul Balaji won Season 2, and Shruthi won Season 3.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 1.0,
+        "correctness": 0.8
+      }
+    },
+    {
+      "index": 12,
+      "dataset": "nq",
+      "question_id": "nq_val_2932",
+      "question_type": "",
+      "question": "when is the new tappan zee bridge going to be finished",
+      "ground_truth": "by June 15, 2018",
+      "aliases": [
+        "by June 15, 2018",
+        "June 15, 2018"
+      ],
+      "target_doc_ids": [
+        "doc0548"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "The new Tappan Zee Bridge, now called the Mario M. Cuomo Bridge, was completed and opened to traffic in 2018.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.7
+      },
+      "old_standard_rag": {
+        "answer": "September 8, 2018",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The new Tappan Zee Bridge was completed and opened to traffic on September 11, 2018.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 13,
+      "dataset": "nq",
+      "question_id": "nq_val_2661",
+      "question_type": "",
+      "question": "tad the lost explorer and the secret of king midas english cast",
+      "ground_truth": "Ariel Winter as Sara Lavrof",
+      "aliases": [
+        "Bruce Mackinnon as the mummy",
+        "Fiona Glascott",
+        "Cheech Marin as Freddy",
+        "Adam Jones as Max Morden",
+        "Lewis MacLeod",
+        "Liza Ross as Grandma",
+        "Ariel Winter as Sara Lavrof"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "<ANSER> The English cast of \"Tad the Lost Explorer and the Secret of King Midas\" includes actors such as James Arnold Taylor, who voices Tad, and other voice actors depending on the specific production or version of the film. </ANSWER>",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Kerry Shale, Ariel Winter, Bruce Mackinnon, Mac McDonald, Liza Ross, Cheech Marin and Adam James",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.5,
+        "correctness": 0.6
+      },
+      "old_astute_rag": {
+        "answer": "The English cast of \"Tad, The Lost Explorer\" includes Kerry Shale, Ariel Winter, Bruce Mackinnon, Mac McDonald, Liza Ross, Cheech Marin, and Adam James.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.4
+      }
+    },
+    {
+      "index": 14,
+      "dataset": "nq",
+      "question_id": "nq_val_1839",
+      "question_type": "",
+      "question": "premier league players to score 5 goals in one game",
+      "ground_truth": "Alan Shearer",
+      "aliases": [
+        "Sergio Agüero",
+        "Dimitar Berbatov",
+        "Andy Cole",
+        "Jermain Defoe",
+        "Alan Shearer"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Only a few Premier League players have scored 5 goals in one game, including Andy Cole (1993), Thierry Henry (2003), and Harry Kane (2022).",
+        "is_idk": false,
+        "em": 1.0,
+        "correctness": 0.2
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The Premier League players who have scored 5 goals in one game are Andy Cole, Dwight Yorke, Wayne Rooney, Harry Kane, and Mohamed Salah.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.0,
+        "correctness": 0.2
+      }
+    },
+    {
+      "index": 15,
+      "dataset": "nq",
+      "question_id": "nq_val_26",
+      "question_type": "",
+      "question": "who plays matthew on anne with an e",
+      "ground_truth": "R. H. Thomson",
+      "aliases": [
+        "R. H. Thomson"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Matthew is played by Liam Ainsworth.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Martin Sheen",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Matthew is not portrayed in the television series *Anne with an E*.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 16,
+      "dataset": "nq",
+      "question_id": "nq_val_3108",
+      "question_type": "",
+      "question": "communities of similar organisms found in a particular environment are called",
+      "ground_truth": "species",
+      "aliases": [
+        "species",
+        "habitat"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "ecosystems",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "biotic communities",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "ecosystems",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 17,
+      "dataset": "nq",
+      "question_id": "nq_val_1138",
+      "question_type": "",
+      "question": "american horror story freak show girl kidnapped by clown",
+      "ground_truth": "Bonnie Lipton",
+      "aliases": [
+        "Bonnie Lipton"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Trinity from American Horror Story: Freak Show is kidnapped by the clown, Twisty the Clown.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Pepper",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "In *American Horror Story: Freak Show*, an episode titled \"The Curious Case of the Rubber Man\" features a character named Dandy who kidnaps a young girl named Evelyn. This is a fictional storyline and not based on any real-life incident.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 18,
+      "dataset": "nq",
+      "question_id": "nq_val_636",
+      "question_type": "",
+      "question": "who played desmond doss father in hacksaw ridge",
+      "ground_truth": "Hugo Weaving",
+      "aliases": [
+        "Hugo Weaving"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Jon Voight",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "There is no known portrayal of Desmond Doss's father, Thomas Doss, in Hacksaw Ridge.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 19,
+      "dataset": "nq",
+      "question_id": "nq_val_881",
+      "question_type": "",
+      "question": "when does flash come back on season 4 episode 17",
+      "ground_truth": "May 1, 2018",
+      "aliases": [
+        "May 1, 2018",
+        "April 10, 2018"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Flash returns in Season 4, Episode 17 of The Flash, titled \"Flashpoint,\" which aired on April 20, 2017.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 20,
+      "dataset": "nq",
+      "question_id": "nq_val_3127",
+      "question_type": "",
+      "question": "who win road march in trinidad and tobago",
+      "ground_truth": "Superblue",
+      "aliases": [
+        "Superblue",
+        "Machel Montano"
+      ],
+      "target_doc_ids": [
+        "doc0973"
+      ],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "The Road March in Trinidad and Tobago is won by the band with the most votes as determined by the Trinidad and Tobago Music Awards (TTMA).",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The Jam Band has won the Trinidad and Tobago Road March title a record 21 times. Calypso Rose was the first female to win the Road March title in 1977 and again in 1978.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.8,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 21,
+      "dataset": "nq",
+      "question_id": "nq_val_418",
+      "question_type": "",
+      "question": "criminal minds what episode does jj find out she pregnant",
+      "ground_truth": "in April 2011",
+      "aliases": [
+        "The Crossing",
+        "in April 2011"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Season 10, Episode 16 (\"The Good Wife\")",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "JJ finds out she is pregnant in episode 200 of *Criminal Minds*.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 22,
+      "dataset": "nq",
+      "question_id": "nq_val_379",
+      "question_type": "",
+      "question": "when is the publishers clearing house sweepstakes drawing",
+      "ground_truth": "just after the Super Bowl",
+      "aliases": [
+        "just after the Super Bowl"
+      ],
+      "target_doc_ids": [
+        "doc1035"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Publishers Clearing House (PCH) holds sweepstakes drawings on a regular basis, typically every few weeks, with major prize drawings occurring monthly. Specific dates vary and are announced on their official website and through their publications.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The exact date of the Publishers Clearing House sweepstakes drawing is not publicly disclosed in advance. For the most accurate and up-to-date information, visit the official Publishers Clearing House website or contact their customer service directly.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 23,
+      "dataset": "nq",
+      "question_id": "nq_val_396",
+      "question_type": "",
+      "question": "what does istj mean in a personality test",
+      "ground_truth": "Extroverted Thinking (Te)",
+      "aliases": [
+        "Extroverted Intuition (Ne)",
+        "Introverted Sensing (Si)",
+        "Introverted Feeling (Fi)",
+        "Extroverted Thinking (Te)"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "ISTJ stands for Introverted, Sensing, Thinking, Judging, and refers to a personality type in the Myers-Briggs Type Indicator (MBTI) that is characterized by being practical, responsible, and detail-oriented.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.2
+      },
+      "old_standard_rag": {
+        "answer": "ISTJ stands for Introversion, Sensing, Thinking, Judgment, referring to one of sixteen personality types in the Myers–Briggs Type Indicator (MBTI).",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "ISTJ stands for Introversion, Sensing, Thinking, Judgment, as defined by the Myers-Briggs Type Indicator (MBTI). It is one of sixteen personality types derived from Carl Jung's psychological typology. ISTJs are described as logical, organized, practical, and responsible individuals who value tradition, structure, and efficiency. They are detail-oriented, reliable, and often excel in careers requiring precision and planning.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 24,
+      "dataset": "nq",
+      "question_id": "nq_val_1470",
+      "question_type": "",
+      "question": "who was the chief guest of 2014 republic day",
+      "ground_truth": "Prime Minister Shinzo Abe",
+      "aliases": [
+        "Prime Minister Shinzo Abe"
+      ],
+      "target_doc_ids": [
+        "doc1078"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Shri Barack Obama, the President of the United States of America",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "President Barack Obama",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Barack Obama",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 25,
+      "dataset": "nq",
+      "question_id": "nq_val_511",
+      "question_type": "",
+      "question": "when did we first put a rover on mars",
+      "ground_truth": "January 2004",
+      "aliases": [
+        "January 2004"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "1971",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "1997",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The first rover was placed on Mars on July 4, 1997, as part of the Mars Pathfinder mission.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 26,
+      "dataset": "nq",
+      "question_id": "nq_val_3529",
+      "question_type": "",
+      "question": "when was the jury system abolished in india",
+      "ground_truth": "1959",
+      "aliases": [
+        "1959"
+      ],
+      "target_doc_ids": [
+        "doc1458"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "The jury system was abolished in India in 1960.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "1960",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The jury system was abolished in India during the 1960s, with the process concluding in 1973 with the Code of Criminal Procedure.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.5
+      }
+    },
+    {
+      "index": 27,
+      "dataset": "nq",
+      "question_id": "nq_val_2885",
+      "question_type": "",
+      "question": "what nfl player has the most nfl rings",
+      "ground_truth": "Charles Haley",
+      "aliases": [
+        "\"Mean Joe\" Greene",
+        "Neal Dahlen",
+        "Tom Brady",
+        "Bill Belichick",
+        "Charles Haley"
+      ],
+      "target_doc_ids": [
+        "doc1537"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Tom Nalen",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Tom Brady has the most NFL rings with 7 Super Bowl titles.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 28,
+      "dataset": "nq",
+      "question_id": "nq_val_284",
+      "question_type": "",
+      "question": "what is the name for the ch3coo- ion",
+      "ground_truth": "polyatomic anion",
+      "aliases": [
+        "polyatomic anion"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Acetate",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.2
+      },
+      "old_standard_rag": {
+        "answer": "acetate",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.7,
+        "correctness": 0.2
+      },
+      "old_astute_rag": {
+        "answer": "The name for the CH₃COO⁻ ion is the acetate ion.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.3,
+        "correctness": 0.2
+      }
+    },
+    {
+      "index": 29,
+      "dataset": "nq",
+      "question_id": "nq_val_2708",
+      "question_type": "",
+      "question": "who will get ticket to finale in rising star 2",
+      "ground_truth": "Hemant Brijwasi",
+      "aliases": [
+        "Hemant Brijwasi"
+      ],
+      "target_doc_ids": [
+        "doc1581"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "The winner of the competition will get a ticket to the finale in Rising Star 2.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The two top scorers from the Saturday and Sunday episodes of Rising Star India (season 2) compete in a face-off round to earn the \"Ticket to Finale.\"",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 30,
+      "dataset": "nq",
+      "question_id": "nq_val_3166",
+      "question_type": "",
+      "question": "who drives the number 95 car in nascar",
+      "ground_truth": "Michael Christopher McDowell",
+      "aliases": [
+        "Michael Christopher McDowell"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Chase Elliott drives the number 95 car in NASCAR.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Matt DiBenedetto drives the number 95 car in NASCAR.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Matt DiBenedetto drives the number 95 car in NASCAR.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 31,
+      "dataset": "nq",
+      "question_id": "nq_val_1185",
+      "question_type": "",
+      "question": "who plays drew's boyfriend on the night shift",
+      "ground_truth": "Rick",
+      "aliases": [
+        "Rick"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Chris Carmack",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 32,
+      "dataset": "nq",
+      "question_id": "nq_val_3503",
+      "question_type": "",
+      "question": "who lives at the end of king lear",
+      "ground_truth": "Kent",
+      "aliases": [
+        "Edgar",
+        "Albany",
+        "Kent"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Edgar and Cordelia",
+        "is_idk": false,
+        "em": 1.0,
+        "correctness": 0.3
+      },
+      "old_standard_rag": {
+        "answer": "Only male characters live at the end of King Lear.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.2
+      },
+      "old_astute_rag": {
+        "answer": "At the end of *King Lear*, the characters who survive are Edgar and Kent. Cordelia, King Lear, Gloucester, and Edmund all die. The fate of the Fool is uncertain.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 33,
+      "dataset": "nq",
+      "question_id": "nq_val_3549",
+      "question_type": "",
+      "question": "tujhe dekha toh yeh jana sanam movie name",
+      "ground_truth": "Dilwale Dulhania Le Jayenge",
+      "aliases": [
+        "Dilwale Dulhania Le Jayenge"
+      ],
+      "target_doc_ids": [
+        "doc1725"
+      ],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Hum Aapke Hain Koun..!",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Dilwale Dulhania Le Jayenge (DDLJ)",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 34,
+      "dataset": "nq",
+      "question_id": "nq_val_3416",
+      "question_type": "",
+      "question": "when will miraculous ladybug season 2 episode 12 come out",
+      "ground_truth": "30 March 2018",
+      "aliases": [
+        "30 March 2018"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "March 20, 2018",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 35,
+      "dataset": "nq",
+      "question_id": "nq_val_1093",
+      "question_type": "",
+      "question": "when does a wrinkle in time come out in canada",
+      "ground_truth": "March 9, 2018",
+      "aliases": [
+        "March 9, 2018"
+      ],
+      "target_doc_ids": [
+        "doc1965"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "A Wrinkle in Time was released in Canada on March 13, 2018.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 36,
+      "dataset": "triviaqa",
+      "question_id": "qb_3703",
+      "question_type": "",
+      "question": "In the novel ‘Watership Down’, Yona is what type of creature?",
+      "ground_truth": "Hedgehog",
+      "aliases": [
+        "Domestic Hedgehog",
+        "Hedgehogs",
+        "Hedgepig",
+        "Hedgehog",
+        "Erinaceinae",
+        "Hedge hog",
+        "Hedge Hog"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Yona is a rabbit.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Yona is a female rabbit.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 37,
+      "dataset": "triviaqa",
+      "question_id": "qb_3065",
+      "question_type": "",
+      "question": "What is the International Vehicle Registration for Cambodia?",
+      "ground_truth": "K",
+      "aliases": [
+        "K",
+        "ⓚ",
+        "Ｋ",
+        "🅺",
+        "🄚",
+        "⒦",
+        "Kay (letter)",
+        "🄺",
+        "🅚",
+        "K (letter)"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Cambodia's International Vehicle Registration code is KHM.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "KH",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Cambodia does not have a specific \"International Vehicle Registration\" system, but it participates in international agreements like the 1968 Vienna Convention on Road Traffic, which facilitates the recognition of vehicle registration documents across borders.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.3,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 38,
+      "dataset": "triviaqa",
+      "question_id": "sfq_22430",
+      "question_type": "",
+      "question": "Which visitor attraction is in Exploration Drive, Leicester?",
+      "ground_truth": "National Space Centre",
+      "aliases": [
+        "National Space Centre of England",
+        "The National Space Centre",
+        "Leicester Space Centre",
+        "National Space Centre"
+      ],
+      "target_doc_ids": [
+        "doc0602"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Leicester City Council's headquarters",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 39,
+      "dataset": "triviaqa",
+      "question_id": "sfq_14232",
+      "question_type": "",
+      "question": "The Melrose Cup is awarded in which ball sport?",
+      "ground_truth": "RUGBY SEVENS",
+      "aliases": [
+        "Rugby Union 7's",
+        "VIIs",
+        "Borders Game",
+        "Seven-a-Side",
+        "Rugby Union Sevens",
+        "Rugby union 7's",
+        "Rugby seven",
+        "Rugby Union 7s",
+        "7-a-side",
+        "Sevens rugby",
+        "Rugby 7s",
+        "Rugby 7's",
+        "Seven-a-side",
+        "Rugby Sevens",
+        "RUGBY SEVENS",
+        "Rugby sevens",
+        "Rugby union sevens",
+        "Rugby union 7s"
+      ],
+      "target_doc_ids": [
+        "doc0784",
+        "doc0787",
+        "doc0795",
+        "doc0797",
+        "doc0802"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.6,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Cricket",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Rugby",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.5
+      },
+      "old_astute_rag": {
+        "answer": "rugby",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.5
+      }
+    },
+    {
+      "index": 40,
+      "dataset": "triviaqa",
+      "question_id": "bt_2979",
+      "question_type": "",
+      "question": "Who duetted with Aretha Franklin on Sisters Are Doing It For Themselves",
+      "ground_truth": "Annie Lennox",
+      "aliases": [
+        "Annie lennox",
+        "Annie Lennox",
+        "Ann Lennox",
+        "Annie Lenox"
+      ],
+      "target_doc_ids": [
+        "doc1105",
+        "doc1106",
+        "doc1109",
+        "doc1111"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.6,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Eurythmics",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.5
+      },
+      "old_standard_rag": {
+        "answer": "Eurythmics",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.5
+      },
+      "old_astute_rag": {
+        "answer": "The song \"Sisters Are Doin' It for Themselves\" was performed as a duet by Aretha Franklin and the Eurythmics.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.7
+      }
+    },
+    {
+      "index": 41,
+      "dataset": "triviaqa",
+      "question_id": "sfq_11478",
+      "question_type": "",
+      "question": "In the British Army, which commissioned rank is indicated by a crown on each shoulder?",
+      "ground_truth": "Major",
+      "aliases": [
+        "Acting Major",
+        "Major (Australia)",
+        "Major (rank)",
+        "The major",
+        "Maj.",
+        "Major (military)",
+        "Acting major",
+        "Chef de bataillon",
+        "Major de Vaisseau",
+        "Major",
+        "2nd Major",
+        "1st Major"
+      ],
+      "target_doc_ids": [
+        "doc1130"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Brigadier",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Colonel",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Brigadier",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 42,
+      "dataset": "triviaqa",
+      "question_id": "sfq_2455",
+      "question_type": "",
+      "question": "Who composed the first ever concerto for tuba and orchestra?",
+      "ground_truth": "Vaughan Williams",
+      "aliases": [
+        "Vaughn-Williams",
+        "%22Ralph Vaughn-Williams%22",
+        "Vaughn williams",
+        "Ralph Von Willams",
+        "Vaughan Williams",
+        "Vaughan Williams OM",
+        "Ralph van williams",
+        "Vaughan-Williams",
+        "Ralph Vaughan Williams OM",
+        "Ralph Vaughan-Williams",
+        "Vaughn Williams",
+        "Ralph Vaughn-Williams",
+        "Ralph Vaughn Williams",
+        "Ralph Vaughan WIlliams",
+        "Ralph Vaughan Williams",
+        "Ballets by Ralph Vaughan Williams",
+        "Vaughan williams"
+      ],
+      "target_doc_ids": [
+        "doc1165"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Joseph Jongen",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The first ever concerto for tuba and orchestra was not originally written for the tuba. Elgar's \"Concerto for Cello and Orchestra in E minor, Op. 85\" (1919) was later adapted for the tuba by Anthony P. Smith in 1967. Gustav Holst composed the \"Tuba Concerto in F major\" in 1922, which is considered one of the earliest original tuba concertos.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 43,
+      "dataset": "triviaqa",
+      "question_id": "sfq_20110",
+      "question_type": "",
+      "question": "Who was the mother of Queen Mary 1st of England?",
+      "ground_truth": "Catherine of Aragon",
+      "aliases": [
+        "Catherine, Princess of Wales",
+        "Katherine of Aragon",
+        "Infanta Catalina de Aragon y Castilla",
+        "King's Great Matter",
+        "Katharine of Aragon",
+        "Catalina de Aragón y Castilla",
+        "Catherine of England",
+        "Queen Catherine of Aragon",
+        "Catherine of Aragon in popular culture",
+        "THE KING'S GREAT MATTER",
+        "Catarina Of Aragon",
+        "Catherine Of Aragon",
+        "The King's Great Matter",
+        "Catherine d'Aragon",
+        "Catalina de Aragon y Castilla",
+        "Catherine of Aragon",
+        "Katherine of aragon",
+        "Queen Katherine of Aragon",
+        "The king's %22Great Matter%22",
+        "Catharine of Aragon",
+        "Catherine of aragon",
+        "Katharine of Aragón",
+        "King's %22great matter%22",
+        "Catherine of Aragon in Popular Culture",
+        "Catherine of Aragón",
+        "Infanta Catalina de Aragón y Castilla",
+        "Catalina of Aragon",
+        "The King's %22great matter%22",
+        "Catherine of aragon in popular culture",
+        "%22King's Great Matter%22"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Philippa of Hainault",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The mother of Queen Mary I of England was Catherine of Aragon.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 44,
+      "dataset": "triviaqa",
+      "question_id": "qw_6697",
+      "question_type": "",
+      "question": "What is the name of the line separating the numerator and denominator of a fraction if it is written as a diagonal line?",
+      "ground_truth": "Solidus",
+      "aliases": [
+        "Solidus line",
+        "Solidus (disambiguation)",
+        "Solidus Line",
+        "Solidus"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Slash",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.5
+      },
+      "old_standard_rag": {
+        "answer": "division slash",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The line separating the numerator and denominator of a fraction if it is written as a diagonal line is called a **slash** or **solidus**.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.5,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 45,
+      "dataset": "triviaqa",
+      "question_id": "odql_14488",
+      "question_type": "",
+      "question": "In which opera do the characters 'Ned Keene' and 'Bob Boles' appear?",
+      "ground_truth": "'PETER GRIMES'",
+      "aliases": [
+        "Peter grimes",
+        "'PETER GRIMES'",
+        "Four Sea Interludes",
+        "Peter Grimes",
+        "Ellen Orford",
+        "Peter Grimes (opera)",
+        "Sea Interludes"
+      ],
+      "target_doc_ids": [
+        "doc1573",
+        "doc1574",
+        "doc1576",
+        "doc1584",
+        "doc1585",
+        "doc1586"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.4,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Patience",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The characters 'Ned Keene' and 'Bob Boles' appear in the opera *The Gondoliers*.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 46,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_662154f0b9f8b89d7e000009",
+      "question_type": "factoid",
+      "question": "What is the most appropriate systemic treatment for conversion therapy in colorectal cancer with potentially resectable liver metastasis?",
+      "ground_truth": "mFOLFOXIRI and Bevacizumab",
+      "aliases": [
+        "FOLFOXIRI+bevacizumab",
+        "FOLFOXIRI chemotherapy regimen",
+        "FOLFOXIRI-Bev regimen",
+        "FOLFOXIRI plus bevacizumab",
+        "FOLFIRINOX plus Bevacizumab",
+        "mFOLFOXIRI and Bevacizumab"
+      ],
+      "target_doc_ids": [
+        "doc0004",
+        "doc0005",
+        "doc0006",
+        "doc0007",
+        "doc0008",
+        "doc0009",
+        "doc0010",
+        "doc0011"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Systemic treatment for conversion therapy in colorectal cancer with potentially resectable liver metastasis typically includes chemotherapy, often with regimens such as FOLFOX or FOLFIRI, sometimes combined with targeted agents like bevacizumab or cetuximab, depending on molecular profiling.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.2
+      },
+      "old_standard_rag": {
+        "answer": "Systemic conversion therapy may include chemotherapy agents' combinations (fluoropyrimidine, irinotecan and oxaliplatin), with or without targeted agents (cetuximab, panitumumab, bevacizumab).",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.5
+      },
+      "old_astute_rag": {
+        "answer": "The most appropriate systemic treatment for conversion therapy in colorectal cancer with potentially resectable liver metastasis is chemotherapy (e.g., FOLFOX, FOLFIRI, or CAPOX), with or without targeted therapy (e.g., anti-EGFR or anti-VEGF agents) based on molecular profiling. Immunotherapy may be considered in specific subgroups (e.g., MSI-H/dMMR tumors).",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.7,
+        "correctness": 0.2
+      }
+    },
+    {
+      "index": 47,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67dedd6818b1e36f2e000061",
+      "question_type": "factoid",
+      "question": "Which ensemble machine-learning framework has been developed harnessing UK biobank data?",
+      "ground_truth": "MILTON",
+      "aliases": [
+        "MILTON",
+        "Machine learning with phenotype associations"
+      ],
+      "target_doc_ids": [
+        "doc0058"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.4,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "DeepMind's AlphaFold",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "MILTON and DrugnomeAI",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.6,
+        "correctness": 0.6
+      },
+      "old_astute_rag": {
+        "answer": "MILTON",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 48,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67fd5d6e18b1e36f2e000139",
+      "question_type": "factoid",
+      "question": "What is a frequently lost chromosomal region in secondary glioblastoma?",
+      "ground_truth": "Chromosome 10q",
+      "aliases": [
+        "10q",
+        "LOH on 10q",
+        "Chromosome 10q",
+        "loss of chromosome 10q"
+      ],
+      "target_doc_ids": [
+        "doc0216",
+        "doc0217",
+        "doc0218",
+        "doc0116",
+        "doc0219",
+        "doc0220",
+        "doc0117",
+        "doc0221"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "1p/19q",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "19q",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "A frequently lost chromosomal region in secondary glioblastoma is **chromosome 19q**.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 49,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67dc41a618b1e36f2e000059",
+      "question_type": "yesno",
+      "question": "Does loss of the tumour suppressor LKB1/STK11 contribute to cancer resistance?",
+      "ground_truth": "no",
+      "aliases": [
+        "no"
+      ],
+      "target_doc_ids": [
+        "doc0388"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.6,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Yes, loss of LKB1/STK11 contributes to cancer resistance by impairing metabolic regulation and DNA repair mechanisms.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Yes, loss of the tumour suppressor LKB1/STK11 contributes to cancer resistance by uncovering a metabolic vulnerability that can be exploited with specific compounds, but it also leads to sensitivity to certain kinase inhibitors like Piceatannol and Tyrphostin 23.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.5,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Loss of the tumour suppressor LKB1/STK11 does not contribute to cancer resistance; instead, it makes tumours more sensitive to certain kinase inhibitors, such as Piceatannol and Tyrphostin 23, by exploiting a metabolic vulnerability involving the HIF1A-LEP-UCP2 signaling axis.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 50,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67df18f518b1e36f2e000064",
+      "question_type": "yesno",
+      "question": "Is MAP3K15 associated with obesity?",
+      "ground_truth": "no",
+      "aliases": [
+        "no"
+      ],
+      "target_doc_ids": [
+        "doc0397"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.4,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Yes, MAP3K15 is associated with obesity, as it plays a role in metabolic regulation and inflammation linked to adipose tissue function.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "MAP3K15 is not directly associated with obesity.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 51,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67faf34018b1e36f2e00010a",
+      "question_type": "yesno",
+      "question": "Have high values of blood pressure, body mass index (BMI), and non-high-density lipoprotein (HDL) cholesterol been associated with increased dementia risk in late life?",
+      "ground_truth": "no",
+      "aliases": [
+        "no"
+      ],
+      "target_doc_ids": [
+        "doc0476",
+        "doc0477",
+        "doc0478",
+        "doc0479"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Yes, high blood pressure, BMI, and non-HDL cholesterol are associated with increased dementia risk in late life.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "High values of blood pressure and low levels of HDL cholesterol have been associated with increased dementia risk in late life. The relationship between BMI and dementia is more complex and not consistently observed.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 52,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67e0053118b1e36f2e000067",
+      "question_type": "yesno",
+      "question": "Do MiOXSYS and OxiSperm measure ROS(Reactive Oxygen Species) in sperm?",
+      "ground_truth": "no",
+      "aliases": [
+        "no"
+      ],
+      "target_doc_ids": [
+        "doc0496",
+        "doc0497",
+        "doc0498",
+        "doc0499",
+        "doc0500",
+        "doc0501",
+        "doc0502",
+        "doc0503"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Yes, both MiOXSYS and OxiSperm are methods used to measure reactive oxygen species (ROS) in sperm.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Yes",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Yes, MiOXSYS and OxiSperm are both methods used to measure Reactive Oxygen Species (ROS) in sperm.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.8,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 53,
+      "dataset": "popqa",
+      "question_id": "popqa_1652383",
+      "question_type": "",
+      "question": "What genre is Holiday?",
+      "ground_truth": "punk rock",
+      "aliases": [
+        "punk",
+        "punk music",
+        "punk rock"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Holiday is a genre of music that refers to songs typically performed during holidays or festive occasions.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The genre of Holiday Mountain is a fusion of EDM, hip hop, reggae, dubstep, and Cumbia, creating a heavy futuristic dance genre.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 54,
+      "dataset": "popqa",
+      "question_id": "popqa_5407426",
+      "question_type": "",
+      "question": "What is the religion of Arturo Tabera Araoz?",
+      "ground_truth": "Catholic Church",
+      "aliases": [
+        "Catholic Church",
+        "Church",
+        "Roman Apostolic Catholic Church",
+        "Roman Catholic Church"
+      ],
+      "target_doc_ids": [
+        "doc0204"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Christianity",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.5
+      },
+      "old_standard_rag": {
+        "answer": "Christian",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.4
+      },
+      "old_astute_rag": {
+        "answer": "Arturo Tabera Araoz was a Roman Catholic.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 55,
+      "dataset": "popqa",
+      "question_id": "popqa_1150596",
+      "question_type": "",
+      "question": "Who is the author of Silence?",
+      "ground_truth": "Harold Pinter",
+      "aliases": [
+        "Harold Pinter"
+      ],
+      "target_doc_ids": [
+        "doc0244"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Shusaku Endo",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Shusaku Endō",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 56,
+      "dataset": "popqa",
+      "question_id": "popqa_2875582",
+      "question_type": "",
+      "question": "Who was the screenwriter for The Double?",
+      "ground_truth": "Michael Brandt",
+      "aliases": [
+        "Michael Brandt"
+      ],
+      "target_doc_ids": [
+        "doc0265"
+      ],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Joe Penhall",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Simon Lefauve",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 57,
+      "dataset": "popqa",
+      "question_id": "popqa_5351097",
+      "question_type": "",
+      "question": "Who was the screenwriter for Orpheus Descending?",
+      "ground_truth": "Veena Sud",
+      "aliases": [
+        "Nicholas Austin Pizzolatto",
+        "Nic Pizzolatto",
+        "Veena Sud",
+        "Veena Cabreros Sud"
+      ],
+      "target_doc_ids": [
+        "doc0287"
+      ],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Joseph L. Mankiewicz",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "No screenwriter is named for the 1990 film version of *Orpheus Descending*.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 58,
+      "dataset": "popqa",
+      "question_id": "popqa_2964325",
+      "question_type": "",
+      "question": "Who was the director of The Band?",
+      "ground_truth": "Avi Nesher",
+      "aliases": [
+        "Avi Nesher"
+      ],
+      "target_doc_ids": [
+        "doc0326"
+      ],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Bob Dylan",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The director of The Band of the Hour was Fred McCall from 1948 to 1971, William B. Russell from 1972 to 1991, and Michael Mann from 1991 to 2000.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 59,
+      "dataset": "popqa",
+      "question_id": "popqa_1694258",
+      "question_type": "",
+      "question": "What genre is Confession?",
+      "ground_truth": "alternative metal",
+      "aliases": [
+        "alt-metal",
+        "alternative metal",
+        "Alternative Metal"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Confession is a genre of literature that involves a first-person narrative in which the narrator recounts their sins, mistakes, or personal experiences, often with a focus on moral or spiritual reflection.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Confession album is a kind of autograph book popular in late nineteenth century Britain.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The \"Confession\" genre refers to a type of autograph book popular in late nineteenth-century Britain, known as the \"Confession album\" or \"Confession book.\" It contained formulaic questions rather than free-form entries and declined by the end of the century, though it had occasional revivals. Similar forms exist today in the Dutch and German \"friends books,\" and its questions are used in the Proust Questionnaire.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 60,
+      "dataset": "popqa",
+      "question_id": "popqa_4086375",
+      "question_type": "",
+      "question": "Who was the screenwriter for Face to Face?",
+      "ground_truth": "Michael Rymer",
+      "aliases": [
+        "Michael Rymer"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Robert Anderson",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "David Williamson",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "David Williamson",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 61,
+      "dataset": "popqa",
+      "question_id": "popqa_4768224",
+      "question_type": "",
+      "question": "Who was the screenwriter for Nowhere?",
+      "ground_truth": "Gregg Araki",
+      "aliases": [
+        "Gregg Araki"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Guillermo del Toro",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Jeffrey Lieber",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Gus Van Sant",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 62,
+      "dataset": "popqa",
+      "question_id": "popqa_2589947",
+      "question_type": "",
+      "question": "Who was the composer of String quartets?",
+      "ground_truth": "Arnold Schoenberg",
+      "aliases": [
+        "Arnolʹd Shenberg",
+        "A. Shenberg",
+        "A. Schenberg",
+        "Arnold Franz Walter Schoenberg",
+        "Arnold Schönberg",
+        "Arnold Schonberg",
+        "Arnold Franz Walter Schönberg",
+        "Arnold Schoenberg"
+      ],
+      "target_doc_ids": [
+        "doc0570"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "String quartets have been composed by many composers throughout history, including Wolfgang Amadeus Mozart, Ludwig van Beethoven, and Johannes Brahms, among others.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Robert Schumann, Graham Waterhouse, Arnold Schoenberg, and Wolfgang Amadeus Mozart.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 1.0,
+        "correctness": 0.5
+      },
+      "old_astute_rag": {
+        "answer": "The term \"string quartets\" refers to a genre of music for four string instruments, and many composers have written string quartets throughout history, including Joseph Haydn, Ludwig van Beethoven, Franz Schubert, Arnold Schoenberg, Wolfgang Amadeus Mozart, and others.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.8,
+        "correctness": 0.5
+      }
+    },
+    {
+      "index": 63,
+      "dataset": "popqa",
+      "question_id": "popqa_1934027",
+      "question_type": "",
+      "question": "Who was the screenwriter for Frenchy?",
+      "ground_truth": "Jean-Claude Van Damme",
+      "aliases": [
+        "JCVD",
+        "Muscles from Brussels",
+        "Jean-Claude Van Damme",
+        "Jean Claude van Damme"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Frenchy is not a known film or television show, so there is no known screenwriter associated with it.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 64,
+      "dataset": "popqa",
+      "question_id": "popqa_1331226",
+      "question_type": "",
+      "question": "Who was the director of The Secrets?",
+      "ground_truth": "Avi Nesher",
+      "aliases": [
+        "Avi Nesher"
+      ],
+      "target_doc_ids": [
+        "doc0631"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "John Frankenheimer",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "David Boyd",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 65,
+      "dataset": "popqa",
+      "question_id": "popqa_1159774",
+      "question_type": "",
+      "question": "Who was the screenwriter for One on One?",
+      "ground_truth": "Kim Ki-duk",
+      "aliases": [
+        "Kim Gi-deok",
+        "Kim Ki-duk",
+        "Ki-duk Kim"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "John Guare",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 66,
+      "dataset": "popqa",
+      "question_id": "popqa_1948461",
+      "question_type": "",
+      "question": "Who is the author of Baby?",
+      "ground_truth": "Patricia MacLachlan",
+      "aliases": [
+        "Patty MacLachlan",
+        "Patricia McLachlan",
+        "Patricia MacLachlan"
+      ],
+      "target_doc_ids": [
+        "doc0794"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Ernest Hemingway",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 67,
+      "dataset": "popqa",
+      "question_id": "popqa_1474135",
+      "question_type": "",
+      "question": "What genre is Johnny Harris?",
+      "ground_truth": "pop music",
+      "aliases": [
+        "Pop",
+        "pop",
+        "pop music"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Johnny Harris is a comedian and actor, known for his work in comedy and television.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Johnny Harris is a musician, composer, producer, arranger, conductor, and musical director.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 68,
+      "dataset": "popqa",
+      "question_id": "popqa_3731527",
+      "question_type": "",
+      "question": "What sport does Christophe Ott play?",
+      "ground_truth": "association football",
+      "aliases": [
+        "association football",
+        "soccer",
+        "football"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Christophe Ott plays handball.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 69,
+      "dataset": "popqa",
+      "question_id": "popqa_5951309",
+      "question_type": "",
+      "question": "Who was the producer of The Rescue?",
+      "ground_truth": "Samuel Goldwyn",
+      "aliases": [
+        "Samuel Goldwyn",
+        "Szmuel Gelbfisz",
+        "Samuel Goldfish"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "John Singleton",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Laura Ziskin",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Laura Ziskin",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 70,
+      "dataset": "popqa",
+      "question_id": "popqa_1503852",
+      "question_type": "",
+      "question": "Who was the producer of Echo?",
+      "ground_truth": "Rick Rubin",
+      "aliases": [
+        "Rick Rubin",
+        "Michael Wayne Campbell",
+        "Mike Campbell",
+        "Charlie T. Wilbury, Jr.",
+        "Tom Petty",
+        "DJ Double R",
+        "Rubin",
+        "Thomas Earl Petty",
+        "Frederick Jay Rubin"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Eric Kripak",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Paul Irizarry, known artistically as \"Echo,\" is a record producer and songwriter.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 71,
+      "dataset": "popqa",
+      "question_id": "popqa_5163170",
+      "question_type": "",
+      "question": "Who was the producer of Mickey?",
+      "ground_truth": "John Grisham",
+      "aliases": [
+        "John Grisham",
+        "John Ray Grisham Jr",
+        "John Ray Grisham, Jr."
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Walt Disney",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "The producer of Mickey (1918 film) was the Mabel Normand Feature Film Company.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The producer of *Mickey* (1918 film) was the Mabel Normand Feature Film Company.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 72,
+      "dataset": "popqa",
+      "question_id": "popqa_2949028",
+      "question_type": "",
+      "question": "Who was the director of Sugar?",
+      "ground_truth": "Sergio Martino",
+      "aliases": [
+        "Sergio Martino",
+        "Christian Plummer",
+        "Martin Dolman"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Lee Isaac Chung",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Rattana Pestonji",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The director of *Sugar* (2008) is Anna Boden and Ryan Fleck.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 73,
+      "dataset": "popqa",
+      "question_id": "popqa_1948707",
+      "question_type": "",
+      "question": "What genre is The Little Prince?",
+      "ground_truth": "novella",
+      "aliases": [
+        "novella"
+      ],
+      "target_doc_ids": [
+        "doc1081"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Children's literature and allegorical fiction",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.3
+      },
+      "old_standard_rag": {
+        "answer": "Children's story with philosophical elements",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.5
+      },
+      "old_astute_rag": {
+        "answer": "*The Little Prince* is primarily a **children's book**, but it is also considered a **philosophical novella** and **allegorical tale**.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.9,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 74,
+      "dataset": "popqa",
+      "question_id": "popqa_2534092",
+      "question_type": "",
+      "question": "What is the capital of Haute-Corse?",
+      "ground_truth": "Bastia",
+      "aliases": [
+        "Bastia",
+        "Bastìa"
+      ],
+      "target_doc_ids": [
+        "doc1104",
+        "doc1105",
+        "doc1111",
+        "doc1118"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.4,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Ajaccio",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Corte",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Bastia",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 75,
+      "dataset": "popqa",
+      "question_id": "popqa_2284612",
+      "question_type": "",
+      "question": "Who was the producer of The Bay?",
+      "ground_truth": "Barry Levinson",
+      "aliases": [
+        "Barry Levinson"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "John Singleton",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 76,
+      "dataset": "popqa",
+      "question_id": "popqa_5068265",
+      "question_type": "",
+      "question": "Who was the screenwriter for Manhattan?",
+      "ground_truth": "Edward Kitsis",
+      "aliases": [
+        "Edward \"Eddy\" Lawrence Kitsis",
+        "Edward Lawrence Kitsis",
+        "Edward Kitsis",
+        "Adam Horowitz"
+      ],
+      "target_doc_ids": [
+        "doc1161"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Woody Allen",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Woody Allen",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 77,
+      "dataset": "popqa",
+      "question_id": "popqa_6404309",
+      "question_type": "",
+      "question": "Who was the producer of A Good Year?",
+      "ground_truth": "Ridley Scott",
+      "aliases": [
+        "Ridley Scott",
+        "Sir Ridley Scott"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Johnnie To",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 78,
+      "dataset": "popqa",
+      "question_id": "popqa_3064924",
+      "question_type": "",
+      "question": "Who was the director of Alter Kahn und junge Liebe?",
+      "ground_truth": "Werner Jacobs",
+      "aliases": [
+        "Werner Jacobs"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Ernst Lubitsch",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Hans Heinrich",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Hans Heinrich",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 79,
+      "dataset": "popqa",
+      "question_id": "popqa_6395653",
+      "question_type": "",
+      "question": "Who was the screenwriter for Secrets?",
+      "ground_truth": "Angela Kang",
+      "aliases": [
+        "Angela Kang"
+      ],
+      "target_doc_ids": [
+        "doc1284"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "James Cameron",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The screenwriter for the *The Walking Dead* episode \"Secrets\" is Angela Kang, and the screenwriter for the film *Secret Scandal* is Monica Vitti.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 80,
+      "dataset": "popqa",
+      "question_id": "popqa_5483068",
+      "question_type": "",
+      "question": "Who was the director of Practical Jokers?",
+      "ground_truth": "George Sidney",
+      "aliases": [
+        "George Sidney"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "John Landis",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 81,
+      "dataset": "popqa",
+      "question_id": "popqa_5013941",
+      "question_type": "",
+      "question": "What genre is Loose?",
+      "ground_truth": "rock music",
+      "aliases": [
+        "rock and roll",
+        "rock music",
+        "Rock",
+        "rock"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Loose is a genre of music that is characterized by its relaxed, informal style and often features improvisation.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Knocked Loose is a band whose sound is described as being \"sandwiched between hardcore and metalcore.\"",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 82,
+      "dataset": "popqa",
+      "question_id": "popqa_6159788",
+      "question_type": "",
+      "question": "Who was the screenwriter for Underworld?",
+      "ground_truth": "Clive Barker",
+      "aliases": [
+        "Clive Barker"
+      ],
+      "target_doc_ids": [
+        "doc1364"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Michael Colgan",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Len Wiseman and Kevin Grevioux were the screenwriters for *Underworld* (2003).",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.3,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 83,
+      "dataset": "popqa",
+      "question_id": "popqa_285184",
+      "question_type": "",
+      "question": "Who was the producer of X?",
+      "ground_truth": "Roger Corman",
+      "aliases": [
+        "Roger Corman",
+        "Roger William Corman"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Producer of X is not specified in the question.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "R. W. Goodwin was the senior executive producer of \"The X-Files.\"",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 84,
+      "dataset": "popqa",
+      "question_id": "popqa_4999128",
+      "question_type": "",
+      "question": "Who was the director of Little Man?",
+      "ground_truth": "Nicole Conn",
+      "aliases": [
+        "Nicole Conn"
+      ],
+      "target_doc_ids": [
+        "doc1487"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "John Hamburg",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Tom Shadyac",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 85,
+      "dataset": "popqa",
+      "question_id": "popqa_5919594",
+      "question_type": "",
+      "question": "What genre is The Cross?",
+      "ground_truth": "documentary film",
+      "aliases": [
+        "documentary",
+        "factual film",
+        "documentary movie",
+        "doc",
+        "motion picture documentary",
+        "documentary film",
+        "film documentary"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "The Cross is a novel by John Buchan, and it falls into the adventure and historical fiction genres.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 86,
+      "dataset": "popqa",
+      "question_id": "popqa_5047005",
+      "question_type": "",
+      "question": "In what city was Paul Singer born?",
+      "ground_truth": "Berlin",
+      "aliases": [
+        "Berlin (Germany)",
+        "Berlin",
+        "DE-BE",
+        "Berlin, Germany"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "London",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Paul Singer was born in a working-class suburb of Vienna, Austria.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 87,
+      "dataset": "popqa",
+      "question_id": "popqa_6220351",
+      "question_type": "",
+      "question": "Who was the composer of Xxplosive?",
+      "ground_truth": "Dr. Dre",
+      "aliases": [
+        "Dr. Dre",
+        "Brickhard",
+        "The Mechanic",
+        "Andre Romelle Young"
+      ],
+      "target_doc_ids": [
+        "doc1592"
+      ],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Jonny Craig",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Dr. Dre",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 88,
+      "dataset": "popqa",
+      "question_id": "popqa_2149779",
+      "question_type": "",
+      "question": "Who was the producer of Accident?",
+      "ground_truth": "Johnnie To",
+      "aliases": [
+        "Johnnie To Kei-fung",
+        "Johnnie To"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "John Boorman",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Vishishta Productions",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The producer of the film \"Accident\" (2008) is Vishishta Productions, headed by Mr. Raghunath G.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 89,
+      "dataset": "popqa",
+      "question_id": "popqa_4115134",
+      "question_type": "",
+      "question": "What genre is Flare?",
+      "ground_truth": "J-pop",
+      "aliases": [
+        "J-pop",
+        "Japanese pop",
+        "jpop"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Flare is a science fiction and fantasy genre.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 90,
+      "dataset": "popqa",
+      "question_id": "popqa_5802763",
+      "question_type": "",
+      "question": "In what country is Springwood High School?",
+      "ground_truth": "United States of America",
+      "aliases": [
+        "'Murica",
+        "U.S.A.",
+        "U. S. A.",
+        "the US",
+        "the United States of America",
+        "US of A",
+        "U.S.",
+        "US",
+        "USA",
+        "America",
+        "the U.S.",
+        "the USA",
+        "the States",
+        "United States of America",
+        "U.S",
+        "'Merica",
+        "United States",
+        "U. S.",
+        "the United States"
+      ],
+      "target_doc_ids": [
+        "doc1709",
+        "doc1715"
+      ],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Springwood High School is located in Australia.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Australia",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Springwood High School is located in Australia.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 91,
+      "dataset": "popqa",
+      "question_id": "popqa_4073090",
+      "question_type": "",
+      "question": "What is the capital of West Coast Region?",
+      "ground_truth": "Greymouth",
+      "aliases": [
+        "Greymouth"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "There is no country or region officially named \"West Coast Region\" that has a recognized capital. The term \"West Coast\" can refer to various regions depending on the context, such as the West Coast of the United States, the West Coast of Africa, or other areas. Please specify the region you are referring to.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Brikama",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Brikama",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 92,
+      "dataset": "popqa",
+      "question_id": "popqa_442362",
+      "question_type": "",
+      "question": "Who was the director of Emma?",
+      "ground_truth": "Douglas McGrath",
+      "aliases": [
+        "Douglas McGrath",
+        "Douglas Geoffrey McGrath"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Paul Verhoeven",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Olivia Wilde",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 93,
+      "dataset": "popqa",
+      "question_id": "popqa_6250382",
+      "question_type": "",
+      "question": "Who was the producer of Barcelona?",
+      "ground_truth": "Freddie Mercury",
+      "aliases": [
+        "Farrokh Bulsara",
+        "Freddie Mercury"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Philippe Jordan",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Star Cinema",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.5,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 94,
+      "dataset": "popqa",
+      "question_id": "popqa_1353084",
+      "question_type": "",
+      "question": "Who was the director of Asthamayam?",
+      "ground_truth": "P. Chandrakumar",
+      "aliases": [
+        "P. Chandrakumar"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Shaji N. Karun",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The director of *Asthamayam* is Shyamaprasad.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 95,
+      "dataset": "popqa",
+      "question_id": "popqa_3562123",
+      "question_type": "",
+      "question": "What genre is Brave?",
+      "ground_truth": "musical film",
+      "aliases": [
+        "musical movie",
+        "musical film"
+      ],
+      "target_doc_ids": [
+        "doc1906"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Animation",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "action-adventure",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The genre of *Brave* is animated fantasy, with elements of adventure and drama.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 96,
+      "dataset": "popqa",
+      "question_id": "popqa_3956256",
+      "question_type": "",
+      "question": "Who was the producer of Orchestral Favorites?",
+      "ground_truth": "Frank Zappa",
+      "aliases": [
+        "Frank Zappa",
+        "Frank Vincent Zappa"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Leontyne Price",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Frank Zappa",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.0,
+        "correctness": 1.0
+      }
+    }
+  ]
+}

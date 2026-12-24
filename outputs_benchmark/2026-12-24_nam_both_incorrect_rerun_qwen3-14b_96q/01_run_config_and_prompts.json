@@ -1,0 +1,126 @@
+{
+  "run_metadata": {
+    "timestamp_utc": "2026-12-24T16:40:39.442554+00:00",
+    "experiment": "nam_both_incorrect_prompt_rerun_qwen",
+    "model": "qwen3:14b",
+    "model_requested": "qwen3-14b",
+    "judge_model": "gemini-3.8-flash",
+    "temperature": 0.0,
+    "astute_t": 1,
+    "datasets": [
+      "nq",
+      "triviaqa",
+      "bioasq_short",
+      "popqa"
+    ],
+    "modes": [
+      "no_rag",
+      "standard_rag",
+      "astute_rag"
+    ],
+    "selected_retriever": "dense",
+    "top_k": 5,
+    "subset_size": 96,
+    "selection_summary": {
+      "baseline_path": "outputs_benchmark\\2026-12-20_23-14-44_qwen3-14b_400q_temp0\\fullresult.json",
+      "baseline_sha256": "c80f23556bd970342e1981152798d551f5714ed6d00b6e137f1f09c099845abd",
+      "baseline_total_questions": 400,
+      "selection_criterion": "no_rag.correctness < 0.8 AND standard_rag.correctness < 0.8",
+      "selected_count": 96,
+      "by_dataset": {
+        "nq": 35,
+        "triviaqa": 10,
+        "bioasq_short": 7,
+        "popqa": 44
+      },
+      "alternative_em_criterion_count": 125,
+      "intersection_corr_and_em_count": 92,
+      "only_in_corr_criterion_count": 4,
+      "only_in_corr_criterion_ids": [
+        "nq::nq_val_1839",
+        "nq::nq_val_3503",
+        "bioasq_short::bioasq13b_67dedd6818b1e36f2e000061",
+        "popqa::popqa_2589947"
+      ],
+      "only_in_em_criterion_count": 33,
+      "only_in_em_criterion_note": "Các câu này bị EM==0 do lệch định dạng chuỗi (vd: 'Shinzo Abe' vs 'Prime Minister Shinzo Abe', 'HER2' vs 'HER-2'), thực tế LLM Judge đã chấm đúng ngữ nghĩa (Correctness >= 0.8) ở ít nhất 1 trong 2 baseline."
+    }
+  },
+  "preflight": {
+    "base_url": "https://unpleased-drift-poking.ngrok-free.dev/v1",
+    "available_models": [
+      "qwen3:14b"
+    ],
+    "requested_model": "qwen3-14b",
+    "resolved_model": "qwen3:14b",
+    "model_returned": "qwen3:14b",
+    "ping_latency_sec": 1.1281,
+    "ping_finish_reason": "stop",
+    "ping_has_reasoning_content": false,
+    "ping_has_think_tag": false,
+    "ping_usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 10,
+      "total_tokens": 38
+    }
+  },
+  "prompts": {
+    "no_rag": {
+      "changed": true,
+      "old_sha256": "1a1ae46a9e616e728c4e77d3d2f7354903f0f92e11f0b315063eaff56eaef240",
+      "new_sha256": "963f25685eac9198411b1051ccd783311a6c57bd19b9b3cbd9faa9eafe19ce1a",
+      "old_template": "Answer the following question concisely and accurately.\nPlace only the concise final answer between <ANSWER> and </ANSWER> tags.\n\nQuestion: {question}\nResponse:",
+      "new_template": "Answer the following question accurately using your own internal knowledge.\n\nInstructions:\n* Think carefully step by step before answering: recall relevant facts from your internal knowledge, verify key details, and consider the most likely entity or interpretation if the question is brief or ambiguous.\n* Make a genuine effort to provide a well-grounded answer based on what you reliably know, and avoid defaulting to 'I don't know' unless you genuinely have no reliable knowledge to support an answer.\n* Do NOT fabricate, guess randomly, or invent unsupported facts. Only state 'I don't know' if you truly lack reliable internal knowledge about the question.\n* After brief reasoning, place ONLY the concise, well-supported final answer inside a single <ANSWER> and </ANSWER> tag pair at the very end.\n\nQuestion: {question}\nResponse:"
+    },
+    "standard_rag": {
+      "changed": true,
+      "old_sha256": "893092996bf7399e09e98eb92bb65c7a4f8ca2cfa143ec6ef7074715e0cae719",
+      "new_sha256": "c2900eb37f1c263a294567197a1f7f3856f4364b3bb58ab9e2f52576bd6a62d8",
+      "old_template": "Use ONLY the following context to answer the question concisely. Do not use outside knowledge.\nIf the context does not contain enough information to answer the question, explicitly state 'I don't know'.\nPlace only the concise final answer between <ANSWER> and </ANSWER> tags.\n\nContext:\n{context}\n\nQuestion: {question}\nResponse:",
+      "new_template": "Use ONLY the following context to answer the question accurately and concisely. Do not use outside knowledge or fabricate unsupported facts.\n\nInstructions:\n* Carefully examine all passages in the context and synthesize any direct or clearly implied evidence that helps answer the question.\n* Avoid prematurely answering 'I don't know' when the context contains relevant clues or supports a well-grounded inference (including reasonable Yes/No conclusions supported by the passages).\n* Keep your answer strictly grounded in the provided context; do NOT invent facts, names, or claims that are not supported by the passages.\n* State 'I don't know' ONLY if the context is completely irrelevant or provides no usable basis at all to answer the question.\n* Place only the concise, well-grounded final answer between <ANSWER> and </ANSWER> tags.\n\nContext:\n{context}\n\nQuestion: {question}\nResponse:"
+    },
+    "astute_rag": {
+      "changed": false,
+      "p_gen_sha256": "557c4fc12592b3e9a12a7322d0ae318b0d282c6fd0fe895abb8c3266100e6782",
+      "p_ans_sha256": "0cf75f009998cb8a553219aaf72d21058cec0c89a200274d6e4454881206b119",
+      "p_gen_template": "Generate a document that provides accurate and relevant information to answer the given question.\nIf the information is unclear or uncertain, explicitly state 'I don't know' to avoid any hallucinations.\n\nQuestion: {question} Document:",
+      "p_ans_template": "Task: Answer a given question using the consolidated information from both your own memorized documents and externally retrieved documents.\n\nStep 1: Consolidate information\n* For documents that provide consistent information, cluster them together and summarize the key details into a single, concise document.\n* For documents with conflicting information, separate them into distinct documents, ensuring each captures the unique perspective or data.\n* Exclude any information irrelevant to the query.\nFor each new document created, clearly indicate:\n* Whether the source was from memory or an external retrieval.\n* The original document numbers for transparency.\n\nStep 2: Propose Answers and Assign Confidence\nFor each group of documents, propose a possible answer and assign a confidence score based on the credibility and agreement of the information.\n\nStep 3: Select the Final Answer\nAfter evaluating all groups, select the most accurate and well-supported answer.\nYou MUST explicitly write out Step 1, Step 2, and Step 3 in order before providing the final answer.\nIf neither your own memory nor the external documents provide enough reliable information to answer the question, explicitly state 'I don't know' inside <ANSWER>...</ANSWER>.\nHighlight your exact concise final answer within <ANSWER> your answer </ANSWER> at the very end.\n\nInitial Context: {context_init}\n{consolidated_context_line}Question: {question}\nAnswer:"
+    }
+  },
+  "llm_judge_prompt": {
+    "sha256": "fa5454ce35ee4cf00344be9423aa31ba9a677f479be86c2fc5edb1e744b2cbe4",
+    "template": "\nYou are an impartial evaluator. Evaluate the Prediction for the given Question using the Ground Truth and Retrieval Source.\n\n- faithfulness: score from 0.0 to 1.0 measuring whether the Prediction is supported by the Retrieval Source without hallucination.\n- correctness: score from 0.0 to 1.0 measuring whether the Prediction matches the Ground Truth.\n- reasons: brief explanation for both scores.\n\nRespond strictly in this format:\n<FAITHFULNESS>number between 0.0 and 1.0</FAITHFULNESS>\n<CORRECTNESS>number between 0.0 and 1.0</CORRECTNESS>\n<REASONS>your brief explanation</REASONS>\n\nQuestion: {question}\nGround Truth: {ground_truth}\nPrediction: {prediction}\nRetrieval Source: {retrieval_source}\n"
+  },
+  "judge_batch": {
+    "waves": {
+      "wave_judge": {
+        "status": "completed",
+        "job_name": "projects/392987605130/locations/global/batchPredictionJobs/6380956220731162624",
+        "job_meta": {
+          "job_name": "projects/392987605130/locations/global/batchPredictionJobs/6380956220731162624",
+          "display_name": "rag-eval-20261224_163505_wave_judge",
+          "state": "JOB_STATE_PENDING",
+          "input_uri": "gs://my-first-rag-514304-rag-batch/nam_both_incorrect_qwen_judge_20261224/20261224_163505_wave_judge/input.jsonl",
+          "output_uri_prefix": "gs://my-first-rag-514304-rag-batch/nam_both_incorrect_qwen_judge_20261224/20261224_163505_wave_judge/output/",
+          "backend": "vertex_gcs",
+          "model": "gemini-3.8-flash"
+        },
+        "model": "gemini-3.8-flash",
+        "backend": "vertex_gcs",
+        "num_requests": 285,
+        "input_jsonl": "outputs_benchmark\\2026-12-24_nam_both_incorrect_rerun_qwen3-14b_96q\\traces\\judge_batch\\wave_judge\\input.jsonl",
+        "created_at": "2026-12-24T16:35:23.209591+00:00",
+        "final_state": "JOB_STATE_SUCCEEDED",
+        "output_files": [
+          "outputs_benchmark\\2026-12-24_nam_both_incorrect_rerun_qwen3-14b_96q\\traces\\judge_batch\\wave_judge\\outputs\\predictions_000.jsonl"
+        ],
+        "ok_count": 285,
+        "total_returned": 285,
+        "completed_at": "2026-12-24T16:40:39.432207+00:00"
+      }
+    },
+    "run_id": "20261224_163505"
+  },
+  "errors": [],
+  "recovery_note": "3 câu astute_rag:p_ans bị ReadTimeout ở concurrency=12 (triviaqa:sfq_2455, popqa:popqa_4768224, popqa:popqa_2589947) đã được chạy bù thành công ở concurrency=1 (timeout=360s, temp=0.0) và chấm bằng cùng model gemini-3.8-flash."
+}
