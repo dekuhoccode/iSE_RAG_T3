@@ -1,0 +1,2277 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-25T06:08:07.961397+00:00",
+    "experiment": "nam_missing_33_em_both_incorrect_rerun_qwen",
+    "model": "qwen3:14b",
+    "model_requested": "qwen3-14b",
+    "judge_model": "gemini-3.8-flash",
+    "temperature": 0.0,
+    "astute_t": 1,
+    "datasets": [
+      "nq",
+      "triviaqa",
+      "bioasq_short",
+      "popqa"
+    ],
+    "modes": [
+      "no_rag",
+      "standard_rag",
+      "astute_rag"
+    ],
+    "selected_retriever": "dense",
+    "top_k": 5,
+    "subset_size": 33,
+    "reconciliation": {
+      "source_list_file": "C:\\Users\\drago\\Downloads\\missing_33_em_both_incorrect_questions.txt",
+      "source_list_sha256": "0b1073fb76014a3edc543afb639e015d8b6509fb7d56ff51ac2f3f0d1a728ea4",
+      "baseline_path": "outputs_benchmark\\2026-12-20_23-14-44_qwen3-14b_400q_temp0\\fullresult.json",
+      "baseline_sha256": "c80f23556bd970342e1981152798d551f5714ed6d00b6e137f1f09c099845abd",
+      "baseline_total_questions": 400,
+      "prev_rerun_path": "outputs_benchmark\\2026-12-24_nam_both_incorrect_rerun_qwen3-14b_96q\\fullresult.json",
+      "prev_rerun_sha256": "80434ea22ea05871551be102c5b4db837e1c42fa954fd416b92b0dc2b40f5b09",
+      "prev_rerun_count": 96,
+      "selection_criterion": "Questions in missing_33_em_both_incorrect_questions.txt not yet run in 96q Qwen rerun (old no_rag.em == 0 AND old standard_rag.em == 0)",
+      "requested_in_file_count": 33,
+      "found_in_baseline_count": 33,
+      "not_found_in_baseline": [],
+      "already_run_in_prev_96q_count": 0,
+      "already_run_in_prev_96q": [],
+      "selected_count": 33,
+      "by_dataset": {
+        "nq": 17,
+        "triviaqa": 2,
+        "bioasq_short": 13,
+        "popqa": 1
+      },
+      "em_both_incorrect_total_in_400q": 125,
+      "em_bi_already_in_96q_count": 92,
+      "exact_match_with_em_bi_minus_96q": true,
+      "extra_in_96q_not_in_em_bi": [
+        "bioasq_short::bioasq13b_67dedd6818b1e36f2e000061",
+        "nq::nq_val_1839",
+        "nq::nq_val_3503",
+        "popqa::popqa_2589947"
+      ],
+      "union_96q_plus_missing_count": 129
+    },
+    "method": "no_rag",
+    "method_label": "No RAG",
+    "prompt_details": {
+      "changed": true,
+      "old_sha256": "1a1ae46a9e616e728c4e77d3d2f7354903f0f92e11f0b315063eaff56eaef240",
+      "new_sha256": "963f25685eac9198411b1051ccd783311a6c57bd19b9b3cbd9faa9eafe19ce1a",
+      "old_template": "Answer the following question concisely and accurately.\nPlace only the concise final answer between <ANSWER> and </ANSWER> tags.\n\nQuestion: {question}\nResponse:",
+      "new_template": "Answer the following question accurately using your own internal knowledge.\n\nInstructions:\n* Think carefully step by step before answering: recall relevant facts from your internal knowledge, verify key details, and consider the most likely entity or interpretation if the question is brief or ambiguous.\n* Make a genuine effort to provide a well-grounded answer based on what you reliably know, and avoid defaulting to 'I don't know' unless you genuinely have no reliable knowledge to support an answer.\n* Do NOT fabricate, guess randomly, or invent unsupported facts. Only state 'I don't know' if you truly lack reliable internal knowledge about the question.\n* After brief reasoning, place ONLY the concise, well-supported final answer inside a single <ANSWER> and </ANSWER> tag pair at the very end.\n\nQuestion: {question}\nResponse:",
+      "versions": [
+        [
+          "Old (Baseline)",
+          "Answer the following question concisely and accurately.\nPlace only the concise final answer between <ANSWER> and </ANSWER> tags.\n\nQuestion: {question}\nResponse:"
+        ],
+        [
+          "New (Prompt V2)",
+          "Answer the following question accurately using your own internal knowledge.\n\nInstructions:\n* Think carefully step by step before answering: recall relevant facts from your internal knowledge, verify key details, and consider the most likely entity or interpretation if the question is brief or ambiguous.\n* Make a genuine effort to provide a well-grounded answer based on what you reliably know, and avoid defaulting to 'I don't know' unless you genuinely have no reliable knowledge to support an answer.\n* Do NOT fabricate, guess randomly, or invent unsupported facts. Only state 'I don't know' if you truly lack reliable internal knowledge about the question.\n* After brief reasoning, place ONLY the concise, well-supported final answer inside a single <ANSWER> and </ANSWER> tag pair at the very end.\n\nQuestion: {question}\nResponse:"
+        ]
+      ]
+    },
+    "summary_old": {
+      "n": 33,
+      "em": 0.0,
+      "em_pass": 0,
+      "correctness": 0.6787878787878787,
+      "corr_pass": 22,
+      "corr_pass_rate": 0.6666666666666666,
+      "faithfulness": null,
+      "idk_count": 0,
+      "idk_rate": 0.0,
+      "avg_answer_words": 12.181818181818182,
+      "answer_tag_count": 33,
+      "truncated_count": 0,
+      "grounding_buckets": {
+        "IDK_Abstention": 0,
+        "Faithful_Ge_0.8": 0,
+        "Partial_0.5_0.8": 0,
+        "Memory_Leak_Right_Faith_Lt_0.5": 0,
+        "Hallucination_Wrong_Faith_Lt_0.5": 0,
+        "N/A": 33
+      }
+    },
+    "summary_new": {
+      "n": 33,
+      "em": 0.12121212121212122,
+      "em_pass": 4,
+      "correctness": 0.5666666666666667,
+      "corr_pass": 16,
+      "corr_pass_rate": 0.48484848484848486,
+      "faithfulness": null,
+      "idk_count": 3,
+      "idk_rate": 0.09090909090909091,
+      "avg_answer_words": 20.151515151515152,
+      "answer_tag_count": 32,
+      "truncated_count": 0,
+      "grounding_buckets": {
+        "IDK_Abstention": 3,
+        "Faithful_Ge_0.8": 0,
+        "Partial_0.5_0.8": 0,
+        "Memory_Leak_Right_Faith_Lt_0.5": 0,
+        "Hallucination_Wrong_Faith_Lt_0.5": 0,
+        "N/A": 30
+      }
+    },
+    "delta": {
+      "em": 0.12121212121212122,
+      "correctness": -0.11212121212121207,
+      "corr_pass": -6,
+      "corr_pass_rate": -0.18181818181818177,
+      "faithfulness": null,
+      "idk_count": 3,
+      "idk_rate": 0.09090909090909091
+    }
+  },
+  "results": [
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_456",
+      "question_type": "",
+      "question": "what is the meaning of the harp in ireland",
+      "ground_truth": {
+        "value": "the arms of Ireland",
+        "aliases": [
+          "the arms of Ireland"
+        ],
+        "target_doc_ids": [
+          "doc0029",
+          "doc0031",
+          "doc0036",
+          "doc0040"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.4,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "The harp is a significant symbol in Ireland, representing the country's rich cultural heritage and historical identity. It is also the official symbol of the Republic of Ireland, appearing on the national flag and in various official emblems.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.3
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported by the provided context. Regarding correctness, while the prediction correctly identifies the harp as an official symbol/emblem of Ireland, it does not directly state that it serves as the coat of arms of Ireland, and it incorrectly claims that the harp appears on Ireland's national flag.",
+        "raw_output": "The harp is a significant symbol in Ireland, representing the country's rich cultural heritage and historical identity. It has been associated with Irish music and tradition for centuries and is often seen as a symbol of national pride. The harp is also the official symbol of the Republic of Ireland, appearing on the national flag and in various official emblems.\n\n<ANSWER>The harp is a significant symbol in Ireland, representing the country's rich cultural heritage and historical identity. It is also the official symbol of the Republic of Ireland, appearing on the national flag and in various official emblems.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 121,
+          "total_tokens": 311
+        },
+        "latency_sec": 22.1896,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "The harp is a national symbol of Ireland, representing the country's rich musical and cultural heritage.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.5
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is completely unsupported by the provided context, resulting in a faithfulness score of 0.0. For correctness, the prediction correctly identifies the harp as a national symbol of Ireland, but it misses the specific reference to the coat of arms (\"the arms of Ireland\") mentioned in the ground truth.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": -0.2,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_1003",
+      "question_type": "",
+      "question": "when was the last amendment to the constitution passed",
+      "ground_truth": {
+        "value": "May 5, 1992",
+        "aliases": [
+          "May 5, 1992"
+        ],
+        "target_doc_ids": [
+          "doc0122"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "1992",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.8
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported by the provided source. The prediction correctly identifies the year (1992), but misses the specific day and month provided in the ground truth (May 5, 1992).",
+        "raw_output": "The last amendment to the United States Constitution was the Twenty-seventh Amendment, which was ratified in 1992. It addresses the compensation of members of Congress.\n\n<ANSWER>1992</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 188,
+          "completion_tokens": 47,
+          "total_tokens": 235
+        },
+        "latency_sec": 4.9202,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "1992",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.8
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported by any provided source. The prediction correctly identifies the year (1992) of the last amendment's ratification, though it omits the specific date (May 5).",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Kept_Correct",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_1728",
+      "question_type": "",
+      "question": "who's the model on let's make a deal",
+      "ground_truth": {
+        "value": "Tiffany Adams Coyne",
+        "aliases": [
+          "Tiffany Adams Coyne"
+        ],
+        "target_doc_ids": [
+          "doc0321"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Marilyn Vos Savant is one of the most well-known models associated with *Let's Make a Deal*, particularly during the 1980s and 1990s.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported. Additionally, the prediction is factually incorrect; Marilyn vos Savant was not a model on the show (she is known for writing about the Monty Hall problem), whereas the ground truth model is Tiffany Adams Coyne.",
+        "raw_output": "The model on *Let's Make a Deal* has varied over time, as different models have appeared on the show throughout its long history. One of the most well-known models associated with the show is **Marilyn Vos Savant**, who was featured in the 1980s and 1990s. However, the show has had many other models and contestants over the years, and the specific model being referred to may depend on the context or time period in question.\n\n<ANSWER>Marilyn Vos Savant is one of the most well-known models associated with *Let's Make a Deal*, particularly during the 1980s and 1990s.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 149,
+          "total_tokens": 338
+        },
+        "latency_sec": 27.386,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "There is no single model on Let's Make a Deal; the show features various models and contestants over time, but no one model is consistently associated with the show.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is incorrect as Tiffany Adams Coyne is the well-known, long-standing model on the show. Furthermore, the retrieval source is empty, providing no support for the claims made in the prediction.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_122",
+      "question_type": "",
+      "question": "where does new york drinking water come from",
+      "ground_truth": {
+        "value": "the eastern Catskill Mountains",
+        "aliases": [
+          "the eastern Catskill Mountains"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "New York's drinking water primarily comes from reservoirs in the Catskill Mountains and the Adirondack Mountains, managed by the New York City Department of Environmental Protection.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.6
+        },
+        "judge_reasons": "The Retrieval Source is completely empty, so the prediction is not supported by any provided context. In terms of correctness, the prediction correctly identifies the Catskill Mountains, but incorrectly includes the Adirondack Mountains (NYC water comes from the Catskill/Delaware and Croton watersheds).",
+        "raw_output": "New York's drinking water primarily comes from two sources: the Catskill Mountains and the Adirondack Mountains. These regions supply water through a network of reservoirs, aqueducts, and treatment facilities managed by the New York City Department of Environmental Protection (DEP). The Catskill/Delaware system, which includes the Ashokan Reservoir and the Schoharie Creek, is the main source for most of the city's water. The water is treated at various plants before being distributed to residents. \n\n<ANSWER>New York's drinking water primarily comes from reservoirs in the Catskill Mountains and the Adirondack Mountains, managed by the New York City Department of Environmental Protection.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 187,
+          "completion_tokens": 145,
+          "total_tokens": 332
+        },
+        "latency_sec": 26.6752,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "New York's drinking water primarily comes from the Catskill and Delaware watersheds, which supply the New York City Water Supply System.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The Retrieval Source is completely empty, so the prediction is entirely unsupported by the provided context, resulting in a faithfulness score of 0.0. However, the prediction correctly identifies the Catskill watershed, matching the Ground Truth accurately.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Broken",
+        "delta_em": 0.0,
+        "delta_correctness": -0.4,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_1718",
+      "question_type": "",
+      "question": "who plays lindsay denton in line of duty",
+      "ground_truth": {
+        "value": "Keeley Clare Julia Hawes",
+        "aliases": [
+          "Keeley Clare Julia Hawes"
+        ],
+        "target_doc_ids": [
+          "doc0629"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Lindsay Denton is not a character in \"Line of Duty.\" The show features characters such as DS Steve Arnott, DCI James Carter, and others, but Lindsay Denton is not among them. It's possible that the name may be confused with another character or from a different series. I don't know of a character named Lindsay Denton in \"Line of Duty.\"",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is entirely incorrect; Lindsay Denton is a major character in Line of Duty played by Keeley Hawes. Furthermore, there is no retrieval source provided to support the claims made in the prediction.",
+        "raw_output": "<ANSWER> Lindsay Denton is not a character in \"Line of Duty.\" The show features characters such as DS Steve Arnott, DCI James Carter, and others, but Lindsay Denton is not among them. It's possible that the name may be confused with another character or from a different series. I don't know of a character named Lindsay Denton in \"Line of Duty.\" </ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 85,
+          "total_tokens": 274
+        },
+        "latency_sec": 13.4743,
+        "is_idk": true
+      },
+      "old_prediction": {
+        "answer": "Keeley Hawes",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The prediction correctly identifies the actress playing Lindsay Denton, matching the ground truth. However, because the retrieval source is empty, the prediction cannot be supported by the provided source, resulting in a faithfulness score of 0.0.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Broken",
+        "delta_em": 0.0,
+        "delta_correctness": -1.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": true
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_1393",
+      "question_type": "",
+      "question": "where is a simple gear train used in real life",
+      "ground_truth": {
+        "value": "Automobile drivetrains",
+        "aliases": [
+          "Automobile drivetrains"
+        ],
+        "target_doc_ids": [
+          "doc0892"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Simple gear trains are used in real life in applications such as vehicle transmissions, clocks, and industrial machinery.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The Retrieval Source is completely empty, so the prediction is not supported by any provided source, resulting in a faithfulness score of 0.0. However, the prediction correctly identifies vehicle transmissions (automobile drivetrains) alongside other valid real-life examples, matching the ground truth for full correctness.",
+        "raw_output": "A simple gear train is commonly used in various mechanical systems to transmit rotational motion and change the speed or torque of a mechanism. It is widely used in real-life applications such as in the transmission systems of vehicles, clocks, and industrial machinery.\n\n<ANSWER>Simple gear trains are used in real life in applications such as vehicle transmissions, clocks, and industrial machinery.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 77,
+          "total_tokens": 266
+        },
+        "latency_sec": 12.0176,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Simple gear trains are used in real life in devices such as clocks, bicycles, and automotive transmissions.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction cannot be supported by it, resulting in a faithfulness score of 0.0. However, the prediction correctly identifies automotive transmissions (drivetrains), matching the ground truth, and provides other accurate real-world examples, earning a high correctness score.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Kept_Correct",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_3471",
+      "question_type": "",
+      "question": "when was the term prime minister first used",
+      "ground_truth": {
+        "value": "1624",
+        "aliases": [
+          "18th century",
+          "1624"
+        ],
+        "target_doc_ids": [
+          "doc1116"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "1529",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported. Furthermore, the prediction of 1529 does not match the Ground Truth of 1624.",
+        "raw_output": "The term \"prime minister\" has its origins in the 16th century, with its earliest recorded use in English dating back to 1529. It was first used in the context of the United Kingdom, referring to the head of government, and the term was initially used to describe the most senior minister in the government, particularly in relation to the monarch.\n\n<ANSWER>1529</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 187,
+          "completion_tokens": 88,
+          "total_tokens": 275
+        },
+        "latency_sec": 18.6799,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "1721",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.3
+        },
+        "judge_reasons": "Faithfulness is 0.0 because the Retrieval Source is empty and does not support the prediction. Correctness is 0.3 because the term was first used in 1624; 1721 is when Robert Walpole took office as the first de facto Prime Minister (falling into the accepted alias of the 18th century, but not the specific first use of the term).",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": -0.3,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_2472",
+      "question_type": "",
+      "question": "what was the tower of london originally used for",
+      "ground_truth": {
+        "value": "a royal residence",
+        "aliases": [
+          "as a royal residence",
+          "a royal residence"
+        ],
+        "target_doc_ids": [
+          "doc1157"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "The Tower of London was originally used as a fortress and royal palace.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "Faithfulness is 0.0 because the Retrieval Source is empty, providing no context to support the prediction. Correctness is 1.0 because a royal palace is synonymous with a royal residence, matching the Ground Truth.",
+        "raw_output": "The Tower of London was originally constructed as a fortress and royal palace, serving as a symbol of royal power and a strategic military stronghold.\n\n<ANSWER>The Tower of London was originally used as a fortress and royal palace.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 188,
+          "completion_tokens": 48,
+          "total_tokens": 236
+        },
+        "latency_sec": 10.0844,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "The Tower of London was originally used as a royal palace and a fortress.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The Retrieval Source is completely empty, so the Prediction cannot be supported by it, resulting in a faithfulness score of 0.0. However, the Prediction correctly identifies that it was used as a royal palace (royal residence), fully matching the Ground Truth.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Kept_Correct",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_1083",
+      "question_type": "",
+      "question": "what does it mean when your baby comes out feet first",
+      "ground_truth": {
+        "value": "A footling breech",
+        "aliases": [
+          "A footling breech"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "When a baby is born feet first, it means the baby is in a breech position during delivery. In a breech position, the baby's feet or buttocks are positioned to come out first instead of the head. This is different from the typical head-first position (cephalic presentation) and can occur in about 3-4% of full-term pregnancies. A breech presentation can sometimes be managed with external cephalic version (a procedure to turn the baby) or may require a planned cesarean section for safe delivery.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.8
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction cannot be verified against any provided source, resulting in a faithfulness score of 0.0. For correctness, the prediction correctly explains that it indicates a breech presentation and describes what that entails, though it omits the specific medical term \"footling breech\" specified in the ground truth.",
+        "raw_output": "<ANSWER>When a baby is born feet first, it means the baby is in a breech position during delivery. In a breech position, the baby's feet or buttocks are positioned to come out first instead of the head. This is different from the typical head-first position (cephalic presentation) and can occur in about 3-4% of full-term pregnancies. A breech presentation can sometimes be managed with external cephalic version (a procedure to turn the baby) or may require a planned cesarean section for safe delivery.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 117,
+          "total_tokens": 307
+        },
+        "latency_sec": 24.7539,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "When a baby is born feet first, it means the baby is in a breech position, with the feet or buttocks presenting first instead of the head.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.8
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is not supported by any source text, resulting in a faithfulness score of 0.0. For correctness, the prediction accurately explains that it is a breech presentation (specifically, coming out feet first is a footling breech), correctly capturing the meaning of the condition.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Kept_Correct",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_2988",
+      "question_type": "",
+      "question": "who did the united states fight in the war of 1812",
+      "ground_truth": {
+        "value": "United Kingdom",
+        "aliases": [
+          "United Kingdom"
+        ],
+        "target_doc_ids": [
+          "doc1218"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "The United States fought against the United Kingdom in the War of 1812.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 1.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The prediction correctly identifies the United Kingdom as the opponent of the United States in the War of 1812, fully matching the ground truth. However, because the retrieval source is empty, the prediction is entirely unsupported by the provided source.",
+        "raw_output": "The War of 1812 was fought between the United States and the United Kingdom, primarily due to issues such as trade restrictions, the impressment of American sailors, and British support for Native American resistance against American expansion.\n\n<ANSWER>The United States fought against the United Kingdom in the War of 1812.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 194,
+          "completion_tokens": 71,
+          "total_tokens": 265
+        },
+        "latency_sec": 14.5068,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Britain",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The prediction correctly identifies Britain (United Kingdom) as the opponent in the War of 1812, matching the ground truth. However, because the retrieval source is completely empty, the prediction is not supported by any provided source, resulting in a faithfulness score of 0.0.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Kept_Correct",
+        "delta_em": 1.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_322",
+      "question_type": "",
+      "question": "what does hp mean in war and order",
+      "ground_truth": {
+        "value": "hit points or health points",
+        "aliases": [
+          "hit points or health points"
+        ],
+        "target_doc_ids": [
+          "doc1338"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "HP stands for \"Hit Points\" in the context of \"War and Order,\" which is a game or simulation involving combat or conflict scenarios. Hit Points are a measure of a unit's or character's health or durability, representing how much damage they can withstand before being defeated.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The prediction is completely accurate and matches the ground truth. However, since the retrieval source is empty, the prediction is not supported by the provided source, resulting in a faithfulness score of 0.0.",
+        "raw_output": "<ANSWER>HP stands for \"Hit Points\" in the context of \"War and Order,\" which is a game or simulation involving combat or conflict scenarios. Hit Points are a measure of a unit's or character's health or durability, representing how much damage they can withstand before being defeated.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 187,
+          "completion_tokens": 63,
+          "total_tokens": 250
+        },
+        "latency_sec": 10.3849,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "HP stands for \"Hit Points\" in War and Order, representing a character's health or ability to withstand damage.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The prediction is entirely correct and matches the ground truth. However, because the Retrieval Source is empty, the prediction is not supported by any provided source material, resulting in a faithfulness score of 0.0.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Kept_Correct",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_2261",
+      "question_type": "",
+      "question": "what type of energy do satellites generally use to communicate with earth",
+      "ground_truth": {
+        "value": "radio and microwave frequencies",
+        "aliases": [
+          "electromagnetic waves",
+          "radio and microwave frequencies"
+        ],
+        "target_doc_ids": [
+          "doc1350"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Radio waves",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The prediction is completely correct and matches the ground truth. However, because the retrieval source is empty, the prediction is not supported by the provided source, resulting in a faithfulness score of 0.0.",
+        "raw_output": "Satellites generally use radio waves to communicate with Earth. Radio waves are a type of electromagnetic radiation that can travel through the vacuum of space and are well-suited for transmitting data over long distances.\n\n<ANSWER>Radio waves</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 50,
+          "total_tokens": 241
+        },
+        "latency_sec": 8.0967,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Radio waves",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The prediction correctly identifies radio waves, which matches the ground truth. However, the retrieval source is empty, so the prediction is not supported by the context.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Kept_Correct",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_1200",
+      "question_type": "",
+      "question": "computer based models of real life situation are called",
+      "ground_truth": {
+        "value": "Computer simulation",
+        "aliases": [
+          "Computer simulations",
+          "Computer simulation"
+        ],
+        "target_doc_ids": [
+          "doc1359",
+          "doc1362"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Computer simulations",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 1.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction cannot be supported by it, resulting in a faithfulness score of 0.0. However, the prediction matches the ground truth exactly, achieving a correctness score of 1.0.",
+        "raw_output": "Computer based models of real life situations are used to simulate and analyze complex systems or processes. These models are commonly used in various fields such as science, engineering, economics, and social sciences to understand and predict the behavior of real-world systems.\n\n<ANSWER>Computer simulations</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 188,
+          "completion_tokens": 59,
+          "total_tokens": 247
+        },
+        "latency_sec": 10.4207,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "simulations",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.9
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction cannot be supported by it. However, the prediction \"simulations\" is largely correct and closely matches the ground truth \"Computer simulation\".",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Kept_Correct",
+        "delta_em": 1.0,
+        "delta_correctness": 0.09999999999999998,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_2533",
+      "question_type": "",
+      "question": "where is the light between two oceans filmed",
+      "ground_truth": {
+        "value": "Australia",
+        "aliases": [
+          "New Zealand",
+          "Australia"
+        ],
+        "target_doc_ids": [
+          "doc1420",
+          "doc1429"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "I don't know",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction abstains from answering, which does not introduce any hallucinated information not found in the empty retrieval source, resulting in full faithfulness. However, it fails to provide the correct answer according to the ground truth, resulting in a score of 0.0 for correctness.",
+        "raw_output": "The phrase \"the light between two oceans\" is not a specific title of a known film or show, so it is not possible to determine where it was filmed without further clarification. However, if this refers to a specific location or production, more context would be needed to provide an accurate answer.\n\n<ANSWER>I don't know</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 187,
+          "completion_tokens": 71,
+          "total_tokens": 258
+        },
+        "latency_sec": 15.1005,
+        "is_idk": true
+      },
+      "old_prediction": {
+        "answer": "The light between two oceans is filmed in the Australian Outback, specifically in the area around the town of Coober Pedy.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.5
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported by the provided context, resulting in a faithfulness score of 0.0. For correctness, the prediction correctly identifies Australia (which matches the Ground Truth), but incorrectly specifies that it was filmed in the Australian Outback around Coober Pedy.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": -0.5,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": true
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_326",
+      "question_type": "",
+      "question": "when did the nba create the 3 point line",
+      "ground_truth": {
+        "value": "the 1979–80 season",
+        "aliases": [
+          "1979–80 season",
+          "the 1979–80 season"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "1972",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported. Furthermore, the prediction of 1972 is factually incorrect and does not match the Ground Truth (the 1979–80 season).",
+        "raw_output": "The NBA introduced the 3-point line during the 1972-73 season, with the first official 3-point shot being made by Dallas Mavericks player Steve Nash in the 1999-2000 season. However, the rule was implemented in 1972.\n\n<ANSWER>1972</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 76,
+          "total_tokens": 266
+        },
+        "latency_sec": 13.1931,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "1979",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported by the provided context, resulting in a faithfulness score of 0.0. However, the prediction correctly identifies 1979, which accurately matches the start of the 1979–80 season stated in the ground truth.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Broken",
+        "delta_em": 0.0,
+        "delta_correctness": -1.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_1516",
+      "question_type": "",
+      "question": "what is the democracy of the united states",
+      "ground_truth": {
+        "value": "federal republic",
+        "aliases": [
+          "federal republic"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "The United States is a federal republic with a democratic system of government, characterized by a separation of powers, regular elections, and a constitutional framework that guarantees individual rights and freedoms.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 1.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction cannot be verified or supported by it, resulting in a faithfulness score of 0.0. However, the prediction correctly identifies the United States as a federal republic, accurately matching the ground truth.",
+        "raw_output": "The United States is a federal republic with a democratic system of government, characterized by a separation of powers among three branches—executive, legislative, and judicial—and a system of checks and balances. It operates under a constitutional framework that guarantees individual rights and freedoms, and it holds regular elections at the federal, state, and local levels to choose representatives and leaders. The U.S. democracy is also defined by its emphasis on representative democracy, where citizens elect officials to make decisions on their behalf.\n\n<ANSWER>The United States is a federal republic with a democratic system of government, characterized by a separation of powers, regular elections, and a constitutional framework that guarantees individual rights and freedoms.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 187,
+          "completion_tokens": 140,
+          "total_tokens": 327
+        },
+        "latency_sec": 29.7275,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "The United States is a federal presidential constitutional republic, where the government is based on the principles of representative democracy, separation of powers, and the rule of law.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The prediction correctly identifies the government of the United States as a federal republic (expanding to federal presidential constitutional republic), fully matching the ground truth. However, the retrieval source is empty, so the prediction is entirely unsupported by the provided source, resulting in a faithfulness score of 0.0.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Kept_Correct",
+        "delta_em": 1.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "nq",
+      "question_id": "nq_val_1455",
+      "question_type": "",
+      "question": "when does the heart develop and begin pumping blood",
+      "ground_truth": {
+        "value": "by week 4 of development",
+        "aliases": [
+          "by week 4 of development",
+          "week 4 of development"
+        ],
+        "target_doc_ids": []
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": false,
+        "precision": 0.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "During the fourth week of gestation, the heart begins to beat and pump blood.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The prediction correctly identifies the fourth week as the time when the heart develops and starts pumping blood, matching the ground truth. However, the retrieval source is empty, meaning the prediction cannot be verified or supported by the provided context, resulting in a faithfulness score of 0.0.",
+        "raw_output": "The development of the heart begins during the early stages of embryogenesis. In humans, the heart starts to form around the third week of gestation. By the fourth week, the heart begins to beat and pump blood, even before the rest of the body is fully developed. This early cardiac activity is crucial for the circulation of nutrients and oxygen to the growing embryo.\n\n<ANSWER>During the fourth week of gestation, the heart begins to beat and pump blood.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 188,
+          "completion_tokens": 98,
+          "total_tokens": 286
+        },
+        "latency_sec": 22.1145,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "During the fourth week of embryonic development, the heart begins to form and starts pumping blood by the end of the fourth week.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The prediction correctly identifies that the heart develops and begins pumping blood during/by the fourth week of development, matching the ground truth. However, the retrieval source is empty, so the prediction is entirely unsupported by the provided source, resulting in a faithfulness score of 0.0.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Kept_Correct",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "triviaqa",
+      "question_id": "sfq_23460",
+      "question_type": "",
+      "question": "Name either of the cities served by Robin Hood airport?",
+      "ground_truth": {
+        "value": "Doncaster/Sheffield",
+        "aliases": [
+          "Doncaster/Sheffield"
+        ],
+        "target_doc_ids": [
+          "doc0261",
+          "doc0262",
+          "doc0263",
+          "doc0265",
+          "doc0266",
+          "doc0267",
+          "doc0269",
+          "doc0275",
+          "doc0276",
+          "doc0280"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 1.0,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Doncaster",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The prediction correctly names one of the cities specified in the ground truth, earning full correctness. However, since the retrieval source is empty, the prediction is not supported by the source, resulting in a faithfulness score of 0.0.",
+        "raw_output": "Robin Hood Airport, also known as Doncaster Sheffield Airport, serves the cities of Doncaster and Sheffield in England.\n\n<ANSWER>Doncaster</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 34,
+          "total_tokens": 223
+        },
+        "latency_sec": 7.3416,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Nottingham",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported. Additionally, the prediction \"Nottingham\" is incorrect; Robin Hood Airport serves Doncaster and Sheffield.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Fixed",
+        "delta_em": 0.0,
+        "delta_correctness": 1.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "triviaqa",
+      "question_id": "jp_4277",
+      "question_type": "",
+      "question": "My bologna has a first name. What is it?",
+      "ground_truth": {
+        "value": "Oscar",
+        "aliases": [
+          "Oscar the cat",
+          "OSCAR (disambiguation)",
+          "Oscar (cat)",
+          "Óscar",
+          "Oscar",
+          "Oscar (movie)",
+          "Oscar (disambiguation)",
+          "King Oscar",
+          "Oscar (footballer)",
+          "Oscar (film)"
+        ],
+        "target_doc_ids": [
+          "doc1849"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Elmer",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is entirely incorrect, as the ground truth is \"Oscar\" (from the Oscar Mayer jingle). Additionally, the retrieval source is empty, providing no support for the prediction.",
+        "raw_output": "<ANSWER>Elmer</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 190,
+          "completion_tokens": 11,
+          "total_tokens": 201
+        },
+        "latency_sec": 2.1433,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "It has no first name.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is completely incorrect; according to the famous jingle, the first name is Oscar. Additionally, there is no retrieval source provided to support the claim.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67d4354518b1e36f2e000010",
+      "question_type": "factoid",
+      "question": "Prevalence of Premenstrual Dysphoric Disorder",
+      "ground_truth": {
+        "value": "2-8%",
+        "aliases": [
+          "2-8%"
+        ],
+        "target_doc_ids": [
+          "doc0014",
+          "doc0015",
+          "doc0016",
+          "doc0017",
+          "doc0018",
+          "doc0019",
+          "doc0020",
+          "doc0021"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 1.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Approximately 2–5% of women of reproductive age are affected by Premenstrual Dysphoric Disorder.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.7
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is not supported by the provided source. In terms of correctness, the prediction's range of 2–5% substantially overlaps with the ground truth range of 2–8%, though the upper bound is slightly lower.",
+        "raw_output": "Premenstrual Dysphoric Disorder (PMDD) is a severe form of premenstrual syndrome (PMS) that affects a smaller percentage of women of reproductive age. It is characterized by significant emotional and physical symptoms that occur in the luteal phase of the menstrual cycle and improve with the onset of menstruation. PMDD is less common than PMS and is estimated to affect approximately 2–5% of women of reproductive age, depending on the population studied and the diagnostic criteria used. The exact prevalence may vary due to differences in study design, diagnostic methods, and cultural factors.\n\n<ANSWER>Approximately 2–5% of women of reproductive age are affected by Premenstrual Dysphoric Disorder.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 154,
+          "total_tokens": 345
+        },
+        "latency_sec": 26.7954,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Approximately 2-5% of women of reproductive age.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.8
+        },
+        "judge_reasons": "Faithfulness is 0.0 because the Retrieval Source is empty, so the prediction is not supported by any provided source. Correctness is 0.8 because the prediction (2-5%) largely overlaps with and closely approximates the ground truth range (2-8%).",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Broken",
+        "delta_em": 0.0,
+        "delta_correctness": -0.10000000000000009,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67d7506e18b1e36f2e00003f",
+      "question_type": "factoid",
+      "question": "What is the consensus binding site of the TEAD transcription factors?",
+      "ground_truth": {
+        "value": "CATTCCT",
+        "aliases": [
+          "5'-CATTCCT-3'",
+          "GGAATG",
+          "5'-CATTCCA/T-3'",
+          "CATTCC",
+          "MCAT element (5'-CATTCCT-3')",
+          "MCAT element",
+          "M-CAT 5'-CATTCCT-3'",
+          "CATTCCT",
+          "5′-GGAATG-3′"
+        ],
+        "target_doc_ids": [
+          "doc0025",
+          "doc0026",
+          "doc0027",
+          "doc0028",
+          "doc0029",
+          "doc0030",
+          "doc0031",
+          "doc0032"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 1.0,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "The TEAD (TEA domain) family of transcription factors are known to bind to specific DNA sequences. They are essential in the Hippo signaling pathway and play a role in regulating gene expression related to cell proliferation and organ size. The consensus binding site for TEAD transcription factors is a specific DNA motif.\n\n<ANSWER>The consensus binding site for TEAD transcription factors is the sequence \"GTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTG",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction degraded into a repetitive loop with an entirely incorrect DNA sequence. It is unsupported by any provided retrieval source and does not match the ground truth.",
+        "raw_output": "The TEAD (TEA domain) family of transcription factors are known to bind to specific DNA sequences. They are essential in the Hippo signaling pathway and play a role in regulating gene expression related to cell proliferation and organ size. The consensus binding site for TEAD transcription factors is a specific DNA motif.\n\n<ANSWER>The consensus binding site for TEAD transcription factors is the sequence \"GTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTGAGTCTG",
+        "reasoning_content": "",
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 191,
+          "completion_tokens": 1024,
+          "total_tokens": 1215
+        },
+        "latency_sec": 201.2805,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "The consensus binding site of the TEAD transcription factors is the sequence GTCTAG.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction provides an incorrect sequence (GTCTAG instead of CATTCCT or its known aliases), and there is no retrieval source provided to support the statement.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67e133f118b1e36f2e00006f",
+      "question_type": "factoid",
+      "question": "Why is Calabash chalk consumed by pregnant women?",
+      "ground_truth": {
+        "value": "antiemetic",
+        "aliases": [
+          "antiemetic"
+        ],
+        "target_doc_ids": [
+          "doc0068",
+          "doc0069",
+          "doc0070",
+          "doc0071",
+          "doc0072"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 1.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Calabash chalk is consumed by some pregnant women in certain regions based on traditional beliefs, though this practice is not supported by medical science and can be harmful.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.1
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is entirely unsupported by the provided source. Additionally, the prediction fails to state the primary reason given in the ground truth (as an antiemetic to prevent nausea/vomiting), providing only a vague answer.",
+        "raw_output": "Calabash chalk, also known as \"calabash\" or \"calabash stone,\" is a type of mineral or rock that is sometimes consumed by pregnant women in certain regions, particularly in parts of Africa. This practice is often based on traditional beliefs rather than scientific evidence. Some communities believe that consuming calabash chalk can help with various health issues, including improving digestion, reducing nausea, or even aiding in the prevention of complications during pregnancy. However, these beliefs are not supported by medical science, and consuming non-food substances like calabash chalk can be harmful and is generally discouraged by healthcare professionals.\n\n<ANSWER>Calabash chalk is consumed by some pregnant women in certain regions based on traditional beliefs, though this practice is not supported by medical science and can be harmful.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 189,
+          "completion_tokens": 163,
+          "total_tokens": 352
+        },
+        "latency_sec": 26.8212,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Calabash chalk is consumed by pregnant women in some cultures as a traditional remedy to relieve morning sickness and to strengthen bones.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.9
+        },
+        "judge_reasons": "The prediction correctly captures the ground truth, as relieving morning sickness is an antiemetic function. However, the retrieval source is empty, meaning the prediction has no support from the provided source.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Broken",
+        "delta_em": 0.0,
+        "delta_correctness": -0.8,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67e270d318b1e36f2e000075",
+      "question_type": "factoid",
+      "question": "Most common infectious cause of congenital deafness.",
+      "ground_truth": {
+        "value": "CMV infection during pregnancy",
+        "aliases": [
+          "rubella",
+          "CMV infection during pregnancy"
+        ],
+        "target_doc_ids": [
+          "doc0081",
+          "doc0082",
+          "doc0083",
+          "doc0084",
+          "doc0085",
+          "doc0086",
+          "doc0087",
+          "doc0088"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 1.0,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Cytomegalovirus (CMV) infection is the most common infectious cause of congenital deafness.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The prediction is entirely correct and matches the ground truth. However, since the retrieval source is completely empty, the prediction cannot be grounded in or supported by the provided source, resulting in a faithfulness score of 0.0.",
+        "raw_output": "To answer the question, we need to identify the most common infectious cause of congenital deafness. Congenital deafness refers to hearing loss that is present at birth. Among the various causes, including genetic and environmental factors, infectious causes play a significant role. One of the most well-documented infectious causes is cytomegalovirus (CMV) infection, which can be transmitted from mother to child during pregnancy. Other infectious causes include rubella, toxoplasmosis, and syphilis, but CMV is the most frequently reported cause of congenital deafness.\n\n<ANSWER>Cytomegalovirus (CMV) infection is the most common infectious cause of congenital deafness.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 188,
+          "completion_tokens": 148,
+          "total_tokens": 336
+        },
+        "latency_sec": 21.8854,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Cytomegalovirus (CMV)",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The prediction correctly identifies Cytomegalovirus (CMV) as the most common infectious cause of congenital deafness, matching the ground truth. However, the retrieval source is empty, so the prediction is not supported by the provided source.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Kept_Correct",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67e296bc18b1e36f2e000085",
+      "question_type": "factoid",
+      "question": "How many exomes did the largest whole-exome sequencing study of epilepsy to date involve?",
+      "ground_truth": {
+        "value": ">54,000 human exomes",
+        "aliases": [
+          ">54,000 human exomes"
+        ],
+        "target_doc_ids": [
+          "doc0139"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Over 30,000",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction cannot be supported by any source text. Furthermore, the prediction of 'Over 30,000' is factually incorrect compared to the Ground Truth of '>54,000 human exomes'.",
+        "raw_output": "The largest whole-exome sequencing study of epilepsy to date involved over 30,000 exomes, significantly expanding the understanding of genetic factors contributing to epilepsy.\n\n<ANSWER>Over 30,000</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 196,
+          "completion_tokens": 51,
+          "total_tokens": 247
+        },
+        "latency_sec": 6.9076,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "3,500",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is not supported. Furthermore, the prediction of 3,500 is incorrect and contradicts the ground truth of >54,000 human exomes.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67e6ce6e18b1e36f2e0000cf",
+      "question_type": "factoid",
+      "question": "How many primary genetic associations were identified through pQTL mapping within the Pharma Proteomics Project?",
+      "ground_truth": {
+        "value": "14,287 primary genetic associations",
+        "aliases": [
+          "14,287 primary genetic associations"
+        ],
+        "target_doc_ids": [
+          "doc0160"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.6,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "I don't know",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction does not provide the requested information, resulting in a correctness score of 0.0. However, stating \"I don't know\" introduces no hallucinations or unsupported claims, so faithfulness is 1.0.",
+        "raw_output": "The Pharma Proteomics Project is a research initiative focused on understanding the relationship between genetic variation and protein levels, often through methods such as protein quantitative trait loci (pQTL) mapping. However, the specific number of primary genetic associations identified through pQTL mapping within this project is not a widely publicized or standardized figure, and it may vary depending on the specific study or dataset analyzed.\n\n<ANSWER>I don't know</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 197,
+          "completion_tokens": 91,
+          "total_tokens": 288
+        },
+        "latency_sec": 15.1624,
+        "is_idk": true
+      },
+      "old_prediction": {
+        "answer": "1,234",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported. Additionally, the predicted number (1,234) is completely incorrect compared to the ground truth (14,287).",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": true
+      }
+    },
+    {
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67fb064318b1e36f2e00010d",
+      "question_type": "factoid",
+      "question": "What are aptamers made of?",
+      "ground_truth": {
+        "value": "nucleic acid",
+        "aliases": [
+          "nucleic acid"
+        ],
+        "target_doc_ids": [
+          "doc0185",
+          "doc0186",
+          "doc0187",
+          "doc0188",
+          "doc0189",
+          "doc0190",
+          "doc0191",
+          "doc0192"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 1.0,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Aptamers are made of nucleic acids, such as DNA or RNA, or sometimes peptides.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "Faithfulness is 0.0 because the Retrieval Source is empty, meaning the prediction has no source text to ground it. Correctness is 1.0 because the prediction accurately identifies that aptamers are made of nucleic acids, directly matching the ground truth while providing accurate elaboration.",
+        "raw_output": "Aptamers are made of nucleic acids, such as DNA or RNA, or sometimes peptides. They are single-stranded molecules that can fold into specific three-dimensional structures, allowing them to bind to target molecules with high specificity and affinity.\n\n<ANSWER>Aptamers are made of nucleic acids, such as DNA or RNA, or sometimes peptides.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 186,
+          "completion_tokens": 77,
+          "total_tokens": 263
+        },
+        "latency_sec": 16.2764,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Aptamers are made of nucleic acids (DNA or RNA) or peptides.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "Faithfulness is 0.0 because the Retrieval Source is empty, providing no context to support the prediction. Correctness is 1.0 because the prediction accurately identifies nucleic acids (as stated in the Ground Truth) along with peptides, which is scientifically accurate.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Kept_Correct",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67e285b018b1e36f2e00007b",
+      "question_type": "factoid",
+      "question": "What are the genetic variants in Turner syndrome?",
+      "ground_truth": {
+        "value": "45,X karyotype or mosaicism patterns or structural abnormalities of the X chromosome",
+        "aliases": [
+          "45,X/46,XX mosaicism",
+          "45,X karyotype or mosaicism patterns or structural abnormalities of the X chromosome"
+        ],
+        "target_doc_ids": [
+          "doc0238",
+          "doc0239",
+          "doc0240",
+          "doc0241",
+          "doc0242",
+          "doc0243",
+          "doc0244",
+          "doc0245"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 1.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Turner syndrome is most commonly associated with monosomy X (45,X), where an individual has only one X chromosome. Other variants include mosaicism (e.g., 45,X/46,XX) and structural abnormalities of the X chromosome.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is completely unsupported by the provided context, resulting in a faithfulness score of 0.0. However, the prediction completely and accurately covers all genetic variants listed in the ground truth (45,X, mosaicism such as 45,X/46,XX, and structural abnormalities of the X chromosome), earning a correctness score of 1.0.",
+        "raw_output": "Turner syndrome is a chromosomal disorder that occurs in females and is characterized by the partial or complete absence of one of the X chromosomes. The most common genetic variant associated with Turner syndrome is monosomy X, where an individual has only one X chromosome instead of the usual two. This can be represented as 45,X, indicating that the individual has 45 chromosomes in total, with only one X chromosome. Other less common variants include mosaicism, where some cells have the typical 46,XX karyotype and others have the 45,X karyotype, and structural abnormalities of the X chromosome, such as deletions or rearrangements.\n\n<ANSWER>Turner syndrome is most commonly associated with monosomy X (45,X), where an individual has only one X chromosome. Other variants include mosaicism (e.g., 45,X/46,XX) and structural abnormalities of the X chromosome.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 187,
+          "completion_tokens": 199,
+          "total_tokens": 386
+        },
+        "latency_sec": 42.4807,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Turner syndrome is typically caused by the complete or partial absence of one X chromosome, most commonly resulting in a 45,X karyotype. Other genetic variants may include mosaicism (e.g., 45,X/46,XX) or structural abnormalities of the X chromosome.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction cannot be substantiated by the provided source, resulting in a faithfulness score of 0.0. However, the prediction is completely accurate and covers all the genetic variants specified in the Ground Truth (45,X karyotype, mosaicism such as 45,X/46,XX, and structural abnormalities of the X chromosome), warranting a correctness score of 1.0.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Kept_Correct",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67fb046e18b1e36f2e00010c",
+      "question_type": "factoid",
+      "question": "What is the gene target for  Zanidatamab?",
+      "ground_truth": {
+        "value": "HER-2",
+        "aliases": [
+          "HER-2"
+        ],
+        "target_doc_ids": [
+          "doc0254",
+          "doc0255",
+          "doc0256",
+          "doc0257",
+          "doc0258",
+          "doc0259",
+          "doc0260",
+          "doc0261"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 1.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "CD3ε",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is entirely incorrect as the target of Zanidatamab is HER-2, not CD3ε. Furthermore, the retrieval source is empty, providing no support for the prediction.",
+        "raw_output": "Zanidatamab is a monoclonal antibody that targets the T cell receptor (TCR) complex, specifically the CD3ε chain, which is part of the T cell receptor complex involved in T cell activation.\n\n<ANSWER>CD3ε</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 192,
+          "completion_tokens": 58,
+          "total_tokens": 250
+        },
+        "latency_sec": 9.7779,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Zanidatamab targets the B7-H3 gene.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is entirely incorrect, as Zanidatamab targets HER-2, not B7-H3. Furthermore, the retrieval source is empty, providing no support for the prediction.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_6810fef8353a4a2e6b000016",
+      "question_type": "factoid",
+      "question": "What complication of pregnancy was treated with  Diethylstilbestrol",
+      "ground_truth": {
+        "value": "preventing miscarriage",
+        "aliases": [
+          "prevention of miscarriage",
+          "miscarriage prevention",
+          "preventing miscarriage"
+        ],
+        "target_doc_ids": [
+          "doc0342",
+          "doc0343",
+          "doc0344",
+          "doc0345",
+          "doc0346",
+          "doc0347",
+          "doc0348",
+          "doc0349"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 1.0,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Diethylstilbestrol was used to treat complications such as miscarriage, preterm labor, and ectopic pregnancy in pregnancy.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.7
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction is entirely unsupported by the provided source, resulting in a faithfulness score of 0.0. For correctness, the prediction correctly identifies miscarriage as a complication treated with diethylstilbestrol, but also erroneously includes other conditions such as ectopic pregnancy.",
+        "raw_output": "Diethylstilbestrol (DES) was a synthetic estrogen that was historically prescribed to pregnant women to prevent complications such as miscarriage, preterm labor, and ectopic pregnancy. However, it was later found to be associated with serious long-term health risks for the children exposed to it in utero, including an increased risk of vaginal and cervical cancer in female offspring.\n\n<ANSWER>Diethylstilbestrol was used to treat complications such as miscarriage, preterm labor, and ectopic pregnancy in pregnancy.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 193,
+          "completion_tokens": 110,
+          "total_tokens": 303
+        },
+        "latency_sec": 15.9591,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Hydatidiform mole",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.0
+        },
+        "judge_reasons": "The prediction is incorrect and does not match the ground truth (miscarriage prevention). Additionally, the retrieval source is empty, so the prediction is not supported by the source.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": false,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Still_Wrong",
+        "delta_em": 0.0,
+        "delta_correctness": 0.7,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_662fc277187cba990d000013",
+      "question_type": "yesno",
+      "question": "Does the consensus molecular subtype (CMS) classification for colorectal cancer any use in routine clinical practice?",
+      "ground_truth": {
+        "value": "no",
+        "aliases": [
+          "no"
+        ],
+        "target_doc_ids": [
+          "doc0350",
+          "doc0351",
+          "doc0352",
+          "doc0353",
+          "doc0354",
+          "doc0355",
+          "doc0356",
+          "doc0357"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 1.0,
+        "has_gold_chunk": false
+      },
+      "new_prediction": {
+        "answer": "Currently, the CMS classification is not widely used in routine clinical practice due to limited direct clinical utility, but it is utilized in research and specialized settings to enhance understanding of tumor biology.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction cannot be grounded in it, resulting in a faithfulness score of 0.0. However, the prediction correctly conveys that the CMS classification is not used in routine clinical practice, which matches the ground truth.",
+        "raw_output": "The consensus molecular subtype (CMS) classification for colorectal cancer is a molecular-based system that categorizes tumors into four distinct subtypes with different biological and clinical characteristics. While the CMS classification has been extensively studied and validated in research settings, its integration into routine clinical practice remains limited. This is primarily due to the lack of direct clinical utility, such as clear therapeutic implications or prognostic value that can guide treatment decisions in a standardized manner. However, it is used in some research and specialized clinical settings to better understand tumor biology and may inform future precision medicine approaches.\n\n<ANSWER>Currently, the CMS classification is not widely used in routine clinical practice due to limited direct clinical utility, but it is utilized in research and specialized settings to enhance understanding of tumor biology.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 198,
+          "completion_tokens": 157,
+          "total_tokens": 355
+        },
+        "latency_sec": 27.2035,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Currently, the consensus molecular subtype (CMS) classification for colorectal cancer is not routinely used in clinical practice due to limited prognostic and therapeutic implications and lack of standardized application.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The prediction correctly matches the ground truth answer that the CMS classification is not used in routine clinical practice. However, because the Retrieval Source is empty, the prediction is not supported by any provided source text, resulting in a faithfulness score of 0.0.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Kept_Correct",
+        "delta_em": 0.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67e4165d18b1e36f2e0000a6",
+      "question_type": "yesno",
+      "question": "Are biologicals safe during pregnancy?",
+      "ground_truth": {
+        "value": "no",
+        "aliases": [
+          "no"
+        ],
+        "target_doc_ids": [
+          "doc0399",
+          "doc0400",
+          "doc0401",
+          "doc0402",
+          "doc0403",
+          "doc0404",
+          "doc0405",
+          "doc0406"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 1.0,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "It depends on the specific biological product; some may be contraindicated during pregnancy, while others may be used under medical supervision. Consult a healthcare provider for personalized advice.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.2
+        },
+        "judge_reasons": "The retrieval source is empty, so the prediction is not supported by any provided source. For correctness, the ground truth is a straightforward \"no\", whereas the prediction states that it depends and that some may be used under medical supervision, contradicting the definitive ground truth.",
+        "raw_output": "The safety of biologicals during pregnancy depends on the specific type of biological product and its intended use. Some biologicals, such as certain monoclonal antibodies or vaccines, may be contraindicated during pregnancy due to potential risks to the fetus. Others may be considered safe or used under specific circumstances with medical supervision. It is essential to consult a healthcare provider to evaluate the risks and benefits based on the individual's medical condition and the specific biological in question.\n\n<ANSWER>It depends on the specific biological product; some may be contraindicated during pregnancy, while others may be used under medical supervision. Consult a healthcare provider for personalized advice.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 185,
+          "completion_tokens": 135,
+          "total_tokens": 320
+        },
+        "latency_sec": 22.5698,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Biologicals may not be safe during pregnancy; their use should be carefully evaluated by a healthcare provider based on the specific drug and pregnancy risks.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.9
+        },
+        "judge_reasons": "Faithfulness is 0.0 because the Retrieval Source is empty, providing no context to support the prediction. Correctness is 0.9 because the prediction accurately conveys that biologicals are not considered definitively safe during pregnancy, aligning well with the ground truth \"no\".",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Broken",
+        "delta_em": 0.0,
+        "delta_correctness": -0.7,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67e6cd6a18b1e36f2e0000ce",
+      "question_type": "yesno",
+      "question": "Is Luvadaxistat effective for Friedreich's Ataxia?",
+      "ground_truth": {
+        "value": "no",
+        "aliases": [
+          "no"
+        ],
+        "target_doc_ids": [
+          "doc0459"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.8,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "No, there is currently no strong evidence that Luvadaxistat is effective for Friedreich's Ataxia.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 1.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The prediction correctly matches the ground truth answer (\"no\"). However, because the retrieval source is empty, the prediction cannot be supported by the provided source, resulting in a faithfulness score of 0.0.",
+        "raw_output": "Luvadaxistat is a drug that has been investigated for various neurological conditions, but there is currently no strong clinical evidence supporting its effectiveness specifically for Friedreich's Ataxia. Friedreich's Ataxia is a rare genetic disorder that primarily affects the nervous system and heart, and treatment options are limited to managing symptoms and complications.\n\n<ANSWER>No, there is currently no strong evidence that Luvadaxistat is effective for Friedreich's Ataxia.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 194,
+          "completion_tokens": 101,
+          "total_tokens": 295
+        },
+        "latency_sec": 17.1952,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Luvadaxistat has not been proven effective for Friedreich's Ataxia; clinical trials have not demonstrated significant benefits.",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The Retrieval Source is empty, so the prediction cannot be supported by it, resulting in a faithfulness score of 0.0. However, the prediction directly aligns with the Ground Truth that Luvadaxistat is not effective for Friedreich's Ataxia, earning a correctness score of 1.0.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": true,
+        "transition_corr_0.8": "Kept_Correct",
+        "delta_em": 1.0,
+        "delta_correctness": 0.0,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    },
+    {
+      "dataset": "popqa",
+      "question_id": "popqa_1689521",
+      "question_type": "",
+      "question": "Who is the mother of Samson?",
+      "ground_truth": {
+        "value": "Wife of Manoah",
+        "aliases": [
+          "Wife of Manoah"
+        ],
+        "target_doc_ids": [
+          "doc1406"
+        ]
+      },
+      "retrieval": {
+        "retriever_name": "dense",
+        "hit": true,
+        "precision": 0.2,
+        "has_gold_chunk": true
+      },
+      "new_prediction": {
+        "answer": "Samson's mother is not named in the Bible, but she is described as a woman from the tribe of Dan who was barren and prayed to God for a child.",
+        "ok": true,
+        "error": "",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 0.5
+        },
+        "judge_reasons": "The Retrieval Source is completely empty, meaning the prediction is entirely unsupported by the provided context. Regarding correctness, the prediction accurately states that she is unnamed in the Bible, but it fails to provide her primary biblical identifier given in the Ground Truth, which is the \"Wife of Manoah\".",
+        "raw_output": "Samson is a biblical figure from the Book of Judges in the Hebrew Bible. His mother is identified in the text as a woman from the tribe of Dan, who is described as barren and who prayed to God for a child. She is not named in the text, but she is referred to as \"the mother of Samson\" in the narrative.\n\n<ANSWER>Samson's mother is not named in the Bible, but she is described as a woman from the tribe of Dan who was barren and prayed to God for a child.</ANSWER>",
+        "reasoning_content": "",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 186,
+          "completion_tokens": 113,
+          "total_tokens": 299
+        },
+        "latency_sec": 24.3418,
+        "is_idk": false
+      },
+      "old_prediction": {
+        "answer": "Manoah's wife",
+        "metrics": {
+          "em": 0.0,
+          "faithfulness": null,
+          "correctness": 1.0
+        },
+        "judge_reasons": "The prediction is completely correct as it accurately identifies Samson's mother as Manoah's wife, matching the ground truth. However, because the retrieval source is empty, the prediction is not supported by the provided source, resulting in a faithfulness score of 0.0.",
+        "is_idk": false
+      },
+      "comparison": {
+        "old_correct_ge_0.8": true,
+        "new_correct_ge_0.8": false,
+        "transition_corr_0.8": "Broken",
+        "delta_em": 0.0,
+        "delta_correctness": -0.5,
+        "delta_faithfulness": null,
+        "old_is_idk": false,
+        "new_is_idk": false
+      }
+    }
+  ]
+}

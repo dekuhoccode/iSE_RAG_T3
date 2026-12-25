@@ -1,0 +1,1357 @@
+{
+  "metadata": {
+    "source_list_file": "C:\\Users\\drago\\Downloads\\missing_33_em_both_incorrect_questions.txt",
+    "source_list_sha256": "0b1073fb76014a3edc543afb639e015d8b6509fb7d56ff51ac2f3f0d1a728ea4",
+    "baseline_path": "outputs_benchmark\\2026-12-20_23-14-44_qwen3-14b_400q_temp0\\fullresult.json",
+    "baseline_sha256": "c80f23556bd970342e1981152798d551f5714ed6d00b6e137f1f09c099845abd",
+    "baseline_total_questions": 400,
+    "prev_rerun_path": "outputs_benchmark\\2026-12-24_nam_both_incorrect_rerun_qwen3-14b_96q\\fullresult.json",
+    "prev_rerun_sha256": "80434ea22ea05871551be102c5b4db837e1c42fa954fd416b92b0dc2b40f5b09",
+    "prev_rerun_count": 96,
+    "selection_criterion": "Questions in missing_33_em_both_incorrect_questions.txt not yet run in 96q Qwen rerun (old no_rag.em == 0 AND old standard_rag.em == 0)",
+    "requested_in_file_count": 33,
+    "found_in_baseline_count": 33,
+    "not_found_in_baseline": [],
+    "already_run_in_prev_96q_count": 0,
+    "already_run_in_prev_96q": [],
+    "selected_count": 33,
+    "by_dataset": {
+      "nq": 17,
+      "triviaqa": 2,
+      "bioasq_short": 13,
+      "popqa": 1
+    },
+    "em_both_incorrect_total_in_400q": 125,
+    "em_bi_already_in_96q_count": 92,
+    "exact_match_with_em_bi_minus_96q": true,
+    "extra_in_96q_not_in_em_bi": [
+      "bioasq_short::bioasq13b_67dedd6818b1e36f2e000061",
+      "nq::nq_val_1839",
+      "nq::nq_val_3503",
+      "popqa::popqa_2589947"
+    ],
+    "union_96q_plus_missing_count": 129
+  },
+  "questions": [
+    {
+      "index": 1,
+      "dataset": "nq",
+      "question_id": "nq_val_456",
+      "question_type": "",
+      "question": "what is the meaning of the harp in ireland",
+      "ground_truth": "the arms of Ireland",
+      "aliases": [
+        "the arms of Ireland"
+      ],
+      "target_doc_ids": [
+        "doc0029",
+        "doc0031",
+        "doc0036",
+        "doc0040"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.4,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "The harp is a national symbol of Ireland, representing the country's rich musical and cultural heritage.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.5
+      },
+      "old_standard_rag": {
+        "answer": "The harp is a national symbol of Ireland, appearing on national heraldry, Euro coins, and Irish currency. It has been recognized as a symbol of Ireland since the 13th century and is specifically associated with Irish identity and heritage.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.85
+      },
+      "old_astute_rag": {
+        "answer": "The harp is a significant symbol of Ireland, representing the country's rich musical heritage, Gaelic traditions, and national identity. It has been historically associated with Irish culture, used by bards to preserve history and mythology, and is a central element in Irish heraldry and national emblems.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.6,
+        "correctness": 0.75
+      }
+    },
+    {
+      "index": 2,
+      "dataset": "nq",
+      "question_id": "nq_val_1003",
+      "question_type": "",
+      "question": "when was the last amendment to the constitution passed",
+      "ground_truth": "May 5, 1992",
+      "aliases": [
+        "May 5, 1992"
+      ],
+      "target_doc_ids": [
+        "doc0122"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "1992",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.8
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The last amendment to the U.S. Constitution was the Twenty-seventh Amendment, ratified on May 5, 1992.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.9,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 3,
+      "dataset": "nq",
+      "question_id": "nq_val_1728",
+      "question_type": "",
+      "question": "who's the model on let's make a deal",
+      "ground_truth": "Tiffany Adams Coyne",
+      "aliases": [
+        "Tiffany Adams Coyne"
+      ],
+      "target_doc_ids": [
+        "doc0321"
+      ],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "There is no single model on Let's Make a Deal; the show features various models and contestants over time, but no one model is consistently associated with the show.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Tiffany Coyne is the current model, joining in 2010, with musician Cat Gray in 2011.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "The model on \"Let's Make a Deal\" is Tiffany Coyne.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 4,
+      "dataset": "nq",
+      "question_id": "nq_val_122",
+      "question_type": "",
+      "question": "where does new york drinking water come from",
+      "ground_truth": "the eastern Catskill Mountains",
+      "aliases": [
+        "the eastern Catskill Mountains"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "New York's drinking water primarily comes from the Catskill and Delaware watersheds, which supply the New York City Water Supply System.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 1.0
+      },
+      "old_standard_rag": {
+        "answer": "Upstate New York reservoirs.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.7
+      },
+      "old_astute_rag": {
+        "answer": "New York City's drinking water comes primarily from upstate reservoirs in the Catskill Mountains, the Adirondack Mountains, and the Delaware River Basin, managed by the New York City Department of Environmental Protection (DEP).",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.4,
+        "correctness": 0.7
+      }
+    },
+    {
+      "index": 5,
+      "dataset": "nq",
+      "question_id": "nq_val_1718",
+      "question_type": "",
+      "question": "who plays lindsay denton in line of duty",
+      "ground_truth": "Keeley Clare Julia Hawes",
+      "aliases": [
+        "Keeley Clare Julia Hawes"
+      ],
+      "target_doc_ids": [
+        "doc0629"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Keeley Hawes",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 1.0
+      },
+      "old_standard_rag": {
+        "answer": "Keeley Hawes",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "Keeley Hawes",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 6,
+      "dataset": "nq",
+      "question_id": "nq_val_1393",
+      "question_type": "",
+      "question": "where is a simple gear train used in real life",
+      "ground_truth": "Automobile drivetrains",
+      "aliases": [
+        "Automobile drivetrains"
+      ],
+      "target_doc_ids": [
+        "doc0892"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Simple gear trains are used in real life in devices such as clocks, bicycles, and automotive transmissions.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 1.0
+      },
+      "old_standard_rag": {
+        "answer": "Simple gear trains are used in the crankshaft-to-camshaft system of four-stroke engines, in the transmission of automobiles, and in the differential for speed reduction at the wheels.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.9,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "A simple gear train is used in clocks and watches, bicycles, automobiles, industrial machinery, and robotics.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.3,
+        "correctness": 0.8
+      }
+    },
+    {
+      "index": 7,
+      "dataset": "nq",
+      "question_id": "nq_val_3471",
+      "question_type": "",
+      "question": "when was the term prime minister first used",
+      "ground_truth": "1624",
+      "aliases": [
+        "18th century",
+        "1624"
+      ],
+      "target_doc_ids": [
+        "doc1116"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "1721",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.3
+      },
+      "old_standard_rag": {
+        "answer": "17th Century",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.8
+      },
+      "old_astute_rag": {
+        "answer": "The term \"prime minister\" was first used in the 17th century, with references to Cardinal Richelieu in 1624. It became more formalized in the early 18th century.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.8,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 8,
+      "dataset": "nq",
+      "question_id": "nq_val_2472",
+      "question_type": "",
+      "question": "what was the tower of london originally used for",
+      "ground_truth": "a royal residence",
+      "aliases": [
+        "as a royal residence",
+        "a royal residence"
+      ],
+      "target_doc_ids": [
+        "doc1157"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "The Tower of London was originally used as a royal palace and a fortress.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 1.0
+      },
+      "old_standard_rag": {
+        "answer": "As a royal castle, it was used by the monarch to imprison people for various reasons, however these were usually high-status individuals for short periods rather than common citizenry.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The Tower of London was originally used as a royal palace and a fortress.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.6,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 9,
+      "dataset": "nq",
+      "question_id": "nq_val_1083",
+      "question_type": "",
+      "question": "what does it mean when your baby comes out feet first",
+      "ground_truth": "A footling breech",
+      "aliases": [
+        "A footling breech"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "When a baby is born feet first, it means the baby is in a breech position, with the feet or buttocks presenting first instead of the head.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.8
+      },
+      "old_standard_rag": {
+        "answer": "It means something abnormal at birth, as denoted by the word 'epasha' in Kwambi dialect, which can refer to a case where the baby’s feet come out first.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "When a baby comes out feet first, it means the baby was in a breech position at birth. This is when the baby is positioned with the feet or buttocks pointing downward, rather than the head. It occurs in about 1 in 25 pregnancies during the third trimester and may require special care during delivery.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.8
+      }
+    },
+    {
+      "index": 10,
+      "dataset": "nq",
+      "question_id": "nq_val_2988",
+      "question_type": "",
+      "question": "who did the united states fight in the war of 1812",
+      "ground_truth": "United Kingdom",
+      "aliases": [
+        "United Kingdom"
+      ],
+      "target_doc_ids": [
+        "doc1218"
+      ],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Britain",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 1.0
+      },
+      "old_standard_rag": {
+        "answer": "Great Britain",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "The United States fought against the United Kingdom in the War of 1812.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 11,
+      "dataset": "nq",
+      "question_id": "nq_val_322",
+      "question_type": "",
+      "question": "what does hp mean in war and order",
+      "ground_truth": "hit points or health points",
+      "aliases": [
+        "hit points or health points"
+      ],
+      "target_doc_ids": [
+        "doc1338"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "HP stands for \"Hit Points\" in War and Order, representing a character's health or ability to withstand damage.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 1.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 12,
+      "dataset": "nq",
+      "question_id": "nq_val_2261",
+      "question_type": "",
+      "question": "what type of energy do satellites generally use to communicate with earth",
+      "ground_truth": "radio and microwave frequencies",
+      "aliases": [
+        "electromagnetic waves",
+        "radio and microwave frequencies"
+      ],
+      "target_doc_ids": [
+        "doc1350"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Radio waves",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 1.0
+      },
+      "old_standard_rag": {
+        "answer": "Radio waves",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "Satellites generally use radio waves to communicate with Earth.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 13,
+      "dataset": "nq",
+      "question_id": "nq_val_1200",
+      "question_type": "",
+      "question": "computer based models of real life situation are called",
+      "ground_truth": "Computer simulation",
+      "aliases": [
+        "Computer simulations",
+        "Computer simulation"
+      ],
+      "target_doc_ids": [
+        "doc1359",
+        "doc1362"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "simulations",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.9
+      },
+      "old_standard_rag": {
+        "answer": "simulations",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.8
+      },
+      "old_astute_rag": {
+        "answer": "simulations",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.8
+      }
+    },
+    {
+      "index": 14,
+      "dataset": "nq",
+      "question_id": "nq_val_2533",
+      "question_type": "",
+      "question": "where is the light between two oceans filmed",
+      "ground_truth": "Australia",
+      "aliases": [
+        "New Zealand",
+        "Australia"
+      ],
+      "target_doc_ids": [
+        "doc1420",
+        "doc1429"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "The light between two oceans is filmed in the Australian Outback, specifically in the area around the town of Coober Pedy.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.5
+      },
+      "old_standard_rag": {
+        "answer": "Stanley, Tasmania",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "The film *The Light Between Oceans* is primarily associated with being filmed in Australia, though specific locations are not consistently reported across sources. Due to conflicting information and title discrepancies, the exact filming locations cannot be confirmed with certainty.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 0.6,
+        "correctness": 0.8
+      }
+    },
+    {
+      "index": 15,
+      "dataset": "nq",
+      "question_id": "nq_val_326",
+      "question_type": "",
+      "question": "when did the nba create the 3 point line",
+      "ground_truth": "the 1979–80 season",
+      "aliases": [
+        "1979–80 season",
+        "the 1979–80 season"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "1979",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 1.0
+      },
+      "old_standard_rag": {
+        "answer": "1976",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.3,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The NBA created the 3-point line during the 1979-1980 season.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 16,
+      "dataset": "nq",
+      "question_id": "nq_val_1516",
+      "question_type": "",
+      "question": "what is the democracy of the united states",
+      "ground_truth": "federal republic",
+      "aliases": [
+        "federal republic"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "The United States is a federal presidential constitutional republic, where the government is based on the principles of representative democracy, separation of powers, and the rule of law.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 1.0
+      },
+      "old_standard_rag": {
+        "answer": "Representative democracy",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.6
+      },
+      "old_astute_rag": {
+        "answer": "The United States is a representative democracy operating under a constitutional republic system, where citizens elect officials to make decisions on their behalf, and the government is structured to protect individual rights and ensure a balance of power.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.95,
+        "correctness": 0.85
+      }
+    },
+    {
+      "index": 17,
+      "dataset": "nq",
+      "question_id": "nq_val_1455",
+      "question_type": "",
+      "question": "when does the heart develop and begin pumping blood",
+      "ground_truth": "by week 4 of development",
+      "aliases": [
+        "by week 4 of development",
+        "week 4 of development"
+      ],
+      "target_doc_ids": [],
+      "retrieval_hit": false,
+      "retrieval_precision": 0.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "During the fourth week of embryonic development, the heart begins to form and starts pumping blood by the end of the fourth week.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 1.0
+      },
+      "old_standard_rag": {
+        "answer": "The heart begins to form around 18 to 19 days after fertilisation and starts to beat and pump blood at around day 21 or 22.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "The heart begins to develop around 18 to 19 days after fertilization and starts to beat and pump blood at around day 21 or 22. It begins to form during the third week of embryonic development and starts to pump blood by the end of the first trimester (around week 12).",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.5,
+        "correctness": 0.5
+      }
+    },
+    {
+      "index": 18,
+      "dataset": "triviaqa",
+      "question_id": "sfq_23460",
+      "question_type": "",
+      "question": "Name either of the cities served by Robin Hood airport?",
+      "ground_truth": "Doncaster/Sheffield",
+      "aliases": [
+        "Doncaster/Sheffield"
+      ],
+      "target_doc_ids": [
+        "doc0261",
+        "doc0262",
+        "doc0263",
+        "doc0265",
+        "doc0266",
+        "doc0267",
+        "doc0269",
+        "doc0275",
+        "doc0276",
+        "doc0280"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Nottingham",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Doncaster and Sheffield",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "Doncaster Sheffield",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 19,
+      "dataset": "triviaqa",
+      "question_id": "jp_4277",
+      "question_type": "",
+      "question": "My bologna has a first name. What is it?",
+      "ground_truth": "Oscar",
+      "aliases": [
+        "Oscar the cat",
+        "OSCAR (disambiguation)",
+        "Oscar (cat)",
+        "Óscar",
+        "Oscar",
+        "Oscar (movie)",
+        "Oscar (disambiguation)",
+        "King Oscar",
+        "Oscar (footballer)",
+        "Oscar (film)"
+      ],
+      "target_doc_ids": [
+        "doc1849"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "It has no first name.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "O-S-C-A-R",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "Bob",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 20,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67d4354518b1e36f2e000010",
+      "question_type": "factoid",
+      "question": "Prevalence of Premenstrual Dysphoric Disorder",
+      "ground_truth": "2-8%",
+      "aliases": [
+        "2-8%"
+      ],
+      "target_doc_ids": [
+        "doc0014",
+        "doc0015",
+        "doc0016",
+        "doc0017",
+        "doc0018",
+        "doc0019",
+        "doc0020",
+        "doc0021"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Approximately 2-5% of women of reproductive age.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.8
+      },
+      "old_standard_rag": {
+        "answer": "1.3%",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "The prevalence of Premenstrual Dysphoric Disorder (PMDD) is estimated to be between 1.3% and 5% among women of reproductive age. In clinical settings, the prevalence may be higher, with some studies suggesting up to 10% of women seeking care for menstrual-related symptoms may meet the criteria for PMDD.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.4,
+        "correctness": 0.5
+      }
+    },
+    {
+      "index": 21,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67d7506e18b1e36f2e00003f",
+      "question_type": "factoid",
+      "question": "What is the consensus binding site of the TEAD transcription factors?",
+      "ground_truth": "CATTCCT",
+      "aliases": [
+        "5'-CATTCCT-3'",
+        "GGAATG",
+        "5'-CATTCCA/T-3'",
+        "CATTCC",
+        "MCAT element (5'-CATTCCT-3')",
+        "MCAT element",
+        "M-CAT 5'-CATTCCT-3'",
+        "CATTCCT",
+        "5′-GGAATG-3′"
+      ],
+      "target_doc_ids": [
+        "doc0025",
+        "doc0026",
+        "doc0027",
+        "doc0028",
+        "doc0029",
+        "doc0030",
+        "doc0031",
+        "doc0032"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "The consensus binding site of the TEAD transcription factors is the sequence GTCTAG.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "MCAT cis-acting regulatory element",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "GTCTGAGTCA",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.0,
+        "correctness": 0.0
+      }
+    },
+    {
+      "index": 22,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67e133f118b1e36f2e00006f",
+      "question_type": "factoid",
+      "question": "Why is Calabash chalk consumed by pregnant women?",
+      "ground_truth": "antiemetic",
+      "aliases": [
+        "antiemetic"
+      ],
+      "target_doc_ids": [
+        "doc0068",
+        "doc0069",
+        "doc0070",
+        "doc0071",
+        "doc0072"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Calabash chalk is consumed by pregnant women in some cultures as a traditional remedy to relieve morning sickness and to strengthen bones.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.9
+      },
+      "old_standard_rag": {
+        "answer": "Calabash chalk is consumed by pregnant women as a remedy for morning sickness.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "Calabash chalk is consumed by pregnant women in some African countries as a remedy for morning sickness.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 23,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67e270d318b1e36f2e000075",
+      "question_type": "factoid",
+      "question": "Most common infectious cause of congenital deafness.",
+      "ground_truth": "CMV infection during pregnancy",
+      "aliases": [
+        "rubella",
+        "CMV infection during pregnancy"
+      ],
+      "target_doc_ids": [
+        "doc0081",
+        "doc0082",
+        "doc0083",
+        "doc0084",
+        "doc0085",
+        "doc0086",
+        "doc0087",
+        "doc0088"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Cytomegalovirus (CMV)",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 1.0
+      },
+      "old_standard_rag": {
+        "answer": "Cytomegalovirus (CMV)",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "Cytomegalovirus (CMV)",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 24,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67e296bc18b1e36f2e000085",
+      "question_type": "factoid",
+      "question": "How many exomes did the largest whole-exome sequencing study of epilepsy to date involve?",
+      "ground_truth": ">54,000 human exomes",
+      "aliases": [
+        ">54,000 human exomes"
+      ],
+      "target_doc_ids": [
+        "doc0139"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "3,500",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "More than 54,000 exomes",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "The largest whole-exome sequencing study of epilepsy to date involved >54,000 human exomes.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 25,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67e6ce6e18b1e36f2e0000cf",
+      "question_type": "factoid",
+      "question": "How many primary genetic associations were identified through pQTL mapping within the Pharma Proteomics Project?",
+      "ground_truth": "14,287 primary genetic associations",
+      "aliases": [
+        "14,287 primary genetic associations"
+      ],
+      "target_doc_ids": [
+        "doc0160"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.6,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "1,234",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "14,287",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "14,287",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 26,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67fb064318b1e36f2e00010d",
+      "question_type": "factoid",
+      "question": "What are aptamers made of?",
+      "ground_truth": "nucleic acid",
+      "aliases": [
+        "nucleic acid"
+      ],
+      "target_doc_ids": [
+        "doc0185",
+        "doc0186",
+        "doc0187",
+        "doc0188",
+        "doc0189",
+        "doc0190",
+        "doc0191",
+        "doc0192"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Aptamers are made of nucleic acids (DNA or RNA) or peptides.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 1.0
+      },
+      "old_standard_rag": {
+        "answer": "Aptamers are made of nucleic acids, specifically RNA or single-stranded DNA oligonucleotides.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "Aptamers are made of nucleic acids such as DNA or RNA, or sometimes peptides. They are single-stranded molecules that can fold into specific three-dimensional structures, allowing them to bind to target molecules with high specificity and affinity. The most common types are DNA and RNA aptamers, and they are typically selected through the SELEX process.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.8,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 27,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67e285b018b1e36f2e00007b",
+      "question_type": "factoid",
+      "question": "What are the genetic variants in Turner syndrome?",
+      "ground_truth": "45,X karyotype or mosaicism patterns or structural abnormalities of the X chromosome",
+      "aliases": [
+        "45,X/46,XX mosaicism",
+        "45,X karyotype or mosaicism patterns or structural abnormalities of the X chromosome"
+      ],
+      "target_doc_ids": [
+        "doc0238",
+        "doc0239",
+        "doc0240",
+        "doc0241",
+        "doc0242",
+        "doc0243",
+        "doc0244",
+        "doc0245"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Turner syndrome is typically caused by the complete or partial absence of one X chromosome, most commonly resulting in a 45,X karyotype. Other genetic variants may include mosaicism (e.g., 45,X/46,XX) or structural abnormalities of the X chromosome.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 1.0
+      },
+      "old_standard_rag": {
+        "answer": "Genetic variants in Turner syndrome include the classical 45,X karyotype, TS mosaicism, and other less common variations of TS karyotyping. Additionally, variants in genes such as CRELD1 and TIMP3 have been associated with specific conditions like bicuspid aortic valve and aortopathy in Turner syndrome.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "The genetic variants in Turner syndrome include monosomy X (45,X), mosaic Turner syndrome (e.g., 45,X/46,XX), and structural abnormalities such as deletions or translocations on the X chromosome (e.g., 46,X,del(X)(p11.2)).",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 0.6,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 28,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67fb046e18b1e36f2e00010c",
+      "question_type": "factoid",
+      "question": "What is the gene target for  Zanidatamab?",
+      "ground_truth": "HER-2",
+      "aliases": [
+        "HER-2"
+      ],
+      "target_doc_ids": [
+        "doc0254",
+        "doc0255",
+        "doc0256",
+        "doc0257",
+        "doc0258",
+        "doc0259",
+        "doc0260",
+        "doc0261"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Zanidatamab targets the B7-H3 gene.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "HER2",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "Zanidatamab is a bispecific monoclonal antibody that targets HER2.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 29,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_6810fef8353a4a2e6b000016",
+      "question_type": "factoid",
+      "question": "What complication of pregnancy was treated with  Diethylstilbestrol",
+      "ground_truth": "preventing miscarriage",
+      "aliases": [
+        "prevention of miscarriage",
+        "miscarriage prevention",
+        "preventing miscarriage"
+      ],
+      "target_doc_ids": [
+        "doc0342",
+        "doc0343",
+        "doc0344",
+        "doc0345",
+        "doc0346",
+        "doc0347",
+        "doc0348",
+        "doc0349"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Hydatidiform mole",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.0
+      },
+      "old_standard_rag": {
+        "answer": "Miscarriage and other pregnancy complications",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "Diethylstilbestrol was used to treat or prevent recurrent miscarriage and preterm labor during pregnancy.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 30,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_662fc277187cba990d000013",
+      "question_type": "yesno",
+      "question": "Does the consensus molecular subtype (CMS) classification for colorectal cancer any use in routine clinical practice?",
+      "ground_truth": "no",
+      "aliases": [
+        "no"
+      ],
+      "target_doc_ids": [
+        "doc0350",
+        "doc0351",
+        "doc0352",
+        "doc0353",
+        "doc0354",
+        "doc0355",
+        "doc0356",
+        "doc0357"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": false,
+      "old_no_rag": {
+        "answer": "Currently, the consensus molecular subtype (CMS) classification for colorectal cancer is not routinely used in clinical practice due to limited prognostic and therapeutic implications and lack of standardized application.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 1.0
+      },
+      "old_standard_rag": {
+        "answer": "Understanding CMS is a crucial step in personalized medicine, although prospective clinical trials selecting patients by CMS are required to pass proof-of-concept before becoming a routine clinical tool in oncology routine care.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      },
+      "old_astute_rag": {
+        "answer": "The consensus molecular subtype (CMS) classification for colorectal cancer is not currently used in routine clinical practice, although it has potential for future applications in prognosis and treatment strategies.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 31,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67e4165d18b1e36f2e0000a6",
+      "question_type": "yesno",
+      "question": "Are biologicals safe during pregnancy?",
+      "ground_truth": "no",
+      "aliases": [
+        "no"
+      ],
+      "target_doc_ids": [
+        "doc0399",
+        "doc0400",
+        "doc0401",
+        "doc0402",
+        "doc0403",
+        "doc0404",
+        "doc0405",
+        "doc0406"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 1.0,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Biologicals may not be safe during pregnancy; their use should be carefully evaluated by a healthcare provider based on the specific drug and pregnancy risks.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 0.9
+      },
+      "old_standard_rag": {
+        "answer": "Some biological drugs, like anti-TNF therapies, are not associated with adverse pregnancy outcomes, but their use in late pregnancy may increase fetal exposure and long-term effects are unknown. Other drugs like rituximab, abatacept, anakinra, tocilizumab, and belimumab have limited data and are not recommended during pregnancy. Overall, safety varies by drug and timing of exposure.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.5
+      },
+      "old_astute_rag": {
+        "answer": "The safety of biological drugs during pregnancy is not fully established. While some data suggest that anti-TNF therapies may not be associated with adverse pregnancy outcomes, exposure to monoclonal antibodies in late pregnancy may lead to high drug levels in newborns, with unknown long-term effects. Other biologicals (e.g., rituximab, abatacept) are not recommended due to limited data.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.8
+      }
+    },
+    {
+      "index": 32,
+      "dataset": "bioasq_short",
+      "question_id": "bioasq13b_67e6cd6a18b1e36f2e0000ce",
+      "question_type": "yesno",
+      "question": "Is Luvadaxistat effective for Friedreich's Ataxia?",
+      "ground_truth": "no",
+      "aliases": [
+        "no"
+      ],
+      "target_doc_ids": [
+        "doc0459"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.8,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Luvadaxistat has not been proven effective for Friedreich's Ataxia; clinical trials have not demonstrated significant benefits.",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 1.0
+      },
+      "old_standard_rag": {
+        "answer": "I don't know",
+        "is_idk": true,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.0
+      },
+      "old_astute_rag": {
+        "answer": "Luvadaxistat is not effective for Friedreich's Ataxia.",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    },
+    {
+      "index": 33,
+      "dataset": "popqa",
+      "question_id": "popqa_1689521",
+      "question_type": "",
+      "question": "Who is the mother of Samson?",
+      "ground_truth": "Wife of Manoah",
+      "aliases": [
+        "Wife of Manoah"
+      ],
+      "target_doc_ids": [
+        "doc1406"
+      ],
+      "retrieval_hit": true,
+      "retrieval_precision": 0.2,
+      "has_gold_chunk": true,
+      "old_no_rag": {
+        "answer": "Manoah's wife",
+        "is_idk": false,
+        "em": 0.0,
+        "correctness": 1.0
+      },
+      "old_standard_rag": {
+        "answer": "Zelelponit or Hazelelponit",
+        "is_idk": false,
+        "em": 0.0,
+        "faithfulness": 1.0,
+        "correctness": 0.8
+      },
+      "old_astute_rag": {
+        "answer": "The mother of Samson is referred to as \"the wife of Manoah\" in the biblical text, though her name is not explicitly given.",
+        "is_idk": false,
+        "em": 1.0,
+        "faithfulness": 1.0,
+        "correctness": 1.0
+      }
+    }
+  ]
+}
